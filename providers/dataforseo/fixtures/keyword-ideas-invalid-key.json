@@ -1,0 +1,43 @@
+{
+  "operation": "POST api.dataforseo.com/v3/dataforseo_labs/google/keyword_ideas/live",
+  "recorded_at": "2026-11-09T08:13:38.794Z",
+  "cut_from": {},
+  "input": {
+    "body": [
+      {
+        "keywords": ["coffee maker"],
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 10
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/dataforseo_labs/google/keyword_ideas/live",
+    "body": [
+      {
+        "keywords": ["coffee maker"],
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 10
+      }
+    ]
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 40100,
+      "status_message": "Sample text 1346",
+      "time": "Sample text 1343",
+      "cost": 0,
+      "tasks_count": 0,
+      "tasks_error": 0,
+      "tasks": null
+    }
+  }
+}

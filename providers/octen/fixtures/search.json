@@ -1,0 +1,73 @@
+{
+  "operation": "POST api.octen.ai/search",
+  "recorded_at": "2026-11-19T12:21:43.941Z",
+  "input": {
+    "body": {
+      "query": "solid-state batteries research 2026",
+      "count": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.octen.ai/search",
+    "body": {
+      "query": "solid-state batteries research 2026",
+      "count": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "query": "Sample text 6206",
+        "results": [
+          {
+            "title": "Sample text 6207",
+            "url": "https://example.com/6208",
+            "highlight": "Sample text 6209",
+            "full_content": "",
+            "authors": "Sample text 6210",
+            "time_published": "2026-07-24T00:00:00Z",
+            "time_last_crawled": "2026-07-25T12:00:28Z",
+            "favicon": ""
+          },
+          {
+            "title": "Sample text 6211",
+            "url": "https://example.com/6212",
+            "highlight": "Sample text 6213",
+            "full_content": "",
+            "authors": "Sample text 6214",
+            "time_published": "2026-02-09T00:00:00Z",
+            "time_last_crawled": "2026-05-10T18:18:59Z",
+            "favicon": ""
+          },
+          {
+            "title": "Sample text 6215",
+            "url": "https://example.com/6216",
+            "highlight": "Sample text 6217",
+            "full_content": "",
+            "authors": "Sample text 6218",
+            "time_published": "2026-04-15T10:28:33Z",
+            "time_last_crawled": "2026-11-17T19:22:22Z",
+            "favicon": "https://media.example.com/6219.png"
+          }
+        ]
+      },
+      "request_id": "20261119122143730SU53Y1VX0T",
+      "meta": {
+        "usage": {
+          "num_search_queries": 1,
+          "full_content_extra_count": 0
+        },
+        "latency": 155,
+        "result_type": "standard",
+        "warning": ""
+      },
+      "code": 0,
+      "msg": "success"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "operation": "GET api.context.dev/v1/web/urls",
+  "recorded_at": "2026-11-20T05:31:50.235Z",
+  "input": {
+    "query": {
+      "domain": "stripe.com",
+      "maxLinks": 5
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.context.dev/v1/web/urls?domain=stripe.com&maxLinks=5"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-used": "1"
+    },
+    "body": {
+      "success": true,
+      "domain": "stripe.com",
+      "urls": [
+        {
+          "url": "https://example.com/781",
+          "title": "Sample text 782",
+          "description": "Sample text 783",
+          "language": "en-US"
+        },
+        {
+          "url": "https://example.com/784",
+          "title": "Sample text 785",
+          "description": "Sample text 786",
+          "language": "en-US"
+        },
+        {
+          "url": "https://example.com/787",
+          "title": "Sample text 788",
+          "description": "Sample text 788",
+          "language": "en-US"
+        }
+      ],
+      "key_metadata": {
+        "credits_consumed": 1
+      },
+      "request_id": "sample000000000000000000000000000789"
+    }
+  }
+}

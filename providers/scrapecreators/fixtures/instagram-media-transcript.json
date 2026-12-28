@@ -1,0 +1,125 @@
+{
+  "operation": "GET api.scrapecreators.com/v2/instagram/media/transcript",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "input": {
+    "query": {
+      "url": "https://www.instagram.com/reel/sample08386/"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v2/instagram/media/transcript?url=https%3A%2F%2Fwww.instagram.com%2Freel%2Fsample08386%2F",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "transcripts": [
+        {
+          "id": "900000000008385",
+          "shortcode": "sample08386",
+          "text": "Sample text 8387",
+          "transcript_with_timestamp": [
+            {
+              "start": 0.05,
+              "end": 4.97,
+              "text": "Sample text 8388"
+            },
+            {
+              "start": 5.25,
+              "end": 14.86,
+              "text": "Sample text 8389"
+            },
+            {
+              "start": 14.86,
+              "end": 24.27,
+              "text": "Sample text 8390"
+            },
+            {
+              "start": 24.59,
+              "end": 33.3,
+              "text": "Sample text 8391"
+            },
+            {
+              "start": 33.3,
+              "end": 36.6,
+              "text": "Sample text 8392"
+            },
+            {
+              "start": 36.6,
+              "end": 37.36,
+              "text": "Sample text 8393"
+            },
+            {
+              "start": 37.49,
+              "end": 40.57,
+              "text": "Sample text 8394"
+            },
+            {
+              "start": 40.57,
+              "end": 44.57,
+              "text": "Sample text 8395"
+            },
+            {
+              "start": 44.57,
+              "end": 45.47,
+              "text": "Sample text 8396"
+            },
+            {
+              "start": 45.47,
+              "end": 47.93,
+              "text": "Sample text 8397"
+            },
+            {
+              "start": 48.65,
+              "end": 51.52,
+              "text": "Sample text 8398"
+            },
+            {
+              "start": 51.87,
+              "end": 52.87,
+              "text": "Sample text 8399"
+            },
+            {
+              "start": 54.38,
+              "end": 55.48,
+              "text": "Sample text 8400"
+            },
+            {
+              "start": 55.8,
+              "end": 59.8,
+              "text": "Sample text 8401"
+            },
+            {
+              "start": 59.8,
+              "end": 71.86,
+              "text": "Sample text 8402"
+            },
+            {
+              "start": 71.86,
+              "end": 72.58,
+              "text": "Sample text 8403"
+            },
+            {
+              "start": 72.84,
+              "end": 74.34,
+              "text": "Sample text 8404"
+            },
+            {
+              "start": 74.34,
+              "end": 75.834,
+              "text": "Sample text 8405"
+            }
+          ]
+        }
+      ],
+      "duration_seconds": 75.834,
+      "duration_minutes": 1.26
+    }
+  }
+}

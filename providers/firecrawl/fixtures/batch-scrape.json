@@ -1,0 +1,29 @@
+{
+  "operation": "POST api.firecrawl.dev/v2/batch/scrape",
+  "recorded_at": "2026-11-16T16:28:35.679Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "urls": ["https://example.com", "https://example.org"]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/batch/scrape",
+    "body": {
+      "urls": ["https://example.com", "https://example.org"]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "id": "01a1e530-6177-721b-8a0e-1950ca13428d",
+      "url": "https://example.com/1868",
+      "invalidURLs": []
+    }
+  }
+}

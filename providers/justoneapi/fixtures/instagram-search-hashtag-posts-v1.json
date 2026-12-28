@@ -1,0 +1,155 @@
+{
+  "operation": "GET api.justoneapi.com/api/instagram/search-hashtag-posts/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "hashtag": "sample1570"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/instagram/search-hashtag-posts/v1?hashtag=sample1570",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "data": {
+          "hashtag": {
+            "id": null,
+            "name": "Sample text 1568",
+            "allow_following": null,
+            "is_following": null,
+            "is_top_media_only": null,
+            "profile_pic_url": null,
+            "edge_hashtag_to_media": {
+              "count": null,
+              "page_info": {
+                "has_next_page": null,
+                "end_cursor": "Sample text 4192"
+              },
+              "edges": [
+                {
+                  "node": {
+                    "comments_disabled": false,
+                    "__typename": "GraphVideo",
+                    "id": "900000000004193",
+                    "edge_media_to_caption": {
+                      "edges": []
+                    },
+                    "shortcode": "sample04194",
+                    "edge_media_to_comment": {
+                      "count": null
+                    },
+                    "taken_at_timestamp": 1764281461,
+                    "dimensions": {
+                      "height": 1280,
+                      "width": 720
+                    },
+                    "display_url": "https://media.example.com/4195.jpg",
+                    "edge_liked_by": {
+                      "count": null
+                    },
+                    "edge_media_preview_like": {
+                      "count": null
+                    },
+                    "owner": {
+                      "id": "90000004196"
+                    },
+                    "thumbnail_src": "https://media.example.com/4197.jpg",
+                    "thumbnail_resources": [
+                      {
+                        "src": "https://media.example.com/4198.jpg",
+                        "config_width": 150,
+                        "config_height": 150
+                      },
+                      {
+                        "src": "https://media.example.com/4199.jpg",
+                        "config_width": 240,
+                        "config_height": 240
+                      }
+                    ],
+                    "is_video": true,
+                    "accessibility_caption": null,
+                    "product_type": "clips",
+                    "video_view_count": 1294051
+                  }
+                },
+                {
+                  "node": {
+                    "comments_disabled": false,
+                    "__typename": "GraphImage",
+                    "id": "900000000004200",
+                    "edge_media_to_caption": {
+                      "edges": []
+                    },
+                    "shortcode": "sample04201",
+                    "edge_media_to_comment": {
+                      "count": null
+                    },
+                    "taken_at_timestamp": 1744793806,
+                    "dimensions": {
+                      "height": 1754,
+                      "width": 1440
+                    },
+                    "display_url": "https://media.example.com/4202.jpg",
+                    "edge_liked_by": {
+                      "count": null
+                    },
+                    "edge_media_preview_like": {
+                      "count": null
+                    },
+                    "owner": {
+                      "id": "9000004203"
+                    },
+                    "thumbnail_src": "https://media.example.com/4204.jpg",
+                    "thumbnail_resources": [
+                      {
+                        "src": "https://media.example.com/4205.jpg",
+                        "config_width": 150,
+                        "config_height": 150
+                      },
+                      {
+                        "src": "https://media.example.com/4206.jpg",
+                        "config_width": 240,
+                        "config_height": 240
+                      }
+                    ],
+                    "is_video": false,
+                    "accessibility_caption": null
+                  }
+                }
+              ]
+            },
+            "edge_hashtag_to_top_posts": {
+              "edges": []
+            },
+            "edge_hashtag_to_content_advisory": {
+              "count": 0,
+              "edges": []
+            },
+            "edge_hashtag_to_null_state": {
+              "edges": []
+            }
+          }
+        },
+        "attempts": "127"
+      },
+      "message": null,
+      "recordTime": "2026-11-20T18:31:54.530042181",
+      "requestId": "sample00000000000000000000004207",
+      "requestParams": {
+        "query": {
+          "hashtag": "Sample text 1568"
+        },
+        "body": null
+      }
+    }
+  }
+}

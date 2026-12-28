@@ -1,0 +1,23 @@
+{
+  "operation": "GET hacker-news.firebaseio.com/v0/{list}.json",
+  "recorded_at": "2026-11-09T00:08:58.833Z",
+  "cut_from": {
+    "(body)": 500
+  },
+  "input": {
+    "path": {
+      "list": "topstories"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://hacker-news.firebaseio.com/v0/topstories.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [50418176, 50417407, 50418182]
+  }
+}

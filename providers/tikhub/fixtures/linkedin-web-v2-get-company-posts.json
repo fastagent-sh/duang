@@ -1,0 +1,259 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/linkedin/web_v2/get_company_posts",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "url": "https://www.linkedin.com/company/sample811/"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/linkedin/web_v2/get_company_posts?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fsample811%2F",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000014387",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:34",
+      "time_stamp": 1795173634,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/14388",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/14389",
+      "router": "Sample text 14390",
+      "params": {
+        "url": "https://www.linkedin.com/company/sample811/"
+      },
+      "data": {
+        "data": [
+          {
+            "id": "900000000008652",
+            "post_type": "activity",
+            "text": "Sample text 14391",
+            "content": {
+              "images": [
+                {
+                  "image": [
+                    {
+                      "width": 800,
+                      "height": 420,
+                      "url": "https://media.example.com/14392",
+                      "expires_at": 1796860800000
+                    },
+                    {
+                      "width": 20,
+                      "height": 10,
+                      "url": "https://media.example.com/14393",
+                      "expires_at": 1796860800000
+                    }
+                  ]
+                }
+              ],
+              "video": null,
+              "document": null,
+              "article": null,
+              "celebration": null,
+              "poll": null,
+              "event": null
+            },
+            "activity": {
+              "num_likes": 225,
+              "num_comments": 11,
+              "num_shares": 10,
+              "reaction_counts": [
+                {
+                  "count": 203,
+                  "type": "LIKE"
+                },
+                {
+                  "count": 10,
+                  "type": "PRAISE"
+                }
+              ]
+            },
+            "author": {
+              "id": "90004357",
+              "url": "https://www.linkedin.com/company/sample811/",
+              "name": "Sample text 790",
+              "follower_count": 1833086,
+              "avatar": [
+                {
+                  "width": 400,
+                  "height": 400,
+                  "url": "https://media.example.com/14394",
+                  "expires_at": 1796860800000
+                },
+                {
+                  "width": 200,
+                  "height": 200,
+                  "url": "https://media.example.com/14395",
+                  "expires_at": 1796860800000
+                }
+              ],
+              "account_type": "company"
+            },
+            "created_at": "2026-11-19T20:20:34.946Z",
+            "url": "https://www.linkedin.com/sample14396/sample14397/urn:li:activity:900000000008652",
+            "share_urn": "urn:li:share:900000000014398"
+          },
+          {
+            "id": "900000000008655",
+            "post_type": "activity",
+            "text": "Sample text 8656",
+            "content": {
+              "images": [
+                {
+                  "image": [
+                    {
+                      "width": 1200,
+                      "height": 627,
+                      "url": "https://media.example.com/14399",
+                      "expires_at": 1796860800000
+                    },
+                    {
+                      "width": 1200,
+                      "height": 627,
+                      "url": "https://media.example.com/14400",
+                      "expires_at": 1796860800000
+                    }
+                  ]
+                }
+              ],
+              "video": null,
+              "document": null,
+              "article": null,
+              "celebration": null,
+              "poll": null,
+              "event": null
+            },
+            "activity": {
+              "num_likes": 244,
+              "num_comments": 10,
+              "num_shares": 32,
+              "reaction_counts": [
+                {
+                  "count": 217,
+                  "type": "LIKE"
+                },
+                {
+                  "count": 14,
+                  "type": "PRAISE"
+                }
+              ]
+            },
+            "author": {
+              "id": "90004357",
+              "url": "https://www.linkedin.com/company/sample811/",
+              "name": "Sample text 790",
+              "follower_count": 1833086,
+              "avatar": [
+                {
+                  "width": 400,
+                  "height": 400,
+                  "url": "https://media.example.com/14394",
+                  "expires_at": 1796860800000
+                },
+                {
+                  "width": 200,
+                  "height": 200,
+                  "url": "https://media.example.com/14395",
+                  "expires_at": 1796860800000
+                }
+              ],
+              "account_type": "company"
+            },
+            "created_at": "2026-11-19T16:20:34.946Z",
+            "url": "https://www.linkedin.com/sample14396/sample14397/urn:li:activity:900000000008655",
+            "share_urn": "urn:li:share:900000000014401"
+          },
+          {
+            "id": "900000000008658",
+            "post_type": "activity",
+            "text": "Sample text 8659",
+            "content": {
+              "images": [
+                {
+                  "image": [
+                    {
+                      "width": 20,
+                      "height": 11,
+                      "url": "https://media.example.com/14402",
+                      "expires_at": 1796860800000
+                    },
+                    {
+                      "width": 800,
+                      "height": 450,
+                      "url": "https://media.example.com/14403",
+                      "expires_at": 1796860800000
+                    }
+                  ]
+                }
+              ],
+              "video": null,
+              "document": null,
+              "article": null,
+              "celebration": null,
+              "poll": null,
+              "event": null
+            },
+            "activity": {
+              "num_likes": 716,
+              "num_comments": 53,
+              "num_shares": 48,
+              "reaction_counts": [
+                {
+                  "count": 612,
+                  "type": "LIKE"
+                },
+                {
+                  "count": 68,
+                  "type": "PRAISE"
+                }
+              ]
+            },
+            "author": {
+              "id": "90004357",
+              "url": "https://www.linkedin.com/company/sample811/",
+              "name": "Sample text 790",
+              "follower_count": 1833086,
+              "avatar": [
+                {
+                  "width": 400,
+                  "height": 400,
+                  "url": "https://media.example.com/14394",
+                  "expires_at": 1796860800000
+                },
+                {
+                  "width": 200,
+                  "height": 200,
+                  "url": "https://media.example.com/14395",
+                  "expires_at": 1796860800000
+                }
+              ],
+              "account_type": "company"
+            },
+            "created_at": "2026-11-13T11:20:34.946Z",
+            "url": "https://www.linkedin.com/sample14396/sample14397/urn:li:activity:900000000008658",
+            "share_urn": "urn:li:share:900000000014404"
+          }
+        ],
+        "paging": {
+          "count": 10,
+          "start": 0,
+          "pagination_token": null,
+          "has_more": true
+        }
+      }
+    }
+  }
+}

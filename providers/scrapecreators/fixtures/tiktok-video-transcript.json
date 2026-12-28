@@ -1,0 +1,37 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/tiktok/video/transcript",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "input": {
+    "query": {
+      "url": "https://www.tiktok.com/@sample4618/video/900000000004614",
+      "use_ai_as_fallback": "true"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/tiktok/video/transcript?url=https%3A%2F%2Fwww.tiktok.com%2F%40sample4618%2Fvideo%2F900000000004614&use_ai_as_fallback=true",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "id": "900000000004614",
+      "url": "https://www.tiktok.com/@sample4618/video/900000000004614",
+      "transcript": "Sample text 10003",
+      "transcript_with_timestamp": [
+        {
+          "start": 12.019,
+          "end": 24.369,
+          "text": "Sample text 10003"
+        }
+      ],
+      "duration_seconds": 24.564,
+      "duration_minutes": 0.41
+    }
+  }
+}

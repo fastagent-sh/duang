@@ -1,0 +1,50 @@
+{
+  "operation": "GET api.hunter.io/v2/email-verifier",
+  "recorded_at": "2026-11-06T10:51:00.588Z",
+  "input": {
+    "query": {
+      "email": "jane.doe@example.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.hunter.io/v2/email-verifier?email=jane.doe%40example.com"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-used": "0.5",
+      "x-credits-unit": "credit"
+    },
+    "body": {
+      "data": {
+        "status": "invalid",
+        "score": 0,
+        "email": "jane.doe@example.com",
+        "regexp": true,
+        "gibberish": true,
+        "disposable": false,
+        "webmail": false,
+        "mx_records": true,
+        "smtp_server": true,
+        "smtp_check": false,
+        "accept_all": false,
+        "block": false,
+        "verification": {
+          "date": "2026-11-06",
+          "status": "invalid"
+        },
+        "sources": [],
+        "result": "undeliverable",
+        "_deprecation_notice": "Sample text 2220"
+      },
+      "meta": {
+        "params": {
+          "email": "jane.doe@example.com"
+        }
+      }
+    }
+  },
+  "cut_from": {}
+}

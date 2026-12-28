@@ -1,0 +1,62 @@
+{
+  "operation": "POST api.keenable.ai/v1/search",
+  "recorded_at": "2026-11-19T10:34:59.443Z",
+  "input": {
+    "body": {
+      "query": "post-training quantization LLM",
+      "site": "arxiv.org",
+      "max_results": 3,
+      "snippet_max_length": 300
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.keenable.ai/v1/search",
+    "body": {
+      "query": "post-training quantization LLM",
+      "site": "arxiv.org",
+      "max_results": 3,
+      "snippet_max_length": 300
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "query": "Sample text 6032",
+      "mode": "pro",
+      "results": [
+        {
+          "title": "Sample text 6033",
+          "url": "https://arxiv.org/sample6034/sample6035",
+          "description": "",
+          "snippet": "Sample text 6036",
+          "acquired_at": "2026-11-19T00:40:57Z"
+        },
+        {
+          "title": "Sample text 6037",
+          "url": "https://arxiv.org/sample6034/sample6038",
+          "description": "",
+          "snippet": "Sample text 6039",
+          "acquired_at": "2026-11-19T00:01:03Z"
+        },
+        {
+          "title": "Sample text 6040",
+          "url": "https://media.example.com/6041.pdf",
+          "description": "",
+          "snippet": "Sample text 6042",
+          "acquired_at": "2026-11-11T08:23:27Z"
+        }
+      ],
+      "usage": {
+        "sku": "search.pro",
+        "amount": 1,
+        "credits": 1,
+        "paid": false,
+        "credits_remaining": 99992
+      }
+    }
+  }
+}

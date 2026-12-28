@@ -1,0 +1,34 @@
+{
+  "operation": "GET data-api.binance.vision/api/v3/ticker/24hr",
+  "recorded_at": "2026-11-11T10:22:39.419Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "BTCUSDT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data-api.binance.vision/api/v3/ticker/24hr?symbol=BTCUSDT"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "symbol": "BTCUSDT",
+      "priceChange": "-382.89000000",
+      "priceChangePercent": "-0.515",
+      "weightedAvgPrice": "73675.31153650",
+      "prevClosePrice": "74314.91000000",
+      "lastPrice": "73932.01000000",
+      "lastQty": "0.00024000",
+      "bidPrice": "73932.00000000",
+      "bidQty": "0.07442000",
+      "askPrice": "73932.01000000",
+      "askQty": "7.63475000",
+      "openPrice": "74314.90000000"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/telegram/web/fetch_channel_posts",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "channel": "sample9122",
+      "limit": 5
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/telegram/web/fetch_channel_posts?channel=sample9122&limit=5",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000014532",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:34",
+      "time_stamp": 1795173634,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/14533",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/14534",
+      "router": "Sample text 14535",
+      "params": {
+        "channel": "Sample text 14531",
+        "limit": "5"
+      },
+      "data": {
+        "channel": "Sample text 14531",
+        "channel_info": {
+          "username": "sample9122",
+          "title": "Sample text 9123",
+          "verified": true,
+          "description": "Sample text 9124",
+          "photo": "https://media.example.com/9125.jpg",
+          "subscribers": "9.08M",
+          "counters": {
+            "subscribers": "9.08M",
+            "photos": "16",
+            "videos": "228",
+            "links": "378"
+          }
+        },
+        "messages": [
+          {
+            "id": 460,
+            "channel": "Sample text 14531",
+            "url": "https://t.me/sample9122/900014536",
+            "type": "text",
+            "date": "2026-08-26T19:12:34+00:00",
+            "text": "Sample text 14537",
+            "text_html": "Sample text 14538",
+            "views": "2.67M",
+            "author": "Sample text 9123",
+            "is_forwarded": false,
+            "forwarded_from": null,
+            "reply_to": null,
+            "link_preview": {
+              "url": "https://telegram.org/sample14539/sample000000000000000000014540",
+              "site_name": "Sample text 14541",
+              "title": "Sample text 14542",
+              "description": "Sample text 14543"
+            },
+            "media": {
+              "photos": [],
+              "videos": [],
+              "has_unsupported": false
+            },
+            "reactions": []
+          },
+          {
+            "id": 459,
+            "channel": "Sample text 14531",
+            "url": "https://t.me/sample9122/900014544",
+            "type": "video",
+            "date": "2026-08-26T19:12:24+00:00",
+            "text": "Sample text 14545",
+            "text_html": "Sample text 14546",
+            "views": "2.36M",
+            "author": "Sample text 9123",
+            "is_forwarded": false,
+            "forwarded_from": null,
+            "reply_to": null,
+            "link_preview": null,
+            "media": {
+              "photos": [],
+              "videos": [
+                {
+                  "url": "https://media.example.com/14547.mp4",
+                  "thumb": "https://media.example.com/14548",
+                  "duration": "0:12"
+                }
+              ],
+              "has_unsupported": true
+            },
+            "reactions": []
+          },
+          {
+            "id": 458,
+            "channel": "Sample text 14531",
+            "url": "https://t.me/sample9122/900014549",
+            "type": "photo",
+            "date": "2026-08-26T19:12:04+00:00",
+            "text": "Sample text 14550",
+            "text_html": "Sample text 14551",
+            "views": "1.45M",
+            "author": "Sample text 9123",
+            "is_forwarded": false,
+            "forwarded_from": null,
+            "reply_to": null,
+            "link_preview": null,
+            "media": {
+              "photos": ["https://media.example.com/14552.jpg"],
+              "videos": [],
+              "has_unsupported": false
+            },
+            "reactions": []
+          }
+        ],
+        "pagination": {
+          "before_cursor": 456,
+          "after_cursor": 460,
+          "has_more_before": true,
+          "count": 5,
+          "limit": 5,
+          "pages_fetched": 1
+        }
+      }
+    }
+  }
+}

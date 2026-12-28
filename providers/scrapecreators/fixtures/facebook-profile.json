@@ -1,0 +1,79 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/facebook/profile",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "url": "https://www.facebook.com/sample8299"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/facebook/profile?url=https%3A%2F%2Fwww.facebook.com%2Fsample8299",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "adLibrary": {
+        "adStatus": "Sample text 8311",
+        "pageId": "90000008312"
+      },
+      "creationDate": "Sample text 8313",
+      "id": "900000000008288",
+      "name": "Sample text 8287",
+      "url": "https://www.facebook.com/sample8299",
+      "gender": "NEUTER",
+      "coverPhoto": {
+        "focus": {
+          "x": 0.5,
+          "y": 0.75161812297735
+        },
+        "photo": {
+          "id": "900000000008314",
+          "image": {
+            "uri": "https://media.example.com/8315.png",
+            "width": 2047,
+            "height": 1487
+          },
+          "viewer_image": {
+            "height": 1487,
+            "width": 2047
+          },
+          "blurred_image": {
+            "uri": "https://media.example.com/8316.png",
+            "width": 320,
+            "height": 232
+          },
+          "url": "https://www.facebook.com/sample8317/"
+        }
+      },
+      "isBusinessPageActive": false,
+      "profilePhoto": {
+        "url": "https://www.facebook.com/sample8317/",
+        "viewer_image": {
+          "height": 800,
+          "width": 800
+        },
+        "id": "900000000008318"
+      },
+      "profilePicLarge": "https://media.example.com/8319.png",
+      "profilePicMedium": "https://media.example.com/8320.png",
+      "profilePicSmall": "https://media.example.com/8321.png",
+      "pageIntro": "Sample text 8322",
+      "category": "Government organization",
+      "email": "jane.doe@example.com",
+      "links": [],
+      "website": "https://example.com/8323",
+      "ratingCount": null,
+      "likeCount": 28721059,
+      "talkingAboutCount": 35347,
+      "followerCount": 28721059
+    }
+  }
+}

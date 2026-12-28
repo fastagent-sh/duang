@@ -1,0 +1,67 @@
+{
+  "operation": "GET api.brightdata.com/datasets/v3/progress/{snapshot_id}",
+  "recorded_at": "2026-11-17T03:00:28.748Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "snapshot_id": "sample000000000000460"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.brightdata.com/datasets/v3/progress/sample000000000000460"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "status": "ready",
+      "snapshot_id": "sample000000000000460",
+      "dataset_id": "sample00000000000334",
+      "records": 1,
+      "errors": 0,
+      "field_filled_counts": {
+        "account": 1,
+        "fbid": 1,
+        "id": 1,
+        "followers": 1,
+        "posts_count": 1,
+        "is_business_account": 1,
+        "is_professional_account": 0,
+        "is_verified": 1,
+        "avg_engagement": 0,
+        "external_url": 1,
+        "biography": 1,
+        "business_category_name": 0,
+        "category_name": 0,
+        "post_hashtags": 1,
+        "following": 1,
+        "posts": 1,
+        "profile_image_link": 1,
+        "profile_url": 1,
+        "profile_name": 1,
+        "highlights_count": 1,
+        "highlights": 1,
+        "full_name": 1,
+        "is_private": 1,
+        "bio_hashtags": 0,
+        "business_email": 0,
+        "phone_number": 0,
+        "url": 1,
+        "is_joined_recently": 1,
+        "has_channel": 1,
+        "partner_id": 1,
+        "business_address": 0,
+        "related_accounts": 0,
+        "email_address": 0,
+        "external_url_title": 1,
+        "pronouns": 0,
+        "external_urls": 1
+      },
+      "collection_duration": 83956,
+      "avg_duration_per_input": 83956
+    }
+  }
+}

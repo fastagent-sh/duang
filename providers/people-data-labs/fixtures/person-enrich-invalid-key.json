@@ -1,0 +1,27 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/person/enrich",
+  "recorded_at": "2026-11-12T11:03:31.071Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "profile": "sample00000000000000000007136"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/person/enrich?profile=sample00000000000000000007136"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "status": 401,
+      "error": {
+        "type": ["authentication_error"],
+        "message": "Sample text 7135"
+      }
+    }
+  }
+}

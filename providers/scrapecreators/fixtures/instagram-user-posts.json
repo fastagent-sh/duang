@@ -1,0 +1,607 @@
+{
+  "operation": "GET api.scrapecreators.com/v2/instagram/user/posts",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "handle": "sample4114"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v2/instagram/user/posts?handle=sample4114",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "status": "ok",
+      "next_max_id": "sample00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008523",
+      "user": {
+        "strong_id__": "900000111",
+        "follower_count": 104328962,
+        "id": "900000111",
+        "username": "sample4114",
+        "full_name": "NASA",
+        "is_private": false,
+        "is_verified": true,
+        "profile_pic_id": "sample00000000000000000004112",
+        "profile_pic_url": "https://media.example.com/8524.jpg",
+        "fbid_v2": "17841401474538262",
+        "is_cannes": false,
+        "profile_grid_display_type": "default",
+        "pk": "900000111"
+      },
+      "num_results": 12,
+      "more_available": true,
+      "items": [
+        {
+          "__typename": "XDTMediaDict",
+          "strong_id__": "Sample text 8525",
+          "id": "sample00000000000000000008526",
+          "image_versions2": {
+            "additional_candidates": {
+              "first_frame": {
+                "height": 852,
+                "url": "https://media.example.com/8527.jpg",
+                "width": 480
+              },
+              "igtv_first_frame": {
+                "height": 852,
+                "url": "https://media.example.com/8527.jpg",
+                "width": 480
+              }
+            },
+            "candidates": [
+              {
+                "height": 853,
+                "url": "https://media.example.com/8528.jpg",
+                "width": 480
+              }
+            ],
+            "scrubber_spritesheet_info_candidates": {
+              "default": {
+                "file_size_kb": 335,
+                "max_thumbnails_per_sprite": 105,
+                "rendered_width": 96,
+                "sprite_height": 1232,
+                "sprite_width": 1500,
+                "thumbnail_duration": 0.60440952380952,
+                "thumbnail_height": 176,
+                "thumbnail_width": 100,
+                "thumbnails_per_row": 15,
+                "total_thumbnail_num_per_sprite": 105,
+                "video_length": 63.463
+              }
+            }
+          },
+          "media_type": 2,
+          "original_height": 1920,
+          "original_width": 1080,
+          "product_type": "clips",
+          "user": {
+            "__typename": "XDTUserDict",
+            "strong_id__": "900000111",
+            "id": "900000111",
+            "username": "sample4114",
+            "full_name": "NASA",
+            "is_private": false,
+            "is_verified": true,
+            "profile_pic_id": "sample00000000000000000004112",
+            "profile_pic_url": "https://media.example.com/8524.jpg",
+            "fbid_v2": "17841401474538262",
+            "account_type": 2,
+            "fan_club_info": {
+              "autosave_to_exclusive_highlight": null,
+              "connected_member_count": null,
+              "fan_club_id": null,
+              "fan_club_name": null,
+              "fan_consideration_page_revamp_eligiblity": null,
+              "has_enough_subscribers_for_ssc": null,
+              "is_fan_club_referral_eligible": null,
+              "is_fan_club_gifting_eligible": null,
+              "subscriber_count": null
+            },
+            "feed_post_reshare_disabled": false,
+            "has_anonymous_profile_picture": false,
+            "is_unpublished": false,
+            "show_account_transparency_details": true,
+            "third_party_downloads_enabled": 2,
+            "transparency_product_enabled": false,
+            "pk": "900000111"
+          },
+          "taken_at": 1794076541,
+          "ai_label_info": null,
+          "like_and_view_counts_disabled": false,
+          "coauthor_producers": [],
+          "caption": {
+            "strong_id__": "18080452190734571",
+            "pk": "900000000004110",
+            "bit_flags": 0,
+            "content_type": "comment",
+            "created_at": 1794076543,
+            "created_at_utc": 1794076543,
+            "did_report_as_spam": false,
+            "has_translation": null,
+            "is_covered": false,
+            "is_ranked_comment": false,
+            "media_id": "900000000004109",
+            "private_reply_status": 0,
+            "share_enabled": false,
+            "status": "Active",
+            "text": "Sample text 4111",
+            "type": 1,
+            "user": {
+              "strong_id__": "900000111",
+              "id": "900000111",
+              "username": "sample4114",
+              "full_name": "NASA",
+              "is_private": false,
+              "is_verified": true,
+              "profile_pic_id": "sample00000000000000000004112",
+              "profile_pic_url": "https://media.example.com/8524.jpg",
+              "fbid_v2": "17841401474538262"
+            }
+          },
+          "caption_is_edited": false,
+          "play_count": 4323379,
+          "like_count": 104656,
+          "video_sticker_locales": [],
+          "clips_metadata": {
+            "music_info": null,
+            "original_sound_info": {
+              "audio_asset_id": "900000000004169",
+              "audio_filter_infos": [],
+              "consumption_info": {
+                "is_trending_in_clips": false,
+                "should_mute_audio_reason": ""
+              },
+              "ig_artist": {
+                "id": "900000111",
+                "username": "sample4114"
+              },
+              "is_explicit": false,
+              "original_audio_title": "Sample text 4170",
+              "should_mute_audio": false
+            }
+          },
+          "comment_count": 1570,
+          "carousel_media_count": null,
+          "carousel_media": null,
+          "number_of_qualities": 8,
+          "is_dash_eligible": 1,
+          "usertags": null,
+          "video_dash_manifest": "Sample text 8529",
+          "video_versions": [
+            {
+              "url": "https://media.example.com/8530.mp4",
+              "type": 101,
+              "width": 720,
+              "height": 1280
+            },
+            {
+              "url": "https://media.example.com/8530.mp4",
+              "type": 102,
+              "width": 720,
+              "height": 1280
+            }
+          ],
+          "video_duration": 63.466,
+          "has_audio": true,
+          "music_metadata": null,
+          "ig_play_count": 4323379,
+          "accessibility_caption": null,
+          "code": "sample04147",
+          "location": null,
+          "is_paid_partnership": false,
+          "pk": "900000000004109",
+          "url": "https://www.instagram.com/p/sample04147/",
+          "created_at": "2026-11-07T18:35:41.000Z",
+          "display_uri": "https://media.example.com/8528.jpg",
+          "video_url": "https://media.example.com/8530.mp4",
+          "owner": {
+            "__typename": "XDTUserDict",
+            "strong_id__": "900000111",
+            "id": "900000111",
+            "username": "sample4114",
+            "full_name": "NASA",
+            "is_private": false,
+            "is_verified": true,
+            "profile_pic_id": "sample00000000000000000004112",
+            "profile_pic_url": "https://media.example.com/8524.jpg",
+            "fbid_v2": "17841401474538262",
+            "account_type": 2,
+            "fan_club_info": {
+              "autosave_to_exclusive_highlight": null,
+              "connected_member_count": null,
+              "fan_club_id": null,
+              "fan_club_name": null,
+              "fan_consideration_page_revamp_eligiblity": null,
+              "has_enough_subscribers_for_ssc": null,
+              "is_fan_club_referral_eligible": null,
+              "is_fan_club_gifting_eligible": null,
+              "subscriber_count": null
+            },
+            "feed_post_reshare_disabled": false,
+            "has_anonymous_profile_picture": false,
+            "is_unpublished": false,
+            "show_account_transparency_details": true,
+            "third_party_downloads_enabled": 2,
+            "transparency_product_enabled": false,
+            "pk": "900000111"
+          }
+        },
+        {
+          "__typename": "XDTMediaDict",
+          "strong_id__": "Sample text 8531",
+          "id": "sample00000000000000000008532",
+          "image_versions2": {
+            "additional_candidates": null,
+            "candidates": [
+              {
+                "height": 1440,
+                "url": "https://media.example.com/8533.jpg",
+                "width": 1440
+              },
+              {
+                "height": 480,
+                "url": "https://media.example.com/8534.jpg",
+                "width": 480
+              }
+            ],
+            "scrubber_spritesheet_info_candidates": null
+          },
+          "media_type": 1,
+          "original_height": 1440,
+          "original_width": 1440,
+          "product_type": "feed",
+          "user": {
+            "__typename": "XDTUserDict",
+            "strong_id__": "900000111",
+            "id": "900000111",
+            "username": "sample4114",
+            "full_name": "NASA",
+            "is_private": false,
+            "is_verified": true,
+            "profile_pic_id": "sample00000000000000000004112",
+            "profile_pic_url": "https://media.example.com/8524.jpg",
+            "fbid_v2": "17841401474538262",
+            "account_type": 2,
+            "fan_club_info": {
+              "autosave_to_exclusive_highlight": null,
+              "connected_member_count": null,
+              "fan_club_id": null,
+              "fan_club_name": null,
+              "fan_consideration_page_revamp_eligiblity": null,
+              "has_enough_subscribers_for_ssc": null,
+              "is_fan_club_referral_eligible": null,
+              "is_fan_club_gifting_eligible": null,
+              "subscriber_count": null
+            },
+            "feed_post_reshare_disabled": false,
+            "has_anonymous_profile_picture": false,
+            "is_unpublished": false,
+            "show_account_transparency_details": true,
+            "third_party_downloads_enabled": 2,
+            "transparency_product_enabled": false,
+            "pk": "900000111"
+          },
+          "taken_at": 1793998808,
+          "ai_label_info": {
+            "attribution_label_text": null
+          },
+          "like_and_view_counts_disabled": false,
+          "coauthor_producers": [],
+          "caption": {
+            "strong_id__": "17963487390248048",
+            "pk": "900000000008535",
+            "bit_flags": 0,
+            "content_type": "comment",
+            "created_at": 1793998809,
+            "created_at_utc": 1793998809,
+            "did_report_as_spam": false,
+            "has_translation": null,
+            "is_covered": false,
+            "is_ranked_comment": false,
+            "media_id": "900000000004183",
+            "private_reply_status": 0,
+            "share_enabled": false,
+            "status": "Active",
+            "text": "Sample text 4184",
+            "type": 1,
+            "user": {
+              "strong_id__": "900000111",
+              "id": "900000111",
+              "username": "sample4114",
+              "full_name": "NASA",
+              "is_private": false,
+              "is_verified": true,
+              "profile_pic_id": "sample00000000000000000004112",
+              "profile_pic_url": "https://media.example.com/8524.jpg",
+              "fbid_v2": "17841401474538262"
+            }
+          },
+          "caption_is_edited": false,
+          "play_count": null,
+          "like_count": 266724,
+          "video_sticker_locales": null,
+          "clips_metadata": null,
+          "comment_count": 913,
+          "carousel_media_count": null,
+          "carousel_media": null,
+          "number_of_qualities": null,
+          "is_dash_eligible": null,
+          "usertags": null,
+          "video_dash_manifest": null,
+          "video_versions": null,
+          "video_duration": null,
+          "has_audio": null,
+          "music_metadata": {
+            "music_info": null,
+            "original_sound_info": null
+          },
+          "ig_play_count": null,
+          "accessibility_caption": null,
+          "code": "sample04185",
+          "location": null,
+          "is_paid_partnership": false,
+          "pk": "900000000004183",
+          "url": "https://www.instagram.com/p/sample04185/",
+          "created_at": "2026-11-06T21:00:08.000Z",
+          "display_uri": "https://media.example.com/8533.jpg",
+          "owner": {
+            "__typename": "XDTUserDict",
+            "strong_id__": "900000111",
+            "id": "900000111",
+            "username": "sample4114",
+            "full_name": "NASA",
+            "is_private": false,
+            "is_verified": true,
+            "profile_pic_id": "sample00000000000000000004112",
+            "profile_pic_url": "https://media.example.com/8524.jpg",
+            "fbid_v2": "17841401474538262",
+            "account_type": 2,
+            "fan_club_info": {
+              "autosave_to_exclusive_highlight": null,
+              "connected_member_count": null,
+              "fan_club_id": null,
+              "fan_club_name": null,
+              "fan_consideration_page_revamp_eligiblity": null,
+              "has_enough_subscribers_for_ssc": null,
+              "is_fan_club_referral_eligible": null,
+              "is_fan_club_gifting_eligible": null,
+              "subscriber_count": null
+            },
+            "feed_post_reshare_disabled": false,
+            "has_anonymous_profile_picture": false,
+            "is_unpublished": false,
+            "show_account_transparency_details": true,
+            "third_party_downloads_enabled": 2,
+            "transparency_product_enabled": false,
+            "pk": "900000111"
+          }
+        },
+        {
+          "__typename": "XDTMediaDict",
+          "strong_id__": "Sample text 8536",
+          "id": "sample00000000000000000008537",
+          "image_versions2": {
+            "additional_candidates": null,
+            "candidates": [
+              {
+                "height": 1349,
+                "url": "https://media.example.com/8538.jpg",
+                "width": 1080
+              },
+              {
+                "height": 600,
+                "url": "https://media.example.com/8539.jpg",
+                "width": 480
+              }
+            ],
+            "scrubber_spritesheet_info_candidates": null
+          },
+          "media_type": 8,
+          "original_height": 1249,
+          "original_width": 1000,
+          "product_type": "carousel_container",
+          "user": {
+            "__typename": "XDTUserDict",
+            "strong_id__": "900000111",
+            "id": "900000111",
+            "username": "sample4114",
+            "full_name": "NASA",
+            "is_private": false,
+            "is_verified": true,
+            "profile_pic_id": "sample00000000000000000004112",
+            "profile_pic_url": "https://media.example.com/8524.jpg",
+            "fbid_v2": "17841401474538262",
+            "account_type": 2,
+            "fan_club_info": {
+              "autosave_to_exclusive_highlight": null,
+              "connected_member_count": null,
+              "fan_club_id": null,
+              "fan_club_name": null,
+              "fan_consideration_page_revamp_eligiblity": null,
+              "has_enough_subscribers_for_ssc": null,
+              "is_fan_club_referral_eligible": null,
+              "is_fan_club_gifting_eligible": null,
+              "subscriber_count": null
+            },
+            "feed_post_reshare_disabled": false,
+            "has_anonymous_profile_picture": false,
+            "is_unpublished": false,
+            "show_account_transparency_details": true,
+            "third_party_downloads_enabled": 2,
+            "transparency_product_enabled": false,
+            "pk": "900000111"
+          },
+          "taken_at": 1793731167,
+          "ai_label_info": null,
+          "like_and_view_counts_disabled": false,
+          "coauthor_producers": [],
+          "caption": {
+            "strong_id__": "18095542742179553",
+            "pk": "900000000008540",
+            "bit_flags": 0,
+            "content_type": "comment",
+            "created_at": 1793731169,
+            "created_at_utc": 1793731169,
+            "did_report_as_spam": false,
+            "has_translation": null,
+            "is_covered": false,
+            "is_ranked_comment": false,
+            "media_id": "900000000008541",
+            "private_reply_status": 0,
+            "share_enabled": false,
+            "status": "Active",
+            "text": "Sample text 8542",
+            "type": 1,
+            "user": {
+              "strong_id__": "900000111",
+              "id": "900000111",
+              "username": "sample4114",
+              "full_name": "NASA",
+              "is_private": false,
+              "is_verified": true,
+              "profile_pic_id": "sample00000000000000000004112",
+              "profile_pic_url": "https://media.example.com/8524.jpg",
+              "fbid_v2": "17841401474538262"
+            }
+          },
+          "caption_is_edited": false,
+          "play_count": null,
+          "like_count": 394326,
+          "video_sticker_locales": null,
+          "clips_metadata": null,
+          "comment_count": 997,
+          "carousel_media_count": 2,
+          "carousel_media": [
+            {
+              "__typename": "XDTMediaDict",
+              "strong_id__": "Sample text 8543",
+              "id": "sample000000000000000008544",
+              "media_type": 1,
+              "image_versions2": {
+                "candidates": [
+                  {
+                    "width": 1080,
+                    "height": 1349,
+                    "url": "https://media.example.com/8538.jpg"
+                  },
+                  {
+                    "width": 480,
+                    "height": 600,
+                    "url": "https://media.example.com/8539.jpg"
+                  }
+                ]
+              },
+              "original_width": 1000,
+              "original_height": 1249,
+              "carousel_parent_id": "sample00000000000000000008537",
+              "usertags": null,
+              "has_audio": null,
+              "number_of_qualities": null,
+              "video_dash_manifest": null,
+              "video_versions": null,
+              "taken_at": 1793731167,
+              "accessibility_caption": null,
+              "pk": "900000000008545",
+              "code": "sample08546",
+              "display_uri": "https://media.example.com/8538.jpg"
+            },
+            {
+              "__typename": "XDTMediaDict",
+              "strong_id__": "Sample text 8547",
+              "id": "sample000000000000000008548",
+              "media_type": 1,
+              "image_versions2": {
+                "candidates": [
+                  {
+                    "width": 1080,
+                    "height": 1349,
+                    "url": "https://media.example.com/8549.jpg"
+                  },
+                  {
+                    "width": 480,
+                    "height": 600,
+                    "url": "https://media.example.com/8550.jpg"
+                  }
+                ]
+              },
+              "original_width": 1000,
+              "original_height": 1249,
+              "carousel_parent_id": "sample00000000000000000008537",
+              "usertags": null,
+              "has_audio": null,
+              "number_of_qualities": null,
+              "video_dash_manifest": null,
+              "video_versions": null,
+              "taken_at": 1793731167,
+              "accessibility_caption": null,
+              "pk": "900000000008551",
+              "code": "sample08552",
+              "display_uri": "https://media.example.com/8549.jpg"
+            }
+          ],
+          "number_of_qualities": null,
+          "is_dash_eligible": null,
+          "usertags": null,
+          "video_dash_manifest": null,
+          "video_versions": null,
+          "video_duration": null,
+          "has_audio": null,
+          "music_metadata": {
+            "music_info": null,
+            "original_sound_info": null
+          },
+          "ig_play_count": null,
+          "accessibility_caption": null,
+          "code": "sample08553",
+          "location": null,
+          "is_paid_partnership": false,
+          "pk": "900000000008541",
+          "url": "https://www.instagram.com/p/sample08553/",
+          "created_at": "2026-11-03T18:39:27.000Z",
+          "display_uri": "https://media.example.com/8538.jpg",
+          "owner": {
+            "__typename": "XDTUserDict",
+            "strong_id__": "900000111",
+            "id": "900000111",
+            "username": "sample4114",
+            "full_name": "NASA",
+            "is_private": false,
+            "is_verified": true,
+            "profile_pic_id": "sample00000000000000000004112",
+            "profile_pic_url": "https://media.example.com/8524.jpg",
+            "fbid_v2": "17841401474538262",
+            "account_type": 2,
+            "fan_club_info": {
+              "autosave_to_exclusive_highlight": null,
+              "connected_member_count": null,
+              "fan_club_id": null,
+              "fan_club_name": null,
+              "fan_consideration_page_revamp_eligiblity": null,
+              "has_enough_subscribers_for_ssc": null,
+              "is_fan_club_referral_eligible": null,
+              "is_fan_club_gifting_eligible": null,
+              "subscriber_count": null
+            },
+            "feed_post_reshare_disabled": false,
+            "has_anonymous_profile_picture": false,
+            "is_unpublished": false,
+            "show_account_transparency_details": true,
+            "third_party_downloads_enabled": 2,
+            "transparency_product_enabled": false,
+            "pk": "900000111"
+          }
+        }
+      ]
+    }
+  }
+}

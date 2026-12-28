@@ -1,0 +1,29 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "893716f7-bd21-4954-a5fd-17fdf0328eda",
+  "prevIds": ["baeb2bbc-5440-41d9-8bc9-9f19c2746c51"],
+  "footprints": [
+    {
+      "statementType": "alter_column",
+      "statementTarget": ["column", "teams", "connection_sets", "default_id"],
+      "writes": ["s|colprop|teams.connection_sets.default_id.notNull"],
+      "reads": [
+        "n|tbl|teams.connection_sets",
+        "n|sch|teams",
+        "n|col|teams.connection_sets.default_id"
+      ],
+      "sqlHash": "78966063c3ee6737"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"teams\",\"connection_sets\",\"default_id\"]",
+      "set": {
+        "notNull": false
+      }
+    }
+  ]
+}

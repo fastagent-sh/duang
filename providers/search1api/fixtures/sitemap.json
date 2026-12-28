@@ -1,0 +1,28 @@
+{
+  "operation": "POST api.search1api.com/sitemap",
+  "recorded_at": "2026-11-19T12:32:16.567Z",
+  "input": {
+    "body": {
+      "url": "https://example.com",
+      "type": "all"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.search1api.com/sitemap",
+    "body": {
+      "url": "https://example.com",
+      "type": "all"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-search1api-credits": "1"
+    },
+    "body": {
+      "links": ["https://example.com/1899"]
+    }
+  }
+}

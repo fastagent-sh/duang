@@ -1,0 +1,121 @@
+{
+  "operation": "GET rdap.db.ripe.net/ip/{ip}",
+  "recorded_at": "2026-11-12T06:16:27.659Z",
+  "cut_from": {
+    "entities": 5,
+    "links": 8,
+    "rdapConformance": 7,
+    "notices": 4,
+    "redacted": 4
+  },
+  "input": {
+    "path": {
+      "ip": "193.0.0.1"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.db.ripe.net/ip/193.0.0.1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "objectClassName": "Sample text 8104",
+      "handle": "sample00000000000008174",
+      "startAddress": "Sample text 8175",
+      "endAddress": "Sample text 8176",
+      "ipVersion": "Sample text 8145",
+      "name": "Sample text 8177",
+      "type": "ASSIGNED PA",
+      "country": "NL",
+      "parentHandle": "Sample text 8178",
+      "cidr0_cidrs": [
+        {
+          "v4prefix": "Sample text 8175",
+          "length": 21
+        }
+      ],
+      "status": ["active"],
+      "entities": [
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "sample7845",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              ["Sample text 7849", {}, "Sample text 2225"]
+            ]
+          ],
+          "roles": ["Sample text 7850"],
+          "links": [
+            {
+              "value": "https://example.com/8179",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/7853"
+            },
+            {
+              "value": "https://example.com/7854",
+              "rel": "Sample text 7855",
+              "href": "https://example.com/7854"
+            }
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "sample7856",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              ["Sample text 7849", {}, "Sample text 2225"]
+            ]
+          ],
+          "roles": ["Sample text 7857"],
+          "links": [
+            {
+              "value": "https://example.com/8179",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/7858"
+            },
+            {
+              "value": "https://example.com/7854",
+              "rel": "Sample text 7855",
+              "href": "https://example.com/7854"
+            }
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "sample00007859",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              ["Sample text 7849", {}, "Sample text 2225"]
+            ]
+          ],
+          "roles": ["Sample text 7860"],
+          "links": [
+            {
+              "value": "https://example.com/8179",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/7861"
+            },
+            {
+              "value": "https://example.com/7854",
+              "rel": "Sample text 7855",
+              "href": "https://example.com/7854"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "operation": "GET www.okx.com/api/v5/market/ticker",
+  "recorded_at": "2026-11-11T10:23:54.824Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "instId": "BTC-USDT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.okx.com/api/v5/market/ticker?instId=BTC-USDT"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": "0",
+      "data": [
+        {
+          "instType": "SPOT",
+          "instId": "BTC-USDT",
+          "last": "73884.2",
+          "lastSz": "0.00007444",
+          "askPx": "73887.5",
+          "askSz": "0.61618777",
+          "bidPx": "73887.4",
+          "bidSz": "0.30122612",
+          "open24h": "74307.7",
+          "high24h": "74843.4",
+          "low24h": "72727.3",
+          "volCcy24h": "740911135.824610023"
+        }
+      ],
+      "msg": ""
+    }
+  }
+}

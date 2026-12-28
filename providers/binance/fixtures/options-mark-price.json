@@ -1,0 +1,36 @@
+{
+  "operation": "GET eapi.binance.com/eapi/v1/mark",
+  "recorded_at": "2026-11-12T05:41:24.926Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "BTC-261225-100000-C"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://eapi.binance.com/eapi/v1/mark?symbol=BTC-261225-100000-C"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "symbol": "BTC-261225-100000-C",
+        "markPrice": "122.605",
+        "bidIV": "0.45306206",
+        "askIV": "0.45579731",
+        "markIV": "0.446",
+        "delta": "0.02964386",
+        "theta": "-8.97838137",
+        "gamma": "0.00000587",
+        "vega": "17.02946749",
+        "highPriceLimit": "750",
+        "lowPriceLimit": "25",
+        "riskFreeInterest": "0.053"
+      }
+    ]
+  }
+}

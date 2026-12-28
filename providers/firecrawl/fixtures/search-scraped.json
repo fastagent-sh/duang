@@ -1,0 +1,149 @@
+{
+  "operation": "POST api.firecrawl.dev/v2/search",
+  "recorded_at": "2026-11-16T16:26:39.528Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "open source web scraping tools",
+      "limit": 2,
+      "tbs": "qdr:m",
+      "scrapeOptions": {
+        "formats": ["markdown"]
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/search",
+    "body": {
+      "query": "open source web scraping tools",
+      "limit": 2,
+      "tbs": "qdr:m",
+      "scrapeOptions": {
+        "formats": ["markdown"]
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "web": [
+          {
+            "url": "https://example.com/1900",
+            "title": "Sample text 1901",
+            "description": "Sample text 1902",
+            "position": 1,
+            "markdown": "Sample text 1903",
+            "metadata": {
+              "google-site-verification": "Sample text 1904",
+              "og:description": "Sample text 1905",
+              "article:publisher": "https://www.facebook.com/sample1906",
+              "og:image:width": "1200",
+              "referrer": "Sample text 1907",
+              "og:image:height": "800",
+              "ogDescription": "Sample text 1905",
+              "viewport": "Sample text 1908",
+              "twitter:data2": "Sample text 1909",
+              "twitter:image": "https://media.example.com/1910.webp",
+              "og:image": "https://media.example.com/1910.webp",
+              "twitter:title": "Sample text 1901",
+              "title": "Sample text 1901",
+              "og:site_name": "Sample text 1911",
+              "robots": "Sample text 1912",
+              "ogSiteName": "Sample text 1911",
+              "article:modified_time": "2026-10-27T07:07:23.000Z",
+              "ogUrl": "https://example.com/1900",
+              "ogImage": "https://media.example.com/1910.webp",
+              "description": "Sample text 1913",
+              "twitter:site": "Sample text 1914",
+              "twitter:label2": "Sample text 1915",
+              "twitter:description": "Sample text 1905",
+              "language": "en",
+              "publishedTime": "2022-08-22T14:41:53.000Z",
+              "og:title": "Sample text 1901",
+              "article:published_time": "2022-08-22T14:41:53.000Z",
+              "twitter:card": "Sample text 1328",
+              "ogTitle": "Sample text 1901",
+              "article:tag": "Sample text 1909",
+              "twitter:data1": "Sample text 1916",
+              "twitter:creator": "Sample text 1917",
+              "og:url": "https://example.com/1900",
+              "generator": "Sample text 1918",
+              "modifiedTime": "2026-10-27T07:07:23.000Z",
+              "twitter:url": "https://example.com/1900",
+              "twitter:label1": "Sample text 1329",
+              "og:type": "Sample text 1919",
+              "favicon": "https://media.example.com/1920.png",
+              "scrapeId": "01a1e52e-87e9-77a6-b514-601c2d8b47f5",
+              "sourceURL": "https://example.com/1900",
+              "url": "https://example.com/1900",
+              "statusCode": 200,
+              "contentType": "text/html; charset=utf-8",
+              "timezone": "America/New_York",
+              "proxyUsed": "Sample text 1866",
+              "cacheState": "Sample text 1921",
+              "indexId": "00e64c5a-4ab7-421d-8ddc-2ea9eaf4be83",
+              "creditsUsed": 1
+            }
+          },
+          {
+            "url": "https://example.com/1922",
+            "title": "Sample text 1923",
+            "description": "Sample text 1924",
+            "position": 2,
+            "markdown": "Sample text 1925",
+            "metadata": {
+              "publisher": "Sample text 1926",
+              "ogTitle": "Sample text 1927",
+              "og:title": "Sample text 1927",
+              "title": "Sample text 1927",
+              "og:description": "Sample text 1928",
+              "next-size-adjust": "",
+              "description": "Sample text 1928",
+              "robots": "Sample text 1929",
+              "author": "Sample text 1926",
+              "twitter:site": "Sample text 1930",
+              "og:image": "https://media.example.com/1931.png",
+              "ogUrl": "https://example.com/1922",
+              "og:url": "https://example.com/1922",
+              "referrer": "Sample text 1907",
+              "ogSiteName": "Sample text 1926",
+              "keywords": "Sample text 1932",
+              "twitter:title": "Sample text 1927",
+              "twitter:image": "https://media.example.com/1931.png",
+              "baggage": ["Sample text 1933", "Sample text 1933"],
+              "viewport": "Sample text 1934",
+              "twitter:creator": "Sample text 1930",
+              "twitter:card": "Sample text 1328",
+              "ogImage": "https://media.example.com/1931.png",
+              "ogDescription": "Sample text 1928",
+              "og:site_name": "Sample text 1926",
+              "og:type": "Sample text 1919",
+              "language": "en",
+              "creator": "Sample text 1926",
+              "sentry-trace": ["Sample text 1935", "Sample text 1936"],
+              "twitter:description": "Sample text 1928",
+              "favicon": "https://media.example.com/1937.png",
+              "scrapeId": "01a1e52e-87e9-77a6-b514-64434a707629",
+              "sourceURL": "https://example.com/1922",
+              "url": "https://example.com/1922",
+              "statusCode": 200,
+              "contentType": "text/html; charset=utf-8",
+              "proxyUsed": "Sample text 1866",
+              "cacheState": "Sample text 1867",
+              "cachedAt": "2026-11-15T11:00:46.773Z",
+              "creditsUsed": 1
+            }
+          }
+        ]
+      },
+      "creditsUsed": 4,
+      "id": "01a1e52e-7e3e-7558-8353-1762a54475b7"
+    }
+  }
+}

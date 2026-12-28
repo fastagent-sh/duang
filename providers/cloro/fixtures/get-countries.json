@@ -1,0 +1,20 @@
+{
+  "operation": "GET api.cloro.dev/v1/countries",
+  "recorded_at": "2026-11-19T10:51:58.753Z",
+  "input": {
+    "query": {
+      "model": "chatgpt"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.cloro.dev/v1/countries?model=chatgpt"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": ["AD", "AE", "AF"]
+  }
+}

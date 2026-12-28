@@ -1,0 +1,113 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/youtube/web/get_channel_info",
+  "recorded_at": "2026-12-06",
+  "cut_from": "tikhub live probe",
+  "input": {
+    "query": {
+      "channel_id": "UCsample0000000000010245"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/youtube/web/get_channel_info?channel_id=UCsample0000000000010245",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015812",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-12-06 03:36:30",
+      "time_stamp": 1796556990,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15813",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "router": "Sample text 15814",
+      "params": {
+        "channel_id": "UCsample0000000000010245"
+      },
+      "data": {
+        "channel_id": "UCsample0000000000010245",
+        "title": "Sample text 10248",
+        "description": "Sample text 10249",
+        "subscriber_count": null,
+        "video_count": null,
+        "links": [
+          {
+            "name": "Sample text 15815",
+            "endpoint": "Sample text 15816"
+          },
+          {
+            "name": "Sample text 15817",
+            "endpoint": "Sample text 15818"
+          },
+          {
+            "name": "Sample text 11796",
+            "endpoint": "Sample text 15819"
+          }
+        ],
+        "avatar": [
+          {
+            "url": "https://media.example.com/15820",
+            "width": 72,
+            "height": 72
+          },
+          {
+            "url": "https://media.example.com/15821",
+            "width": 120,
+            "height": 120
+          },
+          {
+            "url": "https://media.example.com/15822",
+            "width": 160,
+            "height": 160
+          }
+        ],
+        "banner": [
+          {
+            "url": "https://media.example.com/10258",
+            "width": 1060,
+            "height": 175
+          },
+          {
+            "url": "https://media.example.com/10259",
+            "width": 1138,
+            "height": 188
+          },
+          {
+            "url": "https://media.example.com/10260",
+            "width": 1707,
+            "height": 283
+          },
+          {
+            "url": "https://media.example.com/15823",
+            "width": 2120,
+            "height": 351
+          },
+          {
+            "url": "https://media.example.com/15824",
+            "width": 2276,
+            "height": 377
+          },
+          {
+            "url": "https://media.example.com/15825",
+            "width": 2560,
+            "height": 424
+          }
+        ],
+        "verified": true,
+        "has_business_email": true,
+        "view_count": "149,373,801,547 views",
+        "country": "United States",
+        "creation_date": "Sample text 15826"
+      }
+    }
+  }
+}

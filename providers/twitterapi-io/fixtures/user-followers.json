@@ -1,0 +1,98 @@
+{
+  "operation": "GET api.twitterapi.io/twitter/user/followers",
+  "recorded_at": "2026-11-17T02:47:25.277Z",
+  "cut_from": {
+    "followers": 20
+  },
+  "input": {
+    "query": {
+      "userName": "sample8299",
+      "pageSize": 5
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.twitterapi.io/twitter/user/followers?userName=sample8299&pageSize=5"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "followers": [
+        {
+          "id": "9000000000000000427",
+          "name": "Sample text 16066",
+          "screen_name": "sample000016067",
+          "userName": "sample000016067",
+          "location": "Sample text 1590",
+          "url": null,
+          "description": "Sample text 16068",
+          "email": null,
+          "protected": true,
+          "verified": false,
+          "followers_count": 5,
+          "following_count": 48,
+          "friends_count": 48,
+          "favourites_count": 2196,
+          "statuses_count": 3,
+          "media_tweets_count": 0,
+          "created_at": "Tue Oct 13 17:46:42 +0000 2026",
+          "profile_banner_url": "https://media.example.com/16069.jpg",
+          "profile_image_url_https": "https://media.example.com/16070.jpg",
+          "can_dm": false
+        },
+        {
+          "id": "9000000000000000428",
+          "name": "Sample text 16071",
+          "screen_name": "sample000016072",
+          "userName": "sample000016072",
+          "location": "",
+          "url": null,
+          "description": "",
+          "email": null,
+          "protected": false,
+          "verified": false,
+          "followers_count": 0,
+          "following_count": 33,
+          "friends_count": 33,
+          "favourites_count": 0,
+          "statuses_count": 0,
+          "media_tweets_count": 0,
+          "created_at": "Mon Jul 20 00:28:21 +0000 2026",
+          "profile_banner_url": null,
+          "profile_image_url_https": "https://media.example.com/16073.jpg",
+          "can_dm": false
+        },
+        {
+          "id": "9000000000000000429",
+          "name": "Sample text 16074",
+          "screen_name": "sample000016075",
+          "userName": "sample000016075",
+          "location": "",
+          "url": null,
+          "description": "",
+          "email": null,
+          "protected": false,
+          "verified": false,
+          "followers_count": 0,
+          "following_count": 4,
+          "friends_count": 4,
+          "favourites_count": 0,
+          "statuses_count": 0,
+          "media_tweets_count": 0,
+          "created_at": "Tue Nov 17 02:46:33 +0000 2026",
+          "profile_banner_url": null,
+          "profile_image_url_https": "https://media.example.com/16076.jpg",
+          "can_dm": false
+        }
+      ],
+      "has_next_page": true,
+      "next_cursor": "1882071710932849413",
+      "status": "success",
+      "msg": "success",
+      "code": 0
+    }
+  }
+}

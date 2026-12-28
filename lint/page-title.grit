@@ -1,0 +1,10 @@
+language js
+
+// The title of a page is the PageHeader's, so that every page names itself the same way.
+
+or {
+  `<h1 $props>$children</h1>`,
+  `<h1 $props />`
+} as $heading where {
+  register_diagnostic(span=$heading, message="A page's title is a PageHeader (@duang-ai/ui/blocks/page), not an <h1> of its own.", severity="error")
+}

@@ -1,0 +1,127 @@
+{
+  "operation": "GET api.brightdata.com/datasets/v3/snapshot/{snapshot_id}",
+  "recorded_at": "2026-11-17T03:00:29.231Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "snapshot_id": "sd_mwk3siv02lzg9hvzlp"
+    },
+    "query": {
+      "format": "json"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.brightdata.com/datasets/v3/snapshot/sd_mwk3siv02lzg9hvzlp?format=json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "account": "Sample text 295",
+        "fbid": "17841400039600391",
+        "id": "90000296",
+        "followers": 686363254,
+        "posts_count": 8648,
+        "is_verified": true,
+        "external_url": [
+          "http://help.instagram.com/",
+          "https://open.spotify.com/sample297/sample0000000000000298",
+          "https://www.youtube.com/watch?v=sample00299"
+        ],
+        "biography": "Sample text 300",
+        "post_hashtags": ["Sample text 301", "Sample text 302"],
+        "following": 173,
+        "posts": [
+          {
+            "caption": "Sample text 303",
+            "datetime": "2026-11-16T00:00:00.000Z",
+            "id": "900000000000304",
+            "image_url": "https://media.example.com/305.jpg",
+            "post_hashtags": ["Sample text 301"],
+            "content_type": "Video",
+            "url": "https://www.instagram.com/p/sample00306"
+          },
+          {
+            "caption": "Sample text 307",
+            "datetime": "2026-11-15T00:00:00.000Z",
+            "id": "900000000000308",
+            "image_url": "https://media.example.com/309.jpg",
+            "post_hashtags": null,
+            "content_type": "Video",
+            "url": "https://www.instagram.com/p/sample00310"
+          },
+          {
+            "caption": "Sample text 311",
+            "datetime": "2026-11-13T00:00:00.000Z",
+            "id": "900000000000312",
+            "image_url": "https://media.example.com/313.jpg",
+            "post_hashtags": null,
+            "content_type": "Video",
+            "url": "https://www.instagram.com/p/sample00314"
+          }
+        ],
+        "profile_image_link": "https://media.example.com/315.jpg",
+        "profile_url": "https://instagram.com/sample316",
+        "profile_name": "Sample text 317",
+        "highlights_count": 7,
+        "highlights": [
+          {
+            "id": "900000000000318",
+            "image": "https://media.example.com/319.jpg",
+            "owner": "Sample text 295",
+            "title": "Sample text 320",
+            "highlight_url": "https://www.instagram.com/sample321/sample0322/900000000000318"
+          },
+          {
+            "id": "900000000000323",
+            "image": "https://media.example.com/324.jpg",
+            "owner": "Sample text 295",
+            "title": "Sample text 325",
+            "highlight_url": "https://www.instagram.com/sample321/sample0322/900000000000323"
+          },
+          {
+            "id": "900000000000326",
+            "image": "https://media.example.com/327.jpg",
+            "owner": "Sample text 295",
+            "title": "Sample text 328",
+            "highlight_url": "https://www.instagram.com/sample321/sample0322/900000000000326"
+          }
+        ],
+        "full_name": "Sample text 317",
+        "is_private": false,
+        "bio_hashtags": null,
+        "url": "https://www.instagram.com/sample316/",
+        "is_joined_recently": false,
+        "partner_id": "900000000000329",
+        "email_address": null,
+        "external_url_title": {
+          "url": "http://help.instagram.com/",
+          "title": null
+        },
+        "pronouns": null,
+        "external_urls": [
+          {
+            "title": null,
+            "url": "http://help.instagram.com/"
+          },
+          {
+            "title": "Sample text 330",
+            "url": "https://open.spotify.com/sample297/sample0000000000000298"
+          },
+          {
+            "title": "Sample text 331",
+            "url": "https://www.youtube.com/watch?v=sample00299"
+          }
+        ],
+        "timestamp": "2026-11-17T03:00:21.853Z",
+        "input": {
+          "url": "https://www.instagram.com/sample316/"
+        }
+      }
+    ]
+  }
+}

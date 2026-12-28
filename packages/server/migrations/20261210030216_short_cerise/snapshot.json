@@ -1,0 +1,191 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "b528e47e-1076-409e-a081-ac7b5a279a97",
+  "prevIds": ["b2e08a21-2ecf-47de-9876-d8ea0d6df438"],
+  "footprints": [
+    {
+      "statementType": "create_table",
+      "statementTarget": ["table", "teams", "team_oauth_apps"],
+      "writes": [
+        "s|tbl|teams.team_oauth_apps",
+        "n|tbl|teams.team_oauth_apps",
+        "e|tbl|teams.team_oauth_apps",
+        "n|rel|teams.team_oauth_apps",
+        "n|type|teams.team_oauth_apps",
+        "n|rel|teams.team_oauth_apps_pkey"
+      ],
+      "reads": ["n|sch|teams"]
+    },
+    {
+      "statementType": "create_fk",
+      "statementTarget": ["table", "teams", "team_oauth_apps"],
+      "writes": [
+        "s|fk|teams.team_oauth_apps.team_oauth_apps_team_id_organization_id_fkey",
+        "n|fk|teams.team_oauth_apps.team_oauth_apps_team_id_organization_id_fkey",
+        "e|fk|teams.team_oauth_apps.team_oauth_apps_team_id_organization_id_fkey",
+        "n|con|teams.team_oauth_apps.team_oauth_apps_team_id_organization_id_fkey"
+      ],
+      "reads": [
+        "n|tbl|teams.team_oauth_apps",
+        "n|sch|teams",
+        "n|tbl|teams.organization",
+        "n|sch|teams",
+        "n|col|teams.team_oauth_apps.team_id",
+        "n|col|teams.organization.id",
+        "e|uniqueness|teams.organization.id"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "name": "team_oauth_apps",
+        "isRlsEnabled": false,
+        "entityType": "tables"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "team_oauth_apps",
+        "name": "team_id",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "team_oauth_apps",
+        "name": "app",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "team_oauth_apps",
+        "name": "client_id",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "team_oauth_apps",
+        "name": "iv",
+        "type": "bytea",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "team_oauth_apps",
+        "name": "ciphertext",
+        "type": "bytea",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "team_oauth_apps",
+        "name": "created_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "team_oauth_apps",
+        "name": "updated_at",
+        "type": "timestamp with time zone",
+        "typeSchema": null,
+        "notNull": true,
+        "dimensions": 0,
+        "default": "now()",
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "team_oauth_apps",
+        "name": "team_oauth_apps_team_id_organization_id_fkey",
+        "nameExplicit": false,
+        "columns": ["team_id"],
+        "schemaTo": "teams",
+        "tableTo": "organization",
+        "columnsTo": ["id"],
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE",
+        "entityType": "fks"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "team_oauth_apps",
+        "name": "team_oauth_apps_pkey",
+        "columns": ["team_id", "app"],
+        "nameExplicit": false,
+        "entityType": "pks"
+      }
+    }
+  ]
+}

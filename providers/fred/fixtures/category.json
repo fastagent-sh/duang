@@ -1,0 +1,30 @@
+{
+  "operation": "GET api.stlouisfed.org/fred/category",
+  "recorded_at": "2026-11-19T10:24:55.945Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "file_type": "json",
+      "category_id": 32991
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/category?file_type=json&category_id=32991"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "categories": [
+        {
+          "id": 32991,
+          "name": "Money, Banking, & Finance",
+          "parent_id": 0
+        }
+      ]
+    }
+  }
+}

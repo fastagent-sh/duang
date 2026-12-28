@@ -1,0 +1,48 @@
+{
+  "operation": "POST api.g.alchemy.com/prices/v1/tokens/by-address",
+  "recorded_at": "2026-11-16T16:39:31.480Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "addresses": [
+        {
+          "network": "eth-mainnet",
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+        }
+      ]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.g.alchemy.com/prices/v1/tokens/by-address",
+    "body": {
+      "addresses": [
+        {
+          "network": "eth-mainnet",
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": [
+        {
+          "network": "eth-mainnet",
+          "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+          "prices": [
+            {
+              "currency": "usd",
+              "value": "1823.55",
+              "lastUpdatedAt": "2026-11-16T16:37:39.320Z"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

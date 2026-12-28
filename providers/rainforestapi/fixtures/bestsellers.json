@@ -1,0 +1,145 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=bestsellers",
+  "recorded_at": "2026-12-03T06:14:55.108Z",
+  "cut_from": {
+    "bestsellers": 50
+  },
+  "input": {
+    "query": {
+      "amazon_domain": "amazon.com",
+      "category_id": "bestsellers_appliances"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=bestsellers&amazon_domain=amazon.com&category_id=bestsellers_appliances"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": true,
+        "demo": true
+      },
+      "request_parameters": {
+        "type": "bestsellers",
+        "category_id": "bestsellers_appliances",
+        "amazon_domain": "Sample text 1052"
+      },
+      "request_metadata": {
+        "amazon_url": "https://www.amazon.com/sample00000000000007616/sample482/sample7617/sample000000000000007618"
+      },
+      "bestsellers": [
+        {
+          "position": 1,
+          "rank": 1,
+          "title": "Sample text 7619",
+          "asin": "B0882ZJ48W",
+          "link": "https://www.amazon.com/sample00000000000000000000000000007620/dp/sample7621/sample0000000000000000000007622/sample0000000007623",
+          "image": "https://media.example.com/7624.jpg",
+          "rating": 4.5,
+          "ratings_total": 43742,
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 49.98,
+            "currency": "USD",
+            "raw": "$49.98"
+          },
+          "current_category": {
+            "name": "Sample text 7625",
+            "link": "https://www.amazon.com/sample00000000000007616/sample482/sample7617",
+            "id": "appliances"
+          },
+          "parent_category": {
+            "name": "Sample text 484",
+            "link": "https://www.amazon.com/sample000485/sample482/sample0000000000000000007626",
+            "id": "zgbs"
+          }
+        },
+        {
+          "position": 2,
+          "rank": 2,
+          "title": "Sample text 7627",
+          "asin": "B00UXG4WR8",
+          "link": "https://www.amazon.com/sample00000000000000000000000000000000000000007628/dp/sample7629/sample0000000000000000000007630/sample0000000007623",
+          "image": "https://media.example.com/7631.jpg",
+          "rating": 4.7,
+          "ratings_total": 109620,
+          "current_category": {
+            "name": "Sample text 7625",
+            "link": "https://www.amazon.com/sample00000000000007616/sample482/sample7617",
+            "id": "appliances"
+          },
+          "parent_category": {
+            "name": "Sample text 484",
+            "link": "https://www.amazon.com/sample000485/sample482/sample0000000000000000007626",
+            "id": "zgbs"
+          }
+        },
+        {
+          "position": 3,
+          "rank": 3,
+          "title": "Sample text 7632",
+          "asin": "B071NFVVNG",
+          "link": "https://www.amazon.com/sample0000000000000000000000000000000000007633/dp/sample7634/sample0000000000000000000007635/sample0000000007623",
+          "image": "https://media.example.com/7636.jpg",
+          "rating": 4.6,
+          "ratings_total": 47087,
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 34.99,
+            "currency": "USD",
+            "raw": "$34.99"
+          },
+          "current_category": {
+            "name": "Sample text 7625",
+            "link": "https://www.amazon.com/sample00000000000007616/sample482/sample7617",
+            "id": "appliances"
+          },
+          "parent_category": {
+            "name": "Sample text 484",
+            "link": "https://www.amazon.com/sample000485/sample482/sample0000000000000000007626",
+            "id": "zgbs"
+          }
+        }
+      ],
+      "pagination": {
+        "current_page": 1,
+        "total_pages": 2
+      },
+      "bestsellers_info": {
+        "title": "Sample text 7625",
+        "current_category": {
+          "name": "Sample text 7625",
+          "link": "https://www.amazon.com/sample00000000000007616/sample482/sample7617",
+          "id": "appliances"
+        },
+        "parent_category": {
+          "name": "Sample text 484",
+          "link": "https://www.amazon.com/sample000485/sample482/sample0000000000000000007626",
+          "id": "zgbs"
+        },
+        "child_categories": [
+          {
+            "name": "Sample text 7637",
+            "link": "https://www.amazon.com/sample0000000000000000000000000000000000000007638/sample482/sample7617/9000007639/sample00000000000000007640",
+            "id": "2242350011"
+          },
+          {
+            "name": "Sample text 7641",
+            "link": "https://www.amazon.com/sample00000000000000000000000007642/sample482/sample7617/90007643/sample00000000000000007640",
+            "id": "3741271"
+          },
+          {
+            "name": "Sample text 7644",
+            "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000007645/sample482/sample7617/90000007646/sample00000000000000007640",
+            "id": "18116205011"
+          }
+        ]
+      }
+    }
+  }
+}

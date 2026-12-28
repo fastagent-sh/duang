@@ -1,0 +1,3 @@
+// Google's own icon for Google Sheets, 64 pixels, from gstatic.com/images/branding/product.
+export const logo =
+  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAb1BMVEUAAAArqlUyqFI0p1QunlI0qFM0qFMtnk0XgTczqFMrnUwYgDgyqlUpmko0qVMpmUkzqVMpmkkrnEssnk00p1JkvHuz3r5Utm6AyJP///9nvn7M6dTy+vTs9+/i8+dtwINauHM1p1I0qFE1qFM1qlXCrYShAAAAJXRSTlMADDhAMpP/02+f4v8k9lP/X/fl1eH///////////////9XLLMYVPKU1gAAAMJJREFUeAHt1TUCwzAQRFEzhs2M979iUKUnmTDp9/sawSoflqrp0xncuGmhbIcBXAvm+YQws3BznxAWFm7pE8LqPIAFGsACC2CBBbDAAlhgASxQABAIYO1jgQI2PhYoIPCxQAFhsFkvRXPPNgBAp0vg44EohiUUkGaw/HVAISqzrCpEVwGWaD8VW6J/A2JRlWV1LMKAvAcfCch70BSwVu4FCUiAADoe0CaBngdUZbLBIjOV6UZScFUF1Xeriy1myme1Az6hYOE/YFYtAAAAAElFTkSuQmCC";

@@ -1,0 +1,51 @@
+{
+  "operation": "GET api.airvisual.com/v2/nearest_city",
+  "recorded_at": "2026-11-20T07:14:26.584Z",
+  "input": {
+    "query": {
+      "lat": 35.6762,
+      "lon": 139.6503
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.airvisual.com/v2/nearest_city?lat=35.6762&lon=139.6503"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "status": "success",
+      "data": {
+        "city": "Sasazuka",
+        "state": "Tokyo",
+        "country": "Japan",
+        "location": {
+          "type": "Point",
+          "coordinates": [139.6615611, 35.6725752]
+        },
+        "current": {
+          "pollution": {
+            "ts": "2026-11-20T06:00:00.000Z",
+            "aqius": 56,
+            "mainus": "p2",
+            "aqicn": 17,
+            "maincn": "p2"
+          },
+          "weather": {
+            "ts": "2026-11-20T07:00:00.000Z",
+            "ic": "01d",
+            "hu": 26,
+            "pr": 1009,
+            "tp": 13,
+            "wd": 281,
+            "ws": 6.94,
+            "heatIndex": 13
+          }
+        }
+      }
+    }
+  }
+}

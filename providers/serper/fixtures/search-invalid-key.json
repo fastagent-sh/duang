@@ -1,0 +1,27 @@
+{
+  "operation": "POST google.serper.dev/search",
+  "recorded_at": "2026-11-09T10:23:37.421Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "q": "cloudflare workers"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/search",
+    "body": {
+      "q": "cloudflare workers"
+    }
+  },
+  "response": {
+    "status": 403,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "message": "Unauthorized.",
+      "statusCode": 403
+    }
+  }
+}

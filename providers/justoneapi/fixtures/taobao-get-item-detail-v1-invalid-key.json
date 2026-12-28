@@ -1,0 +1,32 @@
+{
+  "operation": "GET api.justoneapi.com/api/taobao/get-item-detail/v1",
+  "recorded_at": "2026-11-12T10:57:39.342Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "itemId": "90004577"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/taobao/get-item-detail/v1?itemId=90004577"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 100,
+      "data": null,
+      "message": "TOKEN INVALID/UNACTIVATE",
+      "recordTime": null,
+      "requestParams": {
+        "query": {
+          "itemId": "90004577"
+        },
+        "body": null
+      }
+    }
+  }
+}

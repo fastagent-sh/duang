@@ -1,0 +1,211 @@
+{
+  "operation": "GET api.justoneapi.com/api/taobao/search-item-list/v1",
+  "recorded_at": "2026-11-17T03:04:19.541Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "keyword": "phone"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/taobao/search-item-list/v1?keyword=phone"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "code": "SUCCESS",
+        "extraMap": {
+          "MtopCostMillis": 73
+        },
+        "model": {
+          "costMillis": 73,
+          "extraMap": {
+            "WorldsearchIP": "Sample text 4578",
+            "WorldsearchName": "Sample text 4579",
+            "EndpointHost": "Sample text 4580",
+            "sp_status": "OK",
+            "Endpoint": "Sample text 4581",
+            "afterSearchCostMillis": 0
+          },
+          "itemList": [
+            {
+              "cityEn": "",
+              "commentCount": "",
+              "discntPriceYuan": 10999,
+              "discntRate": 10000,
+              "discntType": "Sample text 4582",
+              "extraMap": {},
+              "fahuoDsr": "483",
+              "frontStock": 1,
+              "fuwuDsr": "479",
+              "hasTongkuan": false,
+              "hasXiangsi": false,
+              "itemGradeAvg": 0,
+              "itemId": 9000000004583,
+              "itemLoc": "Sample text 3790",
+              "itemName": "Sample text 4584",
+              "itemNameEn": "",
+              "itemSubName": "",
+              "itemSubNameEn": "",
+              "itemType": "b",
+              "miaoshuDsr": "479",
+              "options": 281475614245376,
+              "orderPayUV": "1万+",
+              "picUrl": "Sample text 4585",
+              "picUrlFull": "https://media.example.com/4586.jpg",
+              "picUrlList": [
+                "Sample text 4587",
+                "Sample text 4588",
+                "Sample text 4589"
+              ],
+              "priceFen": 1099900,
+              "priceYuanDouble": 10999,
+              "priceZKFen": 1099900,
+              "priceZKYuanDouble": 10999,
+              "prodId": 9000004590,
+              "provEn": "",
+              "sellerGoodrat": 10000,
+              "sellerLevel": 14,
+              "sellerLoc": "",
+              "serviceList": [],
+              "shopId": 9000000004591,
+              "shopName": "Sample text 4592",
+              "spuId": 9000004593,
+              "tagList": [],
+              "tmcTagList": ["49601", "49733", "49632"],
+              "userTag": 18014535948435456,
+              "userType": 1,
+              "vidname": ""
+            },
+            {
+              "cityEn": "",
+              "commentCount": "",
+              "discntPriceYuan": 9999,
+              "discntRate": 10000,
+              "discntType": "Sample text 4582",
+              "extraMap": {},
+              "fahuoDsr": "483",
+              "frontStock": 1,
+              "fuwuDsr": "479",
+              "hasTongkuan": false,
+              "hasXiangsi": false,
+              "itemGradeAvg": 0,
+              "itemId": 9000000004594,
+              "itemLoc": "Sample text 3790",
+              "itemName": "Sample text 4595",
+              "itemNameEn": "",
+              "itemSubName": "",
+              "itemSubNameEn": "",
+              "itemType": "b",
+              "miaoshuDsr": "479",
+              "options": 281475614245376,
+              "orderPayUV": "1万+",
+              "picUrl": "Sample text 4596",
+              "picUrlFull": "https://media.example.com/4597.jpg",
+              "picUrlList": [
+                "Sample text 4598",
+                "Sample text 4599",
+                "Sample text 4600"
+              ],
+              "priceFen": 999900,
+              "priceYuanDouble": 9999,
+              "priceZKFen": 999900,
+              "priceZKYuanDouble": 9999,
+              "prodId": 9000004601,
+              "provEn": "",
+              "sellerGoodrat": 10000,
+              "sellerLevel": 14,
+              "sellerLoc": "",
+              "serviceList": [],
+              "shopId": 9000000004591,
+              "shopName": "Sample text 4592",
+              "spuId": 9000004602,
+              "tagList": [],
+              "tmcTagList": ["49601", "49733", "49632"],
+              "userTag": 18014535948435456,
+              "userType": 1,
+              "vidname": ""
+            },
+            {
+              "cityEn": "",
+              "commentCount": "",
+              "discntPriceYuan": 10999,
+              "discntRate": 10000,
+              "discntType": "0",
+              "extraMap": {},
+              "fahuoDsr": "480",
+              "frontStock": 3,
+              "fuwuDsr": "475",
+              "hasTongkuan": false,
+              "hasXiangsi": false,
+              "itemGradeAvg": 0,
+              "itemId": 9000000004603,
+              "itemLoc": "Sample text 3790",
+              "itemName": "Sample text 4604",
+              "itemNameEn": "",
+              "itemSubName": "",
+              "itemSubNameEn": "",
+              "itemType": "b",
+              "miaoshuDsr": "475",
+              "options": 281475614244864,
+              "orderPayUV": "1万+",
+              "picUrl": "Sample text 4605",
+              "picUrlFull": "https://media.example.com/4606.jpg",
+              "picUrlList": [
+                "Sample text 4607",
+                "Sample text 4608",
+                "Sample text 4609"
+              ],
+              "priceFen": 1099900,
+              "priceYuanDouble": 10999,
+              "priceZKFen": 1099900,
+              "priceZKYuanDouble": 10999,
+              "prodId": 9000004590,
+              "provEn": "",
+              "sellerGoodrat": 10000,
+              "sellerLevel": 12,
+              "sellerLoc": "",
+              "serviceList": [],
+              "shopId": 9000000004610,
+              "shopName": "Sample text 4611",
+              "spuId": 9000004593,
+              "tagList": [],
+              "tmcTagList": ["49653", "100049653"],
+              "userTag": 18014535948435456,
+              "userType": 1,
+              "vidname": ""
+            }
+          ],
+          "page": {
+            "nextNo": 2,
+            "pageNo": 1,
+            "pageSize": 10,
+            "prevNo": 1,
+            "showBegin": 1,
+            "showEnd": 3,
+            "totalItems": 125174,
+            "totalPages": 12518
+          },
+          "responseStatus": 0,
+          "success": true,
+          "traceList": []
+        }
+      },
+      "message": null,
+      "recordTime": "2026-11-17T11:04:19.524736709",
+      "requestId": "sample00000000000000000000004612",
+      "requestParams": {
+        "query": {
+          "keyword": "Sample text 4613"
+        },
+        "body": null
+      }
+    }
+  }
+}

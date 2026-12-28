@@ -1,0 +1,36 @@
+{
+  "operation": "POST api.brightdata.com/datasets/v3/trigger?dataset_id=gd_l7q7dkf244hwjntr0&format=json",
+  "recorded_at": "2026-12-04T05:15:15.000Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "input": [
+        {
+          "url": "https://www.amazon.com/dp/sample0205"
+        }
+      ],
+      "limit_per_input": 1
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.brightdata.com/datasets/v3/trigger?dataset_id=gd_l7q7dkf244hwjntr0&format=json",
+    "body": {
+      "input": [
+        {
+          "url": "https://www.amazon.com/dp/sample0205"
+        }
+      ],
+      "limit_per_input": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "snapshot_id": "sample00000000000280"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "b2e08a21-2ecf-47de-9876-d8ea0d6df438",
+  "prevIds": ["850b44e6-d81b-4a4f-8623-d273fea09347"],
+  "footprints": [
+    {
+      "statementType": "drop_index",
+      "statementTarget": [
+        "index",
+        "calls",
+        "call_attempts",
+        "call_attempts_undelivered_idx"
+      ],
+      "writes": [
+        "s|idx|calls.call_attempts_undelivered_idx",
+        "n|idx|calls.call_attempts_undelivered_idx",
+        "e|idx|calls.call_attempts_undelivered_idx",
+        "n|rel|calls.call_attempts_undelivered_idx"
+      ],
+      "reads": [
+        "e|tbl|calls.call_attempts",
+        "n|sch|calls",
+        "e|col|calls.call_attempts.call_id",
+        "e|col|calls.call_attempts.position"
+      ],
+      "sharedWrites": []
+    },
+    {
+      "statementType": "drop_column",
+      "statementTarget": ["column", "calls", "call_attempts", "delivered_at"],
+      "writes": [
+        "s|col|calls.call_attempts.delivered_at",
+        "n|col|calls.call_attempts.delivered_at",
+        "e|col|calls.call_attempts.delivered_at"
+      ],
+      "reads": ["n|tbl|calls.call_attempts", "n|sch|calls"]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "drop",
+      "key": "columns\u0000[\"calls\",\"call_attempts\",\"delivered_at\"]"
+    },
+    {
+      "op": "drop",
+      "key": "indexes\u0000[\"calls\",\"call_attempts_undelivered_idx\"]"
+    }
+  ]
+}

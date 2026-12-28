@@ -1,0 +1,58 @@
+{
+  "operation": "POST google.serper.dev/lens",
+  "recorded_at": "2026-11-16T15:20:41.368Z",
+  "cut_from": {
+    "organic": 60
+  },
+  "input": {
+    "body": {
+      "url": "https://i.imgur.com/HBrB8p0.png"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/lens",
+    "body": {
+      "url": "https://i.imgur.com/HBrB8p0.png"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "type": "lens",
+        "num": 10,
+        "page": 1,
+        "url": "https://media.example.com/12745.png",
+        "engine": "Sample text 1224"
+      },
+      "organic": [
+        {
+          "title": "Sample text 12746",
+          "source": "Sample text 12080",
+          "link": "https://www.reddit.com/r/sample0000012747/comments/sample12748/sample0000000000000000000000000000000000000012749/",
+          "imageUrl": "https://media.example.com/12750.jpg",
+          "thumbnailUrl": "https://media.example.com/12751"
+        },
+        {
+          "title": "Sample text 12752",
+          "source": "Sample text 12753",
+          "link": "https://example.com/12754",
+          "imageUrl": "https://media.example.com/12755.jpg",
+          "thumbnailUrl": "https://media.example.com/12756"
+        },
+        {
+          "title": "Sample text 12757",
+          "source": "Sample text 12080",
+          "link": "https://www.reddit.com/r/sample000012758/comments/sample12759/sample0000000000000000000000000000000000000012760/",
+          "imageUrl": "https://media.example.com/12761.jpg",
+          "thumbnailUrl": "https://media.example.com/12762"
+        }
+      ],
+      "credits": 3
+    }
+  }
+}

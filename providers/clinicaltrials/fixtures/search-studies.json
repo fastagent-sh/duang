@@ -1,0 +1,186 @@
+{
+  "operation": "GET clinicaltrials.gov/api/v2/studies",
+  "recorded_at": "2026-12-07T10:52:31.914Z",
+  "cut_from": {
+    "trimmed": true
+  },
+  "input": {
+    "query": {
+      "query.term": "ozempic",
+      "pageSize": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://clinicaltrials.gov/api/v2/studies?query.term=ozempic&pageSize=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "studies": [
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT05670379",
+              "orgStudyIdInfo": {
+                "id": "VANI-NP-001"
+              },
+              "organization": {
+                "fullName": "Sample text 707",
+                "class": "Sample text 708"
+              },
+              "briefTitle": "Sample text 709",
+              "officialTitle": "Sample text 710",
+              "acronym": "Sample text 711"
+            },
+            "statusModule": {
+              "overallStatus": "COMPLETED",
+              "startDateStruct": {
+                "date": "2024-12-20",
+                "type": "ACTUAL"
+              },
+              "completionDateStruct": {
+                "date": "2025-08-21",
+                "type": "ACTUAL"
+              }
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "Sample text 707",
+                "class": "Sample text 708"
+              }
+            },
+            "conditionsModule": {
+              "conditions": ["Sample text 712", "Sample text 713"]
+            },
+            "designModule": {
+              "studyType": "INTERVENTIONAL",
+              "phases": ["Sample text 714"],
+              "enrollmentInfo": {
+                "count": 24,
+                "type": "ACTUAL"
+              }
+            }
+          }
+        },
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT05671653",
+              "orgStudyIdInfo": {
+                "id": "C3991040"
+              },
+              "secondaryIdInfos": [
+                {
+                  "id": "NCT05671653",
+                  "type": "REGISTRY",
+                  "domain": "ClinicalTrials.gov"
+                }
+              ],
+              "organization": {
+                "fullName": "Sample text 715",
+                "class": "Sample text 708"
+              },
+              "briefTitle": "Sample text 716",
+              "officialTitle": "Sample text 717"
+            },
+            "statusModule": {
+              "overallStatus": "TERMINATED",
+              "startDateStruct": {
+                "date": "2023-01-19",
+                "type": "ACTUAL"
+              },
+              "completionDateStruct": {
+                "date": "2023-11-03",
+                "type": "ACTUAL"
+              }
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "Sample text 715",
+                "class": "Sample text 708"
+              }
+            },
+            "conditionsModule": {
+              "conditions": ["Sample text 718"],
+              "keywords": [
+                "Sample text 719",
+                "Sample text 720",
+                "Sample text 721"
+              ]
+            },
+            "designModule": {
+              "studyType": "INTERVENTIONAL",
+              "phases": ["Sample text 714"],
+              "enrollmentInfo": {
+                "count": 32,
+                "type": "ACTUAL"
+              }
+            }
+          }
+        },
+        {
+          "protocolSection": {
+            "identificationModule": {
+              "nctId": "NCT06706284",
+              "orgStudyIdInfo": {
+                "id": "STUDY00000591"
+              },
+              "secondaryIdInfos": [
+                {
+                  "id": "R01DK140144-02",
+                  "type": "NIH",
+                  "link": "https://example.com/722"
+                }
+              ],
+              "organization": {
+                "fullName": "Sample text 723",
+                "class": "OTHER"
+              },
+              "briefTitle": "Sample text 724",
+              "officialTitle": "Sample text 724"
+            },
+            "statusModule": {
+              "overallStatus": "RECRUITING",
+              "startDateStruct": {
+                "date": "2025-04-11",
+                "type": "ACTUAL"
+              },
+              "completionDateStruct": {
+                "date": "2029-03-01",
+                "type": "ESTIMATED"
+              }
+            },
+            "sponsorCollaboratorsModule": {
+              "leadSponsor": {
+                "name": "Sample text 725",
+                "class": "OTHER"
+              }
+            },
+            "conditionsModule": {
+              "conditions": ["Sample text 726", "Sample text 727"],
+              "keywords": [
+                "Sample text 728",
+                "Sample text 729",
+                "Sample text 730",
+                "Sample text 731"
+              ]
+            },
+            "designModule": {
+              "studyType": "INTERVENTIONAL",
+              "phases": ["Sample text 732"],
+              "enrollmentInfo": {
+                "count": 50,
+                "type": "ESTIMATED"
+              }
+            }
+          }
+        }
+      ],
+      "nextPageToken": "Sample text 733"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/product/variants",
+  "recorded_at": "2026-12-03T11:42:30.000Z",
+  "cut_from": {
+    "data.amazonProduct.variants": 10
+  },
+  "input": {
+    "query": {
+      "asin": "B073JYC4XM",
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/product/variants?asin=B073JYC4XM&domain=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "data": {
+        "amazonProduct": {
+          "variants": [
+            {
+              "asin": "B073JWXGNT",
+              "text": "Sample text 211",
+              "url": "https://www.amazon.com/dp/sample0252",
+              "attributes": [
+                {
+                  "name": "Sample text 242",
+                  "value": "Sample text 211"
+                }
+              ],
+              "price": null
+            },
+            {
+              "asin": "B073JYC4XM",
+              "text": "Sample text 213",
+              "url": "https://www.amazon.com/dp/sample0205",
+              "attributes": [
+                {
+                  "name": "Sample text 242",
+                  "value": "Sample text 213"
+                }
+              ],
+              "price": null
+            },
+            {
+              "asin": "B073K14CVB",
+              "text": "Sample text 214",
+              "url": "https://www.amazon.com/dp/sample0253",
+              "attributes": [
+                {
+                  "name": "Sample text 242",
+                  "value": "Sample text 214"
+                }
+              ],
+              "price": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

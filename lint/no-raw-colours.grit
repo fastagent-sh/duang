@@ -1,0 +1,13 @@
+language js
+
+// A colour is named by what it means (primary, muted, destructive, brand, success, warning, info),
+// never by its value, so that a change of brand or of theme is one change in styles.css.
+
+or {
+  JsStringLiteralExpression(),
+  JsxString(),
+  JsTemplateChunkElement()
+} as $colour where {
+  $colour <: r".*\b(?:bg|text|border|ring|fill|stroke|from|to|via|outline|decoration|divide|shadow)-(?:red|orange|amber|yellow|lime|green|emerald|teal|cyan|sky|blue|indigo|violet|purple|fuchsia|pink|rose|slate|gray|zinc|neutral|stone)(?:-[0-9]+)?\b.*",
+  register_diagnostic(span=$colour, message="Name a colour by what it means (see styles.css), not by its value.", severity="error")
+}

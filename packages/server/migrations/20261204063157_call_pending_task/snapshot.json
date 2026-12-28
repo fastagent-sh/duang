@@ -1,0 +1,37 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "850b44e6-d81b-4a4f-8623-d273fea09347",
+  "prevIds": ["016e7412-5c84-4329-9bce-275bed900684"],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": ["column", "calls", "calls", "pending_task"],
+      "writes": [
+        "s|col|calls.calls.pending_task",
+        "n|col|calls.calls.pending_task",
+        "e|col|calls.calls.pending_task"
+      ],
+      "reads": ["n|tbl|calls.calls", "n|sch|calls"]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "calls",
+        "table": "calls",
+        "name": "pending_task",
+        "type": "jsonb",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}

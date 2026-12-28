@@ -1,0 +1,120 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/reddit/search",
+  "recorded_at": "2026-11-17T02:00:42.330Z",
+  "cut_from": {
+    "posts": 25
+  },
+  "input": {
+    "query": {
+      "query": "cloudflare"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/reddit/search?query=cloudflare"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_remaining": 69,
+      "credits_charged": 1,
+      "posts": [
+        {
+          "id": "sample4469",
+          "post_id": "t3_sample4469",
+          "author": "Sample text 4471",
+          "author_fullname": "t2_sample123",
+          "subreddit": "CloudFlare",
+          "title": "Sample text 4470",
+          "selftext": "Sample text 8879",
+          "selftext_html": "Sample text 8880",
+          "downs": 0,
+          "name": "Sample text 8842",
+          "upvote_ratio": null,
+          "ups": 268,
+          "total_awards_received": null,
+          "score": 268,
+          "created": 1783167008,
+          "created_utc": 1783167008,
+          "created_at_iso": "2026-07-04T12:10:08.000Z",
+          "num_comments": 130,
+          "url": "https://www.reddit.com/r/sample4487/comments/sample4469/sample0000000000000000000004488/",
+          "permalink": "Sample text 4489",
+          "thumbnail": null,
+          "thumbnail_blurred": false,
+          "position": 0,
+          "subreddit_subscribers": null,
+          "is_video": false,
+          "over_18": false,
+          "spoiler": false,
+          "relative_position": 0
+        },
+        {
+          "id": "sample8881",
+          "post_id": "t3_sample8881",
+          "author": "Sample text 8882",
+          "author_fullname": "Sample text 8883",
+          "subreddit": "FitGirlRepack",
+          "title": "Sample text 8884",
+          "selftext": "Sample text 8885",
+          "selftext_html": "Sample text 8886",
+          "downs": 0,
+          "name": "Sample text 8887",
+          "upvote_ratio": null,
+          "ups": 0,
+          "total_awards_received": null,
+          "score": 0,
+          "created": 1793869103,
+          "created_utc": 1793869103,
+          "created_at_iso": "2026-11-05T08:58:23.000Z",
+          "num_comments": 6,
+          "url": "https://www.reddit.com/r/sample0008888/comments/sample8881/sample0000000000000000000000008889/",
+          "permalink": "Sample text 8890",
+          "thumbnail": "https://media.example.com/8891.png",
+          "thumbnail_blurred": false,
+          "position": 1,
+          "subreddit_subscribers": null,
+          "is_video": false,
+          "over_18": false,
+          "spoiler": false,
+          "relative_position": 1
+        },
+        {
+          "id": "sample4514",
+          "post_id": "t3_sample4514",
+          "author": "Sample text 4516",
+          "author_fullname": "t2_sample125",
+          "subreddit": "claude",
+          "title": "Sample text 4515",
+          "selftext": "Sample text 8892",
+          "selftext_html": "Sample text 8893",
+          "downs": 0,
+          "name": "Sample text 8894",
+          "upvote_ratio": null,
+          "ups": 262,
+          "total_awards_received": null,
+          "score": 262,
+          "created": 1794563806,
+          "created_utc": 1794563806,
+          "created_at_iso": "2026-11-13T09:56:46.000Z",
+          "num_comments": 57,
+          "url": "https://www.reddit.com/r/sample00004532/comments/sample4514/sample00000000000000000000000000000000000004533/",
+          "permalink": "Sample text 4534",
+          "thumbnail": "https://media.example.com/4538.png",
+          "thumbnail_blurred": false,
+          "position": 2,
+          "subreddit_subscribers": null,
+          "is_video": false,
+          "over_18": false,
+          "spoiler": false,
+          "relative_position": 2
+        }
+      ],
+      "after": "Sample text 8895"
+    }
+  }
+}

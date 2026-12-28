@@ -1,0 +1,124 @@
+{
+  "operation": "POST api.theirstack.com/v1/companies/search",
+  "recorded_at": "2026-11-20T08:00:16.378Z",
+  "input": {
+    "body": {
+      "company_country_code_or": ["US"],
+      "company_technology_slug_or": ["typescript"],
+      "limit": 1
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.theirstack.com/v1/companies/search",
+    "body": {
+      "company_country_code_or": ["US"],
+      "company_technology_slug_or": ["typescript"],
+      "limit": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-credits-charged": "3"
+    },
+    "body": {
+      "metadata": {
+        "total_results": null,
+        "truncated_results": 0,
+        "truncated_companies": 0,
+        "total_companies": null
+      },
+      "data": [
+        {
+          "id": "Sample text 13299",
+          "name": "Capital One",
+          "domain": "capitalone.com",
+          "industry": "Financial Services",
+          "country": "United States",
+          "country_code": "US",
+          "employee_count": 60833,
+          "logo": "https://media.example.com/13300.jpeg",
+          "num_jobs": 88781,
+          "num_technologies": 1145,
+          "num_keywords": 4429,
+          "num_buying_intent_topics": 3284,
+          "possible_domains": ["Sample text 13301", "Sample text 13302"],
+          "url": "https://example.com/13303",
+          "industry_id": 43,
+          "linkedin_url": "https://www.linkedin.com/company/sample13304/",
+          "num_jobs_last_30_days": 5336,
+          "num_jobs_found": null,
+          "yc_batch": null,
+          "apollo_id": null,
+          "linkedin_id": "1419",
+          "url_source": null,
+          "is_recruiting_agency": false,
+          "founded_year": null,
+          "annual_revenue_usd": null,
+          "annual_revenue_usd_readable": null,
+          "total_funding_usd": null,
+          "last_funding_round_date": "2025-01-30",
+          "last_funding_round_amount_readable": null,
+          "employee_count_range": "10,000+",
+          "long_description": "Sample text 13305",
+          "seo_description": "Sample text 13306",
+          "city": "Sample text 13307",
+          "postal_code": "22102",
+          "company_keywords": [],
+          "company_tags": [],
+          "alexa_ranking": null,
+          "publicly_traded_symbol": null,
+          "publicly_traded_exchange": null,
+          "investors": [],
+          "funding_stage": "Sample text 13308",
+          "has_blurred_data": false,
+          "keyword_slugs": [
+            "Sample text 13309",
+            "Sample text 13310",
+            "Sample text 13311"
+          ],
+          "technology_slugs": [
+            "Sample text 13312",
+            "Sample text 13313",
+            "Sample text 13314"
+          ],
+          "technology_names": [
+            "Sample text 13312",
+            "Sample text 13313",
+            "Sample text 13314"
+          ],
+          "technologies_found": [
+            {
+              "technology": {
+                "name": "Sample text 13315",
+                "category": "Templating",
+                "type": "technology",
+                "slug": "typescript",
+                "category_slug": "templating",
+                "parent_category": "Programming Languages And Frameworks",
+                "parent_category_slug": "programming-languages-and-frameworks",
+                "logo": "https://media.example.com/13316.jpeg",
+                "logo_thumbnail": "https://media.example.com/13317.jpeg"
+              },
+              "confidence": "Sample text 896",
+              "jobs": 9302,
+              "jobs_last_7_days": 80,
+              "jobs_last_30_days": 666,
+              "jobs_last_180_days": 2839,
+              "first_date_found": "2021-12-10",
+              "last_date_found": "2026-11-19",
+              "rank_within_category": 1,
+              "relative_occurrence_within_category": 1,
+              "theirstack_score": 5.109604358673096,
+              "company_name": "Capital One"
+            }
+          ],
+          "jobs_found": [],
+          "keywords_found": []
+        }
+      ]
+    }
+  }
+}

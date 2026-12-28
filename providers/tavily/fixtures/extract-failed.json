@@ -1,0 +1,34 @@
+{
+  "operation": "POST api.tavily.com/extract",
+  "recorded_at": "2026-11-09T02:18:55.643Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "urls": ["https://this-domain-has-no-pages-0000.invalid/"]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.tavily.com/extract",
+    "body": {
+      "urls": ["https://this-domain-has-no-pages-0000.invalid/"]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "results": [],
+      "failed_results": [
+        {
+          "url": "https://example.com/13049",
+          "error": "Failed to fetch url"
+        }
+      ],
+      "response_time": 0.19,
+      "request_id": "70992076-bc42-4b63-bea2-2df7050f92ab"
+    }
+  }
+}

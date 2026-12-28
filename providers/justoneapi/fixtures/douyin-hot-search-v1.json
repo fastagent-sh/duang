@@ -1,0 +1,130 @@
+{
+  "operation": "GET api.justoneapi.com/api/douyin/hot-search/v1",
+  "recorded_at": "2026-11-17T03:04:40.661Z",
+  "cut_from": {},
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/douyin/hot-search/v1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "base_resp": {
+          "status_code": 0,
+          "status_message": ""
+        },
+        "content_list": [
+          {
+            "attribute_datas": {
+              "comment_cnt_all": "31834",
+              "core_user_id": "9000000000000058",
+              "cover_image_uri": "sample0000000000000000000000000000000000000000003370",
+              "finish_rate": "0.066224",
+              "interact_cnt": "418162",
+              "interact_rate": "0.082932",
+              "is_star_item": "1",
+              "item_create_time": "1792728439",
+              "item_title": "Sample text 3371",
+              "like_cnt_all": "330559",
+              "quality_score": "100.0",
+              "score": "1.7471",
+              "share_cnt_all": "55769",
+              "star_author_id": "900000000003372",
+              "v2_first_tag_id": "sample3373",
+              "v2_second_tag_id": "sample3374",
+              "vv_all": "5042199"
+            },
+            "id": "900000000003375",
+            "object_type": 2,
+            "user_info": {
+              "avatar_url": "https://media.example.com/3376.jpg",
+              "core_user_id": "9000000000000058",
+              "follower": "2540718",
+              "name": "Sample text 3377",
+              "star_id": "900000000003372"
+            }
+          },
+          {
+            "attribute_datas": {
+              "comment_cnt_all": "13120",
+              "core_user_id": "90000000059",
+              "cover_image_uri": "sample00000000000000000000000000000000000000000000000003378",
+              "finish_rate": "0.192412",
+              "interact_cnt": "1218192",
+              "interact_rate": "0.039664",
+              "is_star_item": "1",
+              "item_create_time": "1792825653",
+              "item_title": "Sample text 3379",
+              "like_cnt_all": "961132",
+              "quality_score": "100.0",
+              "score": "1.7471",
+              "share_cnt_all": "243940",
+              "star_author_id": "900000000003380",
+              "v2_first_tag_id": "sample3373",
+              "v2_second_tag_id": "sample3374",
+              "vv_all": "30713166"
+            },
+            "id": "900000000003381",
+            "object_type": 2,
+            "user_info": {
+              "avatar_url": "https://media.example.com/3382.jpg",
+              "core_user_id": "90000000059",
+              "follower": "26230821",
+              "name": "Sample text 3383",
+              "star_id": "900000000003380"
+            }
+          },
+          {
+            "attribute_datas": {
+              "comment_cnt_all": "34822",
+              "core_user_id": "9000000000000000060",
+              "cover_image_uri": "sample00000000000000000000000000000000000000000000000003384",
+              "finish_rate": "0.342817",
+              "interact_cnt": "2011939",
+              "interact_rate": "0.045311",
+              "is_star_item": "1",
+              "item_create_time": "1792589793",
+              "item_title": "Sample text 3385",
+              "like_cnt_all": "1850518",
+              "quality_score": "100.0",
+              "score": "1.7471",
+              "share_cnt_all": "126599",
+              "star_author_id": "900000000003386",
+              "v2_first_tag_id": "sample3373",
+              "v2_second_tag_id": "sample3374",
+              "vv_all": "44403200"
+            },
+            "id": "900000000003387",
+            "object_type": 2,
+            "user_info": {
+              "avatar_url": "https://media.example.com/3388.jpg",
+              "core_user_id": "9000000000000000060",
+              "follower": "3144685",
+              "name": "Sample text 3389",
+              "star_id": "900000000003386"
+            }
+          }
+        ],
+        "pagination": {
+          "has_more": true,
+          "limit": 10,
+          "page": 1,
+          "total_count": 2000
+        }
+      },
+      "message": null,
+      "recordTime": "2026-11-17T11:04:40.697847575",
+      "requestId": "sample00000000000000000000003390",
+      "requestParams": {
+        "query": {},
+        "body": null
+      }
+    }
+  }
+}

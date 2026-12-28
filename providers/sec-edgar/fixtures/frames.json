@@ -1,0 +1,60 @@
+{
+  "operation": "GET data.sec.gov/api/xbrl/frames/{taxonomy}/{tag}/{unit}/{period}.json",
+  "recorded_at": "2026-11-12T04:24:07.701Z",
+  "cut_from": {
+    "data": 3390
+  },
+  "input": {
+    "path": {
+      "taxonomy": "us-gaap",
+      "tag": "AccountsPayableCurrent",
+      "unit": "USD",
+      "period": "CY2019Q1I"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data.sec.gov/api/xbrl/frames/us-gaap/AccountsPayableCurrent/USD/CY2019Q1I.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "taxonomy": "Sample text 10398",
+      "tag": "Sample text 10426",
+      "ccp": "Sample text 10427",
+      "uom": "USD",
+      "label": "Sample text 10419",
+      "description": "Sample text 10420",
+      "pts": 3390,
+      "data": [
+        {
+          "accn": "Sample text 10428",
+          "cik": 1750,
+          "entityName": "Sample text 10429",
+          "loc": "Sample text 10430",
+          "end": "2019-02-28",
+          "val": 218600000
+        },
+        {
+          "accn": "Sample text 10431",
+          "cik": 1961,
+          "entityName": "Sample text 10432",
+          "loc": "Sample text 10433",
+          "end": "2019-03-31",
+          "val": 797908
+        },
+        {
+          "accn": "Sample text 10434",
+          "cik": 2098,
+          "entityName": "Sample text 10435",
+          "loc": "Sample text 10436",
+          "end": "2019-03-31",
+          "val": 5672000
+        }
+      ]
+    }
+  }
+}

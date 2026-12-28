@@ -1,0 +1,81 @@
+{
+  "operation": "POST google.serper.dev/places",
+  "recorded_at": "2026-11-16T15:20:31.031Z",
+  "cut_from": {
+    "places": 10
+  },
+  "input": {
+    "body": {
+      "q": "pizza",
+      "location": "Chicago, Illinois, United States"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/places",
+    "body": {
+      "q": "pizza",
+      "location": "Chicago, Illinois, United States"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 12864",
+        "gl": "Sample text 256",
+        "uule": "Sample text 12865",
+        "type": "places",
+        "num": 10,
+        "page": 1,
+        "location": "Sample text 12866",
+        "engine": "Sample text 1224"
+      },
+      "places": [
+        {
+          "position": 1,
+          "title": "Sample text 12867",
+          "address": "Sample text 12868",
+          "latitude": 41.892193,
+          "longitude": -87.63239,
+          "rating": 4.4,
+          "ratingCount": 947,
+          "priceLevel": "Sample text 10794",
+          "category": "Pizza",
+          "website": "https://example.com/12869",
+          "cid": "2048825410452341557"
+        },
+        {
+          "position": 2,
+          "title": "Sample text 12870",
+          "address": "Sample text 12871",
+          "latitude": 41.876873,
+          "longitude": -87.64821,
+          "rating": 4.6,
+          "ratingCount": 494,
+          "priceLevel": "Sample text 10794",
+          "category": "Pizza",
+          "website": "https://example.com/12872",
+          "cid": "8228497887243909807"
+        },
+        {
+          "position": 3,
+          "title": "Sample text 12873",
+          "address": "Sample text 12874",
+          "latitude": 41.877293,
+          "longitude": -87.62461,
+          "rating": 4.6,
+          "ratingCount": 998,
+          "priceLevel": "Sample text 10794",
+          "category": "Pizza",
+          "website": "https://example.com/12875",
+          "cid": "5078291833981691730"
+        }
+      ],
+      "credits": 1
+    }
+  }
+}

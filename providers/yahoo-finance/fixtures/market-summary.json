@@ -1,0 +1,106 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v6/finance/quote/marketSummary",
+  "recorded_at": "2026-11-12T06:03:00.584Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "region": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v6/finance/quote/marketSummary?region=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "marketSummaryResponse": {
+        "result": [
+          {
+            "fullExchangeName": "CME",
+            "symbol": "Sample text 16273",
+            "fulldayChangePercent": {
+              "raw": -0.4842615,
+              "fmt": "-0.48%"
+            },
+            "gmtOffSetMilliseconds": -18000000,
+            "headSymbolAsString": "Sample text 16273",
+            "fulldayChange": {
+              "raw": -37,
+              "fmt": "-37.00"
+            },
+            "language": "en-US",
+            "regularMarketTime": {
+              "raw": 1794462777,
+              "fmt": "Sample text 16274"
+            },
+            "regularMarketChangePercent": {
+              "raw": -0.4842615,
+              "fmt": "-0.48%"
+            },
+            "headSymbol": true,
+            "quoteType": "FUTURE",
+            "typeDisp": "Sample text 16275"
+          },
+          {
+            "fullExchangeName": "CBOT",
+            "symbol": "Sample text 16276",
+            "fulldayChangePercent": {
+              "raw": 0.026627107,
+              "fmt": "0.03%"
+            },
+            "gmtOffSetMilliseconds": -18000000,
+            "headSymbolAsString": "Sample text 16276",
+            "fulldayChange": {
+              "raw": 14,
+              "fmt": "14.00"
+            },
+            "language": "en-US",
+            "regularMarketTime": {
+              "raw": 1794462777,
+              "fmt": "Sample text 16274"
+            },
+            "regularMarketChangePercent": {
+              "raw": 0.026627107,
+              "fmt": "0.03%"
+            },
+            "headSymbol": true,
+            "quoteType": "FUTURE",
+            "typeDisp": "Sample text 16275"
+          },
+          {
+            "fullExchangeName": "CME",
+            "symbol": "Sample text 16277",
+            "fulldayChangePercent": {
+              "raw": -1.1177157,
+              "fmt": "-1.12%"
+            },
+            "gmtOffSetMilliseconds": -18000000,
+            "headSymbolAsString": "Sample text 16277",
+            "fulldayChange": {
+              "raw": -318.25,
+              "fmt": "-318.25"
+            },
+            "language": "en-US",
+            "regularMarketTime": {
+              "raw": 1794462778,
+              "fmt": "Sample text 16274"
+            },
+            "regularMarketChangePercent": {
+              "raw": -1.1177157,
+              "fmt": "-1.12%"
+            },
+            "headSymbol": true,
+            "quoteType": "FUTURE",
+            "typeDisp": "Sample text 16275"
+          }
+        ],
+        "marketCategoryLongName": null,
+        "error": null
+      }
+    }
+  }
+}

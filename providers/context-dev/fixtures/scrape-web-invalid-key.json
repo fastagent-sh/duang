@@ -1,0 +1,33 @@
+{
+  "operation": "POST api.context.dev/v1/web/scrape",
+  "recorded_at": "2026-11-20T05:30:10.825Z",
+  "input": {
+    "body": {
+      "url": "https://example.com/88",
+      "formats": {
+        "markdown": true
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.context.dev/v1/web/scrape",
+    "body": {
+      "url": "https://example.com/88",
+      "formats": {
+        "markdown": true
+      }
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "message": "API key not found, are you sure you have the correct API key? Please check your API key on https://context.dev/dashboard or contact jane.doe@example.com if the error persists.",
+      "error_code": "NOT_FOUND",
+      "request_id": "sample000000000000000000000000000822"
+    }
+  }
+}

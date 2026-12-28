@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    // The scripts run as they are, under Node, which wants the extension of what they import.
+    "allowImportingTsExtensions": true
+  },
+  "include": ["test/**/*.ts", "scripts/**/*.ts"]
+}

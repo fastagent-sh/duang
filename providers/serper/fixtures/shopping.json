@@ -1,0 +1,70 @@
+{
+  "operation": "POST google.serper.dev/shopping",
+  "recorded_at": "2026-11-16T15:20:32.858Z",
+  "cut_from": {
+    "shopping": 40
+  },
+  "input": {
+    "body": {
+      "q": "mechanical keyboard"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/shopping",
+    "body": {
+      "q": "mechanical keyboard"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 12896",
+        "type": "shopping",
+        "num": 40,
+        "page": 1,
+        "engine": "Sample text 1224"
+      },
+      "shopping": [
+        {
+          "title": "Sample text 12897",
+          "source": "Sample text 1488",
+          "link": "https://www.google.com/search?q=sample0000000012898",
+          "price": "$119.99",
+          "imageUrl": "https://media.example.com/12899",
+          "rating": 4.8,
+          "ratingCount": 92,
+          "productId": "9835329006650806851",
+          "position": 1
+        },
+        {
+          "title": "Sample text 12900",
+          "source": "Sample text 12901",
+          "link": "https://www.google.com/search?q=sample0000000012898",
+          "price": "$229.99",
+          "imageUrl": "https://media.example.com/12902",
+          "rating": 4.7,
+          "ratingCount": 87,
+          "productId": "12303114518696314110",
+          "position": 2
+        },
+        {
+          "title": "Sample text 12903",
+          "source": "Sample text 1473",
+          "link": "https://www.google.com/search?q=sample0000000012898",
+          "price": "$54.99",
+          "imageUrl": "https://media.example.com/12904",
+          "rating": 4.8,
+          "ratingCount": 89,
+          "productId": "3206190728556058071",
+          "position": 3
+        }
+      ],
+      "credits": 2
+    }
+  }
+}

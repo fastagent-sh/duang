@@ -1,0 +1,232 @@
+{
+  "operation": "GET api.justoneapi.com/api/facebook/search-post/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "keyword": "sample1570"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/facebook/search-post/v1?keyword=sample1570",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "results": [
+          {
+            "post_id": "900000000004031",
+            "type": "post",
+            "url": "https://www.facebook.com/sample0000004032/posts/sample00000000000000000000000000000000000000000000000000000000000004033",
+            "message": "Sample text 4034",
+            "message_rich": "Sample text 4034",
+            "timestamp": 1795165794,
+            "comments_count": 0,
+            "reactions_count": 0,
+            "reshare_count": 0,
+            "reactions": {
+              "angry": 0,
+              "care": 0,
+              "haha": 0,
+              "like": 0,
+              "love": 0,
+              "sad": 0,
+              "wow": 0
+            },
+            "author": {
+              "id": "sample0004035",
+              "name": "Sample text 4036",
+              "url": "https://example.com/4037",
+              "profile_picture_url": "https://media.example.com/4038.jpg",
+              "delegate_page_id": null
+            },
+            "authors": [
+              {
+                "id": "sample0004035",
+                "name": "Sample text 4036",
+                "url": "https://www.facebook.com/sample0000004032",
+                "profile_picture_url": "https://media.example.com/4039.jpg",
+                "delegate_page_id": null
+              }
+            ],
+            "author_title": null,
+            "image": {
+              "uri": "https://media.example.com/4040.jpg",
+              "height": 1056,
+              "width": 1080,
+              "id": "900000000004041"
+            },
+            "video": null,
+            "video_view_count": null,
+            "album_preview": null,
+            "video_files": null,
+            "video_thumbnail": null,
+            "external_url": null,
+            "attached_event": null,
+            "attached_group": null,
+            "attached_post": null,
+            "attached_post_url": null,
+            "text_format_metadata": null,
+            "comments_id": "sample00000000000000000000000000000000000000000000000000000000000004033",
+            "shares_id": "900000000004031",
+            "associated_group_id": null,
+            "associated_group": null,
+            "images_count": null,
+            "top_comments": [],
+            "was_detected_as_ai_generated": null,
+            "was_self_disclosed_as_ai_generated": null
+          },
+          {
+            "post_id": "900000000004042",
+            "type": "post",
+            "url": "https://www.facebook.com/sample0004043/posts/sample00000000000000000000000000000000000000000000000000000000000004044",
+            "message": "Sample text 4045",
+            "message_rich": "Sample text 4045",
+            "timestamp": 1795168972,
+            "comments_count": 1,
+            "reactions_count": 5,
+            "reshare_count": 1,
+            "reactions": {
+              "angry": 0,
+              "care": 0,
+              "haha": 0,
+              "like": 3,
+              "love": 2,
+              "sad": 0,
+              "wow": 0
+            },
+            "author": {
+              "id": "900000000000109",
+              "name": "Sample text 4046",
+              "url": "https://example.com/4047",
+              "profile_picture_url": "https://media.example.com/4048.jpg",
+              "delegate_page_id": "900000000004049"
+            },
+            "authors": [
+              {
+                "id": "900000000000109",
+                "name": "Sample text 4046",
+                "url": "https://www.facebook.com/sample0004043",
+                "profile_picture_url": "https://media.example.com/4050.jpg",
+                "delegate_page_id": "900000000004049"
+              }
+            ],
+            "author_title": null,
+            "image": {
+              "uri": "https://media.example.com/4051.jpg",
+              "height": 1440,
+              "width": 1080,
+              "id": "900000000004052"
+            },
+            "video": null,
+            "video_view_count": null,
+            "album_preview": null,
+            "video_files": null,
+            "video_thumbnail": null,
+            "external_url": null,
+            "attached_event": null,
+            "attached_group": null,
+            "attached_post": null,
+            "attached_post_url": null,
+            "text_format_metadata": null,
+            "comments_id": "sample00000000000000000000000000000000000000000000000000000000000004044",
+            "shares_id": "900000000004042",
+            "associated_group_id": null,
+            "associated_group": null,
+            "images_count": null,
+            "top_comments": [],
+            "was_detected_as_ai_generated": null,
+            "was_self_disclosed_as_ai_generated": null
+          },
+          {
+            "post_id": "900000000004053",
+            "type": "post",
+            "url": "https://www.facebook.com/sample000000004054/posts/sample00000000000000000000000000000000000000000000000000000000000004055",
+            "message": "Sample text 4056",
+            "message_rich": "Sample text 4056",
+            "timestamp": 1795155378,
+            "comments_count": 3,
+            "reactions_count": 3,
+            "reshare_count": 0,
+            "reactions": {
+              "angry": 0,
+              "care": 0,
+              "haha": 0,
+              "like": 2,
+              "love": 1,
+              "sad": 0,
+              "wow": 0
+            },
+            "author": {
+              "id": "900000000000110",
+              "name": "Sample text 4057",
+              "url": "https://example.com/4058",
+              "profile_picture_url": "https://media.example.com/4059.jpg",
+              "delegate_page_id": "900000000004060"
+            },
+            "authors": [
+              {
+                "id": "900000000000110",
+                "name": "Sample text 4057",
+                "url": "https://www.facebook.com/sample000000004054",
+                "profile_picture_url": "https://media.example.com/4061.jpg",
+                "delegate_page_id": "900000000004060"
+              }
+            ],
+            "author_title": null,
+            "image": null,
+            "video": null,
+            "video_view_count": null,
+            "album_preview": [
+              {
+                "type": "photo",
+                "image_file_uri": "https://media.example.com/4062.jpg",
+                "url": "https://www.facebook.com/sample4063",
+                "id": "900000000004064"
+              },
+              {
+                "type": "photo",
+                "image_file_uri": "https://media.example.com/4065.jpg",
+                "url": "https://www.facebook.com/sample4063",
+                "id": "900000000004066"
+              }
+            ],
+            "video_files": null,
+            "video_thumbnail": null,
+            "external_url": null,
+            "attached_event": null,
+            "attached_group": null,
+            "attached_post": null,
+            "attached_post_url": null,
+            "text_format_metadata": null,
+            "comments_id": "sample00000000000000000000000000000000000000000000000000000000000004055",
+            "shares_id": "900000000004053",
+            "associated_group_id": null,
+            "associated_group": null,
+            "images_count": 3,
+            "top_comments": [],
+            "was_detected_as_ai_generated": null,
+            "was_self_disclosed_as_ai_generated": null
+          }
+        ],
+        "cursor": "{\"page_number\":0,\"flow_cursors_serialized\":{\"INTERNAL_DEBUG_MODULE\":\"Sample text 2756\",\"SEARCH_CONTROLS_INTERCEPT\":\"Sample text 2756\",\"INTEGRITY\":\"Sample text 2756\",\"SHORTCUT_DEEP_DIVE\":\"Sample text 2756\",\"SPELLER\":\"Sample text 2756\",\"HASHTAG_HEADER\":\"Sample text 2756\",\"HASHTAG_CACHED_CONTENT\":\"Sample text 2756\",\"POSTS_TAB_UNICORN_CACHE\":\"Sample text 2756\",\"POSTS_TAB\":\"{\\\"has_more_results\\\":true,\\\"browse_cursor_serialized\\\":\\\"Sample text 4067\\\",\\\"processed_unicorn_ids\\\":[],\\\"is_end_of_serp\\\":false}\",\"LOLA_BACKFILL\":\"Sample text 2756\",\"PARALLEL_FETCH_NOOP\":\"Sample text 2756\"},\"result_ids_shown\":[],\"unit_id_logging_fields\":{\"num_total_modules\":6,\"num_total_results\":6,\"num_total_vertical_results\":6},\"processed_unicorn_ids\":[],\"completed_flows\":[\"Sample text 4068\",\"Sample text 4069\",\"Sample text 4070\",\"Sample text 4071\",\"Sample text 4072\",\"Sample text 4073\",\"Sample text 4074\",\"Sample text 4075\"],\"custom_cursors_serialized\":{}}"
+      },
+      "message": null,
+      "recordTime": "2026-11-20T18:45:19.697120964",
+      "requestId": "sample00000000000000000000004076",
+      "requestParams": {
+        "query": {
+          "keyword": "Sample text 1568"
+        },
+        "body": null
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "operation": "GET public-api.birdeye.so/defi/multi_price",
+  "recorded_at": "2026-11-17T01:54:38.601Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "list_address": "So11111111111111111111111111111111111111112,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://public-api.birdeye.so/defi/multi_price?list_address=So11111111111111111111111111111111111111112%2CEPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": false,
+      "message": "Your API key lacks sufficient permissions to access this resource."
+    }
+  }
+}

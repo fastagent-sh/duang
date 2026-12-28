@@ -1,0 +1,211 @@
+{
+  "operation": "GET www.courtlistener.com/api/rest/v4/search/",
+  "recorded_at": "2026-12-08T05:21:34.982Z",
+  "cut_from": {
+    "results": 20
+  },
+  "input": {
+    "query": {
+      "q": "copyright",
+      "type": "o"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.courtlistener.com/api/rest/v4/search/?q=copyright&type=o"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "count": 36662,
+      "next": "https://example.com/943",
+      "previous": null,
+      "results": [
+        {
+          "absolute_url": "Sample text 944",
+          "attorney": "",
+          "caseName": "Sample text 945",
+          "caseNameFull": "",
+          "citation": [],
+          "citeCount": 0,
+          "cluster_id": 9484999,
+          "court": "Sample text 946",
+          "court_citation_string": "Sample text 947",
+          "court_id": "dcd",
+          "court_jurisdiction": null,
+          "dateArgued": null,
+          "dateFiled": "2024-03-18",
+          "dateReargued": null,
+          "dateReargumentDenied": null,
+          "docketNumber": "Sample text 948",
+          "docket_id": 68349318,
+          "judge": "Sample text 949",
+          "lexisCite": "",
+          "meta": {
+            "timestamp": "2024-06-23T01:27:45.948351Z",
+            "date_created": "2024-03-18T15:02:35.571861Z",
+            "score": {
+              "bm25": 173.92746
+            }
+          },
+          "neutralCite": "",
+          "non_participating_judge_ids": [],
+          "opinions": [
+            {
+              "author_id": 9000950,
+              "cites": [
+                109122, 112568, 185538, 204752, 555044, 594680, 781339, 786772,
+                797932, 2422097, 2475564, 2661258, 4373128, 4422176, 4529017,
+                7248060, 9429294, 9435351, 9479662, 9839207
+              ],
+              "download_url": "https://example.com/951",
+              "id": 9951612,
+              "joined_by_ids": [],
+              "local_path": "Sample text 952",
+              "meta": {
+                "timestamp": "2025-11-29T11:11:15.699254Z",
+                "date_created": "2024-03-18T15:02:35.599806Z"
+              },
+              "ordering_key": null,
+              "per_curiam": false,
+              "sha1": "Sample text 953",
+              "snippet": "Sample text 954",
+              "type": "combined-opinion"
+            }
+          ],
+          "panel_ids": [],
+          "panel_names": [],
+          "posture": "",
+          "procedural_history": "",
+          "scdb_id": "",
+          "sibling_ids": [9951612],
+          "source": "Sample text 955",
+          "status": "Published",
+          "suitNature": "Sample text 956",
+          "syllabus": ""
+        },
+        {
+          "absolute_url": "Sample text 957",
+          "attorney": "Sample text 958",
+          "caseName": "Sample text 959",
+          "caseNameFull": "Sample text 960",
+          "citation": ["Sample text 961"],
+          "citeCount": 21,
+          "cluster_id": 4535903,
+          "court": "Sample text 962",
+          "court_citation_string": "Sample text 963",
+          "court_id": "cadc",
+          "court_jurisdiction": null,
+          "dateArgued": null,
+          "dateFiled": "2018-09-18",
+          "dateReargued": null,
+          "dateReargumentDenied": null,
+          "docketNumber": "Sample text 964",
+          "docket_id": 7892623,
+          "judge": "Sample text 965",
+          "lexisCite": "",
+          "meta": {
+            "timestamp": "2024-06-22T01:12:16.089151Z",
+            "date_created": "2018-09-18T15:03:18.735450Z",
+            "score": {
+              "bm25": 162.47084
+            }
+          },
+          "neutralCite": "",
+          "non_participating_judge_ids": [],
+          "opinions": [
+            {
+              "author_id": null,
+              "cites": [111221, 184545, 185920, 186699, 186803, 788880],
+              "download_url": "https://media.example.com/966.pdf",
+              "id": 4313156,
+              "joined_by_ids": [],
+              "local_path": "Sample text 967",
+              "meta": {
+                "timestamp": "2025-10-25T16:25:40.159294Z",
+                "date_created": "2018-09-18T15:03:18.740997Z"
+              },
+              "ordering_key": null,
+              "per_curiam": false,
+              "sha1": "Sample text 968",
+              "snippet": "Sample text 969",
+              "type": "combined-opinion"
+            }
+          ],
+          "panel_ids": [],
+          "panel_names": [],
+          "posture": "",
+          "procedural_history": "",
+          "scdb_id": "",
+          "sibling_ids": [4313156],
+          "source": "CU",
+          "status": "Published",
+          "suitNature": "",
+          "syllabus": ""
+        },
+        {
+          "absolute_url": "Sample text 970",
+          "attorney": "Sample text 971",
+          "caseName": "Sample text 972",
+          "caseNameFull": "Sample text 973",
+          "citation": ["Sample text 974"],
+          "citeCount": 4,
+          "cluster_id": 7330144,
+          "court": "Sample text 962",
+          "court_citation_string": "Sample text 963",
+          "court_id": "cadc",
+          "court_jurisdiction": null,
+          "dateArgued": null,
+          "dateFiled": "2018-03-08",
+          "dateReargued": null,
+          "dateReargumentDenied": null,
+          "docketNumber": "Sample text 975",
+          "docket_id": 64318628,
+          "judge": "Sample text 976",
+          "lexisCite": "",
+          "meta": {
+            "timestamp": "2024-06-22T13:39:19.338595Z",
+            "date_created": "2022-07-25T05:34:18.640211Z",
+            "score": {
+              "bm25": 158.11407
+            }
+          },
+          "neutralCite": "",
+          "non_participating_judge_ids": [],
+          "opinions": [
+            {
+              "author_id": null,
+              "cites": [],
+              "download_url": null,
+              "id": 7248060,
+              "joined_by_ids": [],
+              "local_path": null,
+              "meta": {
+                "timestamp": "2025-10-23T11:27:56.685447Z",
+                "date_created": "2022-07-25T05:34:18.651564Z"
+              },
+              "ordering_key": null,
+              "per_curiam": false,
+              "sha1": "",
+              "snippet": "Sample text 977",
+              "type": "lead-opinion"
+            }
+          ],
+          "panel_ids": [],
+          "panel_names": [],
+          "posture": "",
+          "procedural_history": "",
+          "scdb_id": "",
+          "sibling_ids": [7248060],
+          "source": "Sample text 978",
+          "status": "Published",
+          "suitNature": "",
+          "syllabus": ""
+        }
+      ]
+    }
+  }
+}

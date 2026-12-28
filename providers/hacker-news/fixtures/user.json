@@ -1,0 +1,29 @@
+{
+  "operation": "GET hacker-news.firebaseio.com/v0/user/{id}.json",
+  "recorded_at": "2026-11-09T00:09:00.629Z",
+  "cut_from": {
+    "submitted": 15565
+  },
+  "input": {
+    "path": {
+      "id": "pg"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://hacker-news.firebaseio.com/v0/user/pg.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "about": "Sample text 2195",
+      "created": 1160418092,
+      "id": "sample2196",
+      "karma": 157316,
+      "submitted": [39667625, 37278578, 37278345]
+    }
+  }
+}

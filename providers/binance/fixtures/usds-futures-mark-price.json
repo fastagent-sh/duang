@@ -1,0 +1,30 @@
+{
+  "operation": "GET fapi.binance.com/fapi/v1/premiumIndex",
+  "recorded_at": "2026-11-12T05:41:22.256Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "BTCUSDT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "symbol": "BTCUSDT",
+      "markPrice": "73527.43620290",
+      "indexPrice": "73562.00673913",
+      "estimatedSettlePrice": "73599.10034232",
+      "lastFundingRate": "0.00007737",
+      "interestRate": "0.00010000",
+      "nextFundingTime": 1794470400000,
+      "time": 1794462080000
+    }
+  }
+}

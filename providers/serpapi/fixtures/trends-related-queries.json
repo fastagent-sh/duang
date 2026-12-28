@@ -1,0 +1,398 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_trends&data_type=RELATED_QUERIES",
+  "recorded_at": "2026-11-09T01:24:55.700Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_trends&data_type=RELATED_QUERIES&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11e70475266f2d238a886",
+        "status": "Success",
+        "json_endpoint": "https://example.com/12363",
+        "markdown_endpoint": "https://example.com/12364",
+        "created_at": "Sample text 12365",
+        "processed_at": "Sample text 12365",
+        "google_trends_url": "https://trends.google.com/sample1569/sample10959/explore/sample000012366",
+        "raw_html_file": "https://example.com/12367",
+        "prettify_html_file": "https://example.com/12368",
+        "total_time_taken": 4.91
+      },
+      "search_parameters": {
+        "engine": "Sample text 1566",
+        "q": "Sample text 1568",
+        "hl": "Sample text 4177",
+        "date": "Sample text 12206",
+        "tz": "420",
+        "data_type": "RELATED_QUERIES"
+      },
+      "related_queries": {
+        "rising": [
+          {
+            "query": "Sample text 12369",
+            "value": "+2,600%",
+            "extracted_value": 2600,
+            "link": "https://trends.google.com/sample1569/explore?q=sample000000000012370",
+            "serpapi_link": "https://example.com/12371"
+          },
+          {
+            "query": "Sample text 12372",
+            "value": "+2,500%",
+            "extracted_value": 2500,
+            "link": "https://trends.google.com/sample1569/explore?q=sample000000012373",
+            "serpapi_link": "https://example.com/12374"
+          },
+          {
+            "query": "Sample text 12375",
+            "value": "+2,450%",
+            "extracted_value": 2450,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0000000012376",
+            "serpapi_link": "https://example.com/12377"
+          },
+          {
+            "query": "Sample text 12378",
+            "value": "+2,400%",
+            "extracted_value": 2400,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0000000012379",
+            "serpapi_link": "https://example.com/12380"
+          },
+          {
+            "query": "Sample text 12381",
+            "value": "+2,200%",
+            "extracted_value": 2200,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0012382",
+            "serpapi_link": "https://example.com/12383"
+          },
+          {
+            "query": "Sample text 12384",
+            "value": "+2,200%",
+            "extracted_value": 2200,
+            "link": "https://trends.google.com/sample1569/explore?q=sample000012385",
+            "serpapi_link": "https://example.com/12386"
+          },
+          {
+            "query": "Sample text 12387",
+            "value": "+2,050%",
+            "extracted_value": 2050,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0000000012388",
+            "serpapi_link": "https://example.com/12389"
+          },
+          {
+            "query": "Sample text 12390",
+            "value": "+2,000%",
+            "extracted_value": 2000,
+            "link": "https://trends.google.com/sample1569/explore?q=sample00000012391",
+            "serpapi_link": "https://example.com/12392"
+          },
+          {
+            "query": "Sample text 12393",
+            "value": "+1,850%",
+            "extracted_value": 1850,
+            "link": "https://trends.google.com/sample1569/explore?q=sample00000012394",
+            "serpapi_link": "https://example.com/12395"
+          },
+          {
+            "query": "Sample text 12396",
+            "value": "+1,550%",
+            "extracted_value": 1550,
+            "link": "https://trends.google.com/sample1569/explore?q=sample012397",
+            "serpapi_link": "https://example.com/12398"
+          },
+          {
+            "query": "Sample text 12399",
+            "value": "+1,050%",
+            "extracted_value": 1050,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0000000012400",
+            "serpapi_link": "https://example.com/12401"
+          },
+          {
+            "query": "Sample text 12402",
+            "value": "+900%",
+            "extracted_value": 900,
+            "link": "https://trends.google.com/sample1569/explore?q=sample00000000012403",
+            "serpapi_link": "https://example.com/12404"
+          },
+          {
+            "query": "Sample text 12405",
+            "value": "+750%",
+            "extracted_value": 750,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0000000012406",
+            "serpapi_link": "https://example.com/12407"
+          },
+          {
+            "query": "Sample text 12408",
+            "value": "+650%",
+            "extracted_value": 650,
+            "link": "https://trends.google.com/sample1569/explore?q=sample012409",
+            "serpapi_link": "https://example.com/12410"
+          },
+          {
+            "query": "Sample text 12411",
+            "value": "+600%",
+            "extracted_value": 600,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0000000000000000000012412",
+            "serpapi_link": "https://example.com/12413"
+          },
+          {
+            "query": "Sample text 12414",
+            "value": "+600%",
+            "extracted_value": 600,
+            "link": "https://trends.google.com/sample1569/explore?q=sample000000000000000012415",
+            "serpapi_link": "https://example.com/12416"
+          },
+          {
+            "query": "Sample text 12417",
+            "value": "+550%",
+            "extracted_value": 550,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0000000000012418",
+            "serpapi_link": "https://example.com/12419"
+          },
+          {
+            "query": "Sample text 12420",
+            "value": "+550%",
+            "extracted_value": 550,
+            "link": "https://trends.google.com/sample1569/explore?q=sample000012421",
+            "serpapi_link": "https://example.com/12422"
+          },
+          {
+            "query": "Sample text 12423",
+            "value": "+500%",
+            "extracted_value": 500,
+            "link": "https://trends.google.com/sample1569/explore?q=sample000000000000012424",
+            "serpapi_link": "https://example.com/12425"
+          },
+          {
+            "query": "Sample text 12426",
+            "value": "+450%",
+            "extracted_value": 450,
+            "link": "https://trends.google.com/sample1569/explore?q=sample000000012427",
+            "serpapi_link": "https://example.com/12428"
+          },
+          {
+            "query": "Sample text 12429",
+            "value": "+400%",
+            "extracted_value": 400,
+            "link": "https://trends.google.com/sample1569/explore?q=sample00000000012430",
+            "serpapi_link": "https://example.com/12431"
+          },
+          {
+            "query": "Sample text 12432",
+            "value": "+350%",
+            "extracted_value": 350,
+            "link": "https://trends.google.com/sample1569/explore?q=sample000012433",
+            "serpapi_link": "https://example.com/12434"
+          },
+          {
+            "query": "Sample text 10654",
+            "value": "+350%",
+            "extracted_value": 350,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12435",
+            "serpapi_link": "https://example.com/12436"
+          },
+          {
+            "query": "Sample text 12437",
+            "value": "+350%",
+            "extracted_value": 350,
+            "link": "https://trends.google.com/sample1569/explore?q=sample00000012438",
+            "serpapi_link": "https://example.com/12439"
+          },
+          {
+            "query": "Sample text 12440",
+            "value": "+300%",
+            "extracted_value": 300,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0000000012441",
+            "serpapi_link": "https://example.com/12442"
+          }
+        ],
+        "top": [
+          {
+            "query": "Sample text 12443",
+            "value": "100",
+            "extracted_value": 100,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12444",
+            "serpapi_link": "https://example.com/12445"
+          },
+          {
+            "query": "Sample text 11638",
+            "value": "44",
+            "extracted_value": 44,
+            "link": "https://trends.google.com/sample1569/explore?q=sample11639",
+            "serpapi_link": "https://example.com/12446"
+          },
+          {
+            "query": "Sample text 10665",
+            "value": "42",
+            "extracted_value": 42,
+            "link": "https://trends.google.com/sample1569/explore?q=sample00012447",
+            "serpapi_link": "https://example.com/12448"
+          },
+          {
+            "query": "Sample text 5167",
+            "value": "40",
+            "extracted_value": 40,
+            "link": "https://trends.google.com/sample1569/explore?q=sample010489",
+            "serpapi_link": "https://example.com/12449"
+          },
+          {
+            "query": "Sample text 12450",
+            "value": "38",
+            "extracted_value": 38,
+            "link": "https://trends.google.com/sample1569/explore?q=sample00012451",
+            "serpapi_link": "https://example.com/12452"
+          },
+          {
+            "query": "Sample text 12453",
+            "value": "38",
+            "extracted_value": 38,
+            "link": "https://trends.google.com/sample1569/explore?q=sample012454",
+            "serpapi_link": "https://example.com/12455"
+          },
+          {
+            "query": "Sample text 1368",
+            "value": "38",
+            "extracted_value": 38,
+            "link": "https://trends.google.com/sample1569/explore?q=sample012456",
+            "serpapi_link": "https://example.com/12457"
+          },
+          {
+            "query": "Sample text 1345",
+            "value": "37",
+            "extracted_value": 37,
+            "link": "https://trends.google.com/sample1569/explore?q=sample001431",
+            "serpapi_link": "https://example.com/12458"
+          },
+          {
+            "query": "Sample text 5152",
+            "value": "30",
+            "extracted_value": 30,
+            "link": "https://trends.google.com/sample1569/explore?q=sample11041",
+            "serpapi_link": "https://example.com/12459"
+          },
+          {
+            "query": "Sample text 12460",
+            "value": "19",
+            "extracted_value": 19,
+            "link": "https://trends.google.com/sample1569/explore?q=sample012461",
+            "serpapi_link": "https://example.com/12462"
+          },
+          {
+            "query": "Sample text 12463",
+            "value": "15",
+            "extracted_value": 15,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12464",
+            "serpapi_link": "https://example.com/12465"
+          },
+          {
+            "query": "Sample text 12466",
+            "value": "14",
+            "extracted_value": 14,
+            "link": "https://trends.google.com/sample1569/explore?q=sample012467",
+            "serpapi_link": "https://example.com/12468"
+          },
+          {
+            "query": "Sample text 12469",
+            "value": "13",
+            "extracted_value": 13,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12470",
+            "serpapi_link": "https://example.com/12471"
+          },
+          {
+            "query": "Sample text 12472",
+            "value": "13",
+            "extracted_value": 13,
+            "link": "https://trends.google.com/sample1569/explore?q=sample4415",
+            "serpapi_link": "https://example.com/12473"
+          },
+          {
+            "query": "Sample text 12474",
+            "value": "12",
+            "extracted_value": 12,
+            "link": "https://trends.google.com/sample1569/explore?q=sample00012475",
+            "serpapi_link": "https://example.com/12476"
+          },
+          {
+            "query": "Sample text 12477",
+            "value": "12",
+            "extracted_value": 12,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0000012478",
+            "serpapi_link": "https://example.com/12479"
+          },
+          {
+            "query": "Sample text 12480",
+            "value": "9",
+            "extracted_value": 9,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12481",
+            "serpapi_link": "https://example.com/12482"
+          },
+          {
+            "query": "Sample text 12483",
+            "value": "9",
+            "extracted_value": 9,
+            "link": "https://trends.google.com/sample1569/explore?q=sample00012484",
+            "serpapi_link": "https://example.com/12485"
+          },
+          {
+            "query": "Sample text 12486",
+            "value": "8",
+            "extracted_value": 8,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0012487",
+            "serpapi_link": "https://example.com/12488"
+          },
+          {
+            "query": "Sample text 12489",
+            "value": "7",
+            "extracted_value": 7,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12490",
+            "serpapi_link": "https://example.com/12491"
+          },
+          {
+            "query": "Sample text 12440",
+            "value": "7",
+            "extracted_value": 7,
+            "link": "https://trends.google.com/sample1569/explore?q=sample0000000012441",
+            "serpapi_link": "https://example.com/12442"
+          },
+          {
+            "query": "Sample text 12492",
+            "value": "7",
+            "extracted_value": 7,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12493",
+            "serpapi_link": "https://example.com/12494"
+          },
+          {
+            "query": "Sample text 12495",
+            "value": "7",
+            "extracted_value": 7,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12496",
+            "serpapi_link": "https://example.com/12497"
+          },
+          {
+            "query": "Sample text 12498",
+            "value": "6",
+            "extracted_value": 6,
+            "link": "https://trends.google.com/sample1569/explore?q=sample000000012499",
+            "serpapi_link": "https://example.com/12500"
+          },
+          {
+            "query": "Sample text 10667",
+            "value": "5",
+            "extracted_value": 5,
+            "link": "https://trends.google.com/sample1569/explore?q=sample00000000012501",
+            "serpapi_link": "https://example.com/12502"
+          }
+        ]
+      }
+    }
+  }
+}

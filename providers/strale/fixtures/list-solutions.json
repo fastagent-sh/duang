@@ -1,0 +1,117 @@
+{
+  "operation": "GET api.strale.io/v1/solutions",
+  "recorded_at": "2026-11-20T07:14:27.187Z",
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.strale.io/v1/solutions"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "solutions": [
+        {
+          "slug": "kyc-sweden",
+          "name": "Sample text 12999",
+          "description": "Sample text 13000",
+          "category": "compliance-verification",
+          "price_cents": 150,
+          "step_count": 5,
+          "geography": "Sample text 13001",
+          "transparency_tag": "Sample text 13002",
+          "compliance_coverage": [
+            {
+              "scope": "Sample text 12975",
+              "framework": "Sample text 13003",
+              "reference": "Sample text 13004",
+              "requirement": "Sample text 13005",
+              "straleProvides": "Sample text 13006",
+              "geographyRelevance": "Sample text 13007"
+            },
+            {
+              "scope": "Sample text 12975",
+              "framework": "Sample text 13003",
+              "reference": "Sample text 13008",
+              "requirement": "Sample text 13009",
+              "straleProvides": "Sample text 13010",
+              "geographyRelevance": "Sample text 13007"
+            },
+            {
+              "scope": "Sample text 12985",
+              "framework": "Sample text 10384",
+              "reference": "Sample text 13011",
+              "requirement": "Sample text 13012",
+              "straleProvides": "Sample text 13013",
+              "geographyRelevance": "Sample text 13007"
+            }
+          ],
+          "search_tags": [],
+          "capabilities": [
+            "Sample text 13014",
+            "Sample text 13015",
+            "Sample text 13016"
+          ],
+          "data_sources": [
+            "Sample text 13017",
+            "Sample text 13018",
+            "Sample text 13019"
+          ],
+          "freshness_level": "unverified",
+          "last_tested_at": "2026-11-12T06:43:52.744Z"
+        },
+        {
+          "slug": "domain-security-check",
+          "name": "Sample text 13020",
+          "description": "Sample text 13021",
+          "category": "security-risk",
+          "price_cents": 30,
+          "step_count": 6,
+          "geography": "Sample text 12975",
+          "transparency_tag": null,
+          "compliance_coverage": [],
+          "search_tags": [],
+          "capabilities": [
+            "Sample text 13022",
+            "Sample text 12926",
+            "Sample text 12953"
+          ],
+          "data_sources": [
+            "Sample text 13023",
+            "Sample text 12938",
+            "Sample text 12962"
+          ],
+          "freshness_level": "unverified",
+          "last_tested_at": "2026-11-20T06:10:48.925Z"
+        },
+        {
+          "slug": "repo-health-check",
+          "name": "Sample text 13024",
+          "description": "Sample text 13025",
+          "category": "security",
+          "price_cents": 22,
+          "step_count": 4,
+          "geography": "Sample text 12975",
+          "transparency_tag": null,
+          "compliance_coverage": [],
+          "search_tags": [],
+          "capabilities": [
+            "Sample text 13026",
+            "Sample text 13027",
+            "Sample text 13028"
+          ],
+          "data_sources": [
+            "Sample text 13029",
+            "Sample text 13030",
+            "Sample text 13031"
+          ],
+          "freshness_level": "fresh",
+          "last_tested_at": "2026-10-30T13:16:21.997Z"
+        }
+      ],
+      "total": 95
+    }
+  }
+}

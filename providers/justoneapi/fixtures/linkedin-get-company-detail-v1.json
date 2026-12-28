@@ -1,0 +1,123 @@
+{
+  "operation": "GET api.justoneapi.com/api/linkedin/get-company-detail/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "company": "sample811"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/linkedin/get-company-detail/v1?company=sample811",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "company_id": "90004357",
+        "company_slug": "sample811",
+        "company_name": "Stripe",
+        "company_linkedin_url": "https://www.linkedin.com/company/sample811",
+        "company_description": "Sample text 4358",
+        "company_slogan": "Sample text 4359",
+        "company_website": "https://example.com/4360",
+        "company_industry": "Sample text 4361",
+        "company_type": "Privately Held",
+        "company_size": "Sample text 4362",
+        "company_employees_on_linkedin": 16690,
+        "company_followers": 1833045,
+        "company_founded_year": 2010,
+        "company_headquarters": "Sample text 4363",
+        "company_address_street": "Sample text 808",
+        "company_address_city": "Sample text 809",
+        "company_address_region": "Sample text 810",
+        "company_address_postal_code": "94080",
+        "company_address_country": "US",
+        "company_specialties": [],
+        "company_logo": "https://media.example.com/4364",
+        "company_cover_image": "https://media.example.com/4365",
+        "company_locations": [
+          {
+            "address": "Sample text 4366",
+            "is_primary": true
+          },
+          {
+            "address": "Sample text 4367",
+            "is_primary": false
+          },
+          {
+            "address": "Sample text 4368",
+            "is_primary": false
+          }
+        ],
+        "company_affiliated_pages": [
+          {
+            "name": "Stripe Partner Ecosystem",
+            "slug": "sample000000000000004369",
+            "linkedin_url": "https://www.linkedin.com/sample4370/sample000000000000004369",
+            "industry": "Internet Publishing",
+            "location": "Sample text 4363",
+            "logo": "https://media.example.com/4371"
+          },
+          {
+            "name": "Stripe Support",
+            "slug": "sample00004372",
+            "linkedin_url": "https://www.linkedin.com/sample4370/sample00004372",
+            "industry": "Technology, Information and Internet",
+            "location": null,
+            "logo": "https://media.example.com/4373"
+          },
+          {
+            "name": "Stripe Community Builders",
+            "slug": "sample0000000000000004374",
+            "linkedin_url": "https://www.linkedin.com/sample4370/sample0000000000000004374",
+            "industry": "Technology, Information and Internet",
+            "location": null,
+            "logo": "https://media.example.com/4375"
+          }
+        ],
+        "company_similar_pages": [
+          {
+            "name": "Atlassian",
+            "slug": "sample4376",
+            "linkedin_url": "https://www.linkedin.com/company/sample4376",
+            "industry": "Software Development",
+            "location": "Sample text 4377",
+            "logo": "https://media.example.com/4378"
+          },
+          {
+            "name": "Revolut",
+            "slug": "sample4379",
+            "linkedin_url": "https://www.linkedin.com/company/sample4379",
+            "industry": "Financial Services",
+            "location": "Sample text 4380",
+            "logo": "https://media.example.com/4381"
+          },
+          {
+            "name": "Airbnb",
+            "slug": "sample4382",
+            "linkedin_url": "https://www.linkedin.com/company/sample4382",
+            "industry": "Software Development",
+            "location": "Sample text 4383",
+            "logo": "https://media.example.com/4384"
+          }
+        ]
+      },
+      "message": null,
+      "recordTime": "2026-11-20T18:44:56.216362367",
+      "requestId": "sample00000000000000000000004385",
+      "requestParams": {
+        "query": {
+          "company": "stripe"
+        },
+        "body": null
+      }
+    }
+  }
+}

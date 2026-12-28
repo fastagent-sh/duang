@@ -1,0 +1,24 @@
+{
+  "operation": "GET gamma-api.polymarket.com/markets/slug/{slug}",
+  "recorded_at": "2026-11-11T10:25:05.497Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "slug": "zzz-no-such-market-xyz"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://gamma-api.polymarket.com/markets/slug/zzz-no-such-market-xyz"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "type": "not found error",
+      "error": "slug not found"
+    }
+  }
+}

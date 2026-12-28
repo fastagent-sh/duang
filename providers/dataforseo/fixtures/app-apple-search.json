@@ -1,0 +1,208 @@
+{
+  "operation": "POST api.dataforseo.com/v3/app_data/apple/app_listings/search/live",
+  "recorded_at": "2026-11-20",
+  "cut_from": "dataforseo live probe (trimmed)",
+  "input": {
+    "body": [
+      {
+        "title": "notion",
+        "limit": 3
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/app_data/apple/app_listings/search/live",
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "title": "notion",
+        "limit": 3
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1170",
+      "cost": 0.103,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11201141-3113-0556-0000-0952ea5b60f7",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1171",
+          "cost": 0.103,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1172", "Sample text 1173"],
+          "data": {
+            "api": "Sample text 1172",
+            "function": "Sample text 1174",
+            "se": "Sample text 1173",
+            "title": "Sample text 1175",
+            "limit": 3
+          },
+          "result": [
+            {
+              "total_count": 60,
+              "count": 3,
+              "offset": 0,
+              "items": [
+                {
+                  "app_id": "1232780281",
+                  "se_domain": "Sample text 1176",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "check_url": "https://apps.apple.com/us/sample1177/sample001178",
+                  "time_update": "Sample text 1179",
+                  "item": {
+                    "type": "app_store_info_organic",
+                    "rank_group": 1,
+                    "rank_absolute": 1,
+                    "position": "Sample text 1061",
+                    "app_id": "1232780281",
+                    "title": "Sample text 1180",
+                    "subtitle": "Sample text 1181",
+                    "url": "https://apps.apple.com/us/sample1177/sample000000000001182/sample001178",
+                    "icon": "https://media.example.com/1183.jpg",
+                    "description": "Sample text 1184",
+                    "reviews_count": 90610,
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.8,
+                      "votes_count": 90610,
+                      "rating_max": 5
+                    },
+                    "price": null,
+                    "is_free": true,
+                    "main_category": null,
+                    "categories": null,
+                    "languages": ["EN"],
+                    "advisories": ["4+"],
+                    "developer": "Sample text 1185",
+                    "developer_id": "1232780280",
+                    "developer_url": "https://apps.apple.com/us/sample1186/sample000000000000001187/sample001188",
+                    "version": "Sample text 1189",
+                    "minimum_os_version": "Sample text 1190",
+                    "size": "Sample text 1191",
+                    "released_date": null,
+                    "last_update_date": "Sample text 1192",
+                    "update_notes": "Sample text 1193",
+                    "images": [
+                      "https://media.example.com/1194.jpg",
+                      "https://media.example.com/1195.jpg"
+                    ],
+                    "similar_apps": [
+                      {
+                        "app_id": "1594021892",
+                        "title": "Sample text 1196",
+                        "url": "https://apps.apple.com/us/sample1177/sample000000000000000001197/sample001198"
+                      },
+                      {
+                        "app_id": "966057213",
+                        "title": "Sample text 1199",
+                        "url": "https://apps.apple.com/us/sample1177/sample00000000000000000001200/sample01201"
+                      }
+                    ],
+                    "more_apps_by_developer": [
+                      {
+                        "app_id": "1607562761",
+                        "title": "Sample text 1202",
+                        "url": "https://apps.apple.com/us/sample1177/sample000001203/sample001204"
+                      },
+                      {
+                        "app_id": "6759811964",
+                        "title": "Sample text 1205",
+                        "url": "https://apps.apple.com/us/sample1177/sample0001206/sample001207"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "app_id": "1607562761",
+                  "se_domain": "Sample text 1176",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "check_url": "https://apps.apple.com/us/sample1177/sample001204",
+                  "time_update": "Sample text 1208",
+                  "item": {
+                    "type": "app_store_info_organic",
+                    "rank_group": 1,
+                    "rank_absolute": 1,
+                    "position": "Sample text 1061",
+                    "app_id": "1607562761",
+                    "title": "Sample text 1202",
+                    "subtitle": "Sample text 1209",
+                    "url": "https://apps.apple.com/us/sample1177/sample000001203/sample001204",
+                    "icon": "https://media.example.com/1210.jpg",
+                    "description": "Sample text 1211",
+                    "reviews_count": 7763,
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.7,
+                      "votes_count": 7763,
+                      "rating_max": 5
+                    },
+                    "price": null,
+                    "is_free": true,
+                    "main_category": "Productivity",
+                    "categories": ["Sample text 1212"],
+                    "languages": ["EN"],
+                    "advisories": ["4+"],
+                    "developer": "Sample text 1185",
+                    "developer_id": "1232780280",
+                    "developer_url": "https://apps.apple.com/us/sample1186/sample000000000000001187/sample001188",
+                    "version": "Sample text 1213",
+                    "minimum_os_version": "Sample text 1190",
+                    "size": "Sample text 1214",
+                    "released_date": null,
+                    "last_update_date": "Sample text 1215",
+                    "update_notes": "Sample text 1216",
+                    "images": [
+                      "https://media.example.com/1217.jpg",
+                      "https://media.example.com/1218.jpg"
+                    ],
+                    "similar_apps": [
+                      {
+                        "app_id": "1594021892",
+                        "title": "Sample text 1196",
+                        "url": "https://apps.apple.com/us/sample1177/sample000000000000000001197/sample001198"
+                      },
+                      {
+                        "app_id": "718043190",
+                        "title": "Sample text 1219",
+                        "url": "https://apps.apple.com/us/sample1177/sample00000000001220/sample01221"
+                      }
+                    ],
+                    "more_apps_by_developer": [
+                      {
+                        "app_id": "1232780281",
+                        "title": "Sample text 1180",
+                        "url": "https://apps.apple.com/us/sample1177/sample000000000001182/sample001178"
+                      },
+                      {
+                        "app_id": "6759811964",
+                        "title": "Sample text 1205",
+                        "url": "https://apps.apple.com/us/sample1177/sample0001206/sample001207"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

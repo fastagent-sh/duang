@@ -1,0 +1,334 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_maps_reviews",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "cut_from": 10,
+  "input": {
+    "query": {
+      "data_id": "0x88dd39e0efed696d:0xcdbff3b1de2f3e36",
+      "hl": "en"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_maps_reviews&data_id=0x88dd39e0efed696d%3A0xcdbff3b1de2f3e36&hl=en",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b0122a904ec9da073d4bbc4",
+        "status": "Success",
+        "created_at": "Sample text 10504",
+        "processed_at": "Sample text 10504",
+        "google_maps_reviews_url": "https://www.google.com/maps/place/sample0000000000000000000000000000000000000000000000000000000000000010758",
+        "prettify_html_file": "https://example.com/10759",
+        "total_time_taken": 1.22
+      },
+      "search_parameters": {
+        "engine": "Sample text 10760",
+        "data_id": "0x88dd39e0efed696d:0xcdbff3b1de2f3e36",
+        "hl": "Sample text 4177"
+      },
+      "place_info": {
+        "title": "Sample text 10761",
+        "address": "Sample text 10762",
+        "rating": 4.8,
+        "reviews": 173,
+        "type": "Coffee shop"
+      },
+      "topics": [
+        {
+          "keyword": "Sample text 10763",
+          "mentions": 8,
+          "id": "AX-k_kpa-mU"
+        },
+        {
+          "keyword": "Sample text 10764",
+          "mentions": 7,
+          "id": "CyScz9OzQF4"
+        },
+        {
+          "keyword": "Sample text 10765",
+          "mentions": 13,
+          "id": "IV-Ey_IEZEY"
+        },
+        {
+          "keyword": "Sample text 10766",
+          "mentions": 3,
+          "id": "aanUe4PNu08"
+        },
+        {
+          "keyword": "Sample text 10767",
+          "mentions": 2,
+          "id": "AN40auJTh3Q"
+        },
+        {
+          "keyword": "Sample text 10768",
+          "mentions": 6,
+          "id": "DW_Q69Z5YFg"
+        },
+        {
+          "keyword": "Sample text 10769",
+          "mentions": 3,
+          "id": "Ccn_LSonm-o"
+        },
+        {
+          "keyword": "Sample text 10770",
+          "mentions": 4,
+          "id": "EB7gbKwaNW8"
+        },
+        {
+          "keyword": "Sample text 10771",
+          "mentions": 9,
+          "id": "Bm4qQ1EYf4E"
+        },
+        {
+          "keyword": "Sample text 10772",
+          "mentions": 6,
+          "id": "Ap-wYjpHqW0"
+        }
+      ],
+      "reviews": [
+        {
+          "position": 1,
+          "link": "https://www.google.com/maps/sample1583/sample00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010773",
+          "rating": 5,
+          "date": "2 months ago",
+          "iso_date": "2026-09-03T13:32:48Z",
+          "iso_date_of_last_edit": "2026-09-03T13:32:48Z",
+          "images": [
+            "https://media.example.com/10774",
+            "https://media.example.com/10775",
+            "https://media.example.com/10776"
+          ],
+          "source": "Sample text 196",
+          "review_id": "sample-review",
+          "user": {
+            "name": "Sample text 10777",
+            "link": "https://example.com/10778",
+            "contributor_id": "900000000000000000307",
+            "thumbnail": "https://media.example.com/10779.jpg",
+            "local_guide": true,
+            "reviews": 19,
+            "photos": 39
+          },
+          "snippet": "Sample text 10780",
+          "extracted_snippet": {
+            "original": "Sample text 10781"
+          },
+          "details": {
+            "order_type": "Take out",
+            "price_per_person": "Sample text 10782",
+            "food": 5,
+            "service": 5,
+            "atmosphere": 5,
+            "noise_level": "Sample text 10783"
+          },
+          "likes": 0,
+          "response": {
+            "date": "2 months ago",
+            "snippet": "Sample text 10784",
+            "extracted_snippet": {
+              "original": "Sample text 10784"
+            }
+          }
+        },
+        {
+          "position": 2,
+          "link": "https://www.google.com/maps/sample1583/sample00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010785",
+          "rating": 5,
+          "date": "6 months ago",
+          "iso_date": "2026-05-12T02:47:38Z",
+          "iso_date_of_last_edit": "2026-05-12T02:47:38Z",
+          "images": [
+            "https://media.example.com/10786",
+            "https://media.example.com/10787",
+            "https://media.example.com/10788"
+          ],
+          "source": "Sample text 196",
+          "review_id": "sample-review",
+          "user": {
+            "name": "Sample text 10789",
+            "link": "https://example.com/10790",
+            "contributor_id": "900000000000000000308",
+            "thumbnail": "https://media.example.com/10791.jpg",
+            "local_guide": true,
+            "reviews": 261,
+            "photos": 612
+          },
+          "snippet": "Sample text 10792",
+          "extracted_snippet": {
+            "original": "Sample text 10793"
+          },
+          "details": {
+            "order_type": "Dine in",
+            "meal_type": "Brunch",
+            "price_per_person": "Sample text 10794",
+            "food": 5,
+            "service": 5,
+            "atmosphere": 5,
+            "noise_level": "Sample text 10783",
+            "recommendation_for_vegetarians": "Sample text 10795",
+            "vegetarian_offerings": "Sample text 10795",
+            "vegetarian_options": "Sample text 10796",
+            "parking_space": "Sample text 10797",
+            "parking_options": "Sample text 10798",
+            "parking": "Sample text 10799"
+          },
+          "likes": 0,
+          "response": {
+            "date": "6 months ago",
+            "snippet": "Sample text 10800",
+            "extracted_snippet": {
+              "original": "Sample text 10800"
+            }
+          }
+        },
+        {
+          "position": 3,
+          "link": "https://www.google.com/maps/sample1583/sample00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010801",
+          "rating": 5,
+          "date": "2 months ago",
+          "iso_date": "2026-09-01T12:25:51Z",
+          "iso_date_of_last_edit": "2026-09-01T12:25:51Z",
+          "images": ["https://media.example.com/10802"],
+          "source": "Sample text 196",
+          "review_id": "sample-review",
+          "user": {
+            "name": "Sample text 10803",
+            "link": "https://example.com/10804",
+            "contributor_id": "900000000000000000309",
+            "thumbnail": "https://media.example.com/10805.jpg",
+            "local_guide": true,
+            "reviews": 10,
+            "photos": 11
+          },
+          "snippet": "Sample text 10806",
+          "extracted_snippet": {
+            "original": "Sample text 10807"
+          },
+          "details": {
+            "service": 5,
+            "atmosphere": 5
+          },
+          "likes": 0,
+          "response": {
+            "date": "2 months ago",
+            "snippet": "Sample text 10808",
+            "extracted_snippet": {
+              "original": "Sample text 10808"
+            }
+          }
+        },
+        {
+          "position": 4,
+          "link": "https://www.google.com/maps/sample1583/sample00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010809",
+          "rating": 5,
+          "date": "3 months ago",
+          "iso_date": "2026-08-15T15:27:47Z",
+          "iso_date_of_last_edit": "2026-08-15T15:27:47Z",
+          "images": ["https://media.example.com/10810"],
+          "source": "Sample text 196",
+          "review_id": "sample-review",
+          "user": {
+            "name": "Sample text 10811",
+            "link": "https://example.com/10812",
+            "contributor_id": "900000000000000000310",
+            "thumbnail": "https://media.example.com/10813.jpg",
+            "local_guide": true,
+            "reviews": 16,
+            "photos": 40
+          },
+          "snippet": "Sample text 10814",
+          "extracted_snippet": {
+            "original": "Sample text 10815"
+          },
+          "details": {
+            "order_type": "Dine in",
+            "meal_type": "Other",
+            "price_per_person": "Sample text 10782",
+            "food": 5,
+            "service": 5,
+            "atmosphere": 5,
+            "noise_level": "Sample text 10783"
+          },
+          "likes": 0,
+          "response": {
+            "date": "3 months ago",
+            "snippet": "Sample text 10816",
+            "extracted_snippet": {
+              "original": "Sample text 10816"
+            }
+          }
+        },
+        {
+          "position": 5,
+          "link": "https://www.google.com/maps/sample1583/sample00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010817",
+          "rating": 4,
+          "date": "10 months ago",
+          "iso_date": "2026-01-17T22:33:40Z",
+          "iso_date_of_last_edit": "2026-01-17T22:33:40Z",
+          "images": [
+            "https://media.example.com/10818",
+            "https://media.example.com/10819",
+            "https://media.example.com/10820",
+            "https://media.example.com/10821",
+            "https://media.example.com/10822",
+            "https://media.example.com/10823",
+            "https://media.example.com/10824",
+            "https://media.example.com/10825",
+            "https://media.example.com/10826"
+          ],
+          "source": "Sample text 196",
+          "review_id": "sample-review",
+          "user": {
+            "name": "Sample text 10827",
+            "link": "https://example.com/10828",
+            "contributor_id": "900000000000000000311",
+            "thumbnail": "https://media.example.com/10829.jpg",
+            "local_guide": true,
+            "reviews": 88,
+            "photos": 49
+          },
+          "snippet": "Sample text 10830",
+          "extracted_snippet": {
+            "original": "Sample text 10831"
+          },
+          "details": {
+            "order_type": "Dine in",
+            "meal_type": "Lunch",
+            "price_per_person": "Sample text 10782",
+            "food": 4,
+            "service": 5,
+            "atmosphere": 3,
+            "noise_level": "Sample text 10783",
+            "recommendation_for_vegetarians": "Sample text 10795",
+            "vegetarian_offerings": "Sample text 10795",
+            "dietary_restrictions": "Sample text 10832",
+            "parking_space": "Sample text 10797",
+            "parking_options": "Sample text 10798",
+            "parking": "Sample text 10833",
+            "kid_friendliness": "Sample text 10834",
+            "wheelchair_accessibility": "Sample text 10835"
+          },
+          "likes": 1,
+          "response": {
+            "date": "10 months ago",
+            "snippet": "Sample text 10836",
+            "extracted_snippet": {
+              "original": "Sample text 10836"
+            }
+          }
+        }
+      ],
+      "serpapi_pagination": {
+        "next": "https://example.com/10837",
+        "next_page_token": "Sample text 10838"
+      }
+    }
+  }
+}

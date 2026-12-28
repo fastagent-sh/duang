@@ -1,0 +1,122 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_news",
+  "recorded_at": "2026-11-09T01:21:07.185Z",
+  "cut_from": {
+    "news_results": 42,
+    "menu_links": 8,
+    "related_topics": 5
+  },
+  "input": {
+    "query": {
+      "q": "coffee",
+      "gl": "de",
+      "hl": "de"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_news&q=coffee&gl=de&hl=de"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11fe23107b838235fe526",
+        "status": "Success",
+        "json_endpoint": "https://example.com/11455",
+        "markdown_endpoint": "https://example.com/11456",
+        "created_at": "Sample text 11457",
+        "processed_at": "Sample text 11457",
+        "google_news_url": "https://news.google.com/search?q=sample1570",
+        "raw_html_file": "https://example.com/11458",
+        "total_time_taken": 0.71
+      },
+      "search_parameters": {
+        "engine": "Sample text 11459",
+        "gl": "Sample text 10653",
+        "hl": "Sample text 10653",
+        "q": "Sample text 1568"
+      },
+      "news_results": [
+        {
+          "position": 2,
+          "title": "Sample text 11460",
+          "source": {
+            "name": "Sample text 11461",
+            "icon": "https://media.example.com/11462"
+          },
+          "link": "https://example.com/11463",
+          "thumbnail": "https://media.example.com/11464.jpeg",
+          "thumbnail_small": "https://news.google.com/api/sample11465/sample000000000000000000000000000000000000000000000000000011466",
+          "date": "Sample text 11467",
+          "iso_date": "2026-11-08T13:09:56Z"
+        },
+        {
+          "position": 3,
+          "title": "Sample text 11468",
+          "source": {
+            "name": "Sample text 11469",
+            "icon": "https://media.example.com/11470",
+            "authors": ["Sample text 11471"]
+          },
+          "link": "https://example.com/11472",
+          "thumbnail": "https://media.example.com/11473.jpg",
+          "thumbnail_small": "https://news.google.com/api/sample11465/sample000000000000000000000000000000000000000000000000000011474",
+          "date": "Sample text 11475",
+          "iso_date": "2026-11-05T06:25:35Z"
+        },
+        {
+          "position": 4,
+          "title": "Sample text 11476",
+          "source": {
+            "name": "Sample text 11477",
+            "icon": "https://media.example.com/11478",
+            "authors": ["Sample text 11479"]
+          },
+          "link": "https://example.com/11480",
+          "thumbnail": "https://media.example.com/11481.jpeg",
+          "thumbnail_small": "https://news.google.com/api/sample11465/sample000000000000000000000000000000000000000000000000000011482",
+          "date": "Sample text 11483",
+          "iso_date": "2026-11-05T10:03:00Z"
+        }
+      ],
+      "menu_links": [
+        {
+          "title": "Sample text 11484",
+          "topic_token": "Sample text 11485",
+          "serpapi_link": "https://example.com/11486"
+        },
+        {
+          "title": "Sample text 11487",
+          "topic_token": "Sample text 11488",
+          "serpapi_link": "https://example.com/11489"
+        },
+        {
+          "title": "Sample text 11490",
+          "topic_token": "Sample text 11491",
+          "serpapi_link": "https://example.com/11492"
+        }
+      ],
+      "related_topics": [
+        {
+          "topic_token": "Sample text 11493",
+          "serpapi_link": "https://example.com/11494",
+          "title": "Sample text 11495"
+        },
+        {
+          "topic_token": "Sample text 11496",
+          "serpapi_link": "https://example.com/11497",
+          "title": "Sample text 11498"
+        },
+        {
+          "topic_token": "Sample text 11499",
+          "serpapi_link": "https://example.com/11500",
+          "title": "Sample text 11501"
+        }
+      ]
+    }
+  }
+}

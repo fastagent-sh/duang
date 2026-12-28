@@ -1,0 +1,113 @@
+{
+  "operation": "GET api.openalex.org/text",
+  "recorded_at": "2026-11-12T05:54:15.172Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "title": "type 1 diabetes research for children"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/text?title=type+1+diabetes+research+for+children"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "meta": {
+        "keywords_count": 3,
+        "topics_count": 3
+      },
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/type-1-diabetes",
+          "display_name": "Sample text 6354",
+          "score": 0.996
+        },
+        {
+          "id": "https://openalex.org/keywords/pediatric-diabetes",
+          "display_name": "Sample text 6355",
+          "score": 0.851
+        },
+        {
+          "id": "https://openalex.org/keywords/children",
+          "display_name": "Sample text 6356",
+          "score": 0.606
+        }
+      ],
+      "primary_topic": {
+        "id": "https://openalex.org/T10560",
+        "display_name": "Sample text 6357",
+        "score": 0.955,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2712",
+          "display_name": "Sample text 6284"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Sample text 6285"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Sample text 6286"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10560",
+          "display_name": "Sample text 6357",
+          "score": 0.955,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2712",
+            "display_name": "Sample text 6284"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Sample text 6285"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Sample text 6286"
+          }
+        },
+        {
+          "id": "https://openalex.org/T11171",
+          "display_name": "Sample text 6358",
+          "score": 0.044,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1311",
+            "display_name": "Sample text 6359"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/13",
+            "display_name": "Sample text 6360"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/1",
+            "display_name": "Sample text 6361"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10793",
+          "display_name": "Sample text 6362",
+          "score": 0.001,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2712",
+            "display_name": "Sample text 6284"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Sample text 6285"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Sample text 6286"
+          }
+        }
+      ]
+    }
+  }
+}

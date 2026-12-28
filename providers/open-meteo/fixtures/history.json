@@ -1,0 +1,44 @@
+{
+  "operation": "GET archive-api.open-meteo.com/v1/archive",
+  "recorded_at": "2026-11-11T10:16:06.400Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "latitude": 52.52,
+      "longitude": 13.41,
+      "start_date": "2024-01-01",
+      "end_date": "2024-01-03",
+      "daily": "temperature_2m_max,precipitation_sum",
+      "timezone": "UTC"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=52.52&longitude=13.41&start_date=2024-01-01&end_date=2024-01-03&daily=temperature_2m_max%2Cprecipitation_sum&timezone=UTC"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "latitude": 52.54833,
+      "longitude": 13.407822,
+      "generationtime_ms": 0.08916854858398438,
+      "utc_offset_seconds": 0,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "elevation": 38,
+      "daily_units": {
+        "time": "iso8601",
+        "temperature_2m_max": "°C",
+        "precipitation_sum": "mm"
+      },
+      "daily": {
+        "time": ["2024-01-01", "2024-01-02", "2024-01-03"],
+        "temperature_2m_max": [7.5, 8.1, 10.6],
+        "precipitation_sum": [1.9, 10.2, 9.3]
+      }
+    }
+  }
+}

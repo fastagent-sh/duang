@@ -1,0 +1,163 @@
+{
+  "operation": "GET www.ecfr.gov/api/search/v1/results",
+  "recorded_at": "2026-12-07T10:47:49.794Z",
+  "input": {
+    "query": {
+      "query": "sanctions",
+      "per_page": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.ecfr.gov/api/search/v1/results?query=sanctions&per_page=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "results": [
+        {
+          "starts_on": "2022-08-01",
+          "ends_on": null,
+          "type": "Section",
+          "hierarchy": {
+            "title": "15",
+            "subtitle": "Sample text 1629",
+            "chapter": "IX",
+            "subchapter": "Sample text 1630",
+            "part": "904",
+            "subpart": "Sample text 1631",
+            "subject_group": "Sample text 1632",
+            "section": "904.311",
+            "appendix": null
+          },
+          "hierarchy_headings": {
+            "title": "Sample text 1633",
+            "subtitle": "Sample text 1634",
+            "chapter": "Sample text 1635",
+            "subchapter": "Sample text 1636",
+            "part": "Sample text 1637",
+            "subpart": "Sample text 1638",
+            "subject_group": "Sample text 1639",
+            "section": "Sample text 1640",
+            "appendix": null
+          },
+          "headings": {
+            "title": "Sample text 1641",
+            "subtitle": "Sample text 1642",
+            "chapter": "Sample text 1643",
+            "subchapter": "Sample text 1644",
+            "part": "Sample text 1645",
+            "subpart": "Sample text 1646",
+            "subject_group": "Sample text 1647",
+            "section": "Sample text 1648",
+            "appendix": null
+          },
+          "full_text_excerpt": "Sample text 1649",
+          "score": 32.693905,
+          "structure_index": 30072,
+          "reserved": false,
+          "removed": false,
+          "change_types": ["effective_cross_reference"]
+        },
+        {
+          "starts_on": "2016-12-30",
+          "ends_on": "2018-01-10",
+          "type": "Section",
+          "hierarchy": {
+            "title": "10",
+            "subtitle": null,
+            "chapter": "II",
+            "subchapter": "Sample text 1650",
+            "part": "501",
+            "subpart": "Sample text 1651",
+            "subject_group": null,
+            "section": "501.181",
+            "appendix": null
+          },
+          "hierarchy_headings": {
+            "title": "Sample text 1652",
+            "subtitle": null,
+            "chapter": "Sample text 1653",
+            "subchapter": "Sample text 1654",
+            "part": "Sample text 1655",
+            "subpart": "Sample text 1656",
+            "subject_group": null,
+            "section": "Sample text 1657",
+            "appendix": null
+          },
+          "headings": {
+            "title": "Sample text 1658",
+            "subtitle": null,
+            "chapter": "Sample text 1659",
+            "subchapter": "Sample text 1660",
+            "part": "Sample text 1661",
+            "subpart": "Sample text 1662",
+            "subject_group": null,
+            "section": "Sample text 1663",
+            "appendix": null
+          },
+          "full_text_excerpt": "Sample text 1664",
+          "score": 31.453678,
+          "structure_index": 40065,
+          "reserved": false,
+          "removed": false,
+          "change_types": ["effective", "initial"]
+        },
+        {
+          "starts_on": "2020-11-13",
+          "ends_on": "2020-12-13",
+          "type": "Section",
+          "hierarchy": {
+            "title": "42",
+            "subtitle": null,
+            "chapter": "IV",
+            "subchapter": "Sample text 1631",
+            "part": "457",
+            "subpart": "Sample text 1651",
+            "subject_group": "Sample text 1665",
+            "section": "457.1270",
+            "appendix": null
+          },
+          "hierarchy_headings": {
+            "title": "Sample text 1666",
+            "subtitle": null,
+            "chapter": "Sample text 1667",
+            "subchapter": "Sample text 1668",
+            "part": "Sample text 1669",
+            "subpart": "Sample text 1656",
+            "subject_group": "Sample text 1670",
+            "section": "Sample text 1671",
+            "appendix": null
+          },
+          "headings": {
+            "title": "Sample text 1672",
+            "subtitle": null,
+            "chapter": "Sample text 1673",
+            "subchapter": "Sample text 1674",
+            "part": "Sample text 1675",
+            "subpart": "Sample text 1676",
+            "subject_group": "Sample text 1677",
+            "section": "Sample text 1663",
+            "appendix": null
+          },
+          "full_text_excerpt": "Sample text 1678",
+          "score": 31.321842,
+          "structure_index": 41219,
+          "reserved": false,
+          "removed": false,
+          "change_types": ["cross_reference"]
+        }
+      ],
+      "meta": {
+        "current_page": 1,
+        "total_pages": 3334,
+        "total_count": 10000,
+        "max_score": 32.693905,
+        "description": "Sample text 1679"
+      }
+    }
+  }
+}

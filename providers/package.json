@@ -1,0 +1,25 @@
+{
+  "name": "@duang-ai/providers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.ts",
+    "./input": "./input.ts",
+    "./anonymize": "./anonymize.ts",
+    "./check": "./check.ts",
+    "./*": "./*/provider.ts"
+  },
+  "scripts": {
+    "typecheck": "effect-tsgo tsc --noEmit -p tsconfig.json && effect-tsgo tsc --noEmit -p tsconfig.scripts.json"
+  },
+  "dependencies": {
+    "@duang-ai/engine": "workspace:*"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261116.1",
+    "@types/node": "^26.6.6",
+    "yaml": "^2.9.1"
+  }
+}

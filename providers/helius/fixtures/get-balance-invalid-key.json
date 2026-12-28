@@ -1,0 +1,30 @@
+{
+  "operation": "POST mainnet.helius-rpc.com/:getBalance",
+  "recorded_at": "2026-11-12T11:41:25.780Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getBalance",
+      "params": ["83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri"]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://mainnet.helius-rpc.com/",
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getBalance",
+      "params": ["83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri"]
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": ""
+    },
+    "body": "Unauthorized"
+  }
+}

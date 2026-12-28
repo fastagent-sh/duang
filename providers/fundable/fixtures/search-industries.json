@@ -1,0 +1,37 @@
+{
+  "operation": "GET www.tryfundable.ai/api/v1/industry/search",
+  "recorded_at": "2026-11-20T06:32:17.086Z",
+  "input": {
+    "query": {
+      "name": "fintech"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.tryfundable.ai/api/v1/industry/search?name=fintech"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "industries": [
+          {
+            "permalink": "Sample text 2065",
+            "name": "Sample text 2066",
+            "industry_type": "INDUSTRY"
+          }
+        ],
+        "totalCount": 1
+      },
+      "meta": {
+        "page": 0,
+        "page_size": 1,
+        "credits_used": 0
+      }
+    }
+  }
+}

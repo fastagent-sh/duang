@@ -1,0 +1,41 @@
+{
+  "operation": "POST api.dataforseo.com/v3/keywords_data/google_ads/search_volume/live",
+  "recorded_at": "2026-11-09T08:13:38.545Z",
+  "cut_from": {},
+  "input": {
+    "body": [
+      {
+        "keywords": ["coffee maker", "espresso machine"],
+        "location_code": 2840,
+        "language_code": "en"
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/keywords_data/google_ads/search_volume/live",
+    "body": [
+      {
+        "keywords": ["coffee maker", "espresso machine"],
+        "location_code": 2840,
+        "language_code": "en"
+      }
+    ]
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 40100,
+      "status_message": "Sample text 1346",
+      "time": "Sample text 1343",
+      "cost": 0,
+      "tasks_count": 0,
+      "tasks_error": 0,
+      "tasks": null
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/tiktok/shop/search",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "query": "sample1570"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/tiktok/shop/search?query=sample1570",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "query": "Sample text 1568",
+      "total_products": 30,
+      "products": [
+        {
+          "product_id": "900000000009978",
+          "title": "Sample text 9979",
+          "product_description": null,
+          "ship_from": null,
+          "trust_label": null,
+          "product_label": "Sample text 9980",
+          "product_label_info": [
+            {
+              "label_type": 8,
+              "text": "Sample text 5174"
+            }
+          ],
+          "search_meta": {
+            "search_result_id": "900000000009978",
+            "search_id": "sample0000000000000000000000009981",
+            "entrance_form": "Sample text 9982"
+          },
+          "image": {
+            "height": 400,
+            "width": 400,
+            "uri": "sample000000000000000000000000000000000000000000000000009983",
+            "url_list": [
+              "https://media.example.com/9984.webp",
+              "https://media.example.com/9985.webp"
+            ]
+          },
+          "video": null,
+          "category_breadcrumb": null,
+          "product_price_info": {
+            "sale_price_decimal": "4.97",
+            "sale_price_format": "4.97",
+            "single_product_price_format": "4.97",
+            "single_product_price_decimal": "4.97",
+            "sale_price_integer_part_format": "4",
+            "sale_price_decimal_part_format": "97",
+            "decimal_point_symbol": ".",
+            "symbol_position": 1,
+            "show_currency_space": false,
+            "currency_show_mode": 1,
+            "currency_name": "USD",
+            "currency_symbol": "Sample text 469",
+            "promotion_deduction_details": null
+          },
+          "rate_info": null,
+          "sold_info": {
+            "sold_count": 2
+          },
+          "seller_info": {
+            "seller_id": "7495613324581964142",
+            "shop_name": "Sample text 9986",
+            "shop_logo": null
+          },
+          "seo_url": {
+            "updated_at": "1795174931610",
+            "canonical_url": "https://www.tiktok.com/sample9987/sample5161/900000000009978",
+            "slug": "sample00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009988",
+            "type": 2,
+            "version": 2
+          }
+        },
+        {
+          "product_id": "900000000009965",
+          "title": "Sample text 9989",
+          "product_description": null,
+          "ship_from": null,
+          "trust_label": "Sample text 9990",
+          "product_label": "Sample text 9991",
+          "product_label_info": [
+            {
+              "label_type": 8,
+              "text": "Sample text 5174"
+            }
+          ],
+          "search_meta": {
+            "search_result_id": "900000000009965",
+            "search_id": "sample0000000000000000000000009981",
+            "entrance_form": "Sample text 9982"
+          },
+          "image": {
+            "height": 400,
+            "width": 400,
+            "uri": "sample000000000000000000000000000000000000000000000000009992",
+            "url_list": [
+              "https://media.example.com/9993.webp",
+              "https://media.example.com/9994.webp"
+            ]
+          },
+          "video": null,
+          "category_breadcrumb": null,
+          "product_price_info": {
+            "sale_price_decimal": "8.48",
+            "sale_price_format": "8.48",
+            "single_product_price_format": "8.48",
+            "single_product_price_decimal": "8.48",
+            "sale_price_integer_part_format": "8",
+            "sale_price_decimal_part_format": "48",
+            "decimal_point_symbol": ".",
+            "symbol_position": 1,
+            "show_currency_space": false,
+            "currency_show_mode": 1,
+            "currency_name": "USD",
+            "currency_symbol": "Sample text 469",
+            "promotion_deduction_details": null
+          },
+          "rate_info": null,
+          "sold_info": {
+            "sold_count": 98
+          },
+          "seller_info": {
+            "seller_id": "7495023484013677240",
+            "shop_name": "Sample text 9995",
+            "shop_logo": null
+          },
+          "seo_url": {
+            "updated_at": "1795174931611",
+            "canonical_url": "https://www.tiktok.com/sample9987/sample5161/900000000009965",
+            "slug": "sample0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009996",
+            "type": 2,
+            "version": 2
+          }
+        },
+        {
+          "product_id": "900000000009997",
+          "title": "Sample text 9998",
+          "product_description": null,
+          "ship_from": null,
+          "trust_label": null,
+          "product_label": "Sample text 9980",
+          "product_label_info": [
+            {
+              "label_type": 8,
+              "text": "Sample text 5174"
+            }
+          ],
+          "search_meta": {
+            "search_result_id": "900000000009997",
+            "search_id": "sample0000000000000000000000009981",
+            "entrance_form": "Sample text 9982"
+          },
+          "image": {
+            "height": 400,
+            "width": 400,
+            "uri": "sample000000000000000000000000000000000000000000000000009999",
+            "url_list": [
+              "https://media.example.com/10000.webp",
+              "https://media.example.com/10001.webp"
+            ]
+          },
+          "video": null,
+          "category_breadcrumb": null,
+          "product_price_info": {
+            "sale_price_decimal": "4.97",
+            "sale_price_format": "4.97",
+            "single_product_price_format": "4.97",
+            "single_product_price_decimal": "4.97",
+            "sale_price_integer_part_format": "4",
+            "sale_price_decimal_part_format": "97",
+            "decimal_point_symbol": ".",
+            "symbol_position": 1,
+            "show_currency_space": false,
+            "currency_show_mode": 1,
+            "currency_name": "USD",
+            "currency_symbol": "Sample text 469",
+            "promotion_deduction_details": null
+          },
+          "rate_info": null,
+          "sold_info": {
+            "sold_count": 4
+          },
+          "seller_info": {
+            "seller_id": "7495613324581964142",
+            "shop_name": "Sample text 9986",
+            "shop_logo": null
+          },
+          "seo_url": {
+            "updated_at": "1795174931611",
+            "canonical_url": "https://www.tiktok.com/sample9987/sample5161/900000000009997",
+            "slug": "sample000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010002",
+            "type": 2,
+            "version": 2
+          }
+        }
+      ]
+    }
+  }
+}

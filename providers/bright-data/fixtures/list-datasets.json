@@ -1,0 +1,33 @@
+{
+  "operation": "GET api.brightdata.com/datasets/list",
+  "recorded_at": "2026-11-17T02:58:57.272Z",
+  "cut_from": {},
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.brightdata.com/datasets/list"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "id": "sample00000000000332",
+        "name": "Sample text 333",
+        "size": 2300000
+      },
+      {
+        "id": "sample00000000000334",
+        "name": "Sample text 335",
+        "size": 620000000
+      },
+      {
+        "id": "sample000000000000336",
+        "name": "Sample text 337",
+        "size": 5600000
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "operation": "POST api.tavily.com/map",
+  "recorded_at": "2026-11-16T15:42:40.104Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://docs.tavily.com",
+      "limit": 10,
+      "instructions": "find pricing pages",
+      "include_usage": true
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.tavily.com/map",
+    "body": {
+      "url": "https://docs.tavily.com",
+      "limit": 10,
+      "instructions": "find pricing pages",
+      "include_usage": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "base_url": "https://example.com/13038",
+      "results": ["https://example.com/13060"],
+      "response_time": 3.64,
+      "usage": {
+        "credits": 1
+      },
+      "request_id": "3f2ac08b-a936-4e0f-8cd9-c7be2c7225f6"
+    }
+  }
+}

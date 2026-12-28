@@ -1,0 +1,208 @@
+{
+  "operation": "POST api.dataforseo.com/v3/app_data/google/app_listings/search/live",
+  "recorded_at": "2026-11-20",
+  "cut_from": "dataforseo live probe (trimmed)",
+  "input": {
+    "body": [
+      {
+        "title": "notion",
+        "limit": 3
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/app_data/google/app_listings/search/live",
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "title": "notion",
+        "limit": 3
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1222",
+      "cost": 0.103,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11201141-3113-0554-0000-35bfd82e64f8",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1223",
+          "cost": 0.103,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1172", "Sample text 1224"],
+          "data": {
+            "api": "Sample text 1172",
+            "function": "Sample text 1174",
+            "se": "Sample text 1224",
+            "title": "Sample text 1175",
+            "limit": 3
+          },
+          "result": [
+            {
+              "total_count": 31,
+              "count": 3,
+              "offset": 0,
+              "items": [
+                {
+                  "app_id": "notion.id",
+                  "se_domain": "Sample text 1225",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "check_url": "https://play.google.com/sample1226/sample1227/sample1228?id=sample1229",
+                  "time_update": "Sample text 1230",
+                  "item": {
+                    "type": "google_play_info_organic",
+                    "rank_group": 1,
+                    "rank_absolute": 1,
+                    "position": "Sample text 1061",
+                    "app_id": "notion.id",
+                    "title": "Sample text 1231",
+                    "url": "https://play.google.com/sample1226/sample1227/sample1228?id=sample1229",
+                    "icon": "https://media.example.com/1232",
+                    "description": "Sample text 1233",
+                    "reviews_count": 403911,
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 4.6,
+                      "votes_count": 403911,
+                      "rating_max": 5
+                    },
+                    "price": {
+                      "current": 0,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": null
+                    },
+                    "is_free": true,
+                    "main_category": "Productivity",
+                    "installs": "10,000,000+",
+                    "installs_count": 44533838,
+                    "developer": "Sample text 1234",
+                    "developer_id": "Sample text 1235",
+                    "developer_url": "https://play.google.com/sample1226/sample1227/sample1186?id=sample00000001236",
+                    "developer_email": "jane.doe@example.com",
+                    "developer_address": "Sample text 1237",
+                    "developer_website": "https://example.com/1238",
+                    "version": "Sample text 1239",
+                    "minimum_os_version": "8.0",
+                    "size": null,
+                    "released_date": "Sample text 1240",
+                    "last_update_date": "Sample text 1241",
+                    "update_notes": null,
+                    "images": [
+                      "https://media.example.com/1242",
+                      "https://media.example.com/1243"
+                    ],
+                    "videos": null,
+                    "similar_apps": [
+                      {
+                        "app_id": "com.finch.finch",
+                        "title": "Sample text 1244",
+                        "url": "https://play.google.com/sample1226/sample1227/sample1228?id=sample000001245"
+                      },
+                      {
+                        "app_id": "com.socialnmobile.dictapps.notepad.color.note",
+                        "title": "Sample text 1246",
+                        "url": "https://play.google.com/sample1226/sample1227/sample1228?id=sample000000000000000000000000000000000001247"
+                      }
+                    ],
+                    "more_apps_by_developer": null,
+                    "genres": ["Sample text 1212"],
+                    "tags": ["Sample text 1212"]
+                  }
+                },
+                {
+                  "app_id": "com.cron.calendar",
+                  "se_domain": "Sample text 1225",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "check_url": "https://play.google.com/sample1226/sample1227/sample1228?id=sample00000001248",
+                  "time_update": "Sample text 1249",
+                  "item": {
+                    "type": "google_play_info_organic",
+                    "rank_group": 1,
+                    "rank_absolute": 1,
+                    "position": "Sample text 1061",
+                    "app_id": "com.cron.calendar",
+                    "title": "Sample text 1202",
+                    "url": "https://play.google.com/sample1226/sample1227/sample1228?id=sample00000001248",
+                    "icon": "https://media.example.com/1250",
+                    "description": "Sample text 1251",
+                    "reviews_count": 18301,
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 3.5,
+                      "votes_count": 18301,
+                      "rating_max": 5
+                    },
+                    "price": {
+                      "current": 0,
+                      "regular": null,
+                      "max_value": null,
+                      "currency": "USD",
+                      "is_price_range": false,
+                      "displayed_price": null
+                    },
+                    "is_free": true,
+                    "main_category": "Productivity",
+                    "installs": "1,000,000+",
+                    "installs_count": 3777903,
+                    "developer": "Sample text 1234",
+                    "developer_id": "Sample text 1235",
+                    "developer_url": "https://play.google.com/sample1226/sample1227/sample1186?id=sample00000001236",
+                    "developer_email": "jane.doe@example.com",
+                    "developer_address": "Sample text 1237",
+                    "developer_website": "https://example.com/1252",
+                    "version": "Sample text 1253",
+                    "minimum_os_version": "8.0",
+                    "size": null,
+                    "released_date": "Sample text 1254",
+                    "last_update_date": "Sample text 1255",
+                    "update_notes": null,
+                    "images": [
+                      "https://media.example.com/1256",
+                      "https://media.example.com/1257"
+                    ],
+                    "videos": null,
+                    "similar_apps": [
+                      {
+                        "app_id": "calendar.agenda.calendarplanner.agendaplanner",
+                        "title": "Sample text 1258",
+                        "url": "https://play.google.com/sample1226/sample1227/sample1228?id=sample000000000000000000000000000000000001259"
+                      },
+                      {
+                        "app_id": "daldev.android.gradehelper",
+                        "title": "Sample text 1260",
+                        "url": "https://play.google.com/sample1226/sample1227/sample1228?id=sample00000000000000001261"
+                      }
+                    ],
+                    "more_apps_by_developer": null,
+                    "genres": ["Sample text 1212"],
+                    "tags": ["Sample text 1212"]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

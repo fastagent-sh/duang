@@ -1,0 +1,107 @@
+{
+  "operation": "GET efts.sec.gov/LATEST/search-index?category=custom",
+  "recorded_at": "2026-11-12T04:24:06.169Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "q": "zzqxjkvnoplace12345"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://efts.sec.gov/LATEST/search-index?category=custom&q=zzqxjkvnoplace12345"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "took": 223,
+      "timed_out": false,
+      "_shards": {
+        "total": 50,
+        "successful": 50,
+        "skipped": 0,
+        "failed": 0
+      },
+      "hits": {
+        "total": {
+          "value": 0,
+          "relation": "Sample text 6435"
+        },
+        "max_score": null,
+        "hits": []
+      },
+      "aggregations": {
+        "entity_filter": {
+          "doc_count_error_upper_bound": 0,
+          "sum_other_doc_count": 0,
+          "buckets": []
+        },
+        "sic_filter": {
+          "doc_count_error_upper_bound": 0,
+          "sum_other_doc_count": 0,
+          "buckets": []
+        },
+        "biz_states_filter": {
+          "doc_count_error_upper_bound": 0,
+          "sum_other_doc_count": 0,
+          "buckets": []
+        },
+        "form_filter": {
+          "doc_count_error_upper_bound": 0,
+          "sum_other_doc_count": 0,
+          "buckets": []
+        }
+      },
+      "query": {
+        "_source": {
+          "exclude": ["Sample text 10444"]
+        },
+        "query": {
+          "bool": {
+            "must": [
+              {
+                "match_phrase": {
+                  "doc_text": "Sample text 10445"
+                }
+              }
+            ],
+            "must_not": [],
+            "should": [],
+            "filter": []
+          }
+        },
+        "from": 0,
+        "size": 100,
+        "aggregations": {
+          "form_filter": {
+            "terms": {
+              "field": "Sample text 10446",
+              "size": 30
+            }
+          },
+          "entity_filter": {
+            "terms": {
+              "field": "Sample text 10447",
+              "size": 30
+            }
+          },
+          "sic_filter": {
+            "terms": {
+              "field": "Sample text 10448",
+              "size": 30
+            }
+          },
+          "biz_states_filter": {
+            "terms": {
+              "field": "Sample text 10449",
+              "size": 30
+            }
+          }
+        }
+      }
+    }
+  }
+}

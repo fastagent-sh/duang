@@ -1,0 +1,26 @@
+{
+  "operation": "GET gamma-api.polymarket.com/public-search",
+  "recorded_at": "2026-11-11T10:25:04.590Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "q": "zzqxjkvnomatch99"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://gamma-api.polymarket.com/public-search?q=zzqxjkvnomatch99"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "pagination": {
+        "hasMore": false,
+        "totalResults": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=bestsellers",
+  "recorded_at": "2026-12-03T06:14:55.665Z",
+  "cut_from": {
+    "bestsellers": 50
+  },
+  "input": {
+    "query": {
+      "url": "https://www.amazon.com/Best-Sellers-Computers-Accessories-Memory-Cards/zgbs/pc/516866"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=bestsellers&url=https%3A%2F%2Fwww.amazon.com%2FBest-Sellers-Computers-Accessories-Memory-Cards%2Fzgbs%2Fpc%2F516866"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": true,
+        "demo": true
+      },
+      "request_parameters": {
+        "type": "bestsellers",
+        "url": "https://www.amazon.com/sample00000000000000000000000000000000000007584/sample482/sample7561/90007585"
+      },
+      "request_metadata": {
+        "amazon_url": "https://www.amazon.com/sample00000000000000000000000000000000000007584/sample482/sample7561/90007585"
+      },
+      "bestsellers": [
+        {
+          "position": 1,
+          "rank": 1,
+          "title": "Sample text 7586",
+          "asin": "B0FT99KCV8",
+          "link": "https://www.amazon.com/sample00000000000000000000000000000000007587/dp/sample7588/sample000000000000000007589/sample0000000007590",
+          "image": "https://media.example.com/7591.jpg",
+          "rating": 4.7,
+          "ratings_total": 2441,
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 47.99,
+            "currency": "USD",
+            "raw": "$47.99"
+          },
+          "current_category": {
+            "name": "Sample text 7592",
+            "link": "https://www.amazon.com/sample0000000000000007593/sample482/sample7561/90007585",
+            "id": "516866"
+          },
+          "parent_category": {
+            "name": "Sample text 203",
+            "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000000000000007594/sample482/sample7561/90007595/sample000000000000000007596",
+            "id": "172456"
+          }
+        },
+        {
+          "position": 2,
+          "rank": 2,
+          "title": "Sample text 7597",
+          "asin": "B0G8LLXFJH",
+          "link": "https://www.amazon.com/sample00000000000000000000000000007598/dp/sample7599/sample000000000000000007600/sample0000000007590",
+          "image": "https://media.example.com/7601.jpg",
+          "rating": 4.8,
+          "ratings_total": 1911,
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 39.99,
+            "currency": "USD",
+            "raw": "$39.99"
+          },
+          "current_category": {
+            "name": "Sample text 7592",
+            "link": "https://www.amazon.com/sample0000000000000007593/sample482/sample7561/90007585",
+            "id": "516866"
+          },
+          "parent_category": {
+            "name": "Sample text 203",
+            "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000000000000007594/sample482/sample7561/90007595/sample000000000000000007596",
+            "id": "172456"
+          }
+        },
+        {
+          "position": 3,
+          "rank": 3,
+          "title": "Sample text 7602",
+          "asin": "B07NY23WBG",
+          "link": "https://www.amazon.com/sample0000000000000000000000000000000000007603/dp/sample7604/sample000000000000000007605/sample0000000007590",
+          "image": "https://media.example.com/7606.jpg",
+          "rating": 4.7,
+          "ratings_total": 78650,
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 36.99,
+            "currency": "USD",
+            "raw": "$36.99"
+          },
+          "current_category": {
+            "name": "Sample text 7592",
+            "link": "https://www.amazon.com/sample0000000000000007593/sample482/sample7561/90007585",
+            "id": "516866"
+          },
+          "parent_category": {
+            "name": "Sample text 203",
+            "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000000000000007594/sample482/sample7561/90007595/sample000000000000000007596",
+            "id": "172456"
+          }
+        }
+      ],
+      "pagination": {
+        "current_page": 1,
+        "total_pages": 2
+      },
+      "bestsellers_info": {
+        "title": "Sample text 7592",
+        "current_category": {
+          "name": "Sample text 7592",
+          "link": "https://www.amazon.com/sample0000000000000007593/sample482/sample7561/90007585",
+          "id": "516866"
+        },
+        "parent_category": {
+          "name": "Sample text 203",
+          "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000000000000007594/sample482/sample7561/90007595/sample000000000000000007596",
+          "id": "172456"
+        },
+        "child_categories": [
+          {
+            "name": "Sample text 7607",
+            "link": "https://www.amazon.com/sample000000000000000000000000000000000000000000000000007608/sample482/sample7561/90007609/sample0000000000000007610",
+            "id": "1197392"
+          },
+          {
+            "name": "Sample text 7611",
+            "link": "https://www.amazon.com/sample00000000000000000000000000000000000000000000000007612/sample482/sample7561/90007613/sample0000000000000007610",
+            "id": "1197394"
+          },
+          {
+            "name": "Sample text 7614",
+            "link": "https://www.amazon.com/sample00000000000000000000000000000000000000000000007615/sample482/sample7561/9000007562/sample0000000000000007610",
+            "id": "3015433011"
+          }
+        ]
+      }
+    }
+  }
+}

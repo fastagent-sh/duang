@@ -1,0 +1,55 @@
+{
+  "operation": "POST api.search1api.com/news",
+  "recorded_at": "2026-11-19T12:32:12.883Z",
+  "input": {
+    "body": {
+      "query": "EU AI Act",
+      "max_results": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.search1api.com/news",
+    "body": {
+      "query": "EU AI Act",
+      "max_results": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-search1api-credits": "1"
+    },
+    "body": {
+      "searchParameters": {
+        "query": "Sample text 10384",
+        "max_results": 3,
+        "crawl_results": 0,
+        "image": false,
+        "include_sites": [],
+        "exclude_sites": []
+      },
+      "results": [
+        {
+          "title": "Sample text 10385",
+          "link": "https://example.com/10386",
+          "snippet": "",
+          "published_date": "2026-11-17"
+        },
+        {
+          "title": "Sample text 10387",
+          "link": "https://example.com/10388",
+          "snippet": "",
+          "published_date": "2026-11-18"
+        },
+        {
+          "title": "Sample text 10389",
+          "link": "https://example.com/10390",
+          "snippet": "",
+          "published_date": "2026-11-16"
+        }
+      ]
+    }
+  }
+}

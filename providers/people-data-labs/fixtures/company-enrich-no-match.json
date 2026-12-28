@@ -1,0 +1,26 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/company/enrich",
+  "recorded_at": "2026-11-17T02:50:13.923Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "website": "no-such-company-0000.invalid"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/company/enrich?website=no-such-company-0000.invalid"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json",
+      "x-call-credits-spent": "0",
+      "x-call-credits-type": "enrich_company"
+    },
+    "body": {
+      "status": 404,
+      "message": "No companies were found matching your request"
+    }
+  }
+}

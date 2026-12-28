@@ -1,0 +1,26 @@
+// Our own summary of each generated operation (see generate.ts): the terms of the provider's document
+// do not let its text be copied here.
+export const summaries: Readonly<Record<string, string>> = {
+  "get-alerts": "List the alerts of the account.",
+  "get-alert-configurations": "List the alert configurations of the account.",
+  "get-company": "Get a company and its funding summary.",
+  "get-company-deals": "List the funding deals of a company.",
+  "search-company": "Find companies by name.",
+  "search-companies": "Search companies with filters.",
+  "search-deals": "Search funding deals with filters.",
+  "get-deal-by-id": "Get a funding deal by ID.",
+  "get-deal-investors": "List the investors in a funding deal.",
+  "list-investors": "Search investors with filters.",
+  "get-investor-by-identifier": "Get an investor.",
+  "get-investor-deals": "List the deals an investor took part in.",
+  "search-investors": "Find investors by name.",
+  "search-people": "Search founders and investment partners with filters.",
+  "get-person": "Get a person's profile.",
+  "get-person-email": "Unlock a person's email address, which spends credits.",
+  "get-person-phone": "Unlock a person's phone number, which spends credits.",
+  "get-person-deals": "List the deals connected to a person.",
+  "search-person": "Find people by name.",
+  "get-credit-balance": "Get the credit balance of the account.",
+  "search-locations": "Find location permalinks to filter by.",
+  "search-industries": "Find industry permalinks to filter by.",
+};

@@ -1,0 +1,32 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/ip/enrich",
+  "recorded_at": "2026-11-17T02:50:16.565Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "ip": "8.8.8.8"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/ip/enrich?ip=8.8.8.8"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json",
+      "x-call-credits-spent": "0",
+      "x-call-credits-type": "ip_enrich"
+    },
+    "body": {
+      "status": 400,
+      "error": "Cannot Enrich IP",
+      "message": "IP is a Hosting Provider, Proxy, Tor, Relay, or Service",
+      "data": {
+        "ip": {
+          "address": "Sample text 7126"
+        }
+      }
+    }
+  }
+}

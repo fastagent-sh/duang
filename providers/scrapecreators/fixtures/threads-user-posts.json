@@ -1,0 +1,453 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/threads/user/posts",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "handle": "sample9141"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/threads/user/posts?handle=sample9141",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "posts": [
+        {
+          "id": "sample0000000000000000000009205",
+          "pk": "900000000009206",
+          "user": {
+            "friendship_status": null,
+            "pk": "90000009140",
+            "profile_pic_url": "https://media.example.com/9207.jpg",
+            "username": "sample9141",
+            "id": "90000009140",
+            "transparency_label": null,
+            "transparency_product": null,
+            "transparency_product_enabled": false,
+            "is_verified": true,
+            "text_post_app_is_private": false,
+            "has_onboarded_to_text_post_app": true
+          },
+          "text_post_app_info": {
+            "show_header_follow": false,
+            "is_markup": false,
+            "custom_feed_preview_info": null,
+            "link_preview_attachment": null,
+            "linked_inline_media": null,
+            "special_effects_enabled_str": "",
+            "text_fragments": {
+              "fragments": [
+                {
+                  "fragment_type": "plaintext",
+                  "link_fragment": null,
+                  "mention_fragment": null,
+                  "plaintext": "Sample text 9208",
+                  "tag_fragment": null,
+                  "linkified_web_url": null
+                }
+              ]
+            },
+            "reshare_count": 39,
+            "direct_reply_count": 267,
+            "repost_count": 49,
+            "quote_count": 9,
+            "share_info": {
+              "quoted_attachment_author_attribution_allowed": true,
+              "quoted_attachment_post_unavailable": false,
+              "quoted_attachment_post": null,
+              "quoted_post": null,
+              "reposted_post": null
+            },
+            "reply_to_author": null,
+            "reply_control": "Sample text 9166",
+            "private_reply_partner": null,
+            "self_thread_count": 0,
+            "tag_header": {
+              "display_name": "Sample text 9209",
+              "id": "900000000009210"
+            },
+            "root_post_author": null,
+            "pinned_post_info": {
+              "is_pinned_to_parent_post": false,
+              "is_pinned_to_profile": false
+            },
+            "related_trends_info": null,
+            "is_reply": false,
+            "is_post_unavailable": false,
+            "post_unavailable_reason": null,
+            "hush_info": null
+          },
+          "is_paid_partnership": false,
+          "audio": null,
+          "caption": {
+            "text": "Sample text 9208",
+            "pk": "900000000009211",
+            "has_translation": null
+          },
+          "caption_is_edited": false,
+          "transcription_data": null,
+          "carousel_media": [
+            {
+              "accessibility_caption": null,
+              "has_audio": null,
+              "image_versions2": {
+                "candidates": [
+                  {
+                    "url": "https://media.example.com/9212.webp",
+                    "height": 1500,
+                    "width": 2000
+                  },
+                  {
+                    "url": "https://media.example.com/9213.webp",
+                    "height": 810,
+                    "width": 1080
+                  }
+                ]
+              },
+              "original_height": 1500,
+              "original_width": 2000,
+              "pk": "900000000009214",
+              "video_versions": null,
+              "id": "sample0000000000000000000009215",
+              "code": null
+            },
+            {
+              "accessibility_caption": null,
+              "has_audio": null,
+              "image_versions2": {
+                "candidates": [
+                  {
+                    "url": "https://media.example.com/9216.webp",
+                    "height": 1500,
+                    "width": 2000
+                  },
+                  {
+                    "url": "https://media.example.com/9217.webp",
+                    "height": 810,
+                    "width": 1080
+                  }
+                ]
+              },
+              "original_height": 1500,
+              "original_width": 2000,
+              "pk": "900000000009218",
+              "video_versions": null,
+              "id": "sample0000000000000000000009219",
+              "code": null
+            }
+          ],
+          "code": "sample09220",
+          "image_versions2": {
+            "candidates": [
+              {
+                "height": 1500,
+                "url": "https://media.example.com/9212.webp",
+                "width": 2000
+              },
+              {
+                "height": 810,
+                "url": "https://media.example.com/9213.webp",
+                "width": 1080
+              }
+            ]
+          },
+          "original_height": 1500,
+          "original_width": 2000,
+          "accessibility_caption": null,
+          "video_versions": null,
+          "has_audio": null,
+          "media_type": 8,
+          "caption_add_on": null,
+          "giphy_media_info": null,
+          "media_overlay_info": null,
+          "sharing_friction_info": {
+            "should_have_sharing_friction": false,
+            "sharing_friction_payload": null
+          },
+          "like_count": 1482,
+          "metaPlace": null,
+          "meta_place": null,
+          "gen_ai_detection_method": {
+            "detection_method": "NONE"
+          },
+          "taken_at": 1794267070,
+          "like_and_view_counts_disabled": false,
+          "url": "https://www.threads.com/@sample9141/post/sample09220"
+        },
+        {
+          "id": "sample0000000000000000000009221",
+          "pk": "900000000009222",
+          "user": {
+            "friendship_status": null,
+            "pk": "90000009140",
+            "profile_pic_url": "https://media.example.com/9207.jpg",
+            "username": "sample9141",
+            "id": "90000009140",
+            "transparency_label": null,
+            "transparency_product": null,
+            "transparency_product_enabled": false,
+            "is_verified": true,
+            "text_post_app_is_private": false,
+            "has_onboarded_to_text_post_app": true
+          },
+          "text_post_app_info": {
+            "show_header_follow": false,
+            "is_markup": false,
+            "custom_feed_preview_info": null,
+            "link_preview_attachment": null,
+            "linked_inline_media": null,
+            "special_effects_enabled_str": "",
+            "text_fragments": {
+              "fragments": [
+                {
+                  "fragment_type": "plaintext",
+                  "link_fragment": null,
+                  "mention_fragment": null,
+                  "plaintext": "Sample text 9223",
+                  "tag_fragment": null,
+                  "linkified_web_url": null
+                }
+              ]
+            },
+            "reshare_count": 124,
+            "direct_reply_count": 571,
+            "repost_count": 106,
+            "quote_count": 32,
+            "share_info": {
+              "quoted_attachment_author_attribution_allowed": true,
+              "quoted_attachment_post_unavailable": false,
+              "quoted_attachment_post": null,
+              "quoted_post": null,
+              "reposted_post": null
+            },
+            "reply_to_author": null,
+            "reply_control": "Sample text 9166",
+            "private_reply_partner": null,
+            "self_thread_count": 0,
+            "tag_header": {
+              "display_name": "Sample text 9224",
+              "id": "900000000009225"
+            },
+            "root_post_author": null,
+            "pinned_post_info": {
+              "is_pinned_to_parent_post": false,
+              "is_pinned_to_profile": false
+            },
+            "related_trends_info": null,
+            "is_reply": false,
+            "is_post_unavailable": false,
+            "post_unavailable_reason": null,
+            "hush_info": null
+          },
+          "is_paid_partnership": false,
+          "audio": null,
+          "caption": {
+            "text": "Sample text 9223",
+            "pk": "900000000009226",
+            "has_translation": null
+          },
+          "caption_is_edited": false,
+          "transcription_data": null,
+          "carousel_media": [
+            {
+              "accessibility_caption": null,
+              "has_audio": null,
+              "image_versions2": {
+                "candidates": [
+                  {
+                    "url": "https://media.example.com/9227.webp",
+                    "height": 2048,
+                    "width": 1639
+                  },
+                  {
+                    "url": "https://media.example.com/9228.webp",
+                    "height": 1350,
+                    "width": 1080
+                  }
+                ]
+              },
+              "original_height": 2048,
+              "original_width": 1639,
+              "pk": "900000000009229",
+              "video_versions": null,
+              "id": "sample0000000000000000000009230",
+              "code": null
+            },
+            {
+              "accessibility_caption": null,
+              "has_audio": null,
+              "image_versions2": {
+                "candidates": [
+                  {
+                    "url": "https://media.example.com/9231.webp",
+                    "height": 1856,
+                    "width": 946
+                  },
+                  {
+                    "url": "https://media.example.com/9232.webp",
+                    "height": 1413,
+                    "width": 720
+                  }
+                ]
+              },
+              "original_height": 1856,
+              "original_width": 946,
+              "pk": "900000000009233",
+              "video_versions": null,
+              "id": "sample0000000000000000000009234",
+              "code": null
+            }
+          ],
+          "code": "sample09235",
+          "image_versions2": {
+            "candidates": [
+              {
+                "height": 2048,
+                "url": "https://media.example.com/9227.webp",
+                "width": 1639
+              },
+              {
+                "height": 1350,
+                "url": "https://media.example.com/9228.webp",
+                "width": 1080
+              }
+            ]
+          },
+          "original_height": 2048,
+          "original_width": 1639,
+          "accessibility_caption": null,
+          "video_versions": null,
+          "has_audio": null,
+          "media_type": 8,
+          "caption_add_on": null,
+          "giphy_media_info": null,
+          "media_overlay_info": null,
+          "sharing_friction_info": {
+            "should_have_sharing_friction": false,
+            "sharing_friction_payload": null
+          },
+          "like_count": 2423,
+          "metaPlace": null,
+          "meta_place": null,
+          "gen_ai_detection_method": {
+            "detection_method": "NONE"
+          },
+          "taken_at": 1793988374,
+          "like_and_view_counts_disabled": false,
+          "url": "https://www.threads.com/@sample9141/post/sample09235"
+        },
+        {
+          "id": "sample0000000000000000000009236",
+          "pk": "900000000009237",
+          "user": {
+            "friendship_status": null,
+            "pk": "90000009140",
+            "profile_pic_url": "https://media.example.com/9207.jpg",
+            "username": "sample9141",
+            "id": "90000009140",
+            "transparency_label": null,
+            "transparency_product": null,
+            "transparency_product_enabled": false,
+            "is_verified": true,
+            "text_post_app_is_private": false,
+            "has_onboarded_to_text_post_app": true
+          },
+          "text_post_app_info": {
+            "show_header_follow": false,
+            "is_markup": false,
+            "custom_feed_preview_info": null,
+            "link_preview_attachment": null,
+            "linked_inline_media": null,
+            "special_effects_enabled_str": "",
+            "text_fragments": {
+              "fragments": [
+                {
+                  "fragment_type": "plaintext",
+                  "link_fragment": null,
+                  "mention_fragment": null,
+                  "plaintext": "Sample text 9238",
+                  "tag_fragment": null,
+                  "linkified_web_url": null
+                }
+              ]
+            },
+            "reshare_count": 66,
+            "direct_reply_count": 617,
+            "repost_count": 79,
+            "quote_count": 18,
+            "share_info": {
+              "quoted_attachment_author_attribution_allowed": true,
+              "quoted_attachment_post_unavailable": false,
+              "quoted_attachment_post": null,
+              "quoted_post": null,
+              "reposted_post": null
+            },
+            "reply_to_author": null,
+            "reply_control": "Sample text 9166",
+            "private_reply_partner": null,
+            "self_thread_count": 0,
+            "tag_header": {
+              "display_name": "Sample text 9239",
+              "id": "900000000009240"
+            },
+            "root_post_author": null,
+            "pinned_post_info": {
+              "is_pinned_to_parent_post": false,
+              "is_pinned_to_profile": false
+            },
+            "related_trends_info": null,
+            "is_reply": false,
+            "is_post_unavailable": false,
+            "post_unavailable_reason": null,
+            "hush_info": null
+          },
+          "is_paid_partnership": false,
+          "audio": null,
+          "caption": {
+            "text": "Sample text 9238",
+            "pk": "900000000009241",
+            "has_translation": null
+          },
+          "caption_is_edited": false,
+          "transcription_data": null,
+          "carousel_media": null,
+          "code": "sample09242",
+          "image_versions2": {
+            "candidates": []
+          },
+          "original_height": 612,
+          "original_width": 612,
+          "accessibility_caption": null,
+          "video_versions": null,
+          "has_audio": null,
+          "media_type": 19,
+          "caption_add_on": null,
+          "giphy_media_info": null,
+          "media_overlay_info": null,
+          "sharing_friction_info": {
+            "should_have_sharing_friction": false,
+            "sharing_friction_payload": null
+          },
+          "like_count": 1761,
+          "metaPlace": null,
+          "meta_place": null,
+          "gen_ai_detection_method": {
+            "detection_method": "NONE"
+          },
+          "taken_at": 1793903539,
+          "like_and_view_counts_disabled": false,
+          "url": "https://www.threads.com/@sample9141/post/sample09242"
+        }
+      ]
+    }
+  }
+}

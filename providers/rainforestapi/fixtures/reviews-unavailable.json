@@ -1,0 +1,27 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=reviews",
+  "recorded_at": "2026-12-03T06:15:01.142Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "amazon_domain": "amazon.com",
+      "asin": "B073JYC4XM"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=reviews&amazon_domain=amazon.com&asin=B073JYC4XM"
+  },
+  "response": {
+    "status": 503,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": false,
+        "message": "reviews request type is temporarily unavailable. You have not been charged for this request"
+      }
+    }
+  }
+}

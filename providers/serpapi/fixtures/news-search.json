@@ -1,0 +1,126 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_news",
+  "recorded_at": "2026-11-09T01:21:07.050Z",
+  "cut_from": {
+    "news_results": 100,
+    "menu_links": 9,
+    "related_topics": 7
+  },
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_news&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11e361c38823398611821",
+        "status": "Success",
+        "json_endpoint": "https://example.com/11502",
+        "markdown_endpoint": "https://example.com/11503",
+        "created_at": "Sample text 11504",
+        "processed_at": "Sample text 11504",
+        "google_news_url": "https://news.google.com/search?q=sample1570",
+        "raw_html_file": "https://example.com/11505",
+        "total_time_taken": 0.76
+      },
+      "search_parameters": {
+        "engine": "Sample text 11459",
+        "q": "Sample text 1568"
+      },
+      "news_results": [
+        {
+          "position": 1,
+          "title": "Sample text 11506",
+          "source": {
+            "name": "Sample text 11507",
+            "icon": "https://media.example.com/11508",
+            "authors": ["Sample text 11509"]
+          },
+          "link": "https://example.com/11510",
+          "thumbnail": "https://media.example.com/11511.jpg",
+          "thumbnail_small": "https://news.google.com/api/sample11465/sample000000000000000000000000000000000000000000000000000011512",
+          "date": "Sample text 11513",
+          "iso_date": "2026-11-08T12:00:00Z"
+        },
+        {
+          "position": 2,
+          "title": "Sample text 11514",
+          "source": {
+            "name": "Sample text 11515",
+            "icon": "https://media.example.com/11516"
+          },
+          "link": "https://example.com/11517",
+          "thumbnail": "https://media.example.com/11518.webp",
+          "thumbnail_small": "https://news.google.com/api/sample11465/sample000000000000000000000000000000000000000000000000000011519",
+          "date": "Sample text 11520",
+          "iso_date": "2026-11-07T10:17:08Z"
+        },
+        {
+          "position": 3,
+          "title": "Sample text 11521",
+          "source": {
+            "name": "Sample text 5975",
+            "icon": "https://media.example.com/11522",
+            "authors": ["Sample text 11523"]
+          },
+          "link": "https://example.com/11524",
+          "thumbnail": "https://media.example.com/11525.jpg",
+          "thumbnail_small": "https://news.google.com/api/sample11465/sample00000000000000000000000000000000000000000000000000000000011526",
+          "date": "Sample text 11527",
+          "iso_date": "2026-11-08T18:26:33Z"
+        }
+      ],
+      "menu_links": [
+        {
+          "title": "Sample text 11528",
+          "topic_token": "Sample text 11529",
+          "serpapi_link": "https://example.com/11530"
+        },
+        {
+          "title": "Sample text 11531",
+          "topic_token": "Sample text 11532",
+          "serpapi_link": "https://example.com/11533"
+        },
+        {
+          "title": "Sample text 11534",
+          "topic_token": "Sample text 11491",
+          "serpapi_link": "https://example.com/11535"
+        }
+      ],
+      "related_topics": [
+        {
+          "topic_token": "Sample text 11536",
+          "serpapi_link": "https://example.com/11537",
+          "title": "Sample text 11538"
+        },
+        {
+          "topic_token": "Sample text 11539",
+          "serpapi_link": "https://example.com/11540",
+          "title": "Sample text 11495"
+        },
+        {
+          "topic_token": "Sample text 11541",
+          "serpapi_link": "https://example.com/11542",
+          "title": "Sample text 11543"
+        }
+      ],
+      "related_publications": [
+        {
+          "publication_token": "Sample text 11544",
+          "serpapi_link": "https://example.com/11545",
+          "title": "Sample text 11546",
+          "thumbnail": "https://media.example.com/11547"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "operation": "GET api.justoneapi.com/api/xiaohongshu/search-user/v2",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "keyword": "咖啡",
+      "page": 1
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/xiaohongshu/search-user/v2?keyword=%E5%92%96%E5%95%A1&page=1",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "users": [
+          {
+            "sub_title": "Sample text 5622",
+            "name": "Sample text 2753",
+            "desc": "Sample text 5623",
+            "image": "https://media.example.com/5624",
+            "followed": false,
+            "show_red_official_verify_icon": false,
+            "red_official_verified": false,
+            "self": false,
+            "reason": "",
+            "id": "sample000000000000005625",
+            "red_id": "90000005626",
+            "red_official_verify_type": 0,
+            "link": "Sample text 5627"
+          },
+          {
+            "followed": false,
+            "show_red_official_verify_icon": false,
+            "red_official_verified": false,
+            "image": "https://media.example.com/5628",
+            "red_id": "900005629",
+            "red_official_verify_type": 0,
+            "self": false,
+            "link": "Sample text 5630",
+            "sub_title": "Sample text 5631",
+            "reason": "",
+            "id": "sample000000000000005632",
+            "name": "Sample text 2753",
+            "desc": "Sample text 5633"
+          },
+          {
+            "image": "https://media.example.com/5634",
+            "red_id": "90000005635",
+            "red_official_verified": false,
+            "self": false,
+            "sub_title": "Sample text 5636",
+            "reason": "",
+            "id": "sample000000000000005637",
+            "followed": false,
+            "red_official_verify_type": 0,
+            "show_red_official_verify_icon": false,
+            "link": "Sample text 5638",
+            "name": "Sample text 2753",
+            "desc": "Sample text 5639"
+          }
+        ],
+        "filters": [
+          {
+            "invisible": true,
+            "type": "single",
+            "name": "Sample text 5640",
+            "id": "sample5641",
+            "group_show_type": 0,
+            "filter_tags": [
+              {
+                "id": "sample4555",
+                "origin_text": "",
+                "icon_url_night": "",
+                "icon_tail_url": "",
+                "icon_tail_url_night": "",
+                "sub_filters_select_type": "",
+                "sub_filters": null,
+                "name": "Sample text 5642",
+                "icon_url": "",
+                "need_location_info": false
+              },
+              {
+                "id": "sample5643",
+                "origin_text": "",
+                "icon_url": "",
+                "icon_tail_url": "",
+                "icon_tail_url_night": "",
+                "sub_filters": null,
+                "name": "Sample text 5644",
+                "icon_url_night": "",
+                "need_location_info": false,
+                "sub_filters_select_type": ""
+              }
+            ],
+            "word_request_id": "sample00000000000000000000005645"
+          },
+          {
+            "id": "sample5646",
+            "group_show_type": 0,
+            "filter_tags": [
+              {
+                "name": "Sample text 5642",
+                "origin_text": "",
+                "icon_url": "",
+                "icon_tail_url_night": "",
+                "need_location_info": false,
+                "id": "sample4555",
+                "icon_url_night": "",
+                "icon_tail_url": "",
+                "sub_filters_select_type": "",
+                "sub_filters": null
+              },
+              {
+                "id": "sample005647",
+                "icon_tail_url_night": "",
+                "need_location_info": false,
+                "sub_filters": null,
+                "name": "Sample text 5648",
+                "origin_text": "",
+                "icon_url": "",
+                "icon_url_night": "",
+                "icon_tail_url": "",
+                "sub_filters_select_type": ""
+              }
+            ],
+            "word_request_id": "sample00000000000000000000005649",
+            "invisible": true,
+            "type": "single",
+            "name": "Sample text 5650"
+          }
+        ]
+      },
+      "message": null,
+      "recordTime": "2026-11-20T19:00:20.186911227",
+      "requestId": "sample00000000000000000000005651",
+      "requestParams": {
+        "query": {
+          "keyword": "Sample text 2753",
+          "page": "1"
+        },
+        "body": null
+      }
+    }
+  }
+}

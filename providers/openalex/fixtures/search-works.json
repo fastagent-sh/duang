@@ -1,0 +1,390 @@
+{
+  "operation": "GET api.openalex.org/works",
+  "recorded_at": "2026-11-12T04:18:43.256Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "search": "attention is all you need",
+      "per_page": 3,
+      "select": "id,doi,display_name,publication_year,cited_by_count,authorships"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/works?search=attention+is+all+you+need&per_page=3&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "meta": {
+        "count": 3437898,
+        "db_response_time_ms": 508,
+        "page": 1,
+        "per_page": 3,
+        "groups_count": null,
+        "x_query": {
+          "oql": "Sample text 6293",
+          "x_new_oql": "Sample text 6293",
+          "oqo": {
+            "get_rows": "Sample text 6232",
+            "filter_rows": [
+              {
+                "column_id": "fulltext.search",
+                "value": "Sample text 6294",
+                "operator": "Sample text 6242"
+              }
+            ]
+          },
+          "url": "Sample text 6295",
+          "order": "Sample text 6244",
+          "order_default": true
+        },
+        "cost_usd": 0.001
+      },
+      "results": [
+        {
+          "id": "https://openalex.org/W2626778328",
+          "doi": "https://doi.org/sample6296/sample0000006297",
+          "display_name": "Sample text 6298",
+          "publication_year": 2017,
+          "cited_by_count": 136165,
+          "authorships": [
+            {
+              "author_position": "Sample text 995",
+              "author": {
+                "id": "https://openalex.org/A5103024730",
+                "display_name": "Sample text 6299",
+                "orcid": "https://example.com/6300",
+                "observed_orcids": ["https://example.com/6300"]
+              },
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I1291425158",
+                  "display_name": "Sample text 6301",
+                  "ror": "https://example.com/6302",
+                  "country_code": "US",
+                  "type": "company",
+                  "lineage": [
+                    "https://example.com/6303",
+                    "https://example.com/6304"
+                  ]
+                }
+              ],
+              "countries": ["US"],
+              "is_corresponding": false,
+              "raw_author_name": "sample00006305",
+              "raw_affiliation_strings": [
+                "Sample text 6306",
+                "Sample text 6307"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Sample text 6306",
+                  "institution_ids": ["https://openalex.org/I1291425158"]
+                },
+                {
+                  "raw_affiliation_string": "Sample text 6307",
+                  "institution_ids": ["https://openalex.org/I1291425158"]
+                }
+              ]
+            },
+            {
+              "author_position": "Sample text 6308",
+              "author": {
+                "id": "https://openalex.org/A5021878400",
+                "display_name": "Sample text 6309",
+                "orcid": null,
+                "observed_orcids": []
+              },
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I1291425158",
+                  "display_name": "Sample text 6301",
+                  "ror": "https://example.com/6302",
+                  "country_code": "US",
+                  "type": "company",
+                  "lineage": [
+                    "https://example.com/6303",
+                    "https://example.com/6304"
+                  ]
+                }
+              ],
+              "countries": ["US"],
+              "is_corresponding": false,
+              "raw_author_name": "sample006310",
+              "raw_affiliation_strings": [
+                "Sample text 6306",
+                "Sample text 6307"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Sample text 6306",
+                  "institution_ids": ["https://openalex.org/I1291425158"]
+                },
+                {
+                  "raw_affiliation_string": "Sample text 6307",
+                  "institution_ids": ["https://openalex.org/I1291425158"]
+                }
+              ]
+            },
+            {
+              "author_position": "Sample text 6308",
+              "author": {
+                "id": "https://openalex.org/A5005777963",
+                "display_name": "Sample text 6311",
+                "orcid": null,
+                "observed_orcids": []
+              },
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I1174212",
+                  "display_name": "Sample text 6312",
+                  "ror": "https://example.com/6313",
+                  "country_code": "US",
+                  "type": "education",
+                  "lineage": ["https://example.com/6314"]
+                },
+                {
+                  "id": "https://openalex.org/I1291425158",
+                  "display_name": "Sample text 6301",
+                  "ror": "https://example.com/6302",
+                  "country_code": "US",
+                  "type": "company",
+                  "lineage": [
+                    "https://example.com/6303",
+                    "https://example.com/6304"
+                  ]
+                }
+              ],
+              "countries": ["US"],
+              "is_corresponding": false,
+              "raw_author_name": "sample06315",
+              "raw_affiliation_strings": [
+                "Sample text 6316",
+                "Sample text 6317"
+              ],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Sample text 6316",
+                  "institution_ids": ["https://openalex.org/I1291425158"]
+                },
+                {
+                  "raw_affiliation_string": "Sample text 6317",
+                  "institution_ids": ["https://openalex.org/I1174212"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/W3163652268",
+          "doi": "https://doi.org/sample6318/sample000000000000006319",
+          "display_name": "Sample text 6320",
+          "publication_year": 2021,
+          "cited_by_count": 757,
+          "authorships": [
+            {
+              "author_position": "Sample text 995",
+              "author": {
+                "id": "https://openalex.org/A5023830739",
+                "display_name": "Sample text 6321",
+                "orcid": "https://example.com/6322",
+                "observed_orcids": ["https://example.com/6322"]
+              },
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I4210164802",
+                  "display_name": "Sample text 6323",
+                  "ror": "https://example.com/6324",
+                  "country_code": "CA",
+                  "type": "facility",
+                  "lineage": ["https://example.com/6325"]
+                }
+              ],
+              "countries": ["CA"],
+              "is_corresponding": false,
+              "raw_author_name": "sample06326",
+              "raw_affiliation_strings": ["Sample text 6327"],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Sample text 6327",
+                  "institution_ids": ["https://openalex.org/I4210164802"]
+                }
+              ]
+            },
+            {
+              "author_position": "Sample text 6308",
+              "author": {
+                "id": "https://openalex.org/A5040811098",
+                "display_name": "Sample text 6328",
+                "orcid": "https://example.com/6329",
+                "observed_orcids": [
+                  "https://example.com/6329",
+                  "https://example.com/6330"
+                ]
+              },
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I4210164802",
+                  "display_name": "Sample text 6323",
+                  "ror": "https://example.com/6324",
+                  "country_code": "CA",
+                  "type": "facility",
+                  "lineage": ["https://example.com/6325"]
+                }
+              ],
+              "countries": ["CA"],
+              "is_corresponding": false,
+              "raw_author_name": "sample000006331",
+              "raw_affiliation_strings": ["Sample text 6327"],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Sample text 6327",
+                  "institution_ids": ["https://openalex.org/I4210164802"]
+                }
+              ]
+            },
+            {
+              "author_position": "Sample text 6308",
+              "author": {
+                "id": "https://openalex.org/A5047682990",
+                "display_name": "Sample text 6332",
+                "orcid": "https://example.com/6333",
+                "observed_orcids": ["https://example.com/6333"]
+              },
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I122534668",
+                  "display_name": "Sample text 6334",
+                  "ror": "https://example.com/6335",
+                  "country_code": "IT",
+                  "type": "education",
+                  "lineage": ["https://example.com/6336"]
+                }
+              ],
+              "countries": ["IT"],
+              "is_corresponding": false,
+              "raw_author_name": "sample000006337",
+              "raw_affiliation_strings": ["Sample text 6338"],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Sample text 6338",
+                  "institution_ids": ["https://openalex.org/I122534668"]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "https://openalex.org/W2997150500",
+          "doi": "https://doi.org/sample6339/sample0000006340",
+          "display_name": "Sample text 6341",
+          "publication_year": 2020,
+          "cited_by_count": 353,
+          "authorships": [
+            {
+              "author_position": "Sample text 995",
+              "author": {
+                "id": "https://openalex.org/A5031461471",
+                "display_name": "Sample text 6342",
+                "orcid": "https://example.com/6343",
+                "observed_orcids": ["https://example.com/6343"]
+              },
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I139264467",
+                  "display_name": "Sample text 6344",
+                  "ror": "https://example.com/6345",
+                  "country_code": "KR",
+                  "type": "education",
+                  "lineage": ["https://example.com/6346"]
+                }
+              ],
+              "countries": ["KR"],
+              "is_corresponding": false,
+              "raw_author_name": "sample0006347",
+              "raw_affiliation_strings": ["Sample text 6344"],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Sample text 6344",
+                  "institution_ids": ["https://openalex.org/I139264467"]
+                }
+              ]
+            },
+            {
+              "author_position": "Sample text 6308",
+              "author": {
+                "id": "https://openalex.org/A5101422101",
+                "display_name": "Sample text 6348",
+                "orcid": "https://example.com/6349",
+                "observed_orcids": ["https://example.com/6349"]
+              },
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I139264467",
+                  "display_name": "Sample text 6344",
+                  "ror": "https://example.com/6345",
+                  "country_code": "KR",
+                  "type": "education",
+                  "lineage": ["https://example.com/6346"]
+                }
+              ],
+              "countries": ["KR"],
+              "is_corresponding": false,
+              "raw_author_name": "sample6350",
+              "raw_affiliation_strings": ["Sample text 6344"],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Sample text 6344",
+                  "institution_ids": ["https://openalex.org/I139264467"]
+                }
+              ]
+            },
+            {
+              "author_position": "Sample text 6308",
+              "author": {
+                "id": "https://openalex.org/A5006594639",
+                "display_name": "Sample text 6351",
+                "orcid": "https://example.com/6352",
+                "observed_orcids": ["https://example.com/6352"]
+              },
+              "institutions": [
+                {
+                  "id": "https://openalex.org/I139264467",
+                  "display_name": "Sample text 6344",
+                  "ror": "https://example.com/6345",
+                  "country_code": "KR",
+                  "type": "education",
+                  "lineage": ["https://example.com/6346"]
+                }
+              ],
+              "countries": ["KR"],
+              "is_corresponding": false,
+              "raw_author_name": "sample06353",
+              "raw_affiliation_strings": ["Sample text 6344"],
+              "raw_orcid": null,
+              "affiliations": [
+                {
+                  "raw_affiliation_string": "Sample text 6344",
+                  "institution_ids": ["https://openalex.org/I139264467"]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "group_by": []
+    }
+  }
+}

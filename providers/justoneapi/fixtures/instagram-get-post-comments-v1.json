@@ -1,0 +1,296 @@
+{
+  "operation": "GET api.justoneapi.com/api/instagram/get-post-comments/v1",
+  "recorded_at": "2026-12-06",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "code": "sample04147"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/instagram/get-post-comments/v1?code=sample04147",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "can_view_more_preview_comments": false,
+        "caption": {
+          "bit_flags": 0,
+          "content_type": "comment",
+          "created_at": 1794076543,
+          "created_at_for_fb_app": 1794076543,
+          "created_at_utc": 1794076543,
+          "did_report_as_spam": false,
+          "is_covered": false,
+          "is_created_by_media_owner": true,
+          "is_ranked_comment": true,
+          "media_id": "900000000004109",
+          "pk": "900000000004110",
+          "private_reply_status": 0,
+          "share_enabled": true,
+          "status": "Active",
+          "strong_id__": "18080452190734571",
+          "text": "Sample text 4111",
+          "type": 1,
+          "user": {
+            "fbid_v2": "17841401474538262",
+            "full_name": "NASA",
+            "id": "900000111",
+            "is_private": false,
+            "is_unpublished": false,
+            "is_verified": true,
+            "pk": 900000111,
+            "pk_id": "900000111",
+            "profile_pic_id": "sample00000000000000000004112",
+            "profile_pic_url": "https://media.example.com/4113.jpg",
+            "strong_id__": "900000111",
+            "username": "sample4114"
+          },
+          "user_id": 900000111
+        },
+        "caption_is_edited": false,
+        "comment_count": 1804,
+        "comment_cover_pos": "Sample text 4115",
+        "comment_filter_param": "Sample text 4116",
+        "comment_likes_enabled": true,
+        "comments": [
+          {
+            "bit_flags": 0,
+            "child_comment_count": 8,
+            "comment_index": 0,
+            "comment_like_count": 250,
+            "content_type": "comment",
+            "created_at": 1794077006,
+            "created_at_for_fb_app": 1794077006,
+            "created_at_utc": 1794077006,
+            "did_report_as_spam": false,
+            "has_liked_comment": false,
+            "has_disliked_comment": false,
+            "has_more_head_child_comments": true,
+            "has_more_tail_child_comments": false,
+            "inline_composer_display_condition": "Sample text 4117",
+            "is_covered": false,
+            "is_liked_by_media_owner": true,
+            "is_pinned": true,
+            "is_photo_comments_enabled_for_comment_author": false,
+            "is_text_editable": false,
+            "is_edited": false,
+            "meta_ai_comment_type": "NONE",
+            "is_ranked_comment": true,
+            "keywords_data": [],
+            "liked_by_media_coauthors": [],
+            "other_preview_users": [],
+            "media_id": "900000000004109",
+            "num_head_child_comments": 8,
+            "pk": "900000000004118",
+            "preview_child_comments": [],
+            "private_reply_status": 0,
+            "share_enabled": true,
+            "status": "Active",
+            "strong_id__": "18108637442119066",
+            "text": "Sample text 4119",
+            "type": 0,
+            "user": {
+              "fbid_v2": "90000000000000112",
+              "full_name": "Sample text 4120",
+              "id": "9000000113",
+              "is_mentionable": true,
+              "is_private": false,
+              "is_verified": false,
+              "latest_reel_media": 0,
+              "pk": "9000000113",
+              "pk_id": "9000000113",
+              "profile_pic_id": "sample000000000000000000004121",
+              "profile_pic_url": "https://media.example.com/4122.jpg",
+              "strong_id__": "9000000113",
+              "username": "sample00004123",
+              "aigm_account_label_info": {
+                "is_enabled": false,
+                "is_auto_detected": false,
+                "is_manually_enabled": false
+              },
+              "qe_use_smaller_comment_like_tap_target": false
+            },
+            "user_id": "9000000113"
+          },
+          {
+            "bit_flags": 0,
+            "child_comment_count": 19,
+            "comment_index": 1,
+            "comment_like_count": 1243,
+            "content_type": "comment",
+            "created_at": 1794076847,
+            "created_at_for_fb_app": 1794076847,
+            "created_at_utc": 1794076847,
+            "did_report_as_spam": false,
+            "has_liked_comment": false,
+            "has_disliked_comment": false,
+            "has_more_head_child_comments": true,
+            "has_more_tail_child_comments": false,
+            "inline_composer_display_condition": "Sample text 4117",
+            "is_covered": false,
+            "is_liked_by_media_owner": true,
+            "is_pinned": true,
+            "is_photo_comments_enabled_for_comment_author": false,
+            "is_text_editable": false,
+            "is_edited": false,
+            "meta_ai_comment_type": "NONE",
+            "is_ranked_comment": true,
+            "keywords_data": [],
+            "liked_by_media_coauthors": [],
+            "other_preview_users": [],
+            "media_id": "900000000004109",
+            "num_head_child_comments": 19,
+            "pk": "900000000004124",
+            "preview_child_comments": [],
+            "private_reply_status": 0,
+            "share_enabled": true,
+            "status": "Active",
+            "strong_id__": "17901972918673496",
+            "text": "Sample text 4125",
+            "type": 0,
+            "user": {
+              "fbid_v2": "90000000000000114",
+              "full_name": "Sample text 4126",
+              "id": "900000115",
+              "is_mentionable": true,
+              "is_private": false,
+              "is_verified": false,
+              "latest_reel_media": 0,
+              "pk": 900000116,
+              "pk_id": "900000115",
+              "profile_pic_id": "sample00000000000000000004127",
+              "profile_pic_url": "https://media.example.com/4128.jpg",
+              "strong_id__": "900000115",
+              "username": "sample00004129",
+              "aigm_account_label_info": {
+                "is_enabled": false,
+                "is_auto_detected": false,
+                "is_manually_enabled": false
+              },
+              "qe_use_smaller_comment_like_tap_target": false
+            },
+            "user_id": 900000116
+          },
+          {
+            "bit_flags": 0,
+            "child_comment_count": 0,
+            "comment_index": 2,
+            "comment_like_count": 2,
+            "content_type": "comment",
+            "created_at": 1796308341,
+            "created_at_for_fb_app": 1796308341,
+            "created_at_utc": 1796308341,
+            "did_report_as_spam": false,
+            "has_liked_comment": false,
+            "has_disliked_comment": false,
+            "inline_composer_display_condition": "Sample text 4117",
+            "is_covered": false,
+            "is_photo_comments_enabled_for_comment_author": false,
+            "is_text_editable": false,
+            "is_edited": false,
+            "meta_ai_comment_type": "NONE",
+            "is_ranked_comment": true,
+            "keywords_data": [],
+            "liked_by_media_coauthors": [],
+            "other_preview_users": [],
+            "media_id": "900000000004109",
+            "pk": "900000000004130",
+            "preview_child_comments": [],
+            "private_reply_status": 0,
+            "share_enabled": true,
+            "status": "Active",
+            "strong_id__": "18178950070459051",
+            "text": "Sample text 4131",
+            "type": 0,
+            "user": {
+              "fbid_v2": "90000000000000117",
+              "full_name": "Sample text 4132",
+              "id": "90000000118",
+              "is_mentionable": false,
+              "is_private": false,
+              "is_verified": false,
+              "latest_reel_media": 0,
+              "pk": "90000000118",
+              "pk_id": "90000000118",
+              "profile_pic_id": "sample0000000000000000000004133",
+              "profile_pic_url": "https://media.example.com/4134.jpg",
+              "strong_id__": "90000000118",
+              "username": "sample00004135",
+              "aigm_account_label_info": {
+                "is_enabled": false,
+                "is_auto_detected": false,
+                "is_manually_enabled": false
+              },
+              "qe_use_smaller_comment_like_tap_target": false
+            },
+            "user_id": "90000000118"
+          }
+        ],
+        "has_more_comments": false,
+        "has_more_headload_comments": true,
+        "initiate_at_top": true,
+        "insert_new_comment_to_top": true,
+        "is_ranked": true,
+        "liked_by_media_owner_badge_enabled": true,
+        "media_header_display": "none",
+        "next_min_id": "sample000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004136",
+        "pinned_comment_count": 2,
+        "quick_response_emojis": [
+          {
+            "unicode": "Sample text 4137"
+          },
+          {
+            "unicode": "Sample text 4138"
+          },
+          {
+            "unicode": "Sample text 4139"
+          },
+          {
+            "unicode": "Sample text 4140"
+          },
+          {
+            "unicode": "Sample text 4141"
+          },
+          {
+            "unicode": "Sample text 4142"
+          },
+          {
+            "unicode": "Sample text 4143"
+          },
+          {
+            "unicode": "Sample text 4144"
+          }
+        ],
+        "scroll_behavior": 1,
+        "threading_enabled": true,
+        "filter_options": [],
+        "sort_options": [],
+        "should_render_upsell": false,
+        "foundation_improvements_enabled": true,
+        "geoblocked_comment_notices": [],
+        "has_more_headload_fb_comments": false,
+        "fb_comments": [],
+        "ai_topic_filters": [],
+        "status": "ok",
+        "_rid": "Sample text 4145"
+      },
+      "message": null,
+      "recordTime": "2026-12-06T19:36:23.90169073",
+      "requestId": "sample00000000000000000000004146",
+      "requestParams": {
+        "query": {
+          "code": "sample04147"
+        },
+        "body": null
+      }
+    }
+  }
+}

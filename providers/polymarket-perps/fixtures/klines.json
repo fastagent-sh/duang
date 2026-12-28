@@ -1,0 +1,32 @@
+{
+  "operation": "GET api.perpetuals.polymarket.com/v1/info/klines",
+  "recorded_at": "2026-11-12T06:18:53.772Z",
+  "cut_from": {
+    "data": 18
+  },
+  "input": {
+    "query": {
+      "instrument_id": 1,
+      "interval": "1h",
+      "start_timestamp": 1794400000000
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.perpetuals.polymarket.com/v1/info/klines?instrument_id=1&interval=1h&start_timestamp=1794400000000"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": [
+        [1794398400000, "7589.5", "7591.6", "7588.5", "7591.6", "0.85634", 7],
+        [1794402000000, "7586", "7594.4", "7586", "7592.4", "4.21991", 14],
+        [1794405600000, "7594.3", "7600", "7575.8", "7587.7", "12.35216", 36]
+      ],
+      "more": false
+    }
+  }
+}

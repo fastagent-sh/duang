@@ -1,0 +1,30 @@
+{
+  "operation": "POST scrape.serper.dev/",
+  "recorded_at": "2026-11-16T15:20:42.082Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://example.com"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://scrape.serper.dev/",
+    "body": {
+      "url": "https://example.com"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "text": "Sample text 1804",
+      "metadata": {
+        "title": "Sample text 825"
+      },
+      "credits": 2
+    }
+  }
+}

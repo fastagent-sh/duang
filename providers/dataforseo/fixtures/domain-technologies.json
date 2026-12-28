@@ -1,0 +1,110 @@
+{
+  "operation": "POST api.dataforseo.com/v3/domain_analytics/technologies/domain_technologies/live",
+  "recorded_at": "2026-11-17T03:07:17.415Z",
+  "cut_from": {
+    "tasks[0].path": 5,
+    "tasks[0].result[0].technologies.web_development.javascript_libraries": 4
+  },
+  "input": {
+    "body": [
+      {
+        "target": "dataforseo.com"
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/domain_analytics/technologies/domain_technologies/live",
+    "body": [
+      {
+        "target": "dataforseo.com"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1285",
+      "cost": 0.012,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11170307-3113-0483-0000-be999c9ae778",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1286",
+          "cost": 0.012,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1287"],
+          "data": {
+            "api": "Sample text 1287",
+            "function": "Sample text 1288",
+            "se": "Sample text 1289",
+            "target": "Sample text 1266"
+          },
+          "result": [
+            {
+              "type": "domain_technology_item",
+              "domain": "dataforseo.com",
+              "title": "Sample text 1290",
+              "description": "Sample text 1291",
+              "meta_keywords": ["Sample text 1292"],
+              "domain_rank": 361,
+              "last_visited": "Sample text 1293",
+              "country_iso_code": "US",
+              "language_code": "en",
+              "content_language_code": "en",
+              "phone_numbers": ["+15550100000"],
+              "emails": ["jane.doe@example.com"],
+              "social_graph_urls": null,
+              "technologies": {
+                "servers": {
+                  "cdn": ["Sample text 1294"],
+                  "web_servers": ["Sample text 1295"],
+                  "reverse_proxies": ["Sample text 1295"],
+                  "databases": ["Sample text 1296"]
+                },
+                "analytics": {
+                  "tag_managers": ["Sample text 1297"]
+                },
+                "web_development": {
+                  "javascript_libraries": [
+                    "Sample text 1298",
+                    "Sample text 1299"
+                  ],
+                  "page_builders": ["Sample text 1300"],
+                  "programming_languages": ["PHP"]
+                },
+                "add_ons": {
+                  "wordpress_plugins": ["Sample text 1301", "Sample text 1300"]
+                },
+                "content": {
+                  "photo_galleries": ["Sample text 1301"],
+                  "cms": ["Sample text 1302"],
+                  "blogs": ["Sample text 1302"]
+                },
+                "media": {
+                  "photo_galleries": ["Sample text 1301"]
+                },
+                "marketing": {
+                  "marketing_automation": ["Sample text 1303"],
+                  "email": ["Sample text 1303"]
+                },
+                "communication": {
+                  "email": ["Sample text 1303"]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

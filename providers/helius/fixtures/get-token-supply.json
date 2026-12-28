@@ -1,0 +1,45 @@
+{
+  "operation": "POST mainnet.helius-rpc.com/:getTokenSupply",
+  "recorded_at": "2026-11-17T01:52:25.893Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getTokenSupply",
+      "params": ["EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://mainnet.helius-rpc.com/",
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getTokenSupply",
+      "params": ["EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "result": {
+        "context": {
+          "apiVersion": "4.4.1",
+          "slot": 470356164
+        },
+        "value": {
+          "amount": "9385708173682114",
+          "decimals": 6,
+          "uiAmount": 9385708173.682114,
+          "uiAmountString": "9385708173.682114"
+        }
+      },
+      "id": 1
+    }
+  }
+}

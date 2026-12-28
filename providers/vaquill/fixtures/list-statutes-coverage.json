@@ -1,0 +1,304 @@
+{
+  "operation": "GET api.vaquill.ai/api/v1/us/statutes/coverage",
+  "recorded_at": "2026-11-20T06:32:52.293Z",
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.vaquill.ai/api/v1/us/statutes/coverage"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": {
+        "corpusTypes": [
+          {
+            "token": "USC",
+            "description": "Sample text 16160",
+            "scope": "Sample text 16161",
+            "browsable": true,
+            "scopeNote": null,
+            "sourceScopeNotes": {}
+          },
+          {
+            "token": "Sample text 16162",
+            "description": "Sample text 16163",
+            "scope": "Sample text 16161",
+            "browsable": false,
+            "scopeNote": null,
+            "sourceScopeNotes": {}
+          },
+          {
+            "token": "CFR",
+            "description": "Sample text 16164",
+            "scope": "Sample text 16161",
+            "browsable": true,
+            "scopeNote": null,
+            "sourceScopeNotes": {}
+          }
+        ],
+        "jurisdictions": [
+          {
+            "code": "federal",
+            "name": "Sample text 16165",
+            "kind": "federal",
+            "sectionCount": 1693275,
+            "hasData": true,
+            "statusBreakdown": {
+              "AGENCY_ADJUDICATION": {
+                "inForce": 102905,
+                "superseded": 80,
+                "terminated": 185
+              },
+              "FEDERAL_REGISTER": {
+                "inForce": 120008,
+                "proposed": 77061,
+                "superseded": 79
+              },
+              "US_TREATY": {
+                "inForce": 135312
+              },
+              "CFR_ANNUAL": {
+                "superseded": 312132
+              },
+              "CFR": {
+                "inForce": 222205,
+                "reserved": 189,
+                "vacant": 1
+              },
+              "STATUTE_COMPILATION": {
+                "inForce": 80343,
+                "omitted": 25,
+                "repealed": 71,
+                "superseded": 8
+              },
+              "SESSION_LAW": {
+                "enacted": 424148,
+                "superseded": 5530
+              },
+              "USC": {
+                "inForce": 51009,
+                "omitted": 2043,
+                "renumbered": 367,
+                "repealed": 5143,
+                "reserved": 14,
+                "transferred": 1913,
+                "vacant": 17
+              },
+              "AGENCY_GUIDANCE": {
+                "inForce": 45787,
+                "nonPrecedential": 45407,
+                "repealed": 15,
+                "rescinded": 283,
+                "reserved": 112,
+                "superseded": 5475,
+                "vacated": 3,
+                "withdrawn": 33
+              },
+              "FEDERAL_BILL": {
+                "proposed": 19807
+              },
+              "FEDERAL_REGISTER_NOTICE": {
+                "published": 20675
+              },
+              "EXECUTIVE_ACTION": {
+                "inForce": 3699
+              },
+              "US_TAX_TREATY": {
+                "inForce": 173
+              },
+              "FEDERAL_LOCAL_RULES": {
+                "inForce": 5936,
+                "repealed": 138,
+                "reserved": 160
+              },
+              "USC_ANNUAL": {
+                "inForce": 153,
+                "omitted": 6,
+                "renumbered": 1,
+                "repealed": 260,
+                "superseded": 702,
+                "transferred": 1
+              },
+              "FEDERAL_RULES": {
+                "inForce": 1112,
+                "repealed": 12,
+                "transferred": 6
+              },
+              "SENTENCING_GUIDELINES": {
+                "deleted": 133,
+                "enacted": 836,
+                "inForce": 313,
+                "superseded": 1
+              },
+              "FEDERAL_RULES_ANNUAL": {
+                "superseded": 1125
+              },
+              "CONSTITUTION": {
+                "inForce": 71,
+                "repealed": 3
+              },
+              "FEDERAL_RULES_PROPOSED": {
+                "proposed": 39,
+                "superseded": 7,
+                "withdrawn": 3
+              }
+            },
+            "corpora": {
+              "CFR_ANNUAL": 312132,
+              "SESSION_LAW": 429678,
+              "CFR": 222395,
+              "US_TREATY": 135312,
+              "FEDERAL_REGISTER": 197148,
+              "STATUTE_COMPILATION": 80447,
+              "AGENCY_ADJUDICATION": 103170,
+              "USC": 60506,
+              "AGENCY_GUIDANCE": 97115,
+              "FEDERAL_REGISTER_NOTICE": 20675,
+              "FEDERAL_LOCAL_RULES": 6234,
+              "EXECUTIVE_ACTION": 3699,
+              "SENTENCING_GUIDELINES": 1283,
+              "FEDERAL_RULES": 1130,
+              "FEDERAL_RULES_ANNUAL": 1125,
+              "USC_ANNUAL": 1123,
+              "US_TAX_TREATY": 173,
+              "CONSTITUTION": 74,
+              "FEDERAL_BILL": 19807,
+              "FEDERAL_RULES_PROPOSED": 49
+            }
+          },
+          {
+            "code": "ca",
+            "name": "Sample text 810",
+            "kind": "state",
+            "sectionCount": 248615,
+            "hasData": true,
+            "statusBreakdown": {
+              "REGULATION": {
+                "expired": 1,
+                "inForce": 58872,
+                "renumbered": 3081,
+                "repealed": 12569,
+                "reserved": 261,
+                "transferred": 1
+              },
+              "STATE": {
+                "inForce": 161395,
+                "repealed": 66,
+                "superseded": 18
+              },
+              "STATE_RULES": {
+                "inForce": 3861,
+                "renumbered": 1,
+                "repealed": 146,
+                "reserved": 299
+              },
+              "STATE_REGISTER": {
+                "published": 5161
+              },
+              "STATE_AGENCY_GUIDANCE": {
+                "inForce": 465,
+                "rescinded": 1,
+                "superseded": 1
+              },
+              "STATE_AG_OPINION": {
+                "inForce": 1967
+              },
+              "STATE_CONSTITUTION": {
+                "inForce": 364,
+                "rejected": 8,
+                "repealed": 31,
+                "superseded": 46
+              }
+            },
+            "corpora": {
+              "STATE": 161479,
+              "REGULATION": 74785,
+              "STATE_REGISTER": 5161,
+              "STATE_RULES": 4307,
+              "STATE_AG_OPINION": 1967,
+              "STATE_AGENCY_GUIDANCE": 467,
+              "STATE_CONSTITUTION": 449
+            }
+          },
+          {
+            "code": "tx",
+            "name": "Sample text 13179",
+            "kind": "state",
+            "sectionCount": 177639,
+            "hasData": true,
+            "statusBreakdown": {
+              "REGULATION": {
+                "inForce": 43516
+              },
+              "STATE": {
+                "inForce": 122878,
+                "repealed": 348,
+                "superseded": 3502
+              },
+              "STATE_AG_OPINION": {
+                "inForce": 3913,
+                "superseded": 91,
+                "withdrawn": 13
+              },
+              "STATE_AGENCY_GUIDANCE": {
+                "inForce": 1285
+              },
+              "STATE_RULES": {
+                "inForce": 1387,
+                "renumbered": 1,
+                "repealed": 68
+              },
+              "STATE_CONSTITUTION": {
+                "expired": 2,
+                "inForce": 405,
+                "renumbered": 1,
+                "repealed": 101,
+                "reserved": 3,
+                "superseded": 125
+              }
+            },
+            "corpora": {
+              "STATE": 126728,
+              "REGULATION": 43516,
+              "STATE_AG_OPINION": 4017,
+              "STATE_RULES": 1456,
+              "STATE_AGENCY_GUIDANCE": 1285,
+              "STATE_CONSTITUTION": 637
+            }
+          }
+        ],
+        "totalSections": 5948746,
+        "totalPassages": 22438803,
+        "stateCountWithData": 50,
+        "proposedCorpora": [
+          {
+            "corpusType": "FEDERAL_BILL",
+            "name": "Sample text 16166",
+            "sectionCount": 19807,
+            "passageCount": 150887,
+            "held": true,
+            "optInOnly": true,
+            "note": "Sample text 16167"
+          },
+          {
+            "corpusType": "FEDERAL_RULES_PROPOSED",
+            "name": "Sample text 16168",
+            "sectionCount": 49,
+            "passageCount": 49,
+            "held": true,
+            "optInOnly": true,
+            "note": "Sample text 16169"
+          }
+        ],
+        "measuredAt": "2026-11-20T05:52:38.882227+00:00"
+      },
+      "meta": {
+        "processingTimeMs": 5362.9,
+        "creditsConsumed": 0
+      }
+    }
+  }
+}

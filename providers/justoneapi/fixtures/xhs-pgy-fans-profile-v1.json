@@ -1,0 +1,379 @@
+{
+  "operation": "GET api.justoneapi.com/api/xiaohongshu-pgy/api/solar/kol/data/userId/fans_profile/v1",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "input": {
+    "query": {
+      "userId": "sample0005295"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/xiaohongshu-pgy/api/solar/kol/data/userId/fans_profile/v1?userId=sample0005295",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "ages": [
+          {
+            "group": "Sample text 5346",
+            "percent": 0.01603346113628442
+          },
+          {
+            "group": "Sample text 5347",
+            "percent": 0.14290693621470896
+          },
+          {
+            "group": "Sample text 5348",
+            "percent": 0.6680027884280237
+          },
+          {
+            "group": "Sample text 5349",
+            "percent": 0.12112234227953991
+          },
+          {
+            "group": "Sample text 5350",
+            "percent": 0.05193447194144301
+          }
+        ],
+        "gender": {
+          "male": 0.09254095503659812,
+          "female": 0.9074590449634018
+        },
+        "interests": [
+          {
+            "name": "Sample text 3498",
+            "percent": 0.17407843797340514
+          },
+          {
+            "name": "Sample text 5351",
+            "percent": 0.14775290355159065
+          },
+          {
+            "name": "Sample text 5352",
+            "percent": 0.13694664197946474
+          },
+          {
+            "name": "Sample text 5353",
+            "percent": 0.10523480895472143
+          },
+          {
+            "name": "Sample text 5301",
+            "percent": 0.07466756438310049
+          },
+          {
+            "name": "Sample text 5354",
+            "percent": 0.0632216798518768
+          },
+          {
+            "name": "Sample text 3270",
+            "percent": 0.05399764349436122
+          },
+          {
+            "name": "Sample text 5355",
+            "percent": 0.03894967177242888
+          },
+          {
+            "name": "Sample text 5356",
+            "percent": 0.02228581046961791
+          },
+          {
+            "name": "Sample text 5357",
+            "percent": 0.016226224541323008
+          },
+          {
+            "name": "Sample text 3988",
+            "percent": 0.01541827975088369
+          },
+          {
+            "name": "Sample text 5358",
+            "percent": 0.01487964989059081
+          },
+          {
+            "name": "Sample text 3804",
+            "percent": 0.012354822420467934
+          },
+          {
+            "name": "Sample text 5359",
+            "percent": 0.01117656960107726
+          },
+          {
+            "name": "Sample text 5360",
+            "percent": 0.01090725467093082
+          },
+          {
+            "name": "Sample text 5313",
+            "percent": 0.01070526847332099
+          },
+          {
+            "name": "Sample text 5361",
+            "percent": 0.0100993098804915
+          },
+          {
+            "name": "Sample text 3801",
+            "percent": 0.00834876283453964
+          },
+          {
+            "name": "Sample text 5362",
+            "percent": 0.00794479043931998
+          },
+          {
+            "name": "Sample text 2549",
+            "percent": 0.007641811142905235
+          }
+        ],
+        "provinces": [
+          {
+            "name": "Sample text 3782",
+            "percent": 0.40147815758215655
+          },
+          {
+            "name": "Sample text 2292",
+            "percent": 0.23769301834499143
+          },
+          {
+            "name": "Sample text 3791",
+            "percent": 0.09159297875148475
+          },
+          {
+            "name": "Sample text 5363",
+            "percent": 0.0741718358189257
+          },
+          {
+            "name": "Sample text 5364",
+            "percent": 0.02784743302098456
+          },
+          {
+            "name": "Sample text 2282",
+            "percent": 0.02428401742114293
+          },
+          {
+            "name": "Sample text 3790",
+            "percent": 0.017157186221459682
+          },
+          {
+            "name": "Sample text 3781",
+            "percent": 0.016893229510360302
+          },
+          {
+            "name": "Sample text 3793",
+            "percent": 0.010426290088425499
+          },
+          {
+            "name": "Sample text 3795",
+            "percent": 0.009766398310677049
+          },
+          {
+            "name": "Sample text 3785",
+            "percent": 0.009502441599577669
+          },
+          {
+            "name": "Sample text 3772",
+            "percent": 0.00897452817737891
+          },
+          {
+            "name": "Sample text 3773",
+            "percent": 0.007522766266332322
+          },
+          {
+            "name": "Sample text 3792",
+            "percent": 0.006994852844133562
+          },
+          {
+            "name": "Sample text 3778",
+            "percent": 0.006202982710835423
+          },
+          {
+            "name": "Sample text 3771",
+            "percent": 0.005543090933086974
+          },
+          {
+            "name": "Sample text 3742",
+            "percent": 0.0047512207997888346
+          },
+          {
+            "name": "Sample text 3769",
+            "percent": 0.004619242444239145
+          },
+          {
+            "name": "Sample text 3770",
+            "percent": 0.0043552857331397654
+          },
+          {
+            "name": "Sample text 3780",
+            "percent": 0.0042233073775900755
+          },
+          {
+            "name": "Sample text 3789",
+            "percent": 0.003563415599841626
+          },
+          {
+            "name": "Sample text 3503",
+            "percent": 0.003563415599841626
+          },
+          {
+            "name": "Sample text 3787",
+            "percent": 0.003431437244291936
+          },
+          {
+            "name": "Sample text 3620",
+            "percent": 0.0025075887554441073
+          },
+          {
+            "name": "Sample text 3784",
+            "percent": 0.0022436320443447273
+          },
+          {
+            "name": "Sample text 3777",
+            "percent": 0.0019796753332453477
+          },
+          {
+            "name": "Sample text 3794",
+            "percent": 0.0019796753332453477
+          },
+          {
+            "name": "Sample text 3779",
+            "percent": 0.0014517619110465884
+          },
+          {
+            "name": "Sample text 3786",
+            "percent": 0.0011878051999472086
+          },
+          {
+            "name": "Sample text 3796",
+            "percent": 0.0011878051999472086
+          },
+          {
+            "name": "Sample text 3775",
+            "percent": 0.0007918701332981391
+          },
+          {
+            "name": "Sample text 3788",
+            "percent": 0.0006598917777484492
+          },
+          {
+            "name": "Sample text 3768",
+            "percent": 0.0006598917777484492
+          },
+          {
+            "name": "Sample text 3774",
+            "percent": 0.00039593506664906955
+          },
+          {
+            "name": "Sample text 3776",
+            "percent": 0.0002639567110993797
+          },
+          {
+            "name": "Sample text 3783",
+            "percent": 0.00013197835554968986
+          }
+        ],
+        "cities": [
+          {
+            "name": "Sample text 5365",
+            "percent": 0.29602745149795434
+          },
+          {
+            "name": "Sample text 5366",
+            "percent": 0.18701332981391053
+          },
+          {
+            "name": "Sample text 5367",
+            "percent": 0.08934934670714002
+          },
+          {
+            "name": "Sample text 5368",
+            "percent": 0.05411112577537284
+          },
+          {
+            "name": "Sample text 5369",
+            "percent": 0.039065593242708196
+          },
+          {
+            "name": "Sample text 5370",
+            "percent": 0.02507588755444107
+          },
+          {
+            "name": "",
+            "percent": 0.020324666754652238
+          },
+          {
+            "name": "Sample text 3790",
+            "percent": 0.017157186221459682
+          },
+          {
+            "name": "Sample text 3781",
+            "percent": 0.016893229510360302
+          }
+        ],
+        "devices": [
+          {
+            "name": "Sample text 5371",
+            "desc": "Sample text 5372",
+            "percent": 0.8313523507659799
+          },
+          {
+            "name": "Sample text 5373",
+            "desc": "Sample text 3839",
+            "percent": 0.04661912308505019
+          },
+          {
+            "name": "Sample text 5374",
+            "desc": "Sample text 3836",
+            "percent": 0.040279978869519284
+          },
+          {
+            "name": "Sample text 3840",
+            "desc": "Sample text 3840",
+            "percent": 0.026016904384574747
+          },
+          {
+            "name": "Sample text 3843",
+            "desc": "Sample text 3843",
+            "percent": 0.02456418383518225
+          },
+          {
+            "name": "Sample text 5375",
+            "desc": "Sample text 5375",
+            "percent": 0.01716851558372953
+          },
+          {
+            "name": "Sample text 5376",
+            "desc": "Sample text 5377",
+            "percent": 0.0038298996302165876
+          },
+          {
+            "name": "Sample text 5378",
+            "desc": "Sample text 5378",
+            "percent": 0.002509244585314316
+          },
+          {
+            "name": "Sample text 5379",
+            "desc": "Sample text 5379",
+            "percent": 0.0011885895404120444
+          },
+          {
+            "name": "Sample text 5380",
+            "desc": "Sample text 5380",
+            "percent": 0.0010565240359218173
+          }
+        ],
+        "dateKey": "2026-11-20"
+      },
+      "message": null,
+      "recordTime": "2026-11-21T12:50:29.223866899",
+      "requestId": "sample00000000000000000000005381",
+      "requestParams": {
+        "query": {
+          "userId": "sample0005295"
+        },
+        "body": null
+      }
+    }
+  }
+}

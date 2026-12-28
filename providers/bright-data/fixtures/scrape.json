@@ -1,0 +1,35 @@
+{
+  "operation": "POST api.brightdata.com/datasets/v3/scrape?dataset_id=gd_l1vikfch901nx3by4&format=json",
+  "recorded_at": "2026-11-17T02:59:57.908Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "input": [
+        {
+          "url": "https://www.instagram.com/sample316/"
+        }
+      ]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.brightdata.com/datasets/v3/scrape?dataset_id=gd_l1vikfch901nx3by4&format=json",
+    "body": {
+      "input": [
+        {
+          "url": "https://www.instagram.com/sample316/"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 202,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "snapshot_id": "sample000000000000460",
+      "message": "Sample text 461"
+    }
+  }
+}

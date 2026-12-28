@@ -1,0 +1,254 @@
+{
+  "operation": "GET api.justoneapi.com/api/youtube/get-video-detail/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "videoId": "sample05715"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/youtube/get-video-detail/v1?videoId=sample05715",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "errorId": "sample5716",
+        "type": "video",
+        "id": "sample05715",
+        "title": "Sample text 5717",
+        "description": "Sample text 5718",
+        "channel": {
+          "type": "channel",
+          "id": "sample0005719",
+          "name": "Sample text 5720",
+          "handle": "sample0005721",
+          "isVerified": true,
+          "isVerifiedArtist": true,
+          "subscriberCountText": "4.56M subscribers",
+          "avatar": [
+            {
+              "url": "https://media.example.com/5722",
+              "width": 48,
+              "height": 48
+            },
+            {
+              "url": "https://media.example.com/5723",
+              "width": 88,
+              "height": 88
+            }
+          ]
+        },
+        "lengthSeconds": 213,
+        "viewCount": 1839055064,
+        "likeCount": 19512051,
+        "publishedTime": "2009-10-24T23:57:33-07:00",
+        "publishedTimeText": "Sample text 5724",
+        "isLiveStream": false,
+        "isLiveNow": false,
+        "isRegionRestricted": false,
+        "isUnlisted": false,
+        "isCommentDisabled": false,
+        "commentCountText": "2.4M",
+        "thumbnails": [
+          {
+            "url": "https://media.example.com/5725.jpg",
+            "width": 168,
+            "height": 94
+          },
+          {
+            "url": "https://media.example.com/5726.jpg",
+            "width": 196,
+            "height": 110
+          },
+          {
+            "url": "https://media.example.com/5727.jpg",
+            "width": 246,
+            "height": 138
+          }
+        ],
+        "musicCredits": [
+          {
+            "title": "Sample text 5728",
+            "artist": "Sample text 5720",
+            "album": "Sample text 5729",
+            "description": "Sample text 5730",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/5731"
+              }
+            ]
+          }
+        ],
+        "videos": {
+          "errorId": "sample5716",
+          "expiration": 1795192320,
+          "items": [
+            {
+              "url": "https://media.example.com/5732",
+              "lengthMs": 213089,
+              "mimeType": "Sample text 5733",
+              "extension": "Sample text 5734",
+              "lastModified": 1766960953317159,
+              "size": 11829048,
+              "sizeText": "Sample text 5735",
+              "hasAudio": true,
+              "quality": "360p",
+              "width": 640,
+              "height": 360
+            },
+            {
+              "url": "https://media.example.com/5736",
+              "lengthMs": 213040,
+              "mimeType": "video/webm; codecs=\"vp9\"",
+              "extension": "Sample text 5737",
+              "lastModified": 1766963492248817,
+              "size": 358608461,
+              "sizeText": "Sample text 5738",
+              "hasAudio": false,
+              "quality": "2160p",
+              "width": 3840,
+              "height": 2160
+            }
+          ]
+        },
+        "audios": {
+          "errorId": "sample5716",
+          "expiration": 1795192320,
+          "items": [
+            {
+              "url": "https://media.example.com/5739",
+              "lengthMs": 213089,
+              "mimeType": "Sample text 5740",
+              "extension": "Sample text 5741",
+              "lastModified": 1766955925572207,
+              "size": 3449447,
+              "sizeText": "Sample text 5742",
+              "isDrc": false
+            },
+            {
+              "url": "https://media.example.com/5743",
+              "lengthMs": 213061,
+              "mimeType": "audio/webm; codecs=\"opus\"",
+              "extension": "Sample text 5744",
+              "lastModified": 1766955883595299,
+              "size": 1231355,
+              "sizeText": "Sample text 5745",
+              "isDrc": false
+            }
+          ]
+        },
+        "subtitles": {
+          "errorId": "sample5716",
+          "expiration": 1795195920,
+          "items": [
+            {
+              "url": "https://www.youtube.com/api/sample5746?v=sample05715",
+              "code": "en"
+            },
+            {
+              "url": "https://www.youtube.com/api/sample5746?v=sample05715",
+              "code": "en"
+            }
+          ]
+        },
+        "related": {
+          "nextToken": "Sample text 5747",
+          "items": [
+            {
+              "type": "video",
+              "id": "sample05748",
+              "title": "Sample text 5749",
+              "channel": {
+                "type": "channel",
+                "id": "sample0005719",
+                "name": "Sample text 5720",
+                "isVerified": true,
+                "isVerifiedArtist": true,
+                "avatar": [
+                  {
+                    "url": "https://media.example.com/5723",
+                    "width": 68,
+                    "height": 68
+                  }
+                ]
+              },
+              "isLiveNow": false,
+              "lengthText": "3:24",
+              "viewCountText": "29M",
+              "publishedTimeText": "Sample text 5750",
+              "thumbnails": [
+                {
+                  "url": "https://media.example.com/5751.jpg",
+                  "width": 168,
+                  "height": 94,
+                  "moving": false
+                },
+                {
+                  "url": "https://media.example.com/5752.jpg",
+                  "width": 336,
+                  "height": 188,
+                  "moving": false
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "id": "sample05753",
+              "title": "Sample text 5754",
+              "channel": {
+                "type": "channel",
+                "id": "UCsample0000000000005755",
+                "name": "Sample text 5756",
+                "handle": "sample0005757",
+                "isVerified": false,
+                "isVerifiedArtist": false,
+                "avatar": [
+                  {
+                    "url": "https://media.example.com/5758",
+                    "width": 68,
+                    "height": 68
+                  }
+                ]
+              },
+              "isLiveNow": false,
+              "lengthText": "23:22",
+              "viewCountText": "12M",
+              "publishedTimeText": "Sample text 5759",
+              "thumbnails": [
+                {
+                  "url": "https://media.example.com/5760.jpg",
+                  "width": 168,
+                  "height": 94,
+                  "moving": false
+                },
+                {
+                  "url": "https://media.example.com/5761.jpg",
+                  "width": 336,
+                  "height": 188,
+                  "moving": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "message": null,
+      "recordTime": "2026-11-20T18:32:02.444070173",
+      "requestId": "sample00000000000000000000005762",
+      "requestParams": {
+        "query": {
+          "videoId": "sample05715"
+        },
+        "body": null
+      }
+    }
+  }
+}

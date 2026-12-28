@@ -1,0 +1,160 @@
+{
+  "operation": "GET api.justoneapi.com/api/weibo/hot-search/v1",
+  "recorded_at": "2026-12-06",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/weibo/hot-search/v1",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "ok": 1,
+        "data": {
+          "realtime": [
+            {
+              "small_icon_desc_color": "#ff3852",
+              "label_name": "Sample text 5268",
+              "icon_width": 24,
+              "icon_height": 24,
+              "icon": "https://media.example.com/5269.png",
+              "note": "Sample text 5270",
+              "icon_desc_color": "#ff3852",
+              "flag": 1,
+              "word": "Sample text 5270",
+              "topic_flag": 1,
+              "icon_desc": "Sample text 5268",
+              "word_scheme": "Sample text 5271",
+              "realpos": 1,
+              "num": 1088660,
+              "small_icon_desc": "Sample text 5268",
+              "emoticon": "",
+              "rank": 0
+            },
+            {
+              "label_name": "",
+              "num": 1077446,
+              "word": "Sample text 5272",
+              "note": "Sample text 5272",
+              "flag": 0,
+              "topic_flag": 0,
+              "word_scheme": "Sample text 5272",
+              "realpos": 2,
+              "emoticon": "",
+              "rank": 1
+            },
+            {
+              "label_name": "",
+              "num": 1056197,
+              "word": "Sample text 5273",
+              "note": "Sample text 5273",
+              "flag": 0,
+              "topic_flag": 1,
+              "word_scheme": "Sample text 5274",
+              "realpos": 3,
+              "emoticon": "",
+              "rank": 2
+            },
+            {
+              "small_icon_desc_color": "#ff3852",
+              "label_name": "Sample text 5268",
+              "icon_width": 24,
+              "icon_height": 24,
+              "icon": "https://media.example.com/5269.png",
+              "note": "Sample text 5275",
+              "icon_desc_color": "#ff3852",
+              "flag": 1,
+              "word": "Sample text 5275",
+              "topic_flag": 1,
+              "icon_desc": "Sample text 5268",
+              "word_scheme": "Sample text 5276",
+              "realpos": 4,
+              "num": 1052253,
+              "small_icon_desc": "Sample text 5268",
+              "emoticon": "",
+              "rank": 3
+            },
+            {
+              "small_icon_desc_color": "#ff3852",
+              "label_name": "Sample text 5268",
+              "icon_width": 24,
+              "icon_height": 24,
+              "icon": "https://media.example.com/5269.png",
+              "note": "Sample text 5277",
+              "icon_desc_color": "#ff3852",
+              "flag": 1,
+              "word": "Sample text 5277",
+              "topic_flag": 0,
+              "icon_desc": "Sample text 5268",
+              "word_scheme": "Sample text 5277",
+              "realpos": 5,
+              "num": 1031943,
+              "small_icon_desc": "Sample text 5268",
+              "emoticon": "",
+              "rank": 4
+            }
+          ],
+          "hotgovs": [
+            {
+              "icon": "https://media.example.com/5278.png",
+              "name": "Sample text 5279",
+              "pos": 1,
+              "flag": 2,
+              "icon_height": 24,
+              "topic_flag": 1,
+              "icon_desc": "Sample text 5280",
+              "word": "Sample text 5279",
+              "icon_desc_color": "#ff9406",
+              "icon_width": 24,
+              "small_icon_desc": "Sample text 5280",
+              "small_icon_desc_color": "#ff9406"
+            }
+          ],
+          "hotgov": {
+            "is_hot": 1,
+            "name": "Sample text 5279",
+            "icon_height": 24,
+            "topic_flag": 1,
+            "stime": 1796540896,
+            "mid": "900000000005281",
+            "pos": 1,
+            "note": "Sample text 5279",
+            "icon_width": 24,
+            "flag": 2,
+            "small_icon_desc_color": "#ff9406",
+            "icon": "https://media.example.com/5278.png",
+            "icon_desc": "Sample text 5280",
+            "word": "Sample text 5279",
+            "icon_desc_color": "#ff9406",
+            "url": "http://weibo.com/9000005282/sample5283",
+            "small_icon_desc": "Sample text 5280",
+            "is_gov": 1
+          }
+        },
+        "logs": {
+          "act_code": 7948,
+          "ext": "Sample text 5284"
+        },
+        "topLogs": {
+          "act_code": 7948,
+          "ext": "Sample text 5285"
+        },
+        "curTab": "Sample text 5286"
+      },
+      "message": null,
+      "recordTime": "2026-12-06T19:48:07.140869417",
+      "requestId": "sample00000000000000000000005287",
+      "requestParams": {
+        "query": {},
+        "body": null
+      }
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_videos",
+  "recorded_at": "2026-11-09T01:21:08.231Z",
+  "cut_from": {
+    "video_results": 10
+  },
+  "input": {
+    "query": {
+      "q": "coffee",
+      "start": 10
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_videos&q=coffee&start=10"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11f83b747aab22c2e150c",
+        "status": "Success",
+        "json_endpoint": "https://example.com/12589",
+        "markdown_endpoint": "https://example.com/12590",
+        "created_at": "Sample text 12591",
+        "processed_at": "Sample text 12591",
+        "google_videos_url": "https://www.google.com/search?q=sample1570",
+        "raw_html_file": "https://example.com/12592",
+        "total_time_taken": 1.56
+      },
+      "search_parameters": {
+        "engine": "Sample text 12593",
+        "q": "Sample text 1568",
+        "google_domain": "Sample text 1430",
+        "hl": "Sample text 4177",
+        "gl": "Sample text 256",
+        "start": 10,
+        "device": "Sample text 1050"
+      },
+      "search_information": {
+        "video_results_state": "Results for exact spelling",
+        "query_displayed": "Sample text 1568",
+        "total_results": 310000000,
+        "page_number": 2,
+        "time_taken_displayed": 0.15
+      },
+      "video_results": [
+        {
+          "position": 1,
+          "title": "Sample text 12594",
+          "link": "https://www.youtube.com/watch?v=sample12595",
+          "displayed_link": "Sample text 12596",
+          "thumbnail": "https://media.example.com/12597.jpg",
+          "snippet": "Sample text 12598",
+          "duration": "14:11",
+          "key_moments": [
+            {
+              "time": "00:00",
+              "title": "Sample text 12599",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "00:56",
+              "title": "Sample text 12600",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "02:45",
+              "title": "Sample text 12601",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "03:32",
+              "title": "Sample text 12602",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "04:20",
+              "title": "Sample text 12603",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "05:22",
+              "title": "Sample text 12604",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "06:25",
+              "title": "Sample text 12605",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "07:20",
+              "title": "Sample text 12606",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "08:00",
+              "title": "Sample text 12607",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "08:45",
+              "title": "Sample text 12608",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "09:42",
+              "title": "Sample text 12609",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "10:38",
+              "title": "Sample text 12610",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "11:20",
+              "title": "Sample text 12611",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "12:00",
+              "title": "Sample text 12612",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            },
+            {
+              "time": "12:43",
+              "title": "Sample text 12613",
+              "link": "https://www.youtube.com/watch?v=sample12595"
+            }
+          ],
+          "rich_snippet": {
+            "top": {
+              "detected_extensions": {
+                "date": "Sample text 12614"
+              },
+              "extensions": [
+                "Sample text 1439",
+                "Sample text 12615",
+                "Sample text 12614"
+              ]
+            }
+          },
+          "about_this_result": {
+            "source": {
+              "description": "Sample text 12598",
+              "icon": "https://media.example.com/12616.png"
+            }
+          },
+          "about_page_link": "https://www.google.com/search/sample00000011869",
+          "about_page_serpapi_link": "https://example.com/12617",
+          "video_link": "https://media.example.com/12618"
+        },
+        {
+          "position": 2,
+          "title": "Sample text 12619",
+          "link": "https://www.youtube.com/watch?v=sample12620",
+          "displayed_link": "Sample text 12596",
+          "thumbnail": "https://media.example.com/12621.jpg",
+          "snippet": "Sample text 12622",
+          "duration": "6:33",
+          "rich_snippet": {
+            "top": {
+              "detected_extensions": {
+                "date": "Sample text 12217"
+              },
+              "extensions": [
+                "Sample text 1439",
+                "Sample text 11720",
+                "Sample text 12217"
+              ]
+            }
+          },
+          "about_this_result": {
+            "source": {
+              "description": "Sample text 12622",
+              "icon": "https://media.example.com/12616.png"
+            }
+          },
+          "about_page_link": "https://www.google.com/search/sample00000011869",
+          "about_page_serpapi_link": "https://example.com/12623",
+          "video_link": "https://media.example.com/12624"
+        },
+        {
+          "position": 3,
+          "title": "Sample text 11717",
+          "link": "https://www.youtube.com/watch?v=sample11718",
+          "displayed_link": "Sample text 12596",
+          "thumbnail": "https://media.example.com/12625.jpg",
+          "snippet": "Sample text 12626",
+          "duration": "8:50",
+          "rich_snippet": {
+            "top": {
+              "detected_extensions": {
+                "days_ago": 3
+              },
+              "extensions": [
+                "Sample text 1439",
+                "Sample text 11720",
+                "3 days ago"
+              ]
+            }
+          },
+          "about_this_result": {
+            "source": {
+              "description": "Sample text 12626",
+              "icon": "https://media.example.com/12616.png"
+            }
+          },
+          "about_page_link": "https://www.google.com/search/sample00000011869",
+          "about_page_serpapi_link": "https://example.com/12627"
+        }
+      ],
+      "related_searches": [
+        {
+          "block_position": 1,
+          "query": "Sample text 12628",
+          "link": "https://www.google.com/search?q=sample0000000000000000000000000012629",
+          "serpapi_link": "https://example.com/12630"
+        },
+        {
+          "block_position": 1,
+          "query": "Sample text 12631",
+          "link": "https://www.google.com/search?q=sample000012632",
+          "serpapi_link": "https://example.com/12633"
+        }
+      ]
+    }
+  }
+}

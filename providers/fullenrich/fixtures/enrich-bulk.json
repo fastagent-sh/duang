@@ -1,0 +1,41 @@
+{
+  "operation": "POST app.fullenrich.com/api/v1/contact/enrich/bulk",
+  "recorded_at": "2026-12-08T05:21:57.936Z",
+  "input": {
+    "body": {
+      "name": "duang-fixture",
+      "datas": [
+        {
+          "firstname": "Jane",
+          "lastname": "Doe",
+          "domain": "hubspot.com",
+          "enrich_fields": ["contact.emails"]
+        }
+      ]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://app.fullenrich.com/api/v1/contact/enrich/bulk",
+    "body": {
+      "name": "duang-fixture",
+      "datas": [
+        {
+          "firstname": "Jane",
+          "lastname": "Doe",
+          "domain": "hubspot.com",
+          "enrich_fields": ["contact.emails"]
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "enrichment_id": "sample000000000000000000000000001949"
+    }
+  }
+}

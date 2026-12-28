@@ -1,0 +1,111 @@
+{
+  "operation": "GET pro-api.coingecko.com/api/v3/coins/markets",
+  "recorded_at": "2026-11-16T16:32:22.338Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "vs_currency": "usd",
+      "per_page": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/coins/markets?vs_currency=usd&per_page=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "id": "bitcoin",
+        "symbol": "btc",
+        "name": "Bitcoin",
+        "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
+        "current_price": 64704,
+        "market_cap": 1301447789337,
+        "market_cap_rank": 1,
+        "fully_diluted_valuation": 1301449795260,
+        "total_volume": 32068906422,
+        "high_24h": 65502,
+        "low_24h": 63879,
+        "price_change_24h": -97.75273597719934,
+        "price_change_percentage_24h": 0.04563,
+        "market_cap_change_24h": -1867084758.9709473,
+        "market_cap_change_percentage_24h": -0.14326,
+        "circulating_supply": 20112878,
+        "total_supply": 20112909,
+        "max_supply": 21000000,
+        "ath": 126080,
+        "ath_change_percentage": -48.6801,
+        "ath_date": "2025-10-06T10:57:42.000Z",
+        "atl": 67.81,
+        "atl_change_percentage": 95321.06566,
+        "atl_date": "2013-07-05T16:00:00.000Z",
+        "roi": null,
+        "last_updated": "2026-11-16T16:30:54.000Z"
+      },
+      {
+        "id": "ethereum",
+        "symbol": "eth",
+        "name": "Ethereum",
+        "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
+        "current_price": 1825.27,
+        "market_cap": 223114458896,
+        "market_cap_rank": 2,
+        "fully_diluted_valuation": 223114458896,
+        "total_volume": 11753636747,
+        "high_24h": 1858.45,
+        "low_24h": 1786.78,
+        "price_change_24h": 3.48,
+        "price_change_percentage_24h": 0.38074,
+        "market_cap_change_24h": 451840235,
+        "market_cap_change_percentage_24h": 0.20293,
+        "circulating_supply": 122224475.73780824,
+        "total_supply": 122224475.73780824,
+        "max_supply": null,
+        "ath": 4946.05,
+        "ath_change_percentage": -63.09628,
+        "ath_date": "2025-08-24T11:21:03.000Z",
+        "atl": 0.432979,
+        "atl_change_percentage": 421462.3739,
+        "atl_date": "2015-10-19T16:00:00.000Z",
+        "roi": {
+          "times": 43.309089628863546,
+          "currency": "btc",
+          "percentage": 4330.908962886355
+        },
+        "last_updated": "2026-11-16T16:30:54.000Z"
+      },
+      {
+        "id": "tether",
+        "symbol": "usdt",
+        "name": "Tether",
+        "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
+        "current_price": 0.999208,
+        "market_cap": 175301207457,
+        "market_cap_rank": 3,
+        "fully_diluted_valuation": 180727517555,
+        "total_volume": 49702454992,
+        "high_24h": 0.999749,
+        "low_24h": 0.999105,
+        "price_change_24h": -0.000246241354071586,
+        "price_change_percentage_24h": -0.01168,
+        "market_cap_change_24h": -1141591.932006836,
+        "market_cap_change_percentage_24h": -0.00065,
+        "circulating_supply": 175434516580.99197,
+        "total_supply": 180864953156.8062,
+        "max_supply": null,
+        "ath": 1.32,
+        "ath_change_percentage": -24.47948,
+        "ath_date": "2018-07-23T16:00:00.000Z",
+        "atl": 0.572521,
+        "atl_change_percentage": 74.52782,
+        "atl_date": "2015-03-01T16:00:00.000Z",
+        "roi": null,
+        "last_updated": "2026-11-16T16:30:54.000Z"
+      }
+    ]
+  }
+}

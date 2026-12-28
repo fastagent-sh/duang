@@ -1,0 +1,1311 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/twitter/search/posts",
+  "recorded_at": "2026-11-20T08:15:50.799Z",
+  "input": {
+    "query": {
+      "query": "nasa"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/twitter/search/posts?query=nasa"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "query": "Sample text 5267",
+      "posts": [
+        {
+          "__typename": "Tweet",
+          "content_disclosure": {
+            "ai_generated_disclosure": {
+              "can_edit": true,
+              "has_ai_generated_media": false
+            }
+          },
+          "core": {
+            "user_results": {
+              "result": {
+                "__typename": "User",
+                "affiliates_highlighted_label": {},
+                "avatar": {
+                  "image_url": "https://media.example.com/10094.jpg"
+                },
+                "core": {
+                  "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+                  "name": "NASA",
+                  "screen_name": "sample8299"
+                },
+                "dm_permissions": {
+                  "can_dm": false
+                },
+                "follow_request_sent": false,
+                "has_graduated_access": true,
+                "id": "sample00000000010095",
+                "is_blue_verified": true,
+                "legacy": {
+                  "default_profile": false,
+                  "default_profile_image": false,
+                  "description": "Sample text 10096",
+                  "entities": {
+                    "description": {},
+                    "url": {
+                      "urls": [
+                        {
+                          "display_url": "Sample text 10097",
+                          "expanded_url": "https://example.com/10098",
+                          "indices": [0, 23],
+                          "url": "https://t.co/sample10099"
+                        }
+                      ]
+                    }
+                  },
+                  "fast_followers_count": 0,
+                  "favourites_count": 17120,
+                  "follow_request_sent": false,
+                  "followers_count": 92207175,
+                  "friends_count": 115,
+                  "has_custom_timelines": true,
+                  "is_translator": false,
+                  "listed_count": 96882,
+                  "media_count": 28259,
+                  "needs_phone_verification": false,
+                  "normal_followers_count": 92207175,
+                  "notifications": false,
+                  "possibly_sensitive": false,
+                  "profile_banner_url": "https://media.example.com/10100",
+                  "profile_interstitial_type": "",
+                  "statuses_count": 74566,
+                  "time_zone": "",
+                  "translator_type": "regular",
+                  "url": "https://t.co/sample10099",
+                  "utc_offset": 0,
+                  "withheld_description": "",
+                  "withheld_scope": ""
+                },
+                "location": {
+                  "location": "Sample text 10101"
+                },
+                "media_permissions": {
+                  "can_media_tag": false
+                },
+                "parody_commentary_fan_label": "None",
+                "privacy": {
+                  "protected": false
+                },
+                "profile_bio": {
+                  "description": "Sample text 10096"
+                },
+                "profile_description_language": "en",
+                "profile_image_shape": "Sample text 10103",
+                "relationship_perspectives": {
+                  "blocked_by": false,
+                  "blocking": false,
+                  "followed_by": false,
+                  "following": false,
+                  "muting": false
+                },
+                "rest_id": "900010104",
+                "super_follow_eligible": false,
+                "super_followed_by": false,
+                "super_following": false,
+                "verification": {
+                  "verified": false,
+                  "verified_type": "Government"
+                }
+              }
+            }
+          },
+          "edit_control": {
+            "edit_tweet_ids": ["900000000010108"],
+            "editable_until_msecs": "1795105154000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "grok_analysis_button": true,
+          "grok_annotations": {
+            "is_image_editable_by_grok": true
+          },
+          "is_translatable": false,
+          "legacy": {
+            "bookmark_count": 773,
+            "bookmarked": false,
+            "conversation_id_str": "2123435938848067841",
+            "created_at": "Thu Nov 19 15:19:14 +0000 2026",
+            "display_text_range": [0, 229],
+            "entities": {
+              "media": [
+                {
+                  "additional_media_info": {
+                    "monetizable": false
+                  },
+                  "display_url": "Sample text 10109",
+                  "expanded_url": "https://x.com/sample8299/status/900000000010108/video/90005217",
+                  "ext_media_availability": {
+                    "status": "Available"
+                  },
+                  "id_str": "2123435905390100480",
+                  "indices": [230, 253],
+                  "media_key": "Sample text 10110",
+                  "media_results": {
+                    "result": {
+                      "media_key": "Sample text 10110"
+                    }
+                  },
+                  "media_url_https": "https://media.example.com/10111.jpg",
+                  "original_info": {
+                    "focus_rects": [],
+                    "height": 720,
+                    "width": 1280
+                  },
+                  "sizes": {
+                    "large": {
+                      "h": 720,
+                      "resize": "Sample text 5220",
+                      "w": 1280
+                    },
+                    "medium": {
+                      "h": 675,
+                      "resize": "Sample text 5220",
+                      "w": 1200
+                    },
+                    "small": {
+                      "h": 383,
+                      "resize": "Sample text 5220",
+                      "w": 680
+                    },
+                    "thumb": {
+                      "h": 150,
+                      "resize": "Sample text 5221",
+                      "w": 150
+                    }
+                  },
+                  "type": "video",
+                  "url": "https://t.co/sample10112",
+                  "video_info": {
+                    "aspect_ratio": [16, 9],
+                    "duration_millis": 36000,
+                    "variants": [
+                      {
+                        "content_type": "application/x-mpegURL",
+                        "url": "https://media.example.com/10113.m3u8"
+                      },
+                      {
+                        "bitrate": 288000,
+                        "content_type": "video/mp4",
+                        "url": "https://media.example.com/10114.mp4"
+                      },
+                      {
+                        "bitrate": 832000,
+                        "content_type": "video/mp4",
+                        "url": "https://media.example.com/10115.mp4"
+                      },
+                      {
+                        "bitrate": 2176000,
+                        "content_type": "video/mp4",
+                        "url": "https://media.example.com/10116.mp4"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "urls": [
+                {
+                  "display_url": "Sample text 10117",
+                  "expanded_url": "https://example.com/10118",
+                  "indices": [206, 229],
+                  "url": "https://t.co/sample10119"
+                }
+              ],
+              "user_mentions": [
+                {
+                  "id_str": "12415722",
+                  "indices": [81, 93],
+                  "name": "Sample text 10120",
+                  "screen_name": "sample10121"
+                }
+              ]
+            },
+            "extended_entities": {
+              "media": [
+                {
+                  "additional_media_info": {
+                    "monetizable": false
+                  },
+                  "display_url": "Sample text 10109",
+                  "expanded_url": "https://x.com/sample8299/status/900000000010108/video/90005217",
+                  "ext_media_availability": {
+                    "status": "Available"
+                  },
+                  "id_str": "2123435905390100480",
+                  "indices": [230, 253],
+                  "media_key": "Sample text 10110",
+                  "media_results": {
+                    "result": {
+                      "media_key": "Sample text 10110"
+                    }
+                  },
+                  "media_url_https": "https://media.example.com/10111.jpg",
+                  "original_info": {
+                    "focus_rects": [],
+                    "height": 720,
+                    "width": 1280
+                  },
+                  "sizes": {
+                    "large": {
+                      "h": 720,
+                      "resize": "Sample text 5220",
+                      "w": 1280
+                    },
+                    "medium": {
+                      "h": 675,
+                      "resize": "Sample text 5220",
+                      "w": 1200
+                    },
+                    "small": {
+                      "h": 383,
+                      "resize": "Sample text 5220",
+                      "w": 680
+                    },
+                    "thumb": {
+                      "h": 150,
+                      "resize": "Sample text 5221",
+                      "w": 150
+                    }
+                  },
+                  "type": "video",
+                  "url": "https://t.co/sample10112",
+                  "video_info": {
+                    "aspect_ratio": [16, 9],
+                    "duration_millis": 36000,
+                    "variants": [
+                      {
+                        "content_type": "application/x-mpegURL",
+                        "url": "https://media.example.com/10113.m3u8"
+                      },
+                      {
+                        "bitrate": 288000,
+                        "content_type": "video/mp4",
+                        "url": "https://media.example.com/10114.mp4"
+                      },
+                      {
+                        "bitrate": 832000,
+                        "content_type": "video/mp4",
+                        "url": "https://media.example.com/10115.mp4"
+                      },
+                      {
+                        "bitrate": 2176000,
+                        "content_type": "video/mp4",
+                        "url": "https://media.example.com/10116.mp4"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "favorite_count": 6038,
+            "favorited": false,
+            "full_text": "Sample text 10122",
+            "id_str": "2123435938848067841",
+            "is_quote_status": false,
+            "lang": "en",
+            "possibly_sensitive": false,
+            "possibly_sensitive_editable": true,
+            "quote_count": 85,
+            "reply_count": 162,
+            "retweet_count": 891,
+            "retweeted": false,
+            "user_id_str": "11348282"
+          },
+          "rest_id": "900000000010108",
+          "unmention_data": {},
+          "views": {
+            "count": "607568",
+            "state": "EnabledWithCount"
+          },
+          "url": "https://x.com/sample8299/status/900000000010108"
+        },
+        {
+          "__typename": "Tweet",
+          "card": {
+            "legacy": {
+              "binding_values": [
+                {
+                  "key": "Sample text 10123",
+                  "value": {
+                    "string_value": "https://x.com/sample10124/sample10125/sample0010126",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10127",
+                  "value": {
+                    "string_value": "3840",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10128",
+                  "value": {
+                    "string_value": "ENDED",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 794",
+                  "value": {
+                    "scribe_key": "Sample text 10129",
+                    "type": "USER",
+                    "user_value": {
+                      "id_str": "11348282",
+                      "path": []
+                    }
+                  }
+                },
+                {
+                  "key": "Sample text 10130",
+                  "value": {
+                    "string_value": "Sample text 10131",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10132",
+                  "value": {
+                    "string_value": "Sample text 10133",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10134",
+                  "value": {
+                    "string_value": "0",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10135",
+                  "value": {
+                    "string_value": "Sample text 10136",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10137",
+                  "value": {
+                    "image_value": {
+                      "height": 202,
+                      "url": "https://media.example.com/10138",
+                      "width": 386
+                    },
+                    "type": "IMAGE"
+                  }
+                },
+                {
+                  "key": "Sample text 10139",
+                  "value": {
+                    "string_value": "11348282",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10140",
+                  "value": {
+                    "string_value": "2160",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10141",
+                  "value": {
+                    "image_value": {
+                      "height": 2160,
+                      "url": "https://media.example.com/10142",
+                      "width": 3840
+                    },
+                    "type": "IMAGE"
+                  }
+                },
+                {
+                  "key": "Sample text 10143",
+                  "value": {
+                    "string_value": "NASA",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10144",
+                  "value": {
+                    "string_value": "Sample text 10145",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10146",
+                  "value": {
+                    "image_value": {
+                      "height": 1152,
+                      "url": "https://media.example.com/10147",
+                      "width": 2048
+                    },
+                    "type": "IMAGE"
+                  }
+                },
+                {
+                  "key": "Sample text 10148",
+                  "value": {
+                    "string_value": "NASA",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10149",
+                  "value": {
+                    "boolean_value": true,
+                    "type": "BOOLEAN"
+                  }
+                },
+                {
+                  "key": "Sample text 10150",
+                  "value": {
+                    "image_value": {
+                      "height": 314,
+                      "url": "https://media.example.com/10151",
+                      "width": 600
+                    },
+                    "type": "IMAGE"
+                  }
+                },
+                {
+                  "key": "Sample text 10152",
+                  "value": {
+                    "image_color_value": {
+                      "palette": [
+                        {
+                          "percentage": 66.72,
+                          "rgb": {
+                            "blue": 133,
+                            "green": 94,
+                            "red": 80
+                          }
+                        },
+                        {
+                          "percentage": 21.9,
+                          "rgb": {
+                            "blue": 26,
+                            "green": 24,
+                            "red": 24
+                          }
+                        },
+                        {
+                          "percentage": 12.46,
+                          "rgb": {
+                            "blue": 190,
+                            "green": 183,
+                            "red": 176
+                          }
+                        },
+                        {
+                          "percentage": 3.4,
+                          "rgb": {
+                            "blue": 119,
+                            "green": 78,
+                            "red": 58
+                          }
+                        },
+                        {
+                          "percentage": 0.62,
+                          "rgb": {
+                            "blue": 187,
+                            "green": 175,
+                            "red": 166
+                          }
+                        }
+                      ]
+                    },
+                    "type": "IMAGE_COLOR"
+                  }
+                },
+                {
+                  "key": "Sample text 10153",
+                  "value": {
+                    "string_value": "2059326121179856896",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10154",
+                  "value": {
+                    "scribe_key": "Sample text 10154",
+                    "string_value": "https://t.co/sample10155",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10156",
+                  "value": {
+                    "image_value": {
+                      "height": 419,
+                      "url": "https://media.example.com/10157",
+                      "width": 800
+                    },
+                    "type": "IMAGE"
+                  }
+                }
+              ],
+              "card_platform": {
+                "platform": {
+                  "audience": {
+                    "name": "Sample text 10158"
+                  },
+                  "device": {
+                    "name": "Sample text 10159",
+                    "version": "12"
+                  }
+                }
+              },
+              "name": "Sample text 10160",
+              "url": "https://t.co/sample10155",
+              "user_refs_results": [
+                {
+                  "result": {
+                    "__typename": "User",
+                    "affiliates_highlighted_label": {},
+                    "avatar": {
+                      "image_url": "https://media.example.com/10094.jpg"
+                    },
+                    "core": {
+                      "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+                      "name": "NASA",
+                      "screen_name": "sample8299"
+                    },
+                    "dm_permissions": {
+                      "can_dm": false
+                    },
+                    "follow_request_sent": false,
+                    "has_graduated_access": true,
+                    "id": "sample00000000010095",
+                    "is_blue_verified": true,
+                    "legacy": {
+                      "default_profile": false,
+                      "default_profile_image": false,
+                      "description": "Sample text 10096",
+                      "entities": {
+                        "description": {},
+                        "url": {
+                          "urls": [
+                            {
+                              "display_url": "Sample text 10097",
+                              "expanded_url": "https://example.com/10098",
+                              "indices": [0, 23],
+                              "url": "https://t.co/sample10099"
+                            }
+                          ]
+                        }
+                      },
+                      "fast_followers_count": 0,
+                      "favourites_count": 17120,
+                      "follow_request_sent": false,
+                      "followers_count": 92207175,
+                      "friends_count": 115,
+                      "has_custom_timelines": true,
+                      "is_translator": false,
+                      "listed_count": 96882,
+                      "media_count": 28259,
+                      "needs_phone_verification": false,
+                      "normal_followers_count": 92207175,
+                      "notifications": false,
+                      "possibly_sensitive": false,
+                      "profile_banner_url": "https://media.example.com/10100",
+                      "profile_interstitial_type": "",
+                      "statuses_count": 74566,
+                      "time_zone": "",
+                      "translator_type": "regular",
+                      "url": "https://t.co/sample10099",
+                      "utc_offset": 0,
+                      "withheld_description": "",
+                      "withheld_scope": ""
+                    },
+                    "location": {
+                      "location": "Sample text 10101"
+                    },
+                    "media_permissions": {
+                      "can_media_tag": false
+                    },
+                    "parody_commentary_fan_label": "None",
+                    "privacy": {
+                      "protected": false
+                    },
+                    "profile_bio": {
+                      "description": "Sample text 10096"
+                    },
+                    "profile_description_language": "en",
+                    "profile_image_shape": "Sample text 10103",
+                    "relationship_perspectives": {
+                      "blocked_by": false,
+                      "blocking": false,
+                      "followed_by": false,
+                      "following": false,
+                      "muting": false
+                    },
+                    "rest_id": "900010104",
+                    "super_follow_eligible": false,
+                    "super_followed_by": false,
+                    "super_following": false,
+                    "verification": {
+                      "verified": false,
+                      "verified_type": "Government"
+                    }
+                  }
+                }
+              ]
+            },
+            "rest_id": "https://t.co/7oWZYx0GYx"
+          },
+          "core": {
+            "user_results": {
+              "result": {
+                "__typename": "User",
+                "affiliates_highlighted_label": {},
+                "avatar": {
+                  "image_url": "https://media.example.com/10094.jpg"
+                },
+                "core": {
+                  "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+                  "name": "NASA",
+                  "screen_name": "sample8299"
+                },
+                "dm_permissions": {
+                  "can_dm": false
+                },
+                "follow_request_sent": false,
+                "has_graduated_access": true,
+                "id": "sample00000000010095",
+                "is_blue_verified": true,
+                "legacy": {
+                  "default_profile": false,
+                  "default_profile_image": false,
+                  "description": "Sample text 10096",
+                  "entities": {
+                    "description": {},
+                    "url": {
+                      "urls": [
+                        {
+                          "display_url": "Sample text 10097",
+                          "expanded_url": "https://example.com/10098",
+                          "indices": [0, 23],
+                          "url": "https://t.co/sample10099"
+                        }
+                      ]
+                    }
+                  },
+                  "fast_followers_count": 0,
+                  "favourites_count": 17120,
+                  "follow_request_sent": false,
+                  "followers_count": 92207175,
+                  "friends_count": 115,
+                  "has_custom_timelines": true,
+                  "is_translator": false,
+                  "listed_count": 96882,
+                  "media_count": 28259,
+                  "needs_phone_verification": false,
+                  "normal_followers_count": 92207175,
+                  "notifications": false,
+                  "possibly_sensitive": false,
+                  "profile_banner_url": "https://media.example.com/10100",
+                  "profile_interstitial_type": "",
+                  "statuses_count": 74566,
+                  "time_zone": "",
+                  "translator_type": "regular",
+                  "url": "https://t.co/sample10099",
+                  "utc_offset": 0,
+                  "withheld_description": "",
+                  "withheld_scope": ""
+                },
+                "location": {
+                  "location": "Sample text 10101"
+                },
+                "media_permissions": {
+                  "can_media_tag": false
+                },
+                "parody_commentary_fan_label": "None",
+                "privacy": {
+                  "protected": false
+                },
+                "profile_bio": {
+                  "description": "Sample text 10096"
+                },
+                "profile_description_language": "en",
+                "profile_image_shape": "Sample text 10103",
+                "relationship_perspectives": {
+                  "blocked_by": false,
+                  "blocking": false,
+                  "followed_by": false,
+                  "following": false,
+                  "muting": false
+                },
+                "rest_id": "900010104",
+                "super_follow_eligible": false,
+                "super_followed_by": false,
+                "super_following": false,
+                "verification": {
+                  "verified": false,
+                  "verified_type": "Government"
+                }
+              }
+            }
+          },
+          "edit_control": {
+            "edit_tweet_ids": ["900000000010161"],
+            "editable_until_msecs": "1779822169000",
+            "edits_remaining": "5",
+            "is_edit_eligible": false
+          },
+          "grok_analysis_button": false,
+          "grok_annotations": {
+            "is_image_editable_by_grok": false
+          },
+          "is_translatable": false,
+          "legacy": {
+            "bookmark_count": 1600,
+            "bookmarked": false,
+            "conversation_id_str": "2059334456209555860",
+            "created_at": "Tue May 26 18:02:49 +0000 2026",
+            "display_text_range": [0, 135],
+            "entities": {
+              "urls": [
+                {
+                  "display_url": "Sample text 10162",
+                  "expanded_url": "https://x.com/sample10124/sample10125/sample0010126",
+                  "indices": [112, 135],
+                  "url": "https://t.co/sample10155"
+                }
+              ],
+              "user_mentions": [
+                {
+                  "id_str": "2031457713868386305",
+                  "indices": [42, 55],
+                  "name": "Sample text 10163",
+                  "screen_name": "sample010164"
+                }
+              ]
+            },
+            "favorite_count": 10850,
+            "favorited": false,
+            "full_text": "Sample text 10165",
+            "id_str": "2059334456209555860",
+            "is_quote_status": false,
+            "lang": "en",
+            "possibly_sensitive": false,
+            "possibly_sensitive_editable": true,
+            "quote_count": 438,
+            "reply_count": 941,
+            "retweet_count": 2267,
+            "retweeted": false,
+            "user_id_str": "11348282"
+          },
+          "rest_id": "900000000010161",
+          "unmention_data": {},
+          "views": {
+            "count": "36932548",
+            "state": "EnabledWithCount"
+          },
+          "url": "https://x.com/sample8299/status/900000000010161"
+        },
+        {
+          "__typename": "Tweet",
+          "card": {
+            "legacy": {
+              "binding_values": [
+                {
+                  "key": "Sample text 10123",
+                  "value": {
+                    "string_value": "https://x.com/sample10124/sample10125/sample0010166",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10127",
+                  "value": {
+                    "string_value": "3840",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10128",
+                  "value": {
+                    "string_value": "ENDED",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 794",
+                  "value": {
+                    "scribe_key": "Sample text 10129",
+                    "type": "USER",
+                    "user_value": {
+                      "id_str": "11348282",
+                      "path": []
+                    }
+                  }
+                },
+                {
+                  "key": "Sample text 10130",
+                  "value": {
+                    "string_value": "Sample text 10167",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10132",
+                  "value": {
+                    "string_value": "Sample text 10133",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10134",
+                  "value": {
+                    "string_value": "0",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10135",
+                  "value": {
+                    "string_value": "Sample text 10168",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10137",
+                  "value": {
+                    "image_value": {
+                      "height": 202,
+                      "url": "https://media.example.com/10169",
+                      "width": 386
+                    },
+                    "type": "IMAGE"
+                  }
+                },
+                {
+                  "key": "Sample text 10139",
+                  "value": {
+                    "string_value": "11348282",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10140",
+                  "value": {
+                    "string_value": "2160",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10141",
+                  "value": {
+                    "image_value": {
+                      "height": 2160,
+                      "url": "https://media.example.com/10170",
+                      "width": 3840
+                    },
+                    "type": "IMAGE"
+                  }
+                },
+                {
+                  "key": "Sample text 10143",
+                  "value": {
+                    "string_value": "NASA",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10144",
+                  "value": {
+                    "string_value": "Sample text 10171",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10146",
+                  "value": {
+                    "image_value": {
+                      "height": 1152,
+                      "url": "https://media.example.com/10172",
+                      "width": 2048
+                    },
+                    "type": "IMAGE"
+                  }
+                },
+                {
+                  "key": "Sample text 10148",
+                  "value": {
+                    "string_value": "NASA",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10149",
+                  "value": {
+                    "boolean_value": true,
+                    "type": "BOOLEAN"
+                  }
+                },
+                {
+                  "key": "Sample text 10150",
+                  "value": {
+                    "image_value": {
+                      "height": 314,
+                      "url": "https://media.example.com/10173",
+                      "width": 600
+                    },
+                    "type": "IMAGE"
+                  }
+                },
+                {
+                  "key": "Sample text 10152",
+                  "value": {
+                    "image_color_value": {
+                      "palette": [
+                        {
+                          "percentage": 93.06,
+                          "rgb": {
+                            "blue": 30,
+                            "green": 30,
+                            "red": 30
+                          }
+                        },
+                        {
+                          "percentage": 4.7,
+                          "rgb": {
+                            "blue": 151,
+                            "green": 54,
+                            "red": 17
+                          }
+                        },
+                        {
+                          "percentage": 0.65,
+                          "rgb": {
+                            "blue": 217,
+                            "green": 203,
+                            "red": 196
+                          }
+                        },
+                        {
+                          "percentage": 0.46,
+                          "rgb": {
+                            "blue": 77,
+                            "green": 38,
+                            "red": 23
+                          }
+                        },
+                        {
+                          "percentage": 0.21,
+                          "rgb": {
+                            "blue": 60,
+                            "green": 18,
+                            "red": 187
+                          }
+                        }
+                      ]
+                    },
+                    "type": "IMAGE_COLOR"
+                  }
+                },
+                {
+                  "key": "Sample text 10153",
+                  "value": {
+                    "string_value": "2094004458103664640",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10154",
+                  "value": {
+                    "scribe_key": "Sample text 10154",
+                    "string_value": "https://t.co/sample10174",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "Sample text 10156",
+                  "value": {
+                    "image_value": {
+                      "height": 419,
+                      "url": "https://media.example.com/10175",
+                      "width": 800
+                    },
+                    "type": "IMAGE"
+                  }
+                }
+              ],
+              "card_platform": {
+                "platform": {
+                  "audience": {
+                    "name": "Sample text 10158"
+                  },
+                  "device": {
+                    "name": "Sample text 10159",
+                    "version": "12"
+                  }
+                }
+              },
+              "name": "Sample text 10160",
+              "url": "https://t.co/sample10174",
+              "user_refs_results": [
+                {
+                  "result": {
+                    "__typename": "User",
+                    "affiliates_highlighted_label": {},
+                    "avatar": {
+                      "image_url": "https://media.example.com/10094.jpg"
+                    },
+                    "core": {
+                      "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+                      "name": "NASA",
+                      "screen_name": "sample8299"
+                    },
+                    "dm_permissions": {
+                      "can_dm": false
+                    },
+                    "follow_request_sent": false,
+                    "has_graduated_access": true,
+                    "id": "sample00000000010095",
+                    "is_blue_verified": true,
+                    "legacy": {
+                      "default_profile": false,
+                      "default_profile_image": false,
+                      "description": "Sample text 10096",
+                      "entities": {
+                        "description": {},
+                        "url": {
+                          "urls": [
+                            {
+                              "display_url": "Sample text 10097",
+                              "expanded_url": "https://example.com/10098",
+                              "indices": [0, 23],
+                              "url": "https://t.co/sample10099"
+                            }
+                          ]
+                        }
+                      },
+                      "fast_followers_count": 0,
+                      "favourites_count": 17120,
+                      "follow_request_sent": false,
+                      "followers_count": 92207175,
+                      "friends_count": 115,
+                      "has_custom_timelines": true,
+                      "is_translator": false,
+                      "listed_count": 96882,
+                      "media_count": 28259,
+                      "needs_phone_verification": false,
+                      "normal_followers_count": 92207175,
+                      "notifications": false,
+                      "possibly_sensitive": false,
+                      "profile_banner_url": "https://media.example.com/10100",
+                      "profile_interstitial_type": "",
+                      "statuses_count": 74566,
+                      "time_zone": "",
+                      "translator_type": "regular",
+                      "url": "https://t.co/sample10099",
+                      "utc_offset": 0,
+                      "withheld_description": "",
+                      "withheld_scope": ""
+                    },
+                    "location": {
+                      "location": "Sample text 10101"
+                    },
+                    "media_permissions": {
+                      "can_media_tag": false
+                    },
+                    "parody_commentary_fan_label": "None",
+                    "privacy": {
+                      "protected": false
+                    },
+                    "profile_bio": {
+                      "description": "Sample text 10096"
+                    },
+                    "profile_description_language": "en",
+                    "profile_image_shape": "Sample text 10103",
+                    "relationship_perspectives": {
+                      "blocked_by": false,
+                      "blocking": false,
+                      "followed_by": false,
+                      "following": false,
+                      "muting": false
+                    },
+                    "rest_id": "900010104",
+                    "super_follow_eligible": false,
+                    "super_followed_by": false,
+                    "super_following": false,
+                    "verification": {
+                      "verified": false,
+                      "verified_type": "Government"
+                    }
+                  }
+                }
+              ]
+            },
+            "rest_id": "https://t.co/fJi2wd5ztm"
+          },
+          "core": {
+            "user_results": {
+              "result": {
+                "__typename": "User",
+                "affiliates_highlighted_label": {},
+                "avatar": {
+                  "image_url": "https://media.example.com/10094.jpg"
+                },
+                "core": {
+                  "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+                  "name": "NASA",
+                  "screen_name": "sample8299"
+                },
+                "dm_permissions": {
+                  "can_dm": false
+                },
+                "follow_request_sent": false,
+                "has_graduated_access": true,
+                "id": "sample00000000010095",
+                "is_blue_verified": true,
+                "legacy": {
+                  "default_profile": false,
+                  "default_profile_image": false,
+                  "description": "Sample text 10096",
+                  "entities": {
+                    "description": {},
+                    "url": {
+                      "urls": [
+                        {
+                          "display_url": "Sample text 10097",
+                          "expanded_url": "https://example.com/10098",
+                          "indices": [0, 23],
+                          "url": "https://t.co/sample10099"
+                        }
+                      ]
+                    }
+                  },
+                  "fast_followers_count": 0,
+                  "favourites_count": 17120,
+                  "follow_request_sent": false,
+                  "followers_count": 92207175,
+                  "friends_count": 115,
+                  "has_custom_timelines": true,
+                  "is_translator": false,
+                  "listed_count": 96882,
+                  "media_count": 28259,
+                  "needs_phone_verification": false,
+                  "normal_followers_count": 92207175,
+                  "notifications": false,
+                  "possibly_sensitive": false,
+                  "profile_banner_url": "https://media.example.com/10100",
+                  "profile_interstitial_type": "",
+                  "statuses_count": 74566,
+                  "time_zone": "",
+                  "translator_type": "regular",
+                  "url": "https://t.co/sample10099",
+                  "utc_offset": 0,
+                  "withheld_description": "",
+                  "withheld_scope": ""
+                },
+                "location": {
+                  "location": "Sample text 10101"
+                },
+                "media_permissions": {
+                  "can_media_tag": false
+                },
+                "parody_commentary_fan_label": "None",
+                "privacy": {
+                  "protected": false
+                },
+                "profile_bio": {
+                  "description": "Sample text 10096"
+                },
+                "profile_description_language": "en",
+                "profile_image_shape": "Sample text 10103",
+                "relationship_perspectives": {
+                  "blocked_by": false,
+                  "blocking": false,
+                  "followed_by": false,
+                  "following": false,
+                  "muting": false
+                },
+                "rest_id": "900010104",
+                "super_follow_eligible": false,
+                "super_followed_by": false,
+                "super_following": false,
+                "verification": {
+                  "verified": false,
+                  "verified_type": "Government"
+                }
+              }
+            }
+          },
+          "edit_control": {
+            "edit_tweet_ids": ["900000000010176"],
+            "editable_until_msecs": "1788088809000",
+            "edits_remaining": "5",
+            "is_edit_eligible": false
+          },
+          "grok_analysis_button": false,
+          "grok_annotations": {
+            "is_image_editable_by_grok": true
+          },
+          "is_translatable": false,
+          "legacy": {
+            "bookmark_count": 243,
+            "bookmarked": false,
+            "conversation_id_str": "2094007256576565379",
+            "created_at": "Sun Aug 30 10:20:09 +0000 2026",
+            "display_text_range": [0, 231],
+            "entities": {
+              "urls": [
+                {
+                  "display_url": "Sample text 10162",
+                  "expanded_url": "https://x.com/sample10124/sample10125/sample0010166",
+                  "indices": [208, 231],
+                  "url": "https://t.co/sample10174"
+                }
+              ],
+              "user_mentions": [
+                {
+                  "id_str": "1854812412",
+                  "indices": [24, 34],
+                  "name": "Sample text 5257",
+                  "screen_name": "sample5258"
+                }
+              ]
+            },
+            "favorite_count": 3927,
+            "favorited": false,
+            "full_text": "Sample text 10177",
+            "id_str": "2094007256576565379",
+            "is_quote_status": false,
+            "lang": "en",
+            "possibly_sensitive": false,
+            "possibly_sensitive_editable": true,
+            "quote_count": 155,
+            "reply_count": 204,
+            "retweet_count": 924,
+            "retweeted": false,
+            "user_id_str": "11348282"
+          },
+          "rest_id": "900000000010176",
+          "unmention_data": {},
+          "views": {
+            "count": "1905720",
+            "state": "EnabledWithCount"
+          },
+          "url": "https://x.com/sample8299/status/900000000010176"
+        }
+      ],
+      "cursor": "2"
+    }
+  }
+}

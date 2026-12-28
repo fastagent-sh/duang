@@ -1,0 +1,42 @@
+{
+  "operation": "GET api.stlouisfed.org/fred/category/children",
+  "recorded_at": "2026-11-19T10:24:56.521Z",
+  "cut_from": {
+    "categories": 8
+  },
+  "input": {
+    "query": {
+      "file_type": "json",
+      "category_id": 0
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/category/children?file_type=json&category_id=0"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "categories": [
+        {
+          "id": 32991,
+          "name": "Money, Banking, & Finance",
+          "parent_id": 0
+        },
+        {
+          "id": 10,
+          "name": "Population, Employment, & Labor Markets",
+          "parent_id": 0
+        },
+        {
+          "id": 32992,
+          "name": "National Accounts",
+          "parent_id": 0
+        }
+      ]
+    }
+  }
+}

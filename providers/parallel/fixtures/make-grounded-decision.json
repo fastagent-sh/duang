@@ -1,0 +1,71 @@
+{
+  "operation": "POST api.parallel.ai/v1/decisions",
+  "recorded_at": "2026-11-20T03:18:23.176Z",
+  "input": {
+    "body": {
+      "state": {
+        "company": "Stripe",
+        "website": "https://stripe.com"
+      },
+      "questions": {
+        "is_public": {
+          "type": "noul",
+          "instructions": "Stripe is a publicly traded company."
+        }
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.parallel.ai/v1/decisions",
+    "body": {
+      "state": {
+        "company": "Stripe",
+        "website": "https://stripe.com"
+      },
+      "questions": {
+        "is_public": {
+          "type": "noul",
+          "instructions": "Stripe is a publicly traded company."
+        }
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "mode": "fast",
+      "answers": {
+        "is_public": {
+          "type": "noul",
+          "noul": 0.030352965656968163
+        }
+      },
+      "usage": {
+        "input_tokens": 2551,
+        "output_tokens": 0
+      },
+      "citations": [
+        {
+          "url": "https://example.com/6972",
+          "title": "Sample text 6973",
+          "excerpts": ["Sample text 6974"]
+        },
+        {
+          "url": "https://example.com/6975",
+          "title": "Sample text 6976",
+          "excerpts": ["Sample text 6977"]
+        },
+        {
+          "url": "https://example.com/6978",
+          "title": "Sample text 6979",
+          "excerpts": ["Sample text 6980"]
+        }
+      ],
+      "decision_id": "decisions_006d7792cd8ca429dc7d1834e293be90"
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "operation": "POST api.octen.ai/news-search",
+  "recorded_at": "2026-11-19T12:21:44.822Z",
+  "input": {
+    "body": {
+      "query": "artificial intelligence chips",
+      "count": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.octen.ai/news-search",
+    "body": {
+      "query": "artificial intelligence chips",
+      "count": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "query": "Sample text 6134",
+        "results": [
+          {
+            "title": "Sample text 6135",
+            "url": "https://example.com/6136",
+            "highlight": "Sample text 6137",
+            "authors": "Sample text 6138",
+            "time_published": "2026-11-19T09:37:23Z",
+            "time_last_crawled": "2026-11-19T09:45:32Z",
+            "favicon": "https://media.example.com/6139.png",
+            "cover_image": {
+              "url": "https://media.example.com/6140.jpg",
+              "description": ""
+            }
+          },
+          {
+            "title": "Sample text 6141",
+            "url": "https://example.com/6142",
+            "highlight": "Sample text 6143",
+            "authors": "Sample text 6138",
+            "time_published": "2026-11-19T09:36:25Z",
+            "time_last_crawled": "2026-11-19T09:42:59Z",
+            "favicon": "https://media.example.com/6139.png",
+            "cover_image": {
+              "url": "https://media.example.com/6140.jpg",
+              "description": ""
+            }
+          },
+          {
+            "title": "Sample text 6144",
+            "url": "https://example.com/6145",
+            "highlight": "Sample text 6146",
+            "authors": "Sample text 6147",
+            "time_published": "2026-11-18T15:44:02Z",
+            "time_last_crawled": "2026-11-19T08:14:54Z",
+            "favicon": "https://media.example.com/6148.png",
+            "cover_image": {
+              "url": "https://media.example.com/6149.jpg",
+              "description": "Sample text 6150"
+            }
+          }
+        ],
+        "subjects": [
+          {
+            "name": "Sample text 6151",
+            "summary": "Sample text 6152",
+            "time_start": "2026-11-17T23:37:48Z",
+            "time_latest": "2026-11-19T09:37:23Z",
+            "top_news": {
+              "title": "Sample text 6153",
+              "url": "https://example.com/6154",
+              "highlight": "Sample text 6155",
+              "time_published": "2026-11-18T00:09:05Z",
+              "time_last_crawled": "2026-11-18T00:16:08Z",
+              "favicon": "https://media.example.com/6156.png",
+              "cover_image": {
+                "url": "https://media.example.com/6157.jpg",
+                "description": ""
+              },
+              "summary": "Sample text 6158"
+            },
+            "sub_news": [
+              {
+                "title": "Sample text 6159",
+                "url": "https://example.com/6142",
+                "highlight": "Sample text 6160",
+                "time_published": "2026-11-19T09:36:25Z",
+                "time_last_crawled": "2026-11-19T09:42:59Z",
+                "favicon": "https://media.example.com/6139.png",
+                "cover_image": {
+                  "url": "https://media.example.com/6140.jpg",
+                  "description": ""
+                }
+              },
+              {
+                "title": "Sample text 6161",
+                "url": "https://example.com/6162",
+                "highlight": "Sample text 6163",
+                "time_published": "2026-11-18T13:01:05Z",
+                "time_last_crawled": "2026-11-18T13:03:44Z",
+                "favicon": "https://media.example.com/6148.png",
+                "cover_image": {
+                  "url": "https://media.example.com/6164.jpg",
+                  "description": "Sample text 6165"
+                }
+              },
+              {
+                "title": "Sample text 6166",
+                "url": "https://example.com/6167",
+                "highlight": "Sample text 6168",
+                "time_published": "2026-11-18T08:53:46Z",
+                "time_last_crawled": "2026-11-18T08:59:26Z",
+                "favicon": "https://media.example.com/6169.png",
+                "cover_image": {
+                  "url": "https://media.example.com/6170.jpg",
+                  "description": "Sample text 6171"
+                },
+                "images": [
+                  {
+                    "url": "https://media.example.com/6172.png",
+                    "description": "Sample text 6173"
+                  },
+                  {
+                    "url": "https://media.example.com/6174.png",
+                    "description": "Sample text 6173"
+                  },
+                  {
+                    "url": "https://media.example.com/6175.png",
+                    "description": "Sample text 6176"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Sample text 6177",
+            "summary": "Sample text 6178",
+            "time_start": "2026-11-18T10:45:01Z",
+            "time_latest": "2026-11-18T12:24:07Z",
+            "top_news": {
+              "title": "Sample text 6179",
+              "url": "https://example.com/6180",
+              "highlight": "Sample text 6181",
+              "time_published": "2026-11-18T12:24:07Z",
+              "time_last_crawled": "2026-11-18T13:05:14Z",
+              "favicon": "https://media.example.com/6182.png",
+              "cover_image": {
+                "url": "https://media.example.com/6183.jpg",
+                "description": "Sample text 6184"
+              },
+              "images": [
+                {
+                  "url": "https://media.example.com/6185.jpg",
+                  "description": "Sample text 6186"
+                }
+              ],
+              "summary": "Sample text 6178"
+            },
+            "sub_news": [
+              {
+                "title": "Sample text 6187",
+                "url": "https://example.com/6188",
+                "highlight": "Sample text 6189",
+                "time_published": "2026-11-18T10:45:01Z",
+                "time_last_crawled": "2026-11-18T10:55:59Z",
+                "favicon": "https://example.com/6190",
+                "cover_image": {
+                  "url": "https://media.example.com/6191.jpeg",
+                  "description": ""
+                },
+                "images": [
+                  {
+                    "url": "https://media.example.com/6192.jpg",
+                    "description": "Sample text 6193"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "request_id": "20261119122144678NCDUQ3LAEW",
+      "meta": {
+        "usage": {
+          "num_search_queries": 1,
+          "num_subject_search_queries": 1,
+          "full_content_extra_count": 0
+        },
+        "latency": 223,
+        "warning": ""
+      },
+      "code": 0,
+      "msg": "success"
+    }
+  }
+}

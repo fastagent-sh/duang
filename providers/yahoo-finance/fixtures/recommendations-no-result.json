@@ -1,0 +1,26 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v6/finance/recommendationsbysymbol/{symbols}",
+  "recorded_at": "2026-11-12T06:03:00.277Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "symbols": "ZZZNOPE"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v6/finance/recommendationsbysymbol/ZZZNOPE"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "finance": {
+        "result": [],
+        "error": null
+      }
+    }
+  }
+}

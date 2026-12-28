@@ -1,0 +1,23 @@
+{
+  "operation": "GET api.dune.com/api/v1/query/{query_id}/results",
+  "recorded_at": "2026-11-12T11:18:04.184Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "query_id": "4388"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.dune.com/api/v1/query/4388/results"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "error": "invalid API Key"
+    }
+  }
+}

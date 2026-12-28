@@ -1,0 +1,23 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google",
+  "recorded_at": "2026-11-09T01:15:52.320Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google&q=coffee"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "error": "Invalid API key. Your API key should be here: https://serpapi.com/manage-api-key"
+    }
+  }
+}

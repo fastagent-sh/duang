@@ -1,0 +1,121 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/threads/web/fetch_user_info",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "username": "sample9141"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/threads/web/fetch_user_info?username=sample9141",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000014553",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:35",
+      "time_stamp": 1795173635,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/14554",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/14555",
+      "router": "Sample text 14556",
+      "params": {
+        "username": "sample9141"
+      },
+      "data": {
+        "user": {
+          "profile_pic_url": "https://media.example.com/14557.jpg",
+          "friendship_status": null,
+          "has_onboarded_to_text_post_app": true,
+          "pk": "90000009140",
+          "text_post_app_is_private": false,
+          "username": "sample9141",
+          "text_post_app_remove_mention_entrypoint": null,
+          "platform_newsletter_info": null,
+          "platform_podcast_info": null,
+          "platform_podcast_episode_info": null,
+          "follower_count": 5780166,
+          "profile_context_facepile_users": null,
+          "text_post_app_public_views": null,
+          "hd_profile_pic_versions": [
+            {
+              "height": 320,
+              "url": "https://media.example.com/14558.jpg",
+              "width": 320
+            },
+            {
+              "height": 640,
+              "url": "https://media.example.com/14559.jpg",
+              "width": 640
+            }
+          ],
+          "is_verified": true,
+          "biography": "Sample text 9144",
+          "text_app_biography": {
+            "text_fragments": {
+              "fragments": [
+                {
+                  "fragment_type": "plaintext",
+                  "link_fragment": null,
+                  "mention_fragment": null,
+                  "plaintext": "Sample text 9144",
+                  "looking_for_recs_fragment": null,
+                  "cashtag_fragment": null,
+                  "inline_sticker_fragment": null,
+                  "math_fragment": null,
+                  "linkified_web_url": null,
+                  "linkified_in_app_url": null,
+                  "styling_info": null
+                }
+              ]
+            }
+          },
+          "full_name": "Sample text 9145",
+          "bio_links": [],
+          "profile_tags": {
+            "edges": [
+              {
+                "node": {
+                  "display_name": "Sample text 9146",
+                  "name": "Sample text 9146",
+                  "id": "900000000009147",
+                  "is_community": false,
+                  "tag_cluster_name": "Sample text 9148",
+                  "is_viewer_founding_member": false,
+                  "community_favicon_url": "https://media.example.com/14560.png"
+                }
+              },
+              {
+                "node": {
+                  "display_name": "Sample text 9150",
+                  "name": "Sample text 9151",
+                  "id": "900000000009152",
+                  "is_community": false,
+                  "tag_cluster_name": "Sample text 9153",
+                  "is_viewer_founding_member": false,
+                  "community_favicon_url": "https://media.example.com/14561.png"
+                }
+              }
+            ]
+          },
+          "transparency_label": null,
+          "show_text_post_app_badge": true,
+          "gating": null,
+          "id": "90000009140"
+        }
+      }
+    }
+  }
+}

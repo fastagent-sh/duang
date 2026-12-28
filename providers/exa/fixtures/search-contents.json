@@ -1,0 +1,77 @@
+{
+  "operation": "POST api.exa.ai/search",
+  "recorded_at": "2026-11-16T15:46:14.587Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "latest news on solid-state batteries",
+      "category": "news",
+      "numResults": 3,
+      "contents": {
+        "highlights": true,
+        "text": true
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.exa.ai/search",
+    "body": {
+      "query": "latest news on solid-state batteries",
+      "category": "news",
+      "numResults": 3,
+      "contents": {
+        "highlights": true,
+        "text": true
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "requestId": "cf6805ea1d3ebbcf025809a0f4b43fd7",
+      "resolvedSearchType": "",
+      "results": [
+        {
+          "id": "https://www.energytrend.com/news/20261116-52529.html",
+          "title": "Sample text 1823",
+          "url": "https://example.com/1824",
+          "publishedDate": "2026-11-16T00:00:00.000Z",
+          "text": "Sample text 1825",
+          "highlights": ["Sample text 1826"],
+          "image": "https://media.example.com/1827.jpg"
+        },
+        {
+          "id": "https://www.mt.co.kr/en/industry/2026/11/16/2026111613174278091",
+          "title": "Sample text 1828",
+          "url": "https://example.com/1829",
+          "publishedDate": "2026-11-16T06:50:00.000Z",
+          "author": "Sample text 1830",
+          "text": "Sample text 1831",
+          "highlights": ["Sample text 1832"],
+          "image": "https://media.example.com/1833.jpg"
+        },
+        {
+          "id": "https://example.com/1834",
+          "title": "Sample text 1835",
+          "url": "https://example.com/1834",
+          "publishedDate": "2026-11-11T14:00:00.000Z",
+          "author": "Sample text 1836",
+          "text": "Sample text 1837",
+          "highlights": ["Sample text 1838"],
+          "image": "https://media.example.com/1839.png"
+        }
+      ],
+      "searchTime": 1220.2,
+      "costDollars": {
+        "total": 0.007,
+        "search": {
+          "neural": 0.007
+        }
+      }
+    }
+  }
+}

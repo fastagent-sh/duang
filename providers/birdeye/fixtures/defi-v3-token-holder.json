@@ -1,0 +1,60 @@
+{
+  "operation": "GET public-api.birdeye.so/defi/v3/token/holder",
+  "recorded_at": "2026-11-17T01:54:33.877Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "limit": 5
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://public-api.birdeye.so/defi/v3/token/holder?address=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&limit=5"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "holder": 9758115,
+        "top10_hold_percent": 44.89445683175084,
+        "items": [
+          {
+            "amount": "1699073509780304",
+            "decimals": 6,
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "owner": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+            "token_account": "3emsAVdmGKERbHjmGfQ6oZ1e35dkf5iYcS6U4CPKFVaa",
+            "ui_amount": 1699073509.780304,
+            "is_scaled_ui_token": false,
+            "multiplier": null
+          },
+          {
+            "amount": "1453554372913000",
+            "decimals": 6,
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "owner": "H8BgJgae6qhMtf7BM2JtddywSQt11WdxHHxkGLNX5hss",
+            "token_account": "DT78gNBH7enTRrAFcag4PAuQbSeemstmtj888w8pkvdf",
+            "ui_amount": 1453554372.913,
+            "is_scaled_ui_token": false,
+            "multiplier": null
+          },
+          {
+            "amount": "191179550727980",
+            "decimals": 6,
+            "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+            "owner": "4Dg89gRmz8rUrTRiBP6XzfWJWtEuAxEYAWXn64AE3xvi",
+            "token_account": "9piy5wGy8v1gpnGXigfmbssBgCuv2X6VKrACT5owmFVo",
+            "ui_amount": 191179550.72798,
+            "is_scaled_ui_token": false,
+            "multiplier": null
+          }
+        ]
+      },
+      "success": true
+    }
+  }
+}

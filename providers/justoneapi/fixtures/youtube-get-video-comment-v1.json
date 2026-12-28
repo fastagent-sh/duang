@@ -1,0 +1,101 @@
+{
+  "operation": "GET api.justoneapi.com/api/youtube/get-video-comment/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "videoId": "sample05715"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/youtube/get-video-comment/v1?videoId=sample05715",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "comments": [
+          {
+            "comment_id": "sample00000000000000005691",
+            "content": "",
+            "published_time": "Sample text 5692",
+            "reply_level": 0,
+            "like_count": "0",
+            "like_count_a11y": "Sample text 5693",
+            "reply_count": "0",
+            "reply_count_a11y": "Sample text 5694",
+            "author": {
+              "channel_id": "sample0005695",
+              "display_name": "Sample text 5696",
+              "channel_url": "https://example.com/5697",
+              "avatar_url": "https://media.example.com/5698.jpg",
+              "avatar_thumbnails": null,
+              "is_verified": false,
+              "is_creator": false,
+              "is_artist": false
+            },
+            "creator_thumbnail_url": null
+          },
+          {
+            "comment_id": "sample00000000000000005699",
+            "content": "Sample text 5700",
+            "published_time": "Sample text 5701",
+            "reply_level": 0,
+            "like_count": "0",
+            "like_count_a11y": "Sample text 5693",
+            "reply_count": "0",
+            "reply_count_a11y": "Sample text 5694",
+            "author": {
+              "channel_id": "sample0005702",
+              "display_name": "Sample text 5703",
+              "channel_url": "https://example.com/5704",
+              "avatar_url": "https://media.example.com/5705.jpg",
+              "avatar_thumbnails": null,
+              "is_verified": false,
+              "is_creator": false,
+              "is_artist": false
+            },
+            "creator_thumbnail_url": null
+          },
+          {
+            "comment_id": "sample00000000000000005706",
+            "content": "Sample text 5707",
+            "published_time": "Sample text 5708",
+            "reply_level": 0,
+            "like_count": "0",
+            "like_count_a11y": "Sample text 5693",
+            "reply_count": "0",
+            "reply_count_a11y": "Sample text 5694",
+            "author": {
+              "channel_id": "sample0005709",
+              "display_name": "Sample text 5710",
+              "channel_url": "https://example.com/5711",
+              "avatar_url": "https://media.example.com/5712.jpg",
+              "avatar_thumbnails": null,
+              "is_verified": false,
+              "is_creator": false,
+              "is_artist": false
+            },
+            "creator_thumbnail_url": null
+          }
+        ],
+        "continuation_token": "Sample text 5713"
+      },
+      "message": null,
+      "recordTime": "2026-11-20T18:32:00.974571145",
+      "requestId": "sample00000000000000000000005714",
+      "requestParams": {
+        "query": {
+          "videoId": "sample05715"
+        },
+        "body": null
+      }
+    }
+  }
+}

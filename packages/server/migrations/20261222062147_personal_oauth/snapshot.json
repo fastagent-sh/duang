@@ -1,0 +1,94 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "acff6337-bf11-4f11-88d8-38419f10b15c",
+  "prevIds": ["0ff50002-7282-48f6-b4be-ba62bbcb24df"],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": ["column", "calls", "calls", "owner_id"],
+      "writes": [
+        "s|col|calls.calls.owner_id",
+        "n|col|calls.calls.owner_id",
+        "e|col|calls.calls.owner_id"
+      ],
+      "reads": ["n|tbl|calls.calls", "n|sch|calls"]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": [
+        "column",
+        "teams",
+        "connection_approvals",
+        "personal_client_id"
+      ],
+      "writes": [
+        "s|col|teams.connection_approvals.personal_client_id",
+        "n|col|teams.connection_approvals.personal_client_id",
+        "e|col|teams.connection_approvals.personal_client_id"
+      ],
+      "reads": ["n|tbl|teams.connection_approvals", "n|sch|teams"]
+    },
+    {
+      "statementType": "add_column",
+      "statementTarget": ["column", "teams", "connections", "owner_id"],
+      "writes": [
+        "s|col|teams.connections.owner_id",
+        "n|col|teams.connections.owner_id",
+        "e|col|teams.connections.owner_id"
+      ],
+      "reads": ["n|tbl|teams.connections", "n|sch|teams"]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "calls",
+        "table": "calls",
+        "name": "owner_id",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "connection_approvals",
+        "name": "personal_client_id",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    },
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "connections",
+        "name": "owner_id",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}

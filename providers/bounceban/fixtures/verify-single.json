@@ -1,0 +1,42 @@
+{
+  "operation": "GET api.bounceban.com/v1/verify/single",
+  "recorded_at": "2026-12-08T05:51:39.445Z",
+  "input": {
+    "query": {
+      "email": "jane.doe@example.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.bounceban.com/v1/verify/single?email=jane.doe%40example.com"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "credits_consumed": 1,
+      "credits_remaining": 9999,
+      "email": "jane.doe@example.com",
+      "id": "sample000190",
+      "is_accept_all": true,
+      "is_disposable": false,
+      "is_free": false,
+      "is_role": true,
+      "mode": "regular",
+      "mx_records": [
+        "Sample text 191",
+        "Sample text 192",
+        "Sample text 193",
+        "Sample text 194",
+        "Sample text 195"
+      ],
+      "result": "deliverable",
+      "score": 97,
+      "smtp_provider": "Sample text 196",
+      "status": "success",
+      "verify_at": "2026-12-08T05:51:39.432Z"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google",
+  "recorded_at": "2026-11-20T03:00:38.994Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "q": "site:example.invalid \"duang998877665544332211\""
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google&q=site%3Aexample.invalid+%22duang998877665544332211%22"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6affb79525c657ac65755f53",
+        "status": "Success",
+        "json_endpoint": "https://example.com/11910",
+        "markdown_endpoint": "https://example.com/11911",
+        "pixel_position_endpoint": "https://example.com/11912",
+        "created_at": "Sample text 11913",
+        "processed_at": "Sample text 11913",
+        "google_url": "https://www.google.com/search?q=sample0000000000000000000000000000000000011914",
+        "raw_html_file": "https://example.com/11915",
+        "total_time_taken": 22.31
+      },
+      "search_parameters": {
+        "engine": "Sample text 1224",
+        "q": "Sample text 11916",
+        "google_domain": "Sample text 1430",
+        "device": "Sample text 1050"
+      },
+      "search_information": {
+        "query_displayed": "Sample text 11916",
+        "total_results": 0,
+        "time_taken_displayed": 0.1,
+        "organic_results_state": "Fully empty"
+      },
+      "error": "Google hasn't returned any results for this query."
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "operation": "GET api.rainforestapi.com/categories",
+  "recorded_at": "2026-12-03T06:15:01.543Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "domain": "amazon.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/categories?domain=amazon.com"
+  },
+  "response": {
+    "status": 402,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": false,
+        "credits_required": 1,
+        "message": "You have used all of the monthly credits included in your Plan. Your account has Overage enabled and you have set an Overage Limit of 100, but this has now also been exhausted. Please consider upgrading your plan. If you have recently upgraded or extended your Overage Limit please allow up to 2 minutes for the platform to start serving requests."
+      }
+    }
+  }
+}

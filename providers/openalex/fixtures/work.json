@@ -1,0 +1,139 @@
+{
+  "operation": "GET api.openalex.org/works/{id}",
+  "recorded_at": "2026-11-12T04:18:44.491Z",
+  "cut_from": {
+    "authorships": 9
+  },
+  "input": {
+    "path": {
+      "id": "W2741809807"
+    },
+    "query": {
+      "select": "id,doi,display_name,publication_year,cited_by_count,authorships"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/works/W2741809807?select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Ccited_by_count%2Cauthorships"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "id": "https://openalex.org/W2741809807",
+      "doi": "https://doi.org/sample1009/sample6363",
+      "display_name": "Sample text 6364",
+      "publication_year": 2018,
+      "cited_by_count": 1510,
+      "authorships": [
+        {
+          "author_position": "Sample text 995",
+          "author": {
+            "id": "https://openalex.org/A5048491430",
+            "display_name": "Sample text 6365",
+            "orcid": "https://example.com/6366",
+            "observed_orcids": ["https://example.com/6366"]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4200000001",
+              "display_name": "Sample text 6367",
+              "ror": "https://example.com/6368",
+              "country_code": "CA",
+              "type": "nonprofit",
+              "lineage": ["https://example.com/6369"]
+            }
+          ],
+          "countries": ["CA"],
+          "is_corresponding": true,
+          "raw_author_name": "sample000006370",
+          "raw_affiliation_strings": ["Sample text 6371"],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Sample text 6371",
+              "institution_ids": ["https://openalex.org/I4200000001"]
+            }
+          ]
+        },
+        {
+          "author_position": "Sample text 6308",
+          "author": {
+            "id": "https://openalex.org/A5023888391",
+            "display_name": "Sample text 6372",
+            "orcid": "https://example.com/6373",
+            "observed_orcids": ["https://example.com/6373"]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4200000001",
+              "display_name": "Sample text 6367",
+              "ror": "https://example.com/6368",
+              "country_code": "CA",
+              "type": "nonprofit",
+              "lineage": ["https://example.com/6369"]
+            }
+          ],
+          "countries": ["CA"],
+          "is_corresponding": true,
+          "raw_author_name": "sample06374",
+          "raw_affiliation_strings": ["Sample text 6371"],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Sample text 6371",
+              "institution_ids": ["https://openalex.org/I4200000001"]
+            }
+          ]
+        },
+        {
+          "author_position": "Sample text 6308",
+          "author": {
+            "id": "https://openalex.org/A5068542997",
+            "display_name": "Sample text 6375",
+            "orcid": "https://example.com/6376",
+            "observed_orcids": ["https://example.com/6376"]
+          },
+          "institutions": [
+            {
+              "id": "https://openalex.org/I159129438",
+              "display_name": "Sample text 6377",
+              "ror": "https://example.com/6378",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://example.com/6379",
+                "https://example.com/6380"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I70931966",
+              "display_name": "Sample text 6381",
+              "ror": "https://example.com/6382",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": ["https://example.com/6383"]
+            }
+          ],
+          "countries": ["CA"],
+          "is_corresponding": false,
+          "raw_author_name": "sample00000006384",
+          "raw_affiliation_strings": ["Sample text 6385", "Sample text 6386"],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Sample text 6385",
+              "institution_ids": ["https://openalex.org/I159129438"]
+            },
+            {
+              "raw_affiliation_string": "Sample text 6386",
+              "institution_ids": ["https://openalex.org/I70931966"]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

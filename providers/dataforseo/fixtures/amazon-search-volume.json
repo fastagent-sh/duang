@@ -1,0 +1,86 @@
+{
+  "operation": "POST api.dataforseo.com/v3/dataforseo_labs/amazon/bulk_search_volume/live",
+  "recorded_at": "2026-12-03T11:42:30.000Z",
+  "cut_from": {},
+  "input": {
+    "body": [
+      {
+        "keywords": ["wireless earbuds", "microsd card"],
+        "location_code": 2840,
+        "language_code": "en"
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/dataforseo_labs/amazon/bulk_search_volume/live",
+    "body": [
+      {
+        "keywords": ["wireless earbuds", "microsd card"],
+        "location_code": 2840,
+        "language_code": "en"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1154",
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "12031142-3113-0397-0000-6833846e79e9",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1155",
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1077",
+            "Sample text 1048",
+            "Sample text 1156",
+            "Sample text 1079"
+          ],
+          "data": {
+            "api": "Sample text 1077",
+            "function": "Sample text 1156",
+            "se_type": "amazon",
+            "keywords": ["Sample text 265", "Sample text 1157"],
+            "location_code": 2840,
+            "language_code": "en"
+          },
+          "result": [
+            {
+              "se_type": "amazon",
+              "location_code": 2840,
+              "language_code": "en",
+              "total_count": 2,
+              "items_count": 2,
+              "items": [
+                {
+                  "se_type": "amazon",
+                  "keyword": "Sample text 1157",
+                  "search_volume": 8751
+                },
+                {
+                  "se_type": "amazon",
+                  "keyword": "Sample text 265",
+                  "search_volume": 43309
+                }
+              ]
+            }
+          ],
+          "cost": 0.01224
+        }
+      ],
+      "cost": 0.01224
+    }
+  }
+}

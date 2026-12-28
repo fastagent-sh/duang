@@ -1,0 +1,49 @@
+{
+  "operation": "GET api.search.tinyfish.ai/",
+  "recorded_at": "2026-11-20T04:00:48.149Z",
+  "input": {
+    "query": {
+      "query": "solid state batteries 2026"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.search.tinyfish.ai/?query=solid+state+batteries+2026"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "query": "Sample text 16006",
+      "results": [
+        {
+          "date": "Sample text 16007",
+          "position": 1,
+          "site_name": "Sample text 16008",
+          "snippet": "Sample text 16009",
+          "title": "Sample text 16010",
+          "url": "https://example.com/16011"
+        },
+        {
+          "position": 2,
+          "site_name": "Sample text 16012",
+          "snippet": "",
+          "title": "Sample text 16013",
+          "url": "https://example.com/16014"
+        },
+        {
+          "date": "2026-04-14T15:20:47Z",
+          "position": 3,
+          "site_name": "Sample text 16015",
+          "snippet": "Sample text 16016",
+          "title": "Sample text 16017",
+          "url": "https://example.com/16018"
+        }
+      ],
+      "total_results": 10,
+      "page": 0
+    }
+  }
+}

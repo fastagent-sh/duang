@@ -1,0 +1,24 @@
+# The database for development and for the tests, which `bun run dev:db-up` starts from the
+# repository root. The version is the one CI runs. The password and the port are what `bun run dev`
+# and the tests connect with by default.
+name: duang-dev
+services:
+  postgres:
+    image: postgres:18.6
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: duang_dev
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - database:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d duang_dev"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+volumes:
+  database:

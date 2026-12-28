@@ -1,0 +1,83 @@
+{
+  "operation": "GET context7.com/api/v1/{owner}/{repo}",
+  "recorded_at": "2026-12-09T06:02:23.847Z",
+  "cut_from": {
+    "snippets": 3
+  },
+  "input": {
+    "path": {
+      "owner": "reactjs",
+      "repo": "react.dev"
+    },
+    "query": {
+      "type": "json",
+      "topic": "useEffect",
+      "tokens": 500
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://context7.com/api/v1/reactjs/react.dev?type=json&topic=useEffect&tokens=500"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "snippets": [
+        {
+          "codeTitle": "Sample text 905",
+          "codeDescription": "Sample text 906",
+          "codeLanguage": "Sample text 907",
+          "codeTokens": 42,
+          "codeId": "https://github.com/sample908/sample909/sample910/sample237/sample911/sample912/sample913/sample914/sample000915",
+          "pageTitle": "Sample text 916",
+          "codeList": [
+            {
+              "language": "js",
+              "code": "Sample text 917"
+            }
+          ],
+          "relevance": 0.016666668,
+          "generationDate": "2026-11-09T11:05:09.153Z",
+          "model": "Sample text 918"
+        },
+        {
+          "codeTitle": "Sample text 919",
+          "codeDescription": "Sample text 920",
+          "codeLanguage": "Sample text 907",
+          "codeTokens": 70,
+          "codeId": "https://github.com/sample908/sample909/sample910/sample237/sample911/sample912/sample921/sample00000000000000000000922",
+          "pageTitle": "Sample text 923",
+          "codeList": [
+            {
+              "language": "js",
+              "code": "Sample text 924"
+            }
+          ],
+          "relevance": 0.016393442,
+          "generationDate": "2026-11-04T09:42:52.663Z",
+          "model": "Sample text 923"
+        },
+        {
+          "codeTitle": "Sample text 925",
+          "codeDescription": "Sample text 926",
+          "codeLanguage": "Sample text 907",
+          "codeTokens": 38,
+          "codeId": "https://github.com/sample908/sample909/sample910/sample237/sample911/sample912/sample921/sample00000000000000000000922",
+          "pageTitle": "Sample text 923",
+          "codeList": [
+            {
+              "language": "js",
+              "code": "Sample text 927"
+            }
+          ],
+          "relevance": 0.016129032,
+          "generationDate": "2026-11-04T09:42:52.663Z",
+          "model": "Sample text 923"
+        }
+      ]
+    }
+  }
+}

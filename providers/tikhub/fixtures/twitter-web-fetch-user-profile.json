@@ -1,0 +1,37 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/twitter/web/fetch_user_profile",
+  "recorded_at": "2026-11-17T03:14:27.608Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "screen_name": "sample4114"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/twitter/web/fetch_user_profile?screen_name=sample4114"
+  },
+  "response": {
+    "status": 402,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "detail": {
+        "code": 402,
+        "request_id": "sample000000000000000000000000015242",
+        "message": "Insufficient balance, this endpoint requires payment and does not accept free credit, to top up balance or get free credit, go: https://user.tikhub.io/users/add_credit",
+        "message_zh": "免费额度以及余额不足，此路由需要付费，并且不接受使用免费额度请求，前往充值或获取免费额度：https://user.tikhub.io/users/add_credit",
+        "docs": null,
+        "support": "Sample text 13354",
+        "time": "2026-11-16 19:14:27",
+        "time_stamp": 1794885267,
+        "time_zone": "Sample text 13355",
+        "router": "Sample text 15241",
+        "params": {
+          "screen_name": "sample4114"
+        }
+      }
+    }
+  }
+}

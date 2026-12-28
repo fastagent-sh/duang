@@ -1,0 +1,691 @@
+{
+  "operation": "GET api.justoneapi.com/api/xiaohongshu/search-note/v2",
+  "recorded_at": "2026-11-20T09:39:33.275Z",
+  "input": {
+    "query": {
+      "keyword": "咖啡",
+      "page": 1
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/xiaohongshu/search-note/v2?keyword=%E5%92%96%E5%95%A1&page=1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "ai_mode_enable": false,
+        "can_cut": false,
+        "cur_cut_number": 0,
+        "dqa_authorized_user_by_shared": false,
+        "extra_info": {
+          "atmosphere_v3_enable": "0"
+        },
+        "is_broad_query": true,
+        "items": [
+          {
+            "mix_track_id": "sample000000000000000000000000000000000000000000000005548",
+            "model_type": "note",
+            "new_help_style": false,
+            "note": {
+              "advanced_widgets_groups": {
+                "groups": [
+                  {
+                    "fetch_types": [
+                      "guos_test",
+                      "note_next_step",
+                      "second_jump_bar"
+                    ],
+                    "mode": 1
+                  },
+                  {
+                    "fetch_types": [
+                      "guos_test",
+                      "vote_stickers",
+                      "bullet_comment_lead"
+                    ],
+                    "mode": 0
+                  }
+                ]
+              },
+              "click_score": 0.007399579044431448,
+              "collected": false,
+              "collected_count": 368,
+              "comments_count": 31,
+              "corner_tag_info": [
+                {
+                  "icon": "",
+                  "location": -1,
+                  "style": 0,
+                  "text": "Sample text 5549",
+                  "text_en": "",
+                  "type": "ubt_sig_token"
+                },
+                {
+                  "icon": "https://media.example.com/5550.png",
+                  "location": 5,
+                  "style": 0,
+                  "text": "Sample text 5551",
+                  "text_en": "Sample text 5551",
+                  "type": "publish_time"
+                }
+              ],
+              "cover_image_index": 0,
+              "debug_info_str": "",
+              "desc": "Sample text 5427",
+              "extract_text_enabled": 0,
+              "geo_info": {
+                "distance": ""
+              },
+              "has_music": false,
+              "id": "sample000000000000005390",
+              "images_list": [
+                {
+                  "fileid": "Sample text 5422",
+                  "height": 1656,
+                  "need_load_original_image": false,
+                  "original": "",
+                  "trace_id": "sample0000000000000000000000000000005424",
+                  "url": "https://media.example.com/5552",
+                  "url_size_large": "https://media.example.com/5553",
+                  "width": 1242
+                }
+              ],
+              "interaction_area": {
+                "status": false,
+                "text": "11822",
+                "type": 1
+              },
+              "last_update_time": 1793538112,
+              "liked": false,
+              "liked_count": 11822,
+              "nice_count": 0,
+              "niced": false,
+              "note_attributes": [],
+              "result_from": "",
+              "shared_count": 1272,
+              "tag_info": {
+                "title": "",
+                "type": ""
+              },
+              "timestamp": 1793259702,
+              "title": "Sample text 5439",
+              "type": "video",
+              "update_time": 1793538164000,
+              "user": {
+                "followed": false,
+                "images": "https://example.com/5554",
+                "nickname": "Sample text 5443",
+                "red_id": "90000000177",
+                "red_official_verified": false,
+                "red_official_verify_type": 0,
+                "show_red_official_verify_icon": false,
+                "track_duration": 0,
+                "userid": "sample0005407"
+              },
+              "video_duration": "1:49",
+              "video_info_v2": {
+                "capa": {
+                  "duration": 109,
+                  "frame_ts": 0,
+                  "is_upload": false,
+                  "is_user_select": false
+                },
+                "consumer": {
+                  "can_super_resolution": false
+                },
+                "image": {
+                  "thumbnail": "https://media.example.com/5555.webp",
+                  "thumbnail_dim": "https://media.example.com/5556.webp"
+                },
+                "media": {
+                  "stream": {
+                    "av1": [],
+                    "h264": [
+                      {
+                        "audio_bitrate": 56016,
+                        "audio_channels": 2,
+                        "audio_codec": "aac",
+                        "audio_duration": 109342,
+                        "avg_bitrate": 1924793,
+                        "backup_urls": ["https://media.example.com/5557.mp4"],
+                        "default_stream": 0,
+                        "duration": 109367,
+                        "format": "mp4",
+                        "fps": 30,
+                        "hdr_type": 0,
+                        "height": 1280,
+                        "master_url": "https://media.example.com/5558.mp4",
+                        "opaque1": {
+                          "didLoudnorm": "false",
+                          "encode_stream": "0",
+                          "pcdn_302_flag": "false",
+                          "pcdn_supplier": "Sample text 5559",
+                          "use_pcdn": "0"
+                        },
+                        "psnr": 0,
+                        "quality_type": "HD",
+                        "rotate": 0,
+                        "size": 26313617,
+                        "sr": 0,
+                        "ssim": 0,
+                        "stream_desc": "Sample text 5560",
+                        "stream_type": 258,
+                        "video_bitrate": 1862123,
+                        "video_codec": "h264",
+                        "video_duration": 109366,
+                        "vmaf": -1,
+                        "volume": 0,
+                        "weight": 49,
+                        "width": 720
+                      }
+                    ],
+                    "h265": [
+                      {
+                        "audio_bitrate": 64013,
+                        "audio_channels": 2,
+                        "audio_codec": "aac",
+                        "audio_duration": 109342,
+                        "avg_bitrate": 659912,
+                        "backup_urls": ["https://media.example.com/5561.mp4"],
+                        "default_stream": 1,
+                        "duration": 109343,
+                        "format": "mp4",
+                        "fps": 60,
+                        "hdr_type": 0,
+                        "height": 1280,
+                        "master_url": "https://media.example.com/5562.mp4",
+                        "opaque1": {
+                          "didLoudnorm": "false",
+                          "encode_stream": "0",
+                          "pcdn_302_flag": "false",
+                          "pcdn_supplier": "Sample text 5559",
+                          "roi_info": "{\"alpha\":\"1.0\",\"gamma\":\"0.0\",\"lambda\":\"2.5E-6\",\"mvmaf\":\"90.68437312359374\"}",
+                          "roiWeight": "89.21658062359374",
+                          "use_pcdn": "1"
+                        },
+                        "psnr": 40.659000396728516,
+                        "quality_type": "HD",
+                        "rotate": 0,
+                        "size": 9019600,
+                        "sr": 0,
+                        "ssim": 0,
+                        "stream_desc": "Sample text 5563",
+                        "stream_type": 625,
+                        "video_bitrate": 587117,
+                        "video_codec": "hevc",
+                        "video_duration": 109333,
+                        "vmaf": -1,
+                        "volume": 0,
+                        "weight": 50,
+                        "width": 720
+                      }
+                    ],
+                    "h266": []
+                  },
+                  "user_level": 0,
+                  "video": {
+                    "biz_id": "900000000005465",
+                    "biz_name": 110,
+                    "bound": [
+                      {
+                        "h": 1816,
+                        "w": 1011,
+                        "x": 47,
+                        "y": 18
+                      }
+                    ],
+                    "drm_type": 0,
+                    "duration": 110,
+                    "hdr_type": 0,
+                    "height": 1920,
+                    "md5": "Sample text 5466",
+                    "opaque1": {
+                      "amend": "18",
+                      "amend_2k": "26",
+                      "amend_4k": "1",
+                      "amend_mobile": "40",
+                      "audioClsInfo": "{\"music_ratio\":0.9145705578105684,\"freesound_ratio\":0.26442879114214957,\"speech_ratio\":0.9998170584485773}",
+                      "audioLevInfo": "{\"audio_quality_level\":\"G+\",\"mos_overall\":3.5783,\"version\":\"3.0\"}",
+                      "bottomAvgLuma": "104",
+                      "default_screencast_stream": "https://media.example.com/5558.mp4",
+                      "domestic": "1",
+                      "hasHumanVoice": "true",
+                      "insertSubtitleLanguages": "[\"Sample text 5467\"]",
+                      "isSupportSubtitle": "true",
+                      "loudnorm": "{\"lpf\":11000,\"thrs\":-22.17,\"htp\":-0.27,\"hldns\":-11.2,\"lras\":1.9,\"version\":1,\"ldns\":-12.17,\"tps\":1.36,\"ldn\":-9.73,\"lra\":1.3,\"tp\":0.79,\"hldn\":-9.42,\"htps\":0.9,\"hpf\":500,\"thr\":-19.73}",
+                      "publish_over_threshold": "1",
+                      "raw_size_byte": "242117235",
+                      "rightAvgLuma": "92",
+                      "taxonomy_level1": "Sample text 5564",
+                      "taxonomy_level2": "Sample text 5565",
+                      "taxonomy_level3": "Sample text 5566",
+                      "topAvgLuma": "111",
+                      "videoLanguage": "[\"Sample text 5467\"]"
+                    },
+                    "stream_types": [258, 625],
+                    "width": 1080
+                  },
+                  "video_id": 900000000005567
+                }
+              },
+              "widgets_context": "{\"video\":true,\"origin_video_key\":\"Sample text 5450\",\"flags\":{},\"author_id\":\"sample0005407\",\"author_name\":\"sample5444\",\"video_duration\":109}",
+              "xsec_token": "Sample text 5568"
+            }
+          },
+          {
+            "mix_track_id": "sample00000000000000000000000000000000000000005569",
+            "model_type": "note",
+            "new_help_style": false,
+            "note": {
+              "advanced_widgets_groups": {
+                "groups": [
+                  {
+                    "fetch_types": [
+                      "guos_test",
+                      "note_next_step",
+                      "second_jump_bar"
+                    ],
+                    "mode": 1
+                  },
+                  {
+                    "fetch_types": [
+                      "guos_test",
+                      "vote_stickers",
+                      "bullet_comment_lead"
+                    ],
+                    "mode": 0
+                  }
+                ]
+              },
+              "click_score": 0.006069034803658724,
+              "collected": false,
+              "collected_count": 398,
+              "comments_count": 16,
+              "corner_tag_info": [
+                {
+                  "icon": "",
+                  "location": -1,
+                  "style": 0,
+                  "text": "Sample text 5570",
+                  "text_en": "",
+                  "type": "ubt_sig_token"
+                },
+                {
+                  "icon": "https://media.example.com/5550.png",
+                  "location": 5,
+                  "style": 0,
+                  "text": "Sample text 2460",
+                  "text_en": "2 days ago",
+                  "type": "publish_time"
+                }
+              ],
+              "cover_image_index": 0,
+              "debug_info_str": "",
+              "desc": "Sample text 5571",
+              "extract_text_enabled": 0,
+              "geo_info": {
+                "distance": ""
+              },
+              "has_music": false,
+              "id": "sample000000000000005572",
+              "images_list": [
+                {
+                  "fileid": "Sample text 5573",
+                  "height": 1920,
+                  "need_load_original_image": false,
+                  "original": "",
+                  "trace_id": "sample0000000000000000000000000000005574",
+                  "url": "https://media.example.com/5575",
+                  "url_size_large": "https://media.example.com/5576",
+                  "width": 1080
+                }
+              ],
+              "interaction_area": {
+                "status": false,
+                "text": "448",
+                "type": 1
+              },
+              "last_update_time": 0,
+              "liked": false,
+              "liked_count": 448,
+              "nice_count": 0,
+              "niced": false,
+              "note_attributes": [],
+              "result_from": "",
+              "shared_count": 0,
+              "tag_info": {
+                "title": "",
+                "type": ""
+              },
+              "timestamp": 1794960039,
+              "title": "Sample text 5577",
+              "type": "video",
+              "update_time": 1794960039000,
+              "user": {
+                "followed": false,
+                "images": "https://example.com/5578",
+                "nickname": "Sample text 5579",
+                "red_id": "sample0005580",
+                "red_official_verified": false,
+                "red_official_verify_type": 0,
+                "show_red_official_verify_icon": false,
+                "track_duration": 0,
+                "userid": "sample0005581"
+              },
+              "video_duration": "1:22",
+              "video_info_v2": {
+                "capa": {
+                  "duration": 82,
+                  "frame_ts": 0,
+                  "is_upload": false,
+                  "is_user_select": false
+                },
+                "consumer": {
+                  "can_super_resolution": false
+                },
+                "image": {
+                  "thumbnail": "https://media.example.com/5582.webp",
+                  "thumbnail_dim": "https://media.example.com/5583.webp"
+                },
+                "media": {
+                  "stream": {
+                    "av1": [],
+                    "h264": [
+                      {
+                        "audio_bitrate": 56031,
+                        "audio_channels": 2,
+                        "audio_codec": "aac",
+                        "audio_duration": 82268,
+                        "avg_bitrate": 1217412,
+                        "backup_urls": ["https://media.example.com/5584.mp4"],
+                        "default_stream": 0,
+                        "duration": 82269,
+                        "format": "mp4",
+                        "fps": 30,
+                        "hdr_type": 0,
+                        "height": 1280,
+                        "master_url": "https://media.example.com/5585.mp4",
+                        "opaque1": {
+                          "didLoudnorm": "false",
+                          "encode_stream": "0",
+                          "pcdn_302_flag": "false",
+                          "pcdn_supplier": "Sample text 5559",
+                          "use_pcdn": "0"
+                        },
+                        "psnr": 0,
+                        "quality_type": "HD",
+                        "rotate": 0,
+                        "size": 12519418,
+                        "sr": 0,
+                        "ssim": 0,
+                        "stream_desc": "Sample text 5560",
+                        "stream_type": 258,
+                        "token": "",
+                        "video_bitrate": 1155617,
+                        "video_codec": "h264",
+                        "video_duration": 82200,
+                        "vmaf": -1,
+                        "volume": 0,
+                        "weight": 49,
+                        "width": 720
+                      }
+                    ],
+                    "h265": [
+                      {
+                        "audio_bitrate": 64028,
+                        "audio_channels": 2,
+                        "audio_codec": "aac",
+                        "audio_duration": 82268,
+                        "avg_bitrate": 387956,
+                        "backup_urls": ["https://media.example.com/5586.mp4"],
+                        "default_stream": 1,
+                        "duration": 82269,
+                        "format": "mp4",
+                        "fps": 30,
+                        "hdr_type": 0,
+                        "height": 1280,
+                        "master_url": "https://media.example.com/5587.mp4",
+                        "opaque1": {
+                          "didLoudnorm": "false",
+                          "encode_stream": "0",
+                          "pcdn_302_flag": "false",
+                          "pcdn_supplier": "Sample text 5559",
+                          "roi_info": "{\"alpha\":\"1.0\",\"gamma\":\"0.0\",\"lambda\":\"2.5E-6\",\"mvmaf\":\"79.17227446734375\"}",
+                          "roiWeight": "78.37857196734376",
+                          "use_pcdn": "1"
+                        },
+                        "psnr": 41.79199981689453,
+                        "quality_type": "HD",
+                        "rotate": 0,
+                        "size": 3989602,
+                        "sr": 0,
+                        "ssim": 0,
+                        "stream_desc": "Sample text 5588",
+                        "stream_type": 331,
+                        "token": "",
+                        "video_bitrate": 317481,
+                        "video_codec": "hevc",
+                        "video_duration": 82200,
+                        "vmaf": -1,
+                        "volume": 0,
+                        "weight": 50,
+                        "width": 720
+                      }
+                    ],
+                    "h266": []
+                  },
+                  "user_level": 0,
+                  "video": {
+                    "biz_id": "900000000005589",
+                    "biz_name": 110,
+                    "bound": [
+                      {
+                        "h": 0,
+                        "w": 0,
+                        "x": 0,
+                        "y": 0
+                      }
+                    ],
+                    "drm_type": 0,
+                    "duration": 83,
+                    "hdr_type": 0,
+                    "height": 2560,
+                    "md5": "Sample text 5590",
+                    "opaque1": {
+                      "amend": "18",
+                      "amend_2k": "26",
+                      "amend_4k": "1",
+                      "amend_mobile": "40",
+                      "audioClsInfo": "{\"music_ratio\":0.9997567380229052,\"freesound_ratio\":0.020676234241349623,\"speech_ratio\":0}",
+                      "audioLevInfo": "{\"audio_quality_level\":\"E\",\"mos_overall\":3.9337,\"version\":\"3.0\"}",
+                      "bottomAvgLuma": "143",
+                      "default_screencast_stream": "https://media.example.com/5585.mp4",
+                      "domestic": "1",
+                      "hasHumanVoice": "false",
+                      "isSupportSubtitle": "false",
+                      "loudnorm": "{\"lpf\":11000,\"thrs\":-22.96,\"htp\":-0.11,\"hldns\":-15.51,\"lras\":4.3,\"version\":1,\"ldns\":-12.94,\"tps\":2.02,\"ldn\":-8.34,\"lra\":5.7,\"tp\":0.47,\"hldn\":-12.04,\"htps\":-1.05,\"hpf\":500,\"thr\":-18.34}",
+                      "publish_over_threshold": "1",
+                      "raw_size_byte": "186136388",
+                      "rightAvgLuma": "137",
+                      "taxonomy_level1": "Sample text 5591",
+                      "taxonomy_level2": "Sample text 5592",
+                      "taxonomy_level3": "Sample text 5593",
+                      "topAvgLuma": "147"
+                    },
+                    "stream_types": [258, 331],
+                    "width": 1440
+                  },
+                  "video_id": 900000000005594
+                }
+              },
+              "widgets_context": "{\"video\":true,\"origin_video_key\":\"Sample text 5595\",\"flags\":{},\"author_id\":\"sample0005581\",\"author_name\":\"sample5596\",\"order_cooperate\":true,\"commercial_bridge_note\":true,\"video_duration\":82}",
+              "xsec_token": "Sample text 5597"
+            }
+          },
+          {
+            "mix_track_id": "sample000000000000000000000000000000000000000000000005598",
+            "model_type": "note",
+            "new_help_style": false,
+            "note": {
+              "advanced_widgets_groups": {
+                "groups": [
+                  {
+                    "fetch_types": [
+                      "guos_test",
+                      "note_next_step",
+                      "second_jump_bar"
+                    ],
+                    "mode": 1
+                  },
+                  {
+                    "fetch_types": [
+                      "guos_test",
+                      "vote_stickers",
+                      "bullet_comment_lead"
+                    ],
+                    "mode": 0
+                  }
+                ]
+              },
+              "click_score": 0.0038552863989025354,
+              "collected": false,
+              "collected_count": 391,
+              "comments_count": 407,
+              "corner_tag_info": [
+                {
+                  "icon": "",
+                  "location": -1,
+                  "style": 0,
+                  "text": "Sample text 5599",
+                  "text_en": "",
+                  "type": "ubt_sig_token"
+                },
+                {
+                  "icon": "https://media.example.com/5550.png",
+                  "location": 5,
+                  "style": 0,
+                  "text": "Sample text 5551",
+                  "text_en": "Sample text 5551",
+                  "type": "publish_time"
+                }
+              ],
+              "cover_image_index": 0,
+              "debug_info_str": "",
+              "desc": "Sample text 5600",
+              "extract_text_enabled": 0,
+              "geo_info": {
+                "distance": ""
+              },
+              "has_music": false,
+              "id": "sample000000000000005601",
+              "images_list": [
+                {
+                  "fileid": "Sample text 5602",
+                  "height": 1920,
+                  "need_load_original_image": false,
+                  "original": "",
+                  "trace_id": "sample0000000000000000000000000000005603",
+                  "url": "https://media.example.com/5604",
+                  "url_size_large": "https://media.example.com/5605",
+                  "width": 1080
+                },
+                {
+                  "fileid": "Sample text 5606",
+                  "height": 1920,
+                  "need_load_original_image": false,
+                  "original": "",
+                  "trace_id": "sample0000000000000000000000000000005607",
+                  "url": "",
+                  "url_size_large": "https://media.example.com/5608",
+                  "width": 1080
+                },
+                {
+                  "fileid": "Sample text 5609",
+                  "height": 1920,
+                  "need_load_original_image": false,
+                  "original": "",
+                  "trace_id": "sample0000000000000000000000000000005610",
+                  "url": "",
+                  "url_size_large": "https://media.example.com/5611",
+                  "width": 1080
+                }
+              ],
+              "interaction_area": {
+                "status": false,
+                "text": "1850",
+                "type": 1
+              },
+              "last_update_time": 0,
+              "liked": false,
+              "liked_count": 1850,
+              "nice_count": 0,
+              "niced": false,
+              "note_attributes": [],
+              "result_from": "",
+              "shared_count": 191,
+              "tag_info": {
+                "title": "",
+                "type": ""
+              },
+              "timestamp": 1793508595,
+              "title": "Sample text 5612",
+              "type": "normal",
+              "update_time": 1793693163000,
+              "user": {
+                "followed": false,
+                "images": "https://example.com/5613",
+                "nickname": "Sample text 5614",
+                "red_id": "900000181",
+                "red_official_verified": false,
+                "red_official_verify_type": 0,
+                "show_red_official_verify_icon": false,
+                "track_duration": 0,
+                "userid": "sample0005615"
+              },
+              "widgets_context": "{\"flags\":{},\"author_id\":\"sample0005615\",\"author_name\":\"sample5616\"}",
+              "xsec_token": "Sample text 5617"
+            }
+          }
+        ],
+        "query_debug_info": {
+          "is_forbidden": false
+        },
+        "query_intent": {
+          "goodsIntent": 3,
+          "low_supply_intent": false,
+          "search_ask_intent": true
+        },
+        "query_type": 0,
+        "request_dqa": 0,
+        "request_dqa_instant": false,
+        "search_dqa_new_page_exp": 1,
+        "search_pull_down_opt_exp": 1,
+        "search_request_id": "sample0000005618",
+        "service_status": "{\"filter\":\"Sample text 5619\",\"note\":\"success\",\"onebox\":\"Sample text 5619\",\"cost\":{\"all\":645,\"zone\":\"Sample text 5620\"}}",
+        "show_single_col": false,
+        "strategy_info": {
+          "query_average_impression_count": 19,
+          "query_can_guide_to_feed": true
+        },
+        "taxonomy1": "Sample text 5591",
+        "video_intent_grade_v3": 1
+      },
+      "message": null,
+      "recordTime": "2026-11-20T17:39:32.698773057",
+      "requestId": "sample00000000000000000000005621",
+      "requestParams": {
+        "query": {
+          "keyword": "Sample text 2753",
+          "page": "1"
+        },
+        "body": null
+      }
+    }
+  }
+}

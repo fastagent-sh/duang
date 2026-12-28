@@ -1,0 +1,65 @@
+{
+  "operation": "POST api.dataforseo.com/v3/dataforseo_labs/google/keyword_ideas/live",
+  "recorded_at": "2026-11-09T08:14:36.051Z",
+  "cut_from": {
+    "tasks[0].path": 5
+  },
+  "input": {
+    "body": [
+      {
+        "keywords": ["coffee maker"],
+        "location_code": 99999999,
+        "language_code": "en",
+        "limit": 10
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/dataforseo_labs/google/keyword_ideas/live",
+    "body": [
+      {
+        "keywords": ["coffee maker"],
+        "location_code": 99999999,
+        "language_code": "en",
+        "limit": 10
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1341",
+      "cost": 0,
+      "tasks_count": 1,
+      "tasks_error": 1,
+      "tasks": [
+        {
+          "id": "11090814-3087-0400-0000-d3da314329f9",
+          "status_code": 40501,
+          "status_message": "Sample text 1342",
+          "time": "Sample text 1343",
+          "cost": 0,
+          "result_count": 0,
+          "path": ["Sample text 1046", "Sample text 1077"],
+          "data": {
+            "api": "Sample text 1077",
+            "function": "Sample text 1344",
+            "se_type": "google",
+            "keywords": ["Sample text 1345"],
+            "location_code": 99999999,
+            "language_code": "en",
+            "limit": 10
+          },
+          "result": null
+        }
+      ]
+    }
+  }
+}

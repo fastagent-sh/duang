@@ -1,0 +1,110 @@
+{
+  "operation": "GET query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{symbol}",
+  "recorded_at": "2026-11-12T06:02:59.600Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "symbol": "AAPL"
+    },
+    "query": {
+      "type": "annualTotalRevenue,annualNetIncome",
+      "period1": 1577836800,
+      "period2": 1735689600
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?type=annualTotalRevenue%2CannualNetIncome&period1=1577836800&period2=1735689600"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": ["AAPL"],
+              "type": ["annualTotalRevenue"]
+            },
+            "timestamp": [1664496000, 1696032000, 1727654400],
+            "annualTotalRevenue": [
+              {
+                "dataId": 20100,
+                "asOfDate": "2022-09-30",
+                "periodType": "12M",
+                "currencyCode": "USD",
+                "reportedValue": {
+                  "raw": 394328000000,
+                  "fmt": "394.33B"
+                }
+              },
+              {
+                "dataId": 20100,
+                "asOfDate": "2023-09-30",
+                "periodType": "12M",
+                "currencyCode": "USD",
+                "reportedValue": {
+                  "raw": 383285000000,
+                  "fmt": "383.29B"
+                }
+              },
+              {
+                "dataId": 20100,
+                "asOfDate": "2024-09-30",
+                "periodType": "12M",
+                "currencyCode": "USD",
+                "reportedValue": {
+                  "raw": 391035000000,
+                  "fmt": "391.04B"
+                }
+              }
+            ]
+          },
+          {
+            "meta": {
+              "symbol": ["AAPL"],
+              "type": ["annualNetIncome"]
+            },
+            "timestamp": [1664496000, 1696032000, 1727654400],
+            "annualNetIncome": [
+              {
+                "dataId": 20091,
+                "asOfDate": "2022-09-30",
+                "periodType": "12M",
+                "currencyCode": "USD",
+                "reportedValue": {
+                  "raw": 99803000000,
+                  "fmt": "99.80B"
+                }
+              },
+              {
+                "dataId": 20091,
+                "asOfDate": "2023-09-30",
+                "periodType": "12M",
+                "currencyCode": "USD",
+                "reportedValue": {
+                  "raw": 96995000000,
+                  "fmt": "97.00B"
+                }
+              },
+              {
+                "dataId": 20091,
+                "asOfDate": "2024-09-30",
+                "periodType": "12M",
+                "currencyCode": "USD",
+                "reportedValue": {
+                  "raw": 93736000000,
+                  "fmt": "93.74B"
+                }
+              }
+            ]
+          }
+        ],
+        "error": null
+      }
+    }
+  }
+}

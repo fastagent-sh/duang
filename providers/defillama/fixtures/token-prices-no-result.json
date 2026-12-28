@@ -1,0 +1,23 @@
+{
+  "operation": "GET coins.llama.fi/prices/current/{coins}",
+  "recorded_at": "2026-11-11T10:19:30.215Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "coins": "coingecko:zzznocoin"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://coins.llama.fi/prices/current/coingecko%3Azzznocoin"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "coins": {}
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "operation": "GET api.apify.com/v2/actors",
+  "recorded_at": "2026-11-12T10:47:08.647Z",
+  "cut_from": {},
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.apify.com/v2/actors"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "error": {
+        "type": "user-or-token-not-found",
+        "message": "Sample text 40"
+      }
+    }
+  }
+}

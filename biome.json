@@ -1,0 +1,581 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.8/schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "ignoreUnknown": false,
+    "includes": ["**", "!**/routeTree.gen.ts", "!**/src/paraglide"]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "style": {
+        "noParameterAssign": "error",
+        "useConst": "error"
+      }
+    }
+  },
+  "plugins": ["./lint/no-empty-catch.grit"],
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "double"
+    }
+  },
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
+  },
+  "assist": {
+    "enabled": true,
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["skills/**/SKILL.md"],
+      "formatter": {
+        "enabled": false
+      }
+    },
+    {
+      "includes": ["providers/*/generated/**"],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noThenProperty": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "**",
+        "!packages/server/src/teams/devices/auth.ts",
+        "!packages/server/src/mcp/**"
+      ],
+      "plugins": ["./lint/no-zod.grit"]
+    },
+    {
+      "includes": [
+        "**",
+        "!packages/server/src/credentials/**",
+        "!**/*.test.ts"
+      ],
+      "plugins": ["./lint/no-redacted-unwrap.grit"]
+    },
+    {
+      "includes": [
+        "packages/server/src/**",
+        "!packages/server/src/credentials/**",
+        "!packages/server/src/server.ts",
+        "!packages/server/src/index.ts",
+        "!**/*.test.ts"
+      ],
+      "plugins": ["./lint/no-plaintext-credentials.grit"]
+    },
+    {
+      "includes": [
+        "packages/server/src/{teams,calls,connections,credentials,providers,discovery,mcp}/**",
+        "!packages/server/src/**/{storage,schema,auth,authentication,acting-as-member,services,address-probe,local-key,secret-disposal,reported-results,api,api-response,body,*-api}.ts",
+        "!**/*.test.ts"
+      ],
+      "plugins": ["./lint/server-concepts.grit"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["bun:*", "cloudflare:*"],
+                    "message": "Core logic is platform-independent: Node, Bun, pg and Cloudflare bindings belong in storage files and in the apps that host the server."
+                  },
+                  {
+                    "group": [
+                      "pg",
+                      "drizzle-orm",
+                      "drizzle-orm/**",
+                      "better-auth",
+                      "better-auth/**",
+                      "@better-auth/**"
+                    ],
+                    "message": "Storage and identity providers are implemented in storage files and reached through ports."
+                  },
+                  {
+                    "group": ["hono", "hono/**", "@hono/**"],
+                    "message": "The web framework belongs to API files."
+                  },
+                  {
+                    "group": [
+                      "**/server",
+                      "@duang-ai/host",
+                      "@duang-ai/host/**",
+                      "**/lib/api-*",
+                      "**/lib/database",
+                      "**/lib/timestamptz",
+                      "**/lib/diagnostics",
+                      "!@modelcontextprotocol/server"
+                    ],
+                    "message": "Domain files depend only on their concept's dependencies; storage, API files, the server and the apps that host it depend on them."
+                  },
+                  {
+                    "group": [
+                      "**/{storage,schema,auth,authentication,acting-as-member,services,api,api-response,body,*-api}",
+                      "!@duang-ai/api",
+                      "!better-auth/api"
+                    ],
+                    "message": "Domain files do not import storage, identity or API files: those implement the domain's ports or call the domain."
+                  }
+                ],
+                "paths": {
+                  "pg": "Core logic is platform-independent: Node, Bun, pg and Cloudflare bindings belong in storage files and in the apps that host the server.",
+                  "bun": "Core logic is platform-independent: Node, Bun, pg and Cloudflare bindings belong in storage files and in the apps that host the server."
+                }
+              }
+            }
+          },
+          "correctness": {
+            "noNodejsModules": "error"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "packages/server/src/{teams,calls,connections,credentials,providers,discovery,mcp}/**/{api,api-response,body,*-api}.ts",
+        "!**/*.test.ts"
+      ],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["bun:*", "cloudflare:*"],
+                    "message": "Core logic is platform-independent: Node, Bun, pg and Cloudflare bindings belong in storage files and in the apps that host the server."
+                  },
+                  {
+                    "group": [
+                      "pg",
+                      "drizzle-orm",
+                      "drizzle-orm/**",
+                      "better-auth",
+                      "better-auth/**",
+                      "@better-auth/**"
+                    ],
+                    "message": "Storage and identity providers are implemented in storage files and reached through ports."
+                  },
+                  {
+                    "group": [
+                      "**/server",
+                      "@duang-ai/host",
+                      "@duang-ai/host/**"
+                    ],
+                    "message": "API files plug into the server through the checks and services they are given, never its wiring or the apps that host it."
+                  },
+                  {
+                    "group": [
+                      "**/{storage,schema,auth,authentication,acting-as-member,services}"
+                    ],
+                    "message": "API files reach storage and identity through domain ports."
+                  }
+                ],
+                "paths": {
+                  "pg": "Core logic is platform-independent: Node, Bun, pg and Cloudflare bindings belong in storage files and in the apps that host the server.",
+                  "bun": "Core logic is platform-independent: Node, Bun, pg and Cloudflare bindings belong in storage files and in the apps that host the server."
+                }
+              }
+            }
+          },
+          "correctness": {
+            "noNodejsModules": "error"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "packages/server/src/{teams,calls,connections,credentials,providers,discovery,mcp}/**/{storage,schema,auth,authentication,acting-as-member,services,address-probe,local-key,secret-disposal,reported-results}.ts",
+        "!**/*.test.ts"
+      ],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["bun:*", "cloudflare:*"],
+                    "message": "Cloudflare and Bun bindings belong in the apps that host the server."
+                  },
+                  {
+                    "group": [
+                      "**/{api,api-response,body,*-api}",
+                      "**/server",
+                      "@duang-ai/host",
+                      "@duang-ai/host/**",
+                      "**/lib/api-*",
+                      "!@duang-ai/api",
+                      "!better-auth/api"
+                    ],
+                    "message": "Storage implements domain ports; it never depends on API files, the server or the apps that host it."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["packages/server/src/lib/**", "!**/*.test.ts"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["bun:*", "cloudflare:*"],
+                    "message": "Cloudflare and Bun bindings belong in the apps that host the server."
+                  },
+                  {
+                    "group": [
+                      "**/teams/**",
+                      "**/calls/**",
+                      "**/connections/**",
+                      "**/credentials/**",
+                      "**/providers/**",
+                      "**/discovery/**",
+                      "**/mcp/**",
+                      "**/server",
+                      "@duang-ai/host",
+                      "@duang-ai/host/**"
+                    ],
+                    "message": "lib holds shared constants, types and pure functions; it depends on no concept, the server or the apps that host it."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "packages/server/src/server.ts",
+        "packages/server/src/index.ts"
+      ],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["bun:*", "cloudflare:*"],
+                    "message": "Cloudflare and Bun bindings belong in the apps that host the server."
+                  },
+                  {
+                    "group": ["@duang-ai/host", "@duang-ai/host/**"],
+                    "message": "The server runs anywhere; only the apps that host it know where it runs."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "packages/*/src/**",
+        "!packages/server/**",
+        "!packages/ui/**",
+        "!packages/evals/**",
+        "!packages/cli/src/{node,main}.ts",
+        "!**/*.test.ts"
+      ],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noNodejsModules": "error"
+          },
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "paths": {
+                  "bun": "Core logic is platform-independent: Node, Bun, pg and Cloudflare bindings belong in adapters and entries."
+                },
+                "patterns": [
+                  {
+                    "group": ["bun:*", "cloudflare:*"],
+                    "message": "Core logic is platform-independent: Node, Bun, pg and Cloudflare bindings belong in adapters and entries."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["packages/ui/src/**"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noNodejsModules": "error"
+          },
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["@tanstack/*", "zustand", "zustand/**"],
+                    "message": "Components here present what they are given: data, state and routing belong to the app that uses them."
+                  },
+                  {
+                    "group": [
+                      "@duang-ai/api",
+                      "@duang-ai/engine",
+                      "@duang-ai/engine/**",
+                      "@duang-ai/server",
+                      "@duang-ai/host",
+                      "@duang-ai/web"
+                    ],
+                    "message": "Components here know nothing of duang's domain, so that any app can use them."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "packages/console/src/lib/**",
+        "packages/console/src/**/*-requests.ts"
+      ],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noNodejsModules": "error"
+          },
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "react",
+                      "react/**",
+                      "react-dom",
+                      "react-dom/**",
+                      "@duang-ai/ui",
+                      "@duang-ai/ui/**",
+                      "@tanstack/*",
+                      "zustand",
+                      "zustand/**",
+                      "**/*-queries",
+                      "**/*-store"
+                    ],
+                    "message": "Requests are the layer that talks to the server: they know nothing of React, caching, state or pages."
+                  },
+                  {
+                    "group": [
+                      "@duang-ai/server",
+                      "@duang-ai/server/**",
+                      "@duang-ai/host",
+                      "@duang-ai/host/**"
+                    ],
+                    "message": "The page talks to the server over HTTP and knows nothing of its code."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["packages/console/src/**/*-store.ts"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noNodejsModules": "error"
+          },
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "@tanstack/*",
+                      "@duang-ai/ui",
+                      "@duang-ai/ui/**",
+                      "**/*-requests",
+                      "**/*-queries",
+                      "**/lib/http"
+                    ],
+                    "message": "A store holds what only this browser knows: it does not fetch, cache what the server says, or present."
+                  },
+                  {
+                    "group": [
+                      "@duang-ai/server",
+                      "@duang-ai/server/**",
+                      "@duang-ai/host",
+                      "@duang-ai/host/**"
+                    ],
+                    "message": "The page talks to the server over HTTP and knows nothing of its code."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["packages/console/src/**/*-queries.ts"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noNodejsModules": "error"
+          },
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": [
+                      "@tanstack/react-router",
+                      "@tanstack/react-router/**",
+                      "@duang-ai/ui",
+                      "@duang-ai/ui/**"
+                    ],
+                    "message": "Queries keep what the server says: pages navigate and present it."
+                  },
+                  {
+                    "group": [
+                      "@duang-ai/server",
+                      "@duang-ai/server/**",
+                      "@duang-ai/host",
+                      "@duang-ai/host/**"
+                    ],
+                    "message": "The page talks to the server over HTTP and knows nothing of its code."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "packages/console/src/**/*.tsx",
+        "!packages/console/src/app.tsx"
+      ],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "noNodejsModules": "error"
+          },
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["**/*-requests", "**/lib/http"],
+                    "message": "Pages ask for data through queries, which keep it, and never send a request themselves."
+                  },
+                  {
+                    "group": [
+                      "@tanstack/react-query",
+                      "@tanstack/react-query/**",
+                      "zustand",
+                      "zustand/**"
+                    ],
+                    "message": "Pages use the hooks of queries and stores; caching and state are set up in app.tsx."
+                  },
+                  {
+                    "group": [
+                      "@duang-ai/server",
+                      "@duang-ai/server/**",
+                      "@duang-ai/host",
+                      "@duang-ai/host/**"
+                    ],
+                    "message": "The page talks to the server over HTTP and knows nothing of its code."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["packages/console/src/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "paths": {
+                  "effect": "Keep @duang-ai/console Effect-free so host web apps can embed it without bundling Effect."
+                },
+                "patterns": [
+                  {
+                    "group": ["effect/**"],
+                    "message": "Keep @duang-ai/console Effect-free so host web apps can embed it without bundling Effect."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["packages/console/src/**/*.tsx"],
+      "plugins": [
+        "./lint/no-focus-ring.grit",
+        "./lint/no-raw-colours.grit",
+        "./lint/page-title.grit",
+        "./lint/page-width.grit",
+        "./lint/status-badge.grit"
+      ]
+    },
+    {
+      "includes": ["packages/ui/src/**/*.tsx"],
+      "plugins": ["./lint/no-focus-ring.grit", "./lint/no-raw-colours.grit"]
+    }
+  ]
+}

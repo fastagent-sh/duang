@@ -1,0 +1,63 @@
+{
+  "operation": "GET api.twitterapi.io/twitter/user/info",
+  "recorded_at": "2026-11-17T02:46:49.678Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "userName": "sample8299"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.twitterapi.io/twitter/user/info?userName=sample8299"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "status": "success",
+      "msg": "success",
+      "data": {
+        "id": "900010104",
+        "name": "NASA",
+        "userName": "sample8299",
+        "location": "Sample text 10101",
+        "url": "https://t.co/sample10099",
+        "description": "Sample text 10096",
+        "entities": {
+          "description": {},
+          "url": {
+            "urls": [
+              {
+                "display_url": "Sample text 10097",
+                "expanded_url": "https://example.com/10098",
+                "indices": [0, 23],
+                "url": "https://t.co/sample10099"
+              }
+            ]
+          }
+        },
+        "protected": false,
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": "Government",
+        "followers": 92235841,
+        "following": 115,
+        "favouritesCount": 17112,
+        "statusesCount": 74544,
+        "mediaCount": 28250,
+        "createdAt": "2007-12-19T20:20:32.000000Z",
+        "coverPicture": "https://media.example.com/10100",
+        "profilePicture": "https://media.example.com/10094.jpg",
+        "canDm": false,
+        "affiliatesHighlightedLabel": {},
+        "isAutomated": false,
+        "automatedBy": null,
+        "pinnedTweetIds": [],
+        "profile_interstitial_type": ""
+      }
+    }
+  }
+}

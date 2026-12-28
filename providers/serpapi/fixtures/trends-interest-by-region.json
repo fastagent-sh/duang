@@ -1,0 +1,67 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_trends&data_type=GEO_MAP_0",
+  "recorded_at": "2026-11-09T01:24:55.460Z",
+  "cut_from": {
+    "interest_by_region": 58
+  },
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_trends&data_type=GEO_MAP_0&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af120a5de5efcc63143eb53",
+        "status": "Success",
+        "json_endpoint": "https://example.com/12200",
+        "markdown_endpoint": "https://example.com/12201",
+        "created_at": "Sample text 12202",
+        "processed_at": "Sample text 12202",
+        "google_trends_url": "https://trends.google.com/sample1569/sample10959/explore/sample12203",
+        "raw_html_file": "https://example.com/12204",
+        "prettify_html_file": "https://example.com/12205",
+        "total_time_taken": 1.33
+      },
+      "search_parameters": {
+        "engine": "Sample text 1566",
+        "q": "Sample text 1568",
+        "hl": "Sample text 4177",
+        "date": "Sample text 12206",
+        "tz": "420",
+        "data_type": "GEO_MAP_0"
+      },
+      "interest_by_region": [
+        {
+          "geo": "SG",
+          "location": "Sample text 12207",
+          "max_value_index": 0,
+          "value": "100",
+          "extracted_value": 100
+        },
+        {
+          "geo": "US",
+          "location": "Sample text 180",
+          "max_value_index": 0,
+          "value": "89",
+          "extracted_value": 89
+        },
+        {
+          "geo": "AU",
+          "location": "Sample text 12208",
+          "max_value_index": 0,
+          "value": "87",
+          "extracted_value": 87
+        }
+      ]
+    }
+  }
+}

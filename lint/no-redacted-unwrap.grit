@@ -1,0 +1,10 @@
+language js
+
+// Unwrapping Redacted secrets is restricted to the credential service.
+
+or {
+  `Redacted.value($x)`,
+  `Redacted.unsafeWipe($x)`
+} as $call where {
+  register_diagnostic(span=$call, message="Only packages/server/src/credentials/** may unwrap Redacted secrets.", severity="error")
+}

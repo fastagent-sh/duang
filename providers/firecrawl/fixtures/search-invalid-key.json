@@ -1,0 +1,29 @@
+{
+  "operation": "POST api.firecrawl.dev/v2/search",
+  "recorded_at": "2026-11-09T02:22:44.666Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "open source web scraping tools",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/search",
+    "body": {
+      "query": "open source web scraping tools",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": false,
+      "error": "Unauthorized: Invalid token"
+    }
+  }
+}

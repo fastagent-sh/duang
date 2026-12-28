@@ -1,0 +1,27 @@
+{
+  "operation": "GET pro-api.coingecko.com/api/v3/simple/price",
+  "recorded_at": "2026-11-12T10:36:13.921Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "vs_currencies": "usd",
+      "ids": "bitcoin"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/simple/price?vs_currencies=usd&ids=bitcoin"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "status": {
+        "error_code": 10002,
+        "error_message": "API Key Missing"
+      }
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/xiaohongshu/app_v2/get_user_info",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "user_id": "sample0005407"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/xiaohongshu/app_v2/get_user_info?user_id=sample0005407",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015746",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:41",
+      "time_stamp": 1795173641,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15747",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15748",
+      "router": "Sample text 15749",
+      "params": {
+        "user_id": "sample0005407"
+      },
+      "data": {
+        "code": 0,
+        "data": {
+          "tab_visible": {
+            "collect": false,
+            "note": true,
+            "seed": true,
+            "like": false
+          },
+          "collected_poi_num": 0,
+          "ip_location": "Sample text 2805",
+          "blocked": false,
+          "liked": 249858,
+          "result": {
+            "success": true,
+            "message": "success",
+            "code": 0
+          },
+          "follows": 11,
+          "collected": 50019,
+          "is_login_user_pro_account": false,
+          "recommend_info": "",
+          "real_name_info": "",
+          "red_official_verify_base_info": "",
+          "block_view_to_user": false,
+          "default_collection_tab": "Sample text 5526",
+          "share_link": "https://www.xiaohongshu.com/user/profile/sample0005407",
+          "red_club_info": {
+            "red_club_url": "https://www.xiaohongshu.com/sample1226/sample5536/sample5537",
+            "redclubscore": 0,
+            "red_club": false,
+            "red_club_level": 0
+          },
+          "banner_info": {
+            "image": "https://example.com/5538",
+            "bg_color": "Sample text 5539",
+            "like_status": false
+          },
+          "share_info": {
+            "title": "Sample text 5524",
+            "content": "Sample text 5525"
+          },
+          "identity_deeplink": "Sample text 5535",
+          "red_official_verify_type": 0,
+          "imageb": "https://example.com/5545",
+          "show_extra_info_button": false,
+          "avatar_like_status": false,
+          "collected_product_num": 0,
+          "collected_notes_num": 0,
+          "location_jump": false,
+          "desc": "Sample text 5525",
+          "location": "",
+          "remark_name": "",
+          "hula_tabs": {
+            "tab_id_selected": "Sample text 5526",
+            "all_show_tab_config": [
+              {
+                "tab_id": "sample5532",
+                "tab_name": "Sample text 15750",
+                "tab_index_weight": 0
+              }
+            ]
+          },
+          "is_recommend_level_illegal": false,
+          "seller_info": {
+            "tab_code_names": [],
+            "is_tab_goods_first": true,
+            "tab_goods_api_version": 1
+          },
+          "avatar_handle_entry_list": [],
+          "ndiscovery": 21,
+          "userid": "sample0005407",
+          "collected_movie_num": 0,
+          "fstatus": "none",
+          "identity_label_migrated": false,
+          "collected_brand_num": 0,
+          "avatar_pendant": {
+            "current_user_pendant": false,
+            "current_user_pet": false
+          },
+          "user_widget_switch": false,
+          "tags": [
+            {
+              "tag_type": "mcn",
+              "icon_size": 12,
+              "icon": "https://media.example.com/5528.png",
+              "name": "Sample text 5529"
+            }
+          ],
+          "red_official_verified": false,
+          "note_num_stat": {
+            "liked": 249858,
+            "posted": 21,
+            "collected": 50019
+          },
+          "community_rule_url": "https://www.xiaohongshu.com/user/sample00005527",
+          "blocking": false,
+          "collected_book_num": 0,
+          "red_id": "90000000177",
+          "mute_view_to_user": false,
+          "block_view_from_user": false,
+          "recommend_info_icon": "",
+          "user_desc_info": {
+            "desc_keywords_switch": true,
+            "desc_at_users": [],
+            "desc_with_placeholder": "Sample text 5525",
+            "button": {
+              "replace": {
+                "button_content": "Sample text 15751",
+                "translation_strategy": 3
+              },
+              "original": {
+                "button_content": "Sample text 15752",
+                "translation_strategy": 2
+              }
+            },
+            "desc": "Sample text 5525",
+            "trans_api_param": {
+              "biz_id": "sample00000000000000015753",
+              "text_inputs": [
+                {
+                  "key": "Sample text 6264",
+                  "content": "Sample text 5525"
+                }
+              ],
+              "biz_type": "user_profile"
+            }
+          },
+          "sec_account_deeplink": "Sample text 5546",
+          "level": {
+            "number": 0,
+            "image_link": ""
+          },
+          "desc_at_users": [],
+          "red_official_verify_content": "",
+          "nickname": "Sample text 5443",
+          "interactions": [
+            {
+              "is_private": true,
+              "count": 11,
+              "type": "follows",
+              "name": "Sample text 15754",
+              "toast": "Sample text 15755"
+            },
+            {
+              "is_private": true,
+              "count": 25309,
+              "type": "fans",
+              "name": "Sample text 351",
+              "toast": "Sample text 15756"
+            }
+          ],
+          "gender": 2,
+          "user_role_type": 6,
+          "nboards": 0,
+          "tab_public": {
+            "collection": false,
+            "seed": true,
+            "collection_board": true,
+            "collection_note": true
+          },
+          "fans": 25309,
+          "collected_tags_num": 0,
+          "images": "https://example.com/5534",
+          "share_info_v2": {
+            "title": "Sample text 15757",
+            "content": "Sample text 15758"
+          },
+          "zhong_tong_bar_info": {
+            "conversions": []
+          },
+          "real_name_deep_target": 1
+        },
+        "success": true,
+        "msg": "Sample text 15680",
+        "debug_id": "sample15759",
+        "debug_info": "Sample text 15760"
+      }
+    }
+  }
+}

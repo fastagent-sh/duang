@@ -1,0 +1,148 @@
+{
+  "operation": "POST api.dataforseo.com/v3/backlinks/summary/live",
+  "recorded_at": "2026-11-17T03:07:13.077Z",
+  "cut_from": {
+    "tasks[0].path": 4
+  },
+  "input": {
+    "body": [
+      {
+        "target": "dataforseo.com"
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/backlinks/summary/live",
+    "body": [
+      {
+        "target": "dataforseo.com"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1271",
+      "cost": 0.024036,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11170307-3113-0265-0000-2599e9b0dba5",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1272",
+          "cost": 0.024036,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1264"],
+          "data": {
+            "api": "Sample text 1264",
+            "function": "Sample text 1273",
+            "target": "Sample text 1266"
+          },
+          "result": [
+            {
+              "target": "Sample text 1266",
+              "first_seen": "Sample text 1274",
+              "lost_date": null,
+              "rank": 378,
+              "backlinks": 331949,
+              "backlinks_spam_score": 16,
+              "crawled_pages": 207931,
+              "info": {
+                "server": "Sample text 1275",
+                "cms": "Sample text 1276",
+                "platform_type": ["organization"],
+                "ip_address": "Sample text 1277",
+                "country": "US",
+                "is_ip": false,
+                "target_spam_score": 0
+              },
+              "internal_links_count": 2749066,
+              "external_links_count": 8552596,
+              "broken_backlinks": 4325,
+              "broken_pages": 179,
+              "referring_domains": 5082,
+              "referring_domains_nofollow": 1425,
+              "referring_main_domains": 4654,
+              "referring_main_domains_nofollow": 1162,
+              "referring_ips": 3633,
+              "referring_subnets": 1954,
+              "referring_pages": 309559,
+              "referring_pages_nofollow": 38726,
+              "referring_links_tld": {
+                "jetzt": 167198,
+                "de": 83565,
+                "ai": 21525,
+                "com": 13051,
+                "best": 9512,
+                "pl": 1776,
+                "net": 1756,
+                "org": 1587,
+                "io": 1431,
+                "dev": 1143
+              },
+              "referring_links_types": {
+                "image": 173502,
+                "anchor": 108798,
+                "redirect": 27256,
+                "canonical": 3
+              },
+              "referring_links_attributes": {
+                "nofollow": 38725,
+                "noopener": 21164,
+                "noreferrer": 5782,
+                "ugc": 2208,
+                "external": 945,
+                "sponsored": 305,
+                "bookmark": 3,
+                "author": 1
+              },
+              "referring_links_platform_types": {
+                "unknown": 201027,
+                "organization": 77178,
+                "ecommerce": 8640,
+                "blogs": 8190,
+                "cms": 7153,
+                "news": 1426,
+                "wikis": 256,
+                "message-boards": 83
+              },
+              "referring_links_semantic_locations": {
+                "": 257921,
+                "section": 26668,
+                "aside": 10473,
+                "article": 8453,
+                "main": 3597,
+                "footer": 1332,
+                "header": 650,
+                "details": 243,
+                "figure": 112,
+                "figcaption": 102
+              },
+              "referring_links_countries": {
+                "": 181172,
+                "DE": 84124,
+                "AI": 21526,
+                "WW": 10760,
+                "US": 5254,
+                "PL": 1926,
+                "IO": 1839,
+                "CC": 413,
+                "UA": 266,
+                "CA": 248
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

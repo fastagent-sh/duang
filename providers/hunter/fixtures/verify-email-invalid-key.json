@@ -1,0 +1,29 @@
+{
+  "operation": "GET api.hunter.io/v2/email-verifier",
+  "recorded_at": "2026-11-06T10:51:00.970Z",
+  "input": {
+    "query": {
+      "email": "jane.doe@example.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.hunter.io/v2/email-verifier?email=jane.doe%40example.com"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "errors": [
+        {
+          "id": "sample000000000002215",
+          "code": 401,
+          "details": "Sample text 2216"
+        }
+      ]
+    }
+  },
+  "cut_from": {}
+}

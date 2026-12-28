@@ -1,0 +1,195 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/reddit/post/comments",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "url": "https://www.reddit.com/r/sample4487/comments/sample4469/sample0000000000000000000004488/"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/reddit/post/comments?url=https%3A%2F%2Fwww.reddit.com%2Fr%2Fsample4487%2Fcomments%2Fsample4469%2Fsample0000000000000000000004488%2F",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "post": {
+        "id": "sample4469",
+        "author": "Sample text 4471",
+        "author_fullname": "t2_sample123",
+        "subreddit": "CloudFlare",
+        "title": "Sample text 4470",
+        "selftext": "Sample text 8840",
+        "selftext_html": "Sample text 8841",
+        "downs": 0,
+        "name": "Sample text 8842",
+        "upvote_ratio": 0.906060606060606,
+        "ups": 268,
+        "total_awards_received": 0,
+        "score": 268,
+        "created": 1783167008,
+        "created_utc": 1783167008,
+        "created_at_iso": "2026-07-04T12:10:08.000Z",
+        "num_comments": 130,
+        "url": "https://www.reddit.com/r/sample4487/comments/sample4469/sample0000000000000000000004488/",
+        "permalink": "Sample text 4489",
+        "subreddit_subscribers": null,
+        "is_video": false,
+        "archived": false,
+        "locked": false,
+        "over_18": false,
+        "spoiler": false
+      },
+      "comments": [
+        {
+          "url": "https://www.reddit.com/r/sample4487/comments/sample4469/comment/sample8843/",
+          "created_utc": 1783167009,
+          "created_at_iso": "2026-07-04T12:10:09.000Z",
+          "id": "sample8843",
+          "author": "Sample text 8844",
+          "author_fullname": null,
+          "body": "Sample text 8845",
+          "body_html": "Sample text 8846",
+          "distinguished": "Sample text 8847",
+          "is_submitter": false,
+          "stickied": true,
+          "collapsed": true,
+          "name": "Sample text 8848",
+          "parent_id": "t3_sample4469",
+          "permalink": "Sample text 8849",
+          "ups": 1,
+          "downs": 0,
+          "score": 1,
+          "replies": {
+            "items": [],
+            "more": {
+              "has_more": false,
+              "cursor": null
+            }
+          }
+        },
+        {
+          "url": "https://www.reddit.com/r/sample4487/comments/sample4469/comment/sample8850/",
+          "created_utc": 1783168068,
+          "created_at_iso": "2026-07-04T12:27:48.000Z",
+          "id": "sample8850",
+          "author": "Sample text 8851",
+          "author_fullname": null,
+          "body": "Sample text 8852",
+          "body_html": "Sample text 8853",
+          "distinguished": null,
+          "is_submitter": false,
+          "stickied": false,
+          "collapsed": false,
+          "name": "Sample text 8854",
+          "parent_id": "t3_sample4469",
+          "permalink": "Sample text 8855",
+          "ups": 40,
+          "downs": 0,
+          "score": 40,
+          "replies": {
+            "items": [
+              {
+                "url": "https://www.reddit.com/r/sample4487/comments/sample4469/comment/sample8856/",
+                "created_utc": 1783182213,
+                "created_at_iso": "2026-07-04T16:23:33.000Z",
+                "id": "sample8856",
+                "author": "Sample text 8857",
+                "author_fullname": null,
+                "body": "Sample text 8858",
+                "body_html": "Sample text 8859",
+                "distinguished": null,
+                "is_submitter": false,
+                "stickied": false,
+                "collapsed": false,
+                "name": "Sample text 8860",
+                "parent_id": "t1_sample8850",
+                "permalink": "Sample text 8861",
+                "ups": 17,
+                "downs": 0,
+                "score": 17,
+                "replies": {
+                  "items": [
+                    {
+                      "url": "https://www.reddit.com/r/sample4487/comments/sample4469/comment/sample8862/",
+                      "created_utc": 1783183458,
+                      "created_at_iso": "2026-07-04T16:44:18.000Z",
+                      "id": "sample8862",
+                      "author": "Sample text 8863",
+                      "author_fullname": null,
+                      "body": "Sample text 8864",
+                      "body_html": "Sample text 8865",
+                      "distinguished": null,
+                      "is_submitter": false,
+                      "stickied": false,
+                      "collapsed": false,
+                      "name": "Sample text 8866",
+                      "parent_id": "t1_sample8856",
+                      "permalink": "Sample text 8867",
+                      "ups": 13,
+                      "downs": 0,
+                      "score": 13,
+                      "replies": {
+                        "items": [],
+                        "more": {
+                          "has_more": true,
+                          "cursor": "Sample text 8868"
+                        }
+                      }
+                    }
+                  ],
+                  "more": {
+                    "has_more": true,
+                    "cursor": "Sample text 8869"
+                  }
+                }
+              }
+            ],
+            "more": {
+              "has_more": true,
+              "cursor": "Sample text 8870"
+            }
+          }
+        },
+        {
+          "url": "https://www.reddit.com/r/sample4487/comments/sample4469/comment/sample8871/",
+          "created_utc": 1783168108,
+          "created_at_iso": "2026-07-04T12:28:28.000Z",
+          "id": "sample8871",
+          "author": "Sample text 8872",
+          "author_fullname": null,
+          "body": "Sample text 8873",
+          "body_html": "Sample text 8874",
+          "distinguished": null,
+          "is_submitter": false,
+          "stickied": false,
+          "collapsed": false,
+          "name": "Sample text 8875",
+          "parent_id": "t3_sample4469",
+          "permalink": "Sample text 8876",
+          "ups": 31,
+          "downs": 0,
+          "score": 31,
+          "replies": {
+            "items": [],
+            "more": {
+              "has_more": true,
+              "cursor": "Sample text 8877"
+            }
+          }
+        }
+      ],
+      "more": {
+        "has_more": true,
+        "cursor": "Sample text 8878"
+      }
+    }
+  }
+}

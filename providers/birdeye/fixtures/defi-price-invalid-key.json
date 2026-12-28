@@ -1,0 +1,24 @@
+{
+  "operation": "GET public-api.birdeye.so/defi/price",
+  "recorded_at": "2026-11-12T11:08:40.733Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "address": "So11111111111111111111111111111111111111112"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://public-api.birdeye.so/defi/price?address=So11111111111111111111111111111111111111112"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": false,
+      "message": "Unauthorized"
+    }
+  }
+}

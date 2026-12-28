@@ -1,0 +1,37 @@
+{
+  "operation": "GET coins.llama.fi/prices/current/{coins}",
+  "recorded_at": "2026-11-11T10:19:30.013Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "coins": "coingecko:ethereum,ethereum:0xdAC17F958D2ee523a2206206994597C13D831ec7"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://coins.llama.fi/prices/current/coingecko%3Aethereum%2Cethereum%3A0xdAC17F958D2ee523a2206206994597C13D831ec7"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "coins": {
+        "coingecko:ethereum": {
+          "price": 2053.27688265,
+          "symbol": "ETH",
+          "timestamp": 1794392235,
+          "confidence": 0.999
+        },
+        "ethereum:0xdAC17F958D2ee523a2206206994597C13D831ec7": {
+          "decimals": 6,
+          "symbol": "USDT",
+          "price": 0.99881,
+          "timestamp": 1794392234,
+          "confidence": 0.999
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=offers",
+  "recorded_at": "2026-12-03T06:14:54.414Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "amazon_domain": "amazon.com",
+      "asin": "B073JYC4XM"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=offers&amazon_domain=amazon.com&asin=B073JYC4XM"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": true,
+        "demo": true
+      },
+      "request_parameters": {
+        "type": "offers",
+        "amazon_domain": "Sample text 1052",
+        "asin": "B073JYC4XM"
+      },
+      "request_metadata": {
+        "amazon_url": "https://www.amazon.com/gp/product/sample7647/sample07648/sample000000007649"
+      },
+      "message": "Sample text 7650"
+    }
+  }
+}

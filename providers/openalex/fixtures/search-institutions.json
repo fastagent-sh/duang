@@ -1,0 +1,83 @@
+{
+  "operation": "GET api.openalex.org/institutions",
+  "recorded_at": "2026-11-12T04:18:46.014Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "filter": "country_code:CH,type:education",
+      "sort": "works_count:desc",
+      "per_page": 3,
+      "select": "id,ror,display_name,country_code,works_count"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/institutions?filter=country_code%3ACH%2Ctype%3Aeducation&sort=works_count%3Adesc&per_page=3&select=id%2Cror%2Cdisplay_name%2Ccountry_code%2Cworks_count"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "meta": {
+        "count": 173,
+        "db_response_time_ms": 15,
+        "page": 1,
+        "per_page": 3,
+        "groups_count": null,
+        "x_query": {
+          "oql": "Sample text 6261",
+          "x_new_oql": "Sample text 6261",
+          "oqo": {
+            "get_rows": "Sample text 6262",
+            "filter_rows": [
+              {
+                "column_id": "country_code",
+                "value": "CH"
+              },
+              {
+                "column_id": "type",
+                "value": "Sample text 6263"
+              }
+            ],
+            "sort_by": [
+              {
+                "column_id": "works_count",
+                "direction": "Sample text 6264"
+              }
+            ]
+          },
+          "url": "Sample text 6265",
+          "order": "Sample text 6234",
+          "order_default": true
+        },
+        "cost_usd": 0.0001
+      },
+      "results": [
+        {
+          "id": "https://openalex.org/I118564535",
+          "ror": "https://example.com/6266",
+          "display_name": "Sample text 6267",
+          "country_code": "CH",
+          "works_count": 287170
+        },
+        {
+          "id": "https://openalex.org/I35440088",
+          "ror": "https://example.com/6268",
+          "display_name": "Sample text 6269",
+          "country_code": "CH",
+          "works_count": 269094
+        },
+        {
+          "id": "https://openalex.org/I202697423",
+          "ror": "https://example.com/6270",
+          "display_name": "Sample text 6271",
+          "country_code": "CH",
+          "works_count": 195640
+        }
+      ],
+      "group_by": []
+    }
+  }
+}

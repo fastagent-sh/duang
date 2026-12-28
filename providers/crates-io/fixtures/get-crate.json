@@ -1,0 +1,43 @@
+{
+  "operation": "GET crates.io/api/v1/crates/{crate}",
+  "recorded_at": "2026-12-07T10:40:03.532Z",
+  "cut_from": {
+    "versions": 316
+  },
+  "input": {
+    "path": {
+      "crate": "serde"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://crates.io/api/v1/crates/serde"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "crate": {
+        "id": "serde",
+        "name": "Sample text 979",
+        "description": "Sample text 980",
+        "max_stable_version": "Sample text 981",
+        "newest_version": "Sample text 981",
+        "homepage": "https://example.com/982",
+        "repository": "https://github.com/sample983/sample984",
+        "downloads": 1866894740,
+        "recent_downloads": 498761341,
+        "updated_at": "2026-07-18T23:05:13.266456Z"
+      },
+      "versions": [
+        {
+          "num": "Sample text 981",
+          "license": "Sample text 985",
+          "created_at": "2026-07-18T23:05:13.266456Z"
+        }
+      ]
+    }
+  }
+}

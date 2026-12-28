@@ -1,0 +1,101 @@
+{
+  "operation": "POST api.theirstack.com/v1/companies/technologies",
+  "recorded_at": "2026-11-20T08:00:16.850Z",
+  "input": {
+    "body": {
+      "company_domain": "stripe.com",
+      "limit": 5
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.theirstack.com/v1/companies/technologies",
+    "body": {
+      "company_domain": "stripe.com",
+      "limit": 5
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-credits-charged": "3"
+    },
+    "body": {
+      "data": [
+        {
+          "technology": {
+            "name": "Sample text 13346",
+            "category": "HRMS",
+            "type": "technology",
+            "slug": "greenhouse",
+            "category_slug": "hrms",
+            "parent_category": "HR",
+            "parent_category_slug": "hr",
+            "logo": "https://media.example.com/13347.png",
+            "logo_thumbnail": "https://media.example.com/13347.png"
+          },
+          "confidence": "Sample text 896",
+          "jobs": 3651,
+          "jobs_last_7_days": 53,
+          "jobs_last_30_days": 316,
+          "jobs_last_180_days": 1578,
+          "first_date_found": "2021-02-23",
+          "last_date_found": "2026-11-19",
+          "rank_within_category": 1,
+          "relative_occurrence_within_category": 0.9347158074378967
+        },
+        {
+          "technology": {
+            "name": "Sample text 13348",
+            "category": "Languages",
+            "type": "technology",
+            "slug": "java",
+            "category_slug": "languages",
+            "parent_category": "Programming Languages And Frameworks",
+            "parent_category_slug": "programming-languages-and-frameworks",
+            "logo": "https://media.example.com/13349.png",
+            "logo_thumbnail": "https://media.example.com/13350.png"
+          },
+          "confidence": "Sample text 896",
+          "jobs": 817,
+          "jobs_last_7_days": 4,
+          "jobs_last_30_days": 45,
+          "jobs_last_180_days": 212,
+          "first_date_found": "2020-10-09",
+          "last_date_found": "2026-11-17",
+          "rank_within_category": 2,
+          "relative_occurrence_within_category": 0.15426737070083618
+        },
+        {
+          "technology": {
+            "name": "Sample text 13351",
+            "category": "Learning Management Systems",
+            "type": "technology",
+            "slug": "thrive",
+            "category_slug": "learning-management-systems",
+            "parent_category": "HR",
+            "parent_category_slug": "hr",
+            "logo": "https://media.example.com/13352.jpeg",
+            "logo_thumbnail": "https://media.example.com/13352.jpeg"
+          },
+          "confidence": "Sample text 896",
+          "jobs": 779,
+          "jobs_last_7_days": 5,
+          "jobs_last_30_days": 27,
+          "jobs_last_180_days": 91,
+          "first_date_found": "2019-08-06",
+          "last_date_found": "2026-11-18",
+          "rank_within_category": 1,
+          "relative_occurrence_within_category": 0.4416099786758423
+        }
+      ],
+      "metadata": {
+        "total_results": null,
+        "truncated_results": 0,
+        "truncated_companies": 0,
+        "total_companies": null
+      }
+    }
+  }
+}

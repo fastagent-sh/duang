@@ -1,0 +1,121 @@
+{
+  "operation": "POST google.serper.dev/maps",
+  "recorded_at": "2026-11-09T10:23:38.726Z",
+  "cut_from": {
+    "places": 20
+  },
+  "input": {
+    "body": {
+      "q": "coffee",
+      "ll": "@40.7455096,-74.0083012,14z"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/maps",
+    "body": {
+      "q": "coffee",
+      "ll": "@40.7455096,-74.0083012,14z"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 1568",
+        "type": "maps",
+        "num": 10,
+        "page": 1,
+        "ll": "Sample text 11334",
+        "engine": "Sample text 1224"
+      },
+      "ll": "Sample text 12765",
+      "places": [
+        {
+          "position": 1,
+          "title": "Sample text 12766",
+          "address": "Sample text 12767",
+          "latitude": 40.7676039,
+          "longitude": -73.9931737,
+          "rating": 4.6,
+          "ratingCount": 546,
+          "type": "Coffee shop",
+          "types": ["Coffee shop"],
+          "website": "https://example.com/12768",
+          "phoneNumber": "Sample text 12769",
+          "description": "Sample text 12770",
+          "openingHours": {
+            "Monday": "Sample text 11396",
+            "Tuesday": "Sample text 11396",
+            "Wednesday": "Sample text 11396",
+            "Thursday": "Sample text 11396",
+            "Friday": "Sample text 11396",
+            "Saturday": "Sample text 11396",
+            "Sunday": "Sample text 12771"
+          },
+          "bookingLinks": ["https://www.google.com/sample011274/900011275"],
+          "thumbnailUrl": "https://media.example.com/12772",
+          "cid": "8040668727160481943",
+          "fid": "Sample text 12773",
+          "placeId": "ChIJf2O7ky_Tw4kRlyj-Jpsxlm8"
+        },
+        {
+          "position": 2,
+          "title": "Sample text 12774",
+          "address": "Sample text 12775",
+          "latitude": 40.7451277,
+          "longitude": -73.9783508,
+          "rating": 4.9,
+          "ratingCount": 1952,
+          "type": "Coffee shop",
+          "types": ["Coffee shop"],
+          "website": "https://example.com/12776",
+          "openingHours": {
+            "Monday": "Sample text 12777",
+            "Tuesday": "Sample text 12777",
+            "Wednesday": "Sample text 12777",
+            "Thursday": "Sample text 12777",
+            "Friday": "Sample text 12777",
+            "Saturday": "Sample text 12778",
+            "Sunday": "Sample text 12778"
+          },
+          "bookingLinks": ["https://www.google.com/sample011274/900011275"],
+          "thumbnailUrl": "https://media.example.com/12779",
+          "cid": "11577869634268375885",
+          "fid": "Sample text 12780",
+          "placeId": "ChIJm-xEoHxZwokRTStZFhfbrKA"
+        },
+        {
+          "position": 3,
+          "title": "Sample text 12781",
+          "address": "Sample text 12782",
+          "latitude": 40.7332318,
+          "longitude": -74.0061638,
+          "rating": 4.6,
+          "ratingCount": 334,
+          "type": "Coffee shop",
+          "types": ["Coffee shop", "Cafe", "Deli"],
+          "phoneNumber": "Sample text 12783",
+          "openingHours": {
+            "Monday": "Sample text 12784",
+            "Tuesday": "Sample text 12784",
+            "Wednesday": "Sample text 12784",
+            "Thursday": "Sample text 12784",
+            "Friday": "Sample text 12784",
+            "Saturday": "Sample text 12784",
+            "Sunday": "Sample text 11396"
+          },
+          "bookingLinks": ["https://www.google.com/sample011274/900011275"],
+          "thumbnailUrl": "https://media.example.com/12785",
+          "cid": "15068171223326669206",
+          "fid": "Sample text 12786",
+          "placeId": "ChIJMTPfU5NZwokRljkmneTlHNE"
+        }
+      ],
+      "credits": 3
+    }
+  }
+}

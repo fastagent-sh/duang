@@ -1,0 +1,58 @@
+{
+  "operation": "GET api.perpetuals.polymarket.com/v1/info/leaderboard",
+  "recorded_at": "2026-11-12T06:18:54.458Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.perpetuals.polymarket.com/v1/info/leaderboard?limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "window": "Sample text 7374",
+      "sort_by": "Sample text 7375",
+      "timestamp": 1794464284387,
+      "total": 6315,
+      "entries": [
+        {
+          "rank": 1,
+          "account": "Sample text 7376",
+          "pnl": "7681.223598345952",
+          "notional": "565269.665391",
+          "account_value": "2565136.4172626457722464111507",
+          "roi": "0.002983",
+          "instruments_traded": 16,
+          "top_instrument_ids": [19, 18, 7]
+        },
+        {
+          "rank": 2,
+          "account": "Sample text 7377",
+          "pnl": "6228.253055240159",
+          "notional": "751536.707286",
+          "account_value": "1638060.1149458352834010224928",
+          "roi": "0.003799",
+          "instruments_traded": 11,
+          "top_instrument_ids": [6, 11, 41]
+        },
+        {
+          "rank": 3,
+          "account": "Sample text 7378",
+          "pnl": "6205.439911160998",
+          "notional": "174608.540861",
+          "account_value": "1659356.6481300245228258340048",
+          "roi": "0.003736",
+          "instruments_traded": 10,
+          "top_instrument_ids": [4, 29, 97]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/bluesky/user/posts",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "handle": "sample8181"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/bluesky/user/posts?handle=sample8181",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "feed": [
+        {
+          "uri": "sample0000000000000000000000000000000000000000000000000000000000008200",
+          "cid": "sample00000000000000000000000000000000000000000000000008199",
+          "author": {
+            "did": "Sample text 8180",
+            "handle": "sample8181",
+            "displayName": "Sample text 8182",
+            "avatar": "https://media.example.com/8183",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "Sample text 8184"
+              }
+            },
+            "labels": [],
+            "createdAt": "2023-04-12T04:53:57.057Z",
+            "verification": {
+              "verifications": [],
+              "verifiedStatus": "none",
+              "trustedVerifierStatus": "valid"
+            },
+            "status": {
+              "uri": "sample0000000000000000000000000000000000000000000000000000008185",
+              "cid": "sample00000000000000000000000000000000000000000000000008186",
+              "record": {
+                "$type": "Sample text 8187",
+                "createdAt": "2026-10-20T16:00:37.680Z",
+                "durationMinutes": 60,
+                "embed": {
+                  "$type": "Sample text 8188",
+                  "external": {
+                    "$type": "Sample text 8189",
+                    "description": "Sample text 8190",
+                    "thumb": {
+                      "$type": "Sample text 8191",
+                      "ref": {
+                        "$link": "Sample text 8192"
+                      },
+                      "mimeType": "image/jpeg",
+                      "size": 195438
+                    },
+                    "title": "Sample text 8193",
+                    "uri": "https://stream.place/niedermeyer.online"
+                  }
+                },
+                "status": "Sample text 8194"
+              },
+              "status": "Sample text 8194",
+              "embed": {
+                "external": {
+                  "uri": "https://stream.place/niedermeyer.online",
+                  "title": "Sample text 8193",
+                  "description": "Sample text 8190",
+                  "thumb": "https://media.example.com/8195"
+                },
+                "$type": "Sample text 8196"
+              },
+              "labels": [],
+              "expiresAt": "2026-10-20T17:00:37.680Z",
+              "isActive": false
+            }
+          },
+          "record": {
+            "$type": "Sample text 8201",
+            "createdAt": "2024-10-17T07:06:51.491Z",
+            "langs": ["Sample text 4177"],
+            "text": "Sample text 8202"
+          },
+          "bookmarkCount": 290,
+          "replyCount": 8774,
+          "repostCount": 9587,
+          "likeCount": 63824,
+          "quoteCount": 729,
+          "indexedAt": "2024-10-17T07:06:51.491Z",
+          "labels": [],
+          "threadgate": {
+            "uri": "sample0000000000000000000000000000000000000000000000000000000000000000008203",
+            "cid": "sample00000000000000000000000000000000000000000000000008204",
+            "record": {
+              "$type": "Sample text 8205",
+              "createdAt": "2026-10-18T03:32:10.106Z",
+              "hiddenReplies": ["Sample text 8206"],
+              "post": "Sample text 8207"
+            },
+            "lists": []
+          }
+        },
+        {
+          "uri": "sample0000000000000000000000000000000000000000000000000000000000008208",
+          "cid": "sample00000000000000000000000000000000000000000000000008209",
+          "author": {
+            "did": "Sample text 8180",
+            "handle": "sample8181",
+            "displayName": "Sample text 8182",
+            "avatar": "https://media.example.com/8183",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "Sample text 8184"
+              }
+            },
+            "labels": [],
+            "createdAt": "2023-04-12T04:53:57.057Z",
+            "verification": {
+              "verifications": [],
+              "verifiedStatus": "none",
+              "trustedVerifierStatus": "valid"
+            },
+            "status": {
+              "uri": "sample0000000000000000000000000000000000000000000000000000008185",
+              "cid": "sample00000000000000000000000000000000000000000000000008186",
+              "record": {
+                "$type": "Sample text 8187",
+                "createdAt": "2026-10-20T16:00:37.680Z",
+                "durationMinutes": 60,
+                "embed": {
+                  "$type": "Sample text 8188",
+                  "external": {
+                    "$type": "Sample text 8189",
+                    "description": "Sample text 8190",
+                    "thumb": {
+                      "$type": "Sample text 8191",
+                      "ref": {
+                        "$link": "Sample text 8192"
+                      },
+                      "mimeType": "image/jpeg",
+                      "size": 195438
+                    },
+                    "title": "Sample text 8193",
+                    "uri": "https://stream.place/niedermeyer.online"
+                  }
+                },
+                "status": "Sample text 8194"
+              },
+              "status": "Sample text 8194",
+              "embed": {
+                "external": {
+                  "uri": "https://stream.place/niedermeyer.online",
+                  "title": "Sample text 8193",
+                  "description": "Sample text 8190",
+                  "thumb": "https://media.example.com/8195"
+                },
+                "$type": "Sample text 8196"
+              },
+              "labels": [],
+              "expiresAt": "2026-10-20T17:00:37.680Z",
+              "isActive": false
+            }
+          },
+          "record": {
+            "$type": "Sample text 8201",
+            "createdAt": "2026-11-19T21:39:02.924Z",
+            "langs": ["Sample text 4177"],
+            "reply": {
+              "parent": {
+                "cid": "sample00000000000000000000000000000000000000000000000008210",
+                "uri": "sample0000000000000000000000000000000000000000000000000000000000008211"
+              },
+              "root": {
+                "cid": "sample00000000000000000000000000000000000000000000000008212",
+                "uri": "sample0000000000000000000000000000000000000000000000000000000000008213"
+              }
+            },
+            "text": "Sample text 8214"
+          },
+          "bookmarkCount": 19,
+          "replyCount": 62,
+          "repostCount": 34,
+          "likeCount": 452,
+          "quoteCount": 18,
+          "indexedAt": "2026-11-19T21:39:03.262Z",
+          "labels": []
+        },
+        {
+          "uri": "sample0000000000000000000000000000000000000000000000000000000000008211",
+          "cid": "sample00000000000000000000000000000000000000000000000008210",
+          "author": {
+            "did": "Sample text 8180",
+            "handle": "sample8181",
+            "displayName": "Sample text 8182",
+            "avatar": "https://media.example.com/8183",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "Sample text 8184"
+              }
+            },
+            "labels": [],
+            "createdAt": "2023-04-12T04:53:57.057Z",
+            "verification": {
+              "verifications": [],
+              "verifiedStatus": "none",
+              "trustedVerifierStatus": "valid"
+            },
+            "status": {
+              "uri": "sample0000000000000000000000000000000000000000000000000000008185",
+              "cid": "sample00000000000000000000000000000000000000000000000008186",
+              "record": {
+                "$type": "Sample text 8187",
+                "createdAt": "2026-10-20T16:00:37.680Z",
+                "durationMinutes": 60,
+                "embed": {
+                  "$type": "Sample text 8188",
+                  "external": {
+                    "$type": "Sample text 8189",
+                    "description": "Sample text 8190",
+                    "thumb": {
+                      "$type": "Sample text 8191",
+                      "ref": {
+                        "$link": "Sample text 8192"
+                      },
+                      "mimeType": "image/jpeg",
+                      "size": 195438
+                    },
+                    "title": "Sample text 8193",
+                    "uri": "https://stream.place/niedermeyer.online"
+                  }
+                },
+                "status": "Sample text 8194"
+              },
+              "status": "Sample text 8194",
+              "embed": {
+                "external": {
+                  "uri": "https://stream.place/niedermeyer.online",
+                  "title": "Sample text 8193",
+                  "description": "Sample text 8190",
+                  "thumb": "https://media.example.com/8195"
+                },
+                "$type": "Sample text 8196"
+              },
+              "labels": [],
+              "expiresAt": "2026-10-20T17:00:37.680Z",
+              "isActive": false
+            }
+          },
+          "record": {
+            "$type": "Sample text 8201",
+            "createdAt": "2026-11-19T18:33:36.814Z",
+            "embed": {
+              "$type": "Sample text 8215",
+              "alt": "Sample text 8216",
+              "aspectRatio": {
+                "height": 1620,
+                "width": 1080
+              },
+              "presentation": "Sample text 2944",
+              "video": {
+                "$type": "Sample text 8191",
+                "ref": {
+                  "$link": "Sample text 8217"
+                },
+                "mimeType": "video/mp4",
+                "size": 3889332
+              }
+            },
+            "langs": ["Sample text 4177"],
+            "reply": {
+              "parent": {
+                "cid": "sample00000000000000000000000000000000000000000000000008212",
+                "uri": "sample0000000000000000000000000000000000000000000000000000000000008213"
+              },
+              "root": {
+                "cid": "sample00000000000000000000000000000000000000000000000008212",
+                "uri": "sample0000000000000000000000000000000000000000000000000000000000008213"
+              }
+            },
+            "text": "Sample text 8218"
+          },
+          "embed": {
+            "cid": "sample00000000000000000000000000000000000000000000000008219",
+            "playlist": "https://media.example.com/8220.m3u8",
+            "thumbnail": "https://media.example.com/8221.jpg",
+            "alt": "Sample text 8216",
+            "aspectRatio": {
+              "height": 1620,
+              "width": 1080
+            },
+            "presentation": "Sample text 2944",
+            "$type": "Sample text 8222"
+          },
+          "bookmarkCount": 32,
+          "replyCount": 35,
+          "repostCount": 78,
+          "likeCount": 799,
+          "quoteCount": 12,
+          "indexedAt": "2026-11-19T18:33:38.544Z",
+          "labels": []
+        }
+      ],
+      "cursor": "2026-11-03T16:07:15.462Z"
+    }
+  }
+}

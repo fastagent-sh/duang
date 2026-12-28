@@ -1,0 +1,100 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/tiktok/shop/product/reviews",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "input": {
+    "query": {
+      "product_id": "900000000009965",
+      "region": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/tiktok/shop/product/reviews?product_id=900000000009965&region=US",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "product_reviews": [
+        {
+          "review_id": "sample-review",
+          "product_id": "900000000009965",
+          "reviewer_id": "900000000000000290",
+          "review_rating": 5,
+          "review_time": "1795050143335",
+          "is_verified_purchase": true,
+          "is_incentivized_review": false,
+          "product_name": null,
+          "reviewer_name": "Sample text 9966",
+          "reviewer_avatar_url": "https://media.example.com/9967.jpg",
+          "review_text": "Sample text 9968",
+          "display_image_url": null,
+          "review_images": [],
+          "sku_specification": "Sample text 9969",
+          "review_country": "US"
+        },
+        {
+          "review_id": "sample-review",
+          "product_id": "900000000009965",
+          "reviewer_id": "9000000000000000291",
+          "review_rating": 5,
+          "review_time": "1794671910812",
+          "is_verified_purchase": true,
+          "is_incentivized_review": false,
+          "product_name": null,
+          "reviewer_name": "Sample text 9970",
+          "reviewer_avatar_url": "https://media.example.com/9971.jpg",
+          "review_text": "Sample text 9972",
+          "display_image_url": null,
+          "review_images": [],
+          "sku_specification": "Sample text 9969",
+          "review_country": "US"
+        },
+        {
+          "review_id": "sample-review",
+          "product_id": "900000000009965",
+          "reviewer_id": "",
+          "review_rating": 5,
+          "review_time": "1793755623937",
+          "is_verified_purchase": true,
+          "is_incentivized_review": false,
+          "product_name": null,
+          "reviewer_name": "Sample text 9973",
+          "review_text": "Sample text 9974",
+          "display_image_url": null,
+          "review_images": [],
+          "sku_specification": "Sample text 9969",
+          "review_country": "US"
+        },
+        {
+          "review_id": "sample-review",
+          "product_id": "900000000009965",
+          "reviewer_id": "9000000000000000292",
+          "review_rating": 4,
+          "review_time": "1794710343782",
+          "is_verified_purchase": true,
+          "is_incentivized_review": false,
+          "product_name": null,
+          "reviewer_name": "Sample text 9975",
+          "reviewer_avatar_url": "https://media.example.com/9976.jpg",
+          "review_text": "Sample text 9977",
+          "display_image_url": null,
+          "review_images": [],
+          "sku_specification": "Sample text 9969",
+          "review_country": "US"
+        }
+      ],
+      "total_reviews": "4",
+      "has_more": false,
+      "review_ratings": {
+        "review_count": "4",
+        "overall_score": 4.8
+      }
+    }
+  }
+}

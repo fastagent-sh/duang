@@ -1,0 +1,64 @@
+{
+  "operation": "GET api.openalex.org/works",
+  "recorded_at": "2026-11-12T05:54:12.457Z",
+  "cut_from": {
+    "group_by": 25
+  },
+  "input": {
+    "query": {
+      "group_by": "type"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/works?group_by=type"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "meta": {
+        "count": 315180008,
+        "db_response_time_ms": 4,
+        "page": 1,
+        "per_page": 200,
+        "groups_count": 25,
+        "x_query": {
+          "oql": "Sample text 6231",
+          "x_new_oql": "Sample text 6231",
+          "oqo": {
+            "get_rows": "Sample text 6232",
+            "group_by": [
+              {
+                "column_id": "type"
+              }
+            ]
+          },
+          "url": "Sample text 6233",
+          "order": "Sample text 6234",
+          "order_default": true
+        },
+        "cost_usd": 0.0001
+      },
+      "group_by": [
+        {
+          "key": "https://example.com/6235",
+          "key_display_name": "Sample text 1919",
+          "count": 186689938
+        },
+        {
+          "key": "https://example.com/6236",
+          "key_display_name": "Sample text 6237",
+          "count": 29153659
+        },
+        {
+          "key": "https://example.com/6238",
+          "key_display_name": "Sample text 6239",
+          "count": 23033760
+        }
+      ]
+    }
+  }
+}

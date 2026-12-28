@@ -1,0 +1,144 @@
+{
+  "operation": "GET api.gleif.org/api/v1/lei-records/{lei}",
+  "recorded_at": "2026-12-07T10:25:46.507Z",
+  "input": {
+    "path": {
+      "lei": "894500XJAOZKM5ACG947"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.gleif.org/api/v1/lei-records/894500XJAOZKM5ACG947"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/vnd.api+json"
+    },
+    "body": {
+      "meta": {
+        "goldenCopy": {
+          "publishDate": "2026-12-07T00:00:00Z"
+        }
+      },
+      "data": {
+        "type": "lei-records",
+        "id": "894500XJAOZKM5ACG947",
+        "attributes": {
+          "lei": "Sample text 2070",
+          "entity": {
+            "legalName": {
+              "name": "Sample text 2071",
+              "language": "nl"
+            },
+            "otherNames": [],
+            "transliteratedOtherNames": [],
+            "legalAddress": {
+              "language": "nl",
+              "addressLines": ["Sample text 2072"],
+              "addressNumber": null,
+              "addressNumberWithinBuilding": null,
+              "mailRouting": null,
+              "city": "Sample text 2073",
+              "region": null,
+              "country": "NL",
+              "postalCode": "9011XM"
+            },
+            "headquartersAddress": {
+              "language": "nl",
+              "addressLines": ["Sample text 2072"],
+              "addressNumber": null,
+              "addressNumberWithinBuilding": null,
+              "mailRouting": null,
+              "city": "Sample text 2073",
+              "region": null,
+              "country": "NL",
+              "postalCode": "9011XM"
+            },
+            "registeredAt": {
+              "id": "RA000463",
+              "other": null
+            },
+            "registeredAs": "01122532",
+            "jurisdiction": "NL",
+            "category": "GENERAL",
+            "legalForm": {
+              "id": "54M6",
+              "other": null
+            },
+            "associatedEntity": {
+              "lei": null,
+              "name": null
+            },
+            "status": "ACTIVE",
+            "expiration": {
+              "date": null,
+              "reason": null
+            },
+            "successorEntity": {
+              "lei": null,
+              "name": null
+            },
+            "successorEntities": [],
+            "creationDate": "2007-10-26T21:00:00Z",
+            "subCategory": null,
+            "otherAddresses": [],
+            "eventGroups": []
+          },
+          "registration": {
+            "initialRegistrationDate": "2026-03-05T08:58:28Z",
+            "lastUpdateDate": "2026-03-05T08:58:29Z",
+            "status": "ISSUED",
+            "nextRenewalDate": "2027-03-05T08:58:29Z",
+            "managingLou": "Sample text 2074",
+            "corroborationLevel": "FULLY_CORROBORATED",
+            "validatedAt": {
+              "id": "RA000463",
+              "other": null
+            },
+            "validatedAs": "01122532",
+            "otherValidationAuthorities": []
+          },
+          "bic": null,
+          "mic": null,
+          "ocid": "Sample text 2075",
+          "qcc": "Sample text 2076",
+          "gem": null,
+          "permid": "5096012356",
+          "spglobal": ["683034022"],
+          "conformityFlag": "Sample text 2077"
+        },
+        "relationships": {
+          "managing-lou": {
+            "links": {
+              "related": "https://example.com/2078"
+            }
+          },
+          "lei-issuer": {
+            "links": {
+              "related": "https://example.com/2079"
+            }
+          },
+          "field-modifications": {
+            "links": {
+              "related": "https://example.com/2080"
+            }
+          },
+          "direct-parent": {
+            "links": {
+              "reporting-exception": "https://example.com/2081"
+            }
+          },
+          "ultimate-parent": {
+            "links": {
+              "reporting-exception": "https://example.com/2082"
+            }
+          }
+        },
+        "links": {
+          "self": "https://example.com/2083"
+        }
+      }
+    }
+  }
+}

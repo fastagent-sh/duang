@@ -1,0 +1,162 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/twitter/profile",
+  "recorded_at": "2026-11-17T02:00:38.028Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "handle": "sample4114"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/twitter/profile?handle=sample4114"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_remaining": 72,
+      "credits_charged": 1,
+      "__typename": "User",
+      "affiliates_highlighted_label": {},
+      "avatar": {
+        "image_url": "https://media.example.com/10094.jpg"
+      },
+      "business_account": {
+        "affiliates_count": 85
+      },
+      "core": {
+        "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+        "name": "NASA",
+        "screen_name": "sample8299"
+      },
+      "creator_subscriptions_count": 0,
+      "dm_permissions": {
+        "can_dm": false
+      },
+      "has_graduated_access": true,
+      "has_hidden_subscriptions_on_profile": false,
+      "highlights_info": {
+        "can_highlight_tweets": true,
+        "highlighted_tweets": "292"
+      },
+      "id": "sample00000000010095",
+      "is_blue_verified": true,
+      "is_profile_translatable": false,
+      "legacy": {
+        "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+        "name": "NASA",
+        "screen_name": "sample8299",
+        "default_profile": false,
+        "default_profile_image": false,
+        "description": "Sample text 10096",
+        "entities": {
+          "description": {},
+          "url": {
+            "urls": [
+              {
+                "display_url": "Sample text 10097",
+                "expanded_url": "https://example.com/10098",
+                "indices": [0, 23],
+                "url": "https://t.co/sample10099"
+              }
+            ]
+          }
+        },
+        "fast_followers_count": 0,
+        "favourites_count": 17112,
+        "follow_request_sent": false,
+        "followers_count": 92236446,
+        "friends_count": 115,
+        "has_custom_timelines": true,
+        "is_translator": false,
+        "listed_count": 96879,
+        "media_count": 28250,
+        "needs_phone_verification": false,
+        "normal_followers_count": 92236446,
+        "notifications": false,
+        "possibly_sensitive": false,
+        "profile_banner_url": "https://media.example.com/10100",
+        "profile_interstitial_type": "",
+        "statuses_count": 74544,
+        "time_zone": "",
+        "translator_type": "regular",
+        "url": "https://t.co/sample10099",
+        "utc_offset": 0,
+        "withheld_description": "",
+        "withheld_scope": "",
+        "location": "Sample text 10101",
+        "profile_image_url_https": "https://media.example.com/10094.jpg"
+      },
+      "legacy_extended_profile": {
+        "birthdate": {
+          "day": 1,
+          "month": 10,
+          "visibility": "Sample text 10102",
+          "year": 1958,
+          "year_visibility": "Sample text 10102"
+        }
+      },
+      "location": {
+        "location": "Sample text 10101"
+      },
+      "media_permissions": {
+        "can_media_tag": false
+      },
+      "parody_commentary_fan_label": "None",
+      "privacy": {
+        "protected": false
+      },
+      "profile_image_shape": "Sample text 10103",
+      "relationship_perspectives": {
+        "blocked_by": false,
+        "blocking": false,
+        "followed_by": false,
+        "following": false,
+        "muting": false
+      },
+      "rest_id": "900010104",
+      "super_follow_eligible": false,
+      "super_followed_by": false,
+      "super_following": false,
+      "tipjar_settings": {
+        "bandcamp_handle": "",
+        "bitcoin_handle": "",
+        "cash_app_handle": "",
+        "ethereum_handle": "",
+        "gofundme_handle": "",
+        "is_enabled": false,
+        "patreon_handle": "",
+        "pay_pal_handle": "",
+        "venmo_handle": ""
+      },
+      "user_seed_tweet_count": 0,
+      "verification": {
+        "verified": false,
+        "verified_type": "Government"
+      },
+      "verification_info": {
+        "is_identity_verified": false,
+        "reason": {
+          "description": {
+            "entities": [
+              {
+                "from_index": 91,
+                "ref": {
+                  "url": "https://help.twitter.com/en/sample000000010105/sample00010106",
+                  "url_type": "ExternalUrl"
+                },
+                "to_index": 101
+              }
+            ],
+            "text": "Sample text 10107"
+          },
+          "verified_since_msec": "1249674830941"
+        }
+      }
+    }
+  }
+}

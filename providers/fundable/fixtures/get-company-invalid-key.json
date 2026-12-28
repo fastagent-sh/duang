@@ -1,0 +1,32 @@
+{
+  "operation": "GET www.tryfundable.ai/api/v1/company",
+  "recorded_at": "2026-11-20T06:32:10.492Z",
+  "input": {
+    "query": {
+      "domain": "stripe.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.tryfundable.ai/api/v1/company?domain=stripe.com"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": false,
+      "error": {
+        "code": "INVALID_API_KEY",
+        "message": "The provided API key is invalid",
+        "details": {
+          "help": "Sample text 1967",
+          "example": {
+            "header": "Sample text 1968"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "operation": "POST api.exa.ai/agent/runs",
+  "recorded_at": "2026-11-16T16:04:44.162Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "What is the capital of France? Answer in one word.",
+      "effort": "minimal"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.exa.ai/agent/runs",
+    "body": {
+      "query": "What is the capital of France? Answer in one word.",
+      "effort": "minimal"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "id": "agent_run_1f5a884ae02944009025ed2981f4733b",
+      "object": "agent_run",
+      "status": "running",
+      "stopReason": null,
+      "createdAt": "2026-11-16T16:04:43.557Z",
+      "completedAt": null,
+      "request": {
+        "query": "Sample text 1809",
+        "effort": "Sample text 1810"
+      },
+      "error": null,
+      "output": {
+        "text": "",
+        "structured": null,
+        "grounding": []
+      },
+      "usage": {
+        "agentComputeUnits": 0,
+        "searches": 3,
+        "emails": 0,
+        "phoneNumbers": 0
+      },
+      "costDollars": {
+        "total": 0.012,
+        "agentCompute": 0,
+        "search": 0.012,
+        "emails": 0,
+        "phoneNumbers": 0
+      }
+    }
+  }
+}

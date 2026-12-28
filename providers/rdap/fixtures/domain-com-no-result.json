@@ -1,0 +1,22 @@
+{
+  "operation": "GET rdap.verisign.com/{tld}/v1/domain/{name}",
+  "recorded_at": "2026-11-11T10:33:00.533Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "tld": "com",
+      "name": "zzqxjkv9nonexist123.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.verisign.com/com/v1/domain/zzqxjkv9nonexist123.com"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": ""
+  }
+}

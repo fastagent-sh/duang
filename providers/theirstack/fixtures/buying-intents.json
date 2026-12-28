@@ -1,0 +1,101 @@
+{
+  "operation": "POST api.theirstack.com/v1/companies/buying_intents",
+  "recorded_at": "2026-11-20T08:00:17.370Z",
+  "input": {
+    "body": {
+      "company_domain": "stripe.com",
+      "limit": 5
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.theirstack.com/v1/companies/buying_intents",
+    "body": {
+      "company_domain": "stripe.com",
+      "limit": 5
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-credits-charged": "3"
+    },
+    "body": {
+      "data": [
+        {
+          "technology": {
+            "name": "Sample text 13283",
+            "category": "Sample text 13284",
+            "type": "regulation",
+            "slug": "environment-health-and-safety-hsse",
+            "category_slug": "standards-regulatory",
+            "parent_category": "Energy/Construction/Manufacturing",
+            "parent_category_slug": "energy-construction-manufacturing",
+            "logo": "",
+            "logo_thumbnail": ""
+          },
+          "confidence": "Sample text 896",
+          "jobs": 11091,
+          "jobs_last_7_days": 128,
+          "jobs_last_30_days": 775,
+          "jobs_last_180_days": 2871,
+          "first_date_found": "2018-12-30",
+          "last_date_found": "2026-11-19",
+          "rank_within_category": 1,
+          "relative_occurrence_within_category": 0.9776113033294678
+        },
+        {
+          "technology": {
+            "name": "Sample text 13285",
+            "category": "General",
+            "type": "strategic_initiative",
+            "slug": "ecology-environment",
+            "category_slug": "science-general",
+            "parent_category": "Science",
+            "parent_category_slug": "science",
+            "logo": "",
+            "logo_thumbnail": ""
+          },
+          "confidence": "Sample text 896",
+          "jobs": 8302,
+          "jobs_last_7_days": 106,
+          "jobs_last_30_days": 630,
+          "jobs_last_180_days": 2118,
+          "first_date_found": "2018-12-30",
+          "last_date_found": "2026-11-19",
+          "rank_within_category": 1,
+          "relative_occurrence_within_category": 1
+        },
+        {
+          "technology": {
+            "name": "Sample text 13286",
+            "category": "Staff Administration",
+            "type": "operational_activity",
+            "slug": "time-and-attendance",
+            "category_slug": "staff-administration",
+            "parent_category": "Human Resources",
+            "parent_category_slug": "human-resources",
+            "logo": "",
+            "logo_thumbnail": ""
+          },
+          "confidence": "Sample text 896",
+          "jobs": 8205,
+          "jobs_last_7_days": 64,
+          "jobs_last_30_days": 497,
+          "jobs_last_180_days": 1910,
+          "first_date_found": "2019-10-30",
+          "last_date_found": "2026-11-19",
+          "rank_within_category": 1,
+          "relative_occurrence_within_category": 0.8285368084907532
+        }
+      ],
+      "metadata": {
+        "total_results": null,
+        "truncated_results": 0,
+        "truncated_companies": 0,
+        "total_companies": null
+      }
+    }
+  }
+}

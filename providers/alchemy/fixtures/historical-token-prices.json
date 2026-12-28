@@ -1,0 +1,47 @@
+{
+  "operation": "POST api.g.alchemy.com/prices/v1/tokens/historical",
+  "recorded_at": "2026-11-16T16:39:31.972Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "symbol": "ETH",
+      "startTime": "2026-11-01T00:00:00Z",
+      "endTime": "2026-11-03T00:00:00Z",
+      "interval": "1d"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.g.alchemy.com/prices/v1/tokens/historical",
+    "body": {
+      "symbol": "ETH",
+      "startTime": "2026-11-01T00:00:00Z",
+      "endTime": "2026-11-03T00:00:00Z",
+      "interval": "1d"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "symbol": "ETH",
+      "currency": "usd",
+      "data": [
+        {
+          "value": "2254.1273622001",
+          "timestamp": "2026-11-01T00:00:00Z"
+        },
+        {
+          "value": "2273.924092862",
+          "timestamp": "2026-11-02T00:00:00Z"
+        },
+        {
+          "value": "2250.2201287695",
+          "timestamp": "2026-11-03T00:00:00Z"
+        }
+      ]
+    }
+  }
+}

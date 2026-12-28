@@ -1,0 +1,37 @@
+{
+  "operation": "POST segment.jina.ai/",
+  "recorded_at": "2026-12-07T06:22:47.358Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "content": "Hello world. This is a test. Another sentence here.",
+      "max_chunk_length": 20,
+      "return_chunks": true
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://segment.jina.ai/",
+    "body": {
+      "content": "Hello world. This is a test. Another sentence here.",
+      "max_chunk_length": 20,
+      "return_chunks": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "num_tokens": 12,
+      "tokenizer": "Sample text 2262",
+      "usage": {
+        "tokens": 0
+      },
+      "num_chunks": 1,
+      "chunk_positions": [[0, 51]],
+      "chunks": ["Sample text 2263"]
+    }
+  }
+}

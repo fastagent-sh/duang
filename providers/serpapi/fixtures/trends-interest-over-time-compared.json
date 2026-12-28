@@ -1,0 +1,1734 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_trends&data_type=TIMESERIES",
+  "recorded_at": "2026-11-20T03:00:47.553Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "q": "coffee,tea",
+      "geo": "US",
+      "date": "today 3-m"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_trends&data_type=TIMESERIES&q=coffee%2Ctea&geo=US&date=today+3-m"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6affb7d8691fe067ab40af70",
+        "status": "Success",
+        "json_endpoint": "https://example.com/12209",
+        "markdown_endpoint": "https://example.com/12210",
+        "created_at": "Sample text 12211",
+        "processed_at": "Sample text 12211",
+        "google_trends_url": "https://trends.google.com/sample1569/sample10959/explore/sample12212",
+        "raw_html_file": "https://example.com/12213",
+        "prettify_html_file": "https://example.com/12214",
+        "total_time_taken": 7.35
+      },
+      "search_parameters": {
+        "engine": "Sample text 1566",
+        "q": "Sample text 12215",
+        "hl": "Sample text 4177",
+        "geo": "US",
+        "date": "Sample text 12216",
+        "tz": "420",
+        "data_type": "TIMESERIES"
+      },
+      "interest_over_time": {
+        "timeline_data": [
+          {
+            "date": "Sample text 12217",
+            "timestamp": "1787184000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "72",
+                "extracted_value": 72
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "30",
+                "extracted_value": 30
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12219",
+            "timestamp": "1787270400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "73",
+                "extracted_value": 73
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12220",
+            "timestamp": "1787356800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "88",
+                "extracted_value": 88
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "36",
+                "extracted_value": 36
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12221",
+            "timestamp": "1787443200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "87",
+                "extracted_value": 87
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "36",
+                "extracted_value": 36
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12222",
+            "timestamp": "1787529600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "75",
+                "extracted_value": 75
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12223",
+            "timestamp": "1787616000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "71",
+                "extracted_value": 71
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12224",
+            "timestamp": "1787702400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "71",
+                "extracted_value": 71
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12225",
+            "timestamp": "1787788800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "67",
+                "extracted_value": 67
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12226",
+            "timestamp": "1787875200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "69",
+                "extracted_value": 69
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12227",
+            "timestamp": "1787961600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "86",
+                "extracted_value": 86
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12228",
+            "timestamp": "1788048000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "97",
+                "extracted_value": 97
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12229",
+            "timestamp": "1788134400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "68",
+                "extracted_value": 68
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12230",
+            "timestamp": "1788220800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "69",
+                "extracted_value": 69
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "30",
+                "extracted_value": 30
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12231",
+            "timestamp": "1788307200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "69",
+                "extracted_value": 69
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12232",
+            "timestamp": "1788393600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "69",
+                "extracted_value": 69
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12233",
+            "timestamp": "1788480000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "74",
+                "extracted_value": 74
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12234",
+            "timestamp": "1788566400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "93",
+                "extracted_value": 93
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "38",
+                "extracted_value": 38
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12235",
+            "timestamp": "1788652800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "100",
+                "extracted_value": 100
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12236",
+            "timestamp": "1788739200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "99",
+                "extracted_value": 99
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12237",
+            "timestamp": "1788825600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "70",
+                "extracted_value": 70
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12238",
+            "timestamp": "1788912000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "67",
+                "extracted_value": 67
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12239",
+            "timestamp": "1788998400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "68",
+                "extracted_value": 68
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12240",
+            "timestamp": "1789084800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "70",
+                "extracted_value": 70
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "30",
+                "extracted_value": 30
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12241",
+            "timestamp": "1789171200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "81",
+                "extracted_value": 81
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "36",
+                "extracted_value": 36
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12242",
+            "timestamp": "1789257600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "89",
+                "extracted_value": 89
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "36",
+                "extracted_value": 36
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12243",
+            "timestamp": "1789344000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "78",
+                "extracted_value": 78
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "35",
+                "extracted_value": 35
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12244",
+            "timestamp": "1789430400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "73",
+                "extracted_value": 73
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "34",
+                "extracted_value": 34
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12245",
+            "timestamp": "1789516800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "70",
+                "extracted_value": 70
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "35",
+                "extracted_value": 35
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12246",
+            "timestamp": "1789603200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "76",
+                "extracted_value": 76
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "38",
+                "extracted_value": 38
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12247",
+            "timestamp": "1789689600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "76",
+                "extracted_value": 76
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12248",
+            "timestamp": "1789776000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "80",
+                "extracted_value": 80
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "40",
+                "extracted_value": 40
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12249",
+            "timestamp": "1789862400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "95",
+                "extracted_value": 95
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12250",
+            "timestamp": "1789948800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "70",
+                "extracted_value": 70
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "34",
+                "extracted_value": 34
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12251",
+            "timestamp": "1790035200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "68",
+                "extracted_value": 68
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "35",
+                "extracted_value": 35
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12252",
+            "timestamp": "1790121600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "86",
+                "extracted_value": 86
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "35",
+                "extracted_value": 35
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12253",
+            "timestamp": "1790208000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "75",
+                "extracted_value": 75
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "35",
+                "extracted_value": 35
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12254",
+            "timestamp": "1790294400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "81",
+                "extracted_value": 81
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12255",
+            "timestamp": "1790380800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "88",
+                "extracted_value": 88
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "35",
+                "extracted_value": 35
+              }
+            ]
+          },
+          {
+            "date": "Sample text 2247",
+            "timestamp": "1790467200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "84",
+                "extracted_value": 84
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "38",
+                "extracted_value": 38
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12256",
+            "timestamp": "1790553600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "75",
+                "extracted_value": 75
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "34",
+                "extracted_value": 34
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12257",
+            "timestamp": "1790640000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "96",
+                "extracted_value": 96
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "34",
+                "extracted_value": 34
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12258",
+            "timestamp": "1790726400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "71",
+                "extracted_value": 71
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12259",
+            "timestamp": "1790812800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "65",
+                "extracted_value": 65
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12260",
+            "timestamp": "1790899200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "73",
+                "extracted_value": 73
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12261",
+            "timestamp": "1790985600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "89",
+                "extracted_value": 89
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12262",
+            "timestamp": "1791072000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "85",
+                "extracted_value": 85
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12263",
+            "timestamp": "1791158400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "73",
+                "extracted_value": 73
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12264",
+            "timestamp": "1791244800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "72",
+                "extracted_value": 72
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12265",
+            "timestamp": "1791331200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "75",
+                "extracted_value": 75
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 767",
+            "timestamp": "1791417600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "72",
+                "extracted_value": 72
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "34",
+                "extracted_value": 34
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12266",
+            "timestamp": "1791504000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "77",
+                "extracted_value": 77
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12267",
+            "timestamp": "1791590400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "100",
+                "extracted_value": 100
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12268",
+            "timestamp": "1791676800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "88",
+                "extracted_value": 88
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "35",
+                "extracted_value": 35
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12269",
+            "timestamp": "1791763200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "75",
+                "extracted_value": 75
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12270",
+            "timestamp": "1791849600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "73",
+                "extracted_value": 73
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12271",
+            "timestamp": "1791936000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "66",
+                "extracted_value": 66
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12272",
+            "timestamp": "1792022400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "67",
+                "extracted_value": 67
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12273",
+            "timestamp": "1792108800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "70",
+                "extracted_value": 70
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12274",
+            "timestamp": "1792195200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "91",
+                "extracted_value": 91
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12275",
+            "timestamp": "1792281600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "86",
+                "extracted_value": 86
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12276",
+            "timestamp": "1792368000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "65",
+                "extracted_value": 65
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12277",
+            "timestamp": "1792454400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "64",
+                "extracted_value": 64
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12278",
+            "timestamp": "1792540800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "65",
+                "extracted_value": 65
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12279",
+            "timestamp": "1792627200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "66",
+                "extracted_value": 66
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "34",
+                "extracted_value": 34
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12280",
+            "timestamp": "1792713600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "66",
+                "extracted_value": 66
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "34",
+                "extracted_value": 34
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12281",
+            "timestamp": "1792800000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "81",
+                "extracted_value": 81
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "40",
+                "extracted_value": 40
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12282",
+            "timestamp": "1792886400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "88",
+                "extracted_value": 88
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12283",
+            "timestamp": "1792972800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "64",
+                "extracted_value": 64
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12284",
+            "timestamp": "1793059200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "64",
+                "extracted_value": 64
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "30",
+                "extracted_value": 30
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12285",
+            "timestamp": "1793145600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "62",
+                "extracted_value": 62
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12286",
+            "timestamp": "1793232000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "62",
+                "extracted_value": 62
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12287",
+            "timestamp": "1793318400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "65",
+                "extracted_value": 65
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "30",
+                "extracted_value": 30
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12288",
+            "timestamp": "1793404800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "80",
+                "extracted_value": 80
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "35",
+                "extracted_value": 35
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12289",
+            "timestamp": "1793491200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "86",
+                "extracted_value": 86
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12290",
+            "timestamp": "1793577600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "65",
+                "extracted_value": 65
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12291",
+            "timestamp": "1793664000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "66",
+                "extracted_value": 66
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12292",
+            "timestamp": "1793750400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "56",
+                "extracted_value": 56
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "28",
+                "extracted_value": 28
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12293",
+            "timestamp": "1793836800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "67",
+                "extracted_value": 67
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12294",
+            "timestamp": "1793923200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "73",
+                "extracted_value": 73
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12295",
+            "timestamp": "1794009600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "85",
+                "extracted_value": 85
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12296",
+            "timestamp": "1794096000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "91",
+                "extracted_value": 91
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "39",
+                "extracted_value": 39
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12297",
+            "timestamp": "1794182400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "68",
+                "extracted_value": 68
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12298",
+            "timestamp": "1794268800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "67",
+                "extracted_value": 67
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "34",
+                "extracted_value": 34
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12299",
+            "timestamp": "1794355200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "76",
+                "extracted_value": 76
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "36",
+                "extracted_value": 36
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12300",
+            "timestamp": "1794441600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "66",
+                "extracted_value": 66
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "32",
+                "extracted_value": 32
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12301",
+            "timestamp": "1794528000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "67",
+                "extracted_value": 67
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 10642",
+            "timestamp": "1794614400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "86",
+                "extracted_value": 86
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "39",
+                "extracted_value": 39
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12302",
+            "timestamp": "1794700800",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "87",
+                "extracted_value": 87
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "37",
+                "extracted_value": 37
+              }
+            ]
+          },
+          {
+            "date": "Sample text 10637",
+            "timestamp": "1794787200",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "68",
+                "extracted_value": 68
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12303",
+            "timestamp": "1794873600",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "64",
+                "extracted_value": 64
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "33",
+                "extracted_value": 33
+              }
+            ]
+          },
+          {
+            "date": "Sample text 10629",
+            "timestamp": "1794960000",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "66",
+                "extracted_value": 66
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 10624",
+            "timestamp": "1795046400",
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "70",
+                "extracted_value": 70
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "31",
+                "extracted_value": 31
+              }
+            ]
+          },
+          {
+            "date": "Sample text 12304",
+            "timestamp": "1795132800",
+            "partial_data": true,
+            "values": [
+              {
+                "query": "Sample text 1568",
+                "query_index": 0,
+                "value": "59",
+                "extracted_value": 59
+              },
+              {
+                "query": "Sample text 12218",
+                "query_index": 1,
+                "value": "35",
+                "extracted_value": 35
+              }
+            ]
+          }
+        ],
+        "averages": [
+          {
+            "query": "Sample text 1568",
+            "value": 75
+          },
+          {
+            "query": "Sample text 12218",
+            "value": 34
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "operation": "GET api.justoneapi.com/api/weixin/get-account-basic-info/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "name": "微信派"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/weixin/get-account-basic-info/v1?name=%E5%BE%AE%E4%BF%A1%E6%B4%BE",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "data": {
+          "name": "Sample text 5288",
+          "biz": "Sample text 5289",
+          "wxid": "Sample text 5290",
+          "type": "Sample text 5291",
+          "avatar": "https://example.com/5292",
+          "desc": "Sample text 5293"
+        }
+      },
+      "message": null,
+      "recordTime": "2026-11-20T19:01:04.188488047",
+      "requestId": "sample00000000000000000000005294",
+      "requestParams": {
+        "query": {
+          "name": "Sample text 5288"
+        },
+        "body": null
+      }
+    }
+  }
+}

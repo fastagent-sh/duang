@@ -1,0 +1,177 @@
+{
+  "operation": "POST api.theirstack.com/v1/jobs/search",
+  "recorded_at": "2026-11-20T08:00:13.917Z",
+  "input": {
+    "body": {
+      "posted_at_max_age_days": 7,
+      "job_country_code_or": ["US"],
+      "job_technology_slug_or": ["typescript"],
+      "limit": 1
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.theirstack.com/v1/jobs/search",
+    "body": {
+      "posted_at_max_age_days": 7,
+      "job_country_code_or": ["US"],
+      "job_technology_slug_or": ["typescript"],
+      "limit": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-credits-charged": "1"
+    },
+    "body": {
+      "metadata": {
+        "total_results": null,
+        "truncated_results": 0,
+        "truncated_companies": 0,
+        "total_companies": null
+      },
+      "data": [
+        {
+          "id": 959178029,
+          "job_title": "Sample text 13319",
+          "url": "https://example.com/13320",
+          "date_posted": "2026-11-20",
+          "has_blurred_data": false,
+          "company": "Chekhub",
+          "final_url": "https://example.com/13320",
+          "source_url": "https://example.com/13320",
+          "location": "Sample text 13321",
+          "short_location": "Sample text 13321",
+          "long_location": "Sample text 13321",
+          "state_code": "NC",
+          "latitude": 35.772098541259766,
+          "longitude": -78.63861083984375,
+          "postal_code": null,
+          "remote": false,
+          "hybrid": false,
+          "salary_string": null,
+          "min_annual_salary": null,
+          "min_annual_salary_usd": null,
+          "max_annual_salary": null,
+          "max_annual_salary_usd": null,
+          "avg_annual_salary_usd": null,
+          "salary_currency": null,
+          "salary_period": null,
+          "min_salary": null,
+          "max_salary": null,
+          "countries": [],
+          "country": "United States",
+          "country_codes": ["US"],
+          "country_code": "US",
+          "cities": [],
+          "continents": [],
+          "seniority": "Sample text 13322",
+          "discovered_at": "2026-11-20T01:27:21.765000Z",
+          "closed_at": null,
+          "company_domain": "Sample text 13323",
+          "hiring_team": [],
+          "reposted": false,
+          "date_reposted": null,
+          "employment_statuses": ["Sample text 13324"],
+          "easy_apply": null,
+          "technology_slugs": [
+            "Sample text 13325",
+            "Sample text 13326",
+            "Sample text 13327"
+          ],
+          "keyword_slugs": [
+            "Sample text 13328",
+            "Sample text 13329",
+            "Sample text 13330"
+          ],
+          "description": "Sample text 13331",
+          "company_object": {
+            "id": "Sample text 13332",
+            "name": "Chekhub",
+            "domain": "chekhub.com",
+            "industry": "Software Development",
+            "country": "United States",
+            "country_code": "US",
+            "employee_count": 20,
+            "logo": "https://media.example.com/13333.jpeg",
+            "num_jobs": 25,
+            "num_technologies": 72,
+            "num_keywords": 0,
+            "num_buying_intent_topics": -72,
+            "possible_domains": ["Sample text 13323"],
+            "url": "https://example.com/13334",
+            "industry_id": 4,
+            "linkedin_url": "https://www.linkedin.com/company/sample13335/",
+            "num_jobs_last_30_days": 8,
+            "num_jobs_found": null,
+            "yc_batch": null,
+            "apollo_id": null,
+            "linkedin_id": "53391856",
+            "url_source": null,
+            "is_recruiting_agency": false,
+            "founded_year": null,
+            "annual_revenue_usd": null,
+            "annual_revenue_usd_readable": null,
+            "total_funding_usd": null,
+            "last_funding_round_date": "2022-07-06",
+            "last_funding_round_amount_readable": null,
+            "employee_count_range": "Sample text 7113",
+            "long_description": "Sample text 13336",
+            "seo_description": "Sample text 13337",
+            "city": "Sample text 13321",
+            "postal_code": null,
+            "company_keywords": [],
+            "company_tags": [],
+            "alexa_ranking": null,
+            "publicly_traded_symbol": null,
+            "publicly_traded_exchange": null,
+            "investors": [],
+            "funding_stage": "Sample text 2235",
+            "has_blurred_data": false,
+            "keyword_slugs": [],
+            "technology_slugs": [
+              "Sample text 13338",
+              "Sample text 13339",
+              "Sample text 13340"
+            ],
+            "technology_names": [
+              "Sample text 13338",
+              "Sample text 13339",
+              "Sample text 13340"
+            ]
+          },
+          "locations": [
+            {
+              "id": 4487042,
+              "name": "Sample text 13321",
+              "type": "city",
+              "feature_code": "PPLA",
+              "country_code": "US",
+              "admin1_name": "Sample text 13341",
+              "admin1_code": "NC",
+              "admin2_name": "Sample text 13342",
+              "admin2_code": "183",
+              "continent": "NA",
+              "latitude": 35.7721,
+              "longitude": -78.63861,
+              "city": "Sample text 13321",
+              "address": null,
+              "postal_code": null,
+              "state": "North Carolina",
+              "state_code": "NC",
+              "display_name": "Sample text 13343",
+              "country_name": "Sample text 180"
+            }
+          ],
+          "normalized_title": "",
+          "manager_roles": [],
+          "matching_phrases": ["Sample text 13344", "Sample text 13345"],
+          "matching_words": ["Sample text 13315"],
+          "matching_phrase_segments": null
+        }
+      ]
+    }
+  }
+}

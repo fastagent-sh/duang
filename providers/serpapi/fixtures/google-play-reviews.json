@@ -1,0 +1,100 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_play_product&store=apps&all_reviews=true",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "cut_from": 10,
+  "input": {
+    "query": {
+      "product_id": "notion.id",
+      "num": 10
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_play_product&product_id=notion.id&store=apps&all_reviews=true&num=10",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b0122a95ae0616f78c0719c",
+        "status": "Success",
+        "created_at": "Sample text 10504",
+        "processed_at": "Sample text 10504",
+        "google_play_product_url": "https://play.google.com/sample1226/sample1227/sample1228?id=sample1229",
+        "prettify_html_file": "https://example.com/10926",
+        "total_time_taken": 0.92
+      },
+      "search_parameters": {
+        "engine": "Sample text 10927",
+        "product_id": "notion.id",
+        "hl": "Sample text 4177",
+        "gl": "Sample text 256",
+        "store": "Sample text 10928",
+        "all_reviews": "true",
+        "platform": "phone",
+        "sort_by": "1",
+        "num": "10"
+      },
+      "reviews": [
+        {
+          "id": "b1bcf48a-2f1f-4625-a132-38ac06649c43",
+          "title": "Sample text 10929",
+          "avatar": "https://media.example.com/10930.jpg",
+          "rating": 4,
+          "snippet": "Sample text 10931",
+          "likes": 146,
+          "date": "Sample text 10932",
+          "iso_date": "2026-02-26T21:47:37Z"
+        },
+        {
+          "id": "23d07a22-f9e2-4d29-a101-e66dfe24fbdb",
+          "title": "Sample text 10933",
+          "avatar": "https://media.example.com/10934.jpg",
+          "rating": 3,
+          "snippet": "Sample text 10935",
+          "likes": 231,
+          "date": "Sample text 10936",
+          "iso_date": "2025-02-14T19:15:27Z"
+        },
+        {
+          "id": "61a1c7ed-a0b0-420c-8a56-c44471365015",
+          "title": "Sample text 10937",
+          "avatar": "https://media.example.com/10938.jpg",
+          "rating": 1,
+          "snippet": "Sample text 10939",
+          "likes": 378,
+          "date": "Sample text 10940",
+          "iso_date": "2025-09-27T19:12:54Z"
+        },
+        {
+          "id": "bcfbbd78-9200-4a0b-909d-5a3ab87999af",
+          "title": "Sample text 10941",
+          "avatar": "https://media.example.com/10942.jpg",
+          "rating": 1,
+          "snippet": "Sample text 10943",
+          "likes": 140,
+          "date": "Sample text 10944",
+          "iso_date": "2025-03-25T18:14:11Z"
+        },
+        {
+          "id": "f67c8d26-a704-4cbe-b6fb-e8f904d3849f",
+          "title": "Sample text 10945",
+          "avatar": "https://media.example.com/10946.jpg",
+          "rating": 4,
+          "snippet": "Sample text 10947",
+          "likes": 209,
+          "date": "Sample text 10948",
+          "iso_date": "2025-03-31T16:28:10Z"
+        }
+      ],
+      "serpapi_pagination": {
+        "next": "https://example.com/10949",
+        "next_page_token": "Sample text 10950"
+      }
+    }
+  }
+}

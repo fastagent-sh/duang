@@ -1,0 +1,35 @@
+{
+  "operation": "GET api.openalex.org/authors/{id}",
+  "recorded_at": "2026-11-12T04:18:45.398Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "id": "orcid:0000-0000-0000-0001"
+    },
+    "query": {
+      "select": "id,orcid,display_name,works_count,cited_by_count,summary_stats"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/authors/orcid%3A0000-0000-0000-0001?select=id%2Corcid%2Cdisplay_name%2Cworks_count%2Ccited_by_count%2Csummary_stats"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "id": "https://openalex.org/A5086198262",
+      "orcid": "https://example.com/6220",
+      "display_name": "Sample text 6221",
+      "works_count": 1485,
+      "cited_by_count": 608999,
+      "summary_stats": {
+        "2yr_mean_citedness": 18.312727272727273,
+        "h_index": 217,
+        "i10_index": 830
+      }
+    }
+  }
+}

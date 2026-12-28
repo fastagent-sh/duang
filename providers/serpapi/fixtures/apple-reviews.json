@@ -1,0 +1,118 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=apple_reviews",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "cut_from": 25,
+  "input": {
+    "query": {
+      "product_id": "1232780281",
+      "country": "us"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=apple_reviews&product_id=1232780281&country=us",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b0122a914e5c25bf9d9d5c8",
+        "status": "Success",
+        "created_at": "Sample text 10504",
+        "processed_at": "Sample text 10504",
+        "apple_reviews_url": "https://itunes.apple.com/sample10615/sample10616/sample10617/sample00000000000010618?id=9000010619",
+        "prettify_html_file": "https://example.com/10620",
+        "total_time_taken": 1.03
+      },
+      "search_parameters": {
+        "engine": "Sample text 10621",
+        "product_id": "1232780281",
+        "country": "us",
+        "sort": "mostrecent",
+        "page": "1"
+      },
+      "search_information": {
+        "total_page_count": 143,
+        "reviews_for_currrent_version": 92101,
+        "reviews_for_current_version": 92101,
+        "reviews_results_state": "Results for exact ID number.",
+        "results_count": 25
+      },
+      "reviews": [
+        {
+          "position": 1,
+          "id": "14808293666",
+          "title": "Sample text 10622",
+          "text": "Sample text 10623",
+          "rating": 1,
+          "review_date": "Sample text 10624",
+          "reviewed_version": "Sample text 10625",
+          "author": {
+            "name": "Sample text 10626",
+            "author_id": "900000302"
+          }
+        },
+        {
+          "position": 2,
+          "id": "14806314214",
+          "title": "Sample text 10627",
+          "text": "Sample text 10628",
+          "rating": 3,
+          "review_date": "Sample text 10629",
+          "reviewed_version": "Sample text 10630",
+          "author": {
+            "name": "Sample text 10631",
+            "author_id": "90000303"
+          }
+        },
+        {
+          "position": 3,
+          "id": "14805443806",
+          "title": "Sample text 10632",
+          "text": "Sample text 10633",
+          "rating": 1,
+          "review_date": "Sample text 10629",
+          "reviewed_version": "Sample text 10630",
+          "author": {
+            "name": "Sample text 10634",
+            "author_id": "900000304"
+          }
+        },
+        {
+          "position": 4,
+          "id": "14798708200",
+          "title": "Sample text 10635",
+          "text": "Sample text 10636",
+          "rating": 2,
+          "review_date": "Sample text 10637",
+          "reviewed_version": "Sample text 10638",
+          "author": {
+            "name": "Sample text 10639",
+            "author_id": "9000000305"
+          }
+        },
+        {
+          "position": 5,
+          "id": "14790405453",
+          "title": "Sample text 10640",
+          "text": "Sample text 10641",
+          "rating": 1,
+          "review_date": "Sample text 10642",
+          "reviewed_version": "Sample text 10638",
+          "author": {
+            "name": "Sample text 10643",
+            "author_id": "900000306"
+          }
+        }
+      ],
+      "serpapi_pagination": {
+        "current": "https://example.com/10644",
+        "next": "https://example.com/10645"
+      }
+    }
+  }
+}

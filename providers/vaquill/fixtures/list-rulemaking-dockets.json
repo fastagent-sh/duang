@@ -1,0 +1,27 @@
+{
+  "operation": "GET api.vaquill.ai/api/v1/us/rulemaking/dockets/list",
+  "recorded_at": "2026-11-20T06:33:00.744Z",
+  "input": {
+    "query": {
+      "agencyId": "SEC",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.vaquill.ai/api/v1/us/rulemaking/dockets/list?agencyId=SEC&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "processingTimeMs": 414.5,
+      "creditsConsumed": 0,
+      "dockets": [],
+      "nextCursor": null,
+      "note": "Sample text 16157"
+    }
+  }
+}

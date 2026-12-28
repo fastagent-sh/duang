@@ -1,0 +1,25 @@
+{
+  "operation": "GET api.stlouisfed.org/fred/v2/release/observations",
+  "recorded_at": "2026-11-19T10:25:01.190Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "format": "json",
+      "release_id": 999999999
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/v2/release/observations?format=json&release_id=999999999"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "code": 404,
+      "message": "The release does not exist."
+    }
+  }
+}

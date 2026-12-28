@@ -1,0 +1,122 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_images",
+  "recorded_at": "2026-11-09T01:21:07.820Z",
+  "cut_from": {
+    "images_results": 100,
+    "related_searches": 12
+  },
+  "input": {
+    "query": {
+      "q": "coffee",
+      "ijn": 1
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_images&q=coffee&ijn=1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11f968ffa70e688afb7c9",
+        "status": "Success",
+        "json_endpoint": "https://example.com/10979",
+        "markdown_endpoint": "https://example.com/10980",
+        "created_at": "Sample text 10981",
+        "processed_at": "Sample text 10981",
+        "google_images_url": "https://www.google.com/search?q=sample1570",
+        "raw_html_file": "https://example.com/10982",
+        "prettify_html_file": "https://example.com/10983",
+        "total_time_taken": 0.86
+      },
+      "search_parameters": {
+        "engine": "Sample text 10984",
+        "q": "Sample text 1568",
+        "google_domain": "Sample text 1430",
+        "hl": "Sample text 4177",
+        "gl": "Sample text 256",
+        "ijn": "1",
+        "device": "Sample text 1050"
+      },
+      "search_information": {
+        "image_results_state": "Results for exact spelling"
+      },
+      "images_results": [
+        {
+          "position": 101,
+          "thumbnail": "https://media.example.com/10985",
+          "related_content_id": "MGRUZHNQRW10d1ZMUk1cIixcInctbjBPcHQ0R1ZXMF9N",
+          "serpapi_related_content_link": "https://example.com/10986",
+          "source": "Sample text 10987",
+          "source_logo": "https://media.example.com/10988",
+          "title": "Sample text 10989",
+          "link": "https://example.com/10990",
+          "original": "https://media.example.com/10991.jpg",
+          "original_height": 400,
+          "original_width": 400,
+          "is_product": false
+        },
+        {
+          "position": 102,
+          "thumbnail": "https://media.example.com/10992",
+          "related_content_id": "VHZiWURMcF9QTDBST01cIixcImlTdEwwSUIyQVNsQ3BN",
+          "serpapi_related_content_link": "https://example.com/10993",
+          "source": "Sample text 10994",
+          "source_logo": "https://media.example.com/10995",
+          "title": "Sample text 10996",
+          "link": "https://example.com/10997",
+          "original": "https://media.example.com/10998.png",
+          "original_height": 1218,
+          "original_width": 860,
+          "is_product": false
+        },
+        {
+          "position": 103,
+          "thumbnail": "https://media.example.com/10999",
+          "related_content_id": "Ykp2cWdxeTV2MFNVNU1cIixcInRjOWFrNXhCMmFhcnVN",
+          "serpapi_related_content_link": "https://example.com/11000",
+          "source": "Sample text 11001",
+          "source_logo": "https://media.example.com/11002",
+          "title": "Sample text 11003",
+          "link": "https://example.com/11004",
+          "original": "https://media.example.com/11005.jpg",
+          "original_height": 450,
+          "original_width": 600,
+          "is_product": false
+        }
+      ],
+      "related_searches": [
+        {
+          "link": "https://www.google.com/search?q=sample011006",
+          "serpapi_link": "https://example.com/11007",
+          "query": "Sample text 11008",
+          "highlighted_words": ["Sample text 11009"],
+          "thumbnail": "https://media.example.com/11010"
+        },
+        {
+          "link": "https://www.google.com/search?q=sample00000011011",
+          "serpapi_link": "https://example.com/11012",
+          "query": "Sample text 11013",
+          "highlighted_words": ["Sample text 11014", "Sample text 11015"],
+          "thumbnail": "https://media.example.com/11016"
+        },
+        {
+          "link": "https://www.google.com/search?q=sample011017",
+          "serpapi_link": "https://example.com/11018",
+          "query": "Sample text 11019",
+          "highlighted_words": ["Sample text 11020"],
+          "thumbnail": "https://media.example.com/11021"
+        }
+      ],
+      "serpapi_pagination": {
+        "current": 1,
+        "previous": "https://example.com/11022",
+        "next": "https://example.com/11023"
+      }
+    }
+  }
+}

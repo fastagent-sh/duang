@@ -1,0 +1,140 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/youtube/web_v2/get_channel_videos",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "channel_id": "UCsample0000000000005652"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/youtube/web_v2/get_channel_videos?channel_id=UCsample0000000000005652",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015827",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:04",
+      "time_stamp": 1795173604,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15828",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15829",
+      "router": "Sample text 15830",
+      "params": {
+        "channel_id": "UCsample0000000000005652"
+      },
+      "data": {
+        "channel": {
+          "id": "UCsample0000000000005652",
+          "name": "Sample text 5653",
+          "description": "Sample text 5654",
+          "handle_url": "http://www.youtube.com/@sample5655",
+          "avatar": "https://media.example.com/5656",
+          "url": "https://www.youtube.com/channel/UCsample0000000000005652",
+          "rss_url": "https://www.youtube.com/sample5657/sample5658",
+          "keywords": "Sample text 5659",
+          "is_family_safe": true,
+          "is_verified": true
+        },
+        "videos": [
+          {
+            "video_id": "sample05660",
+            "title": "Sample text 5661",
+            "thumbnail": "https://media.example.com/15831.jpg",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/15832.jpg",
+                "width": 360,
+                "height": 202
+              },
+              {
+                "url": "https://media.example.com/15831.jpg",
+                "width": 720,
+                "height": 404
+              }
+            ],
+            "moving_thumbnail": "https://media.example.com/15833.webp",
+            "duration": "14:19",
+            "duration_accessibility": "Sample text 5665",
+            "view_count": "Sample text 15834",
+            "short_view_count": "Sample text 15834",
+            "published_time": "Sample text 2460",
+            "description": "",
+            "is_live": false,
+            "is_verified": true,
+            "url": "https://www.youtube.com/watch?v=sample05660",
+            "playback_url": "https://media.example.com/15835"
+          },
+          {
+            "video_id": "sample05668",
+            "title": "Sample text 5669",
+            "thumbnail": "https://media.example.com/15836.jpg",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/15837.jpg",
+                "width": 360,
+                "height": 202
+              },
+              {
+                "url": "https://media.example.com/15836.jpg",
+                "width": 720,
+                "height": 404
+              }
+            ],
+            "moving_thumbnail": "https://media.example.com/5672.webp",
+            "duration": "15:14",
+            "duration_accessibility": "Sample text 5673",
+            "view_count": "Sample text 15838",
+            "short_view_count": "Sample text 15838",
+            "published_time": "Sample text 5675",
+            "description": "",
+            "is_live": false,
+            "is_verified": true,
+            "url": "https://www.youtube.com/watch?v=sample05668",
+            "playback_url": "https://media.example.com/15839"
+          },
+          {
+            "video_id": "sample05677",
+            "title": "Sample text 5678",
+            "thumbnail": "https://media.example.com/15840.jpg",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/15841.jpg",
+                "width": 360,
+                "height": 202
+              },
+              {
+                "url": "https://media.example.com/15840.jpg",
+                "width": 720,
+                "height": 404
+              }
+            ],
+            "moving_thumbnail": "https://media.example.com/5681.webp",
+            "duration": "8:01",
+            "duration_accessibility": "Sample text 5682",
+            "view_count": "Sample text 5683",
+            "short_view_count": "Sample text 5683",
+            "published_time": "Sample text 5684",
+            "description": "",
+            "is_live": false,
+            "is_verified": true,
+            "url": "https://www.youtube.com/watch?v=sample05677",
+            "playback_url": "https://media.example.com/15842"
+          }
+        ],
+        "continuation_token": "Sample text 15843"
+      }
+    }
+  }
+}

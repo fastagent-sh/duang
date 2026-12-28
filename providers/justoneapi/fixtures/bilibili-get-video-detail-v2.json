@@ -1,0 +1,1021 @@
+{
+  "operation": "GET api.justoneapi.com/api/bilibili/get-video-detail/v2",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "bvid": "BVsample2566"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/bilibili/get-video-detail/v2?bvid=BVsample2566",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "spmidPrefix": "333.788",
+        "inWechat": false,
+        "isClient": false,
+        "isPrVideo": false,
+        "isModern": true,
+        "lang": "zh-Hans",
+        "isOverseas": false,
+        "ipRegion": "CN",
+        "legalRegion": "",
+        "error": {},
+        "pageTheme": "Sample text 2518",
+        "defaultWbiKey": {
+          "wbiImgKey": "Sample text 2519",
+          "wbiSubKey": "Sample text 2520"
+        },
+        "urlRuleKv": {
+          "whitelist": {
+            "domain": ["bilibili.com", "biligame.com"],
+            "rex": []
+          },
+          "blacklist": {
+            "domain": [],
+            "rex": []
+          }
+        },
+        "channelKv": [
+          {
+            "channelId": 25,
+            "tid": 1011,
+            "route": "Sample text 2521",
+            "name": "Sample text 2522",
+            "tkey": "Sample text 2523",
+            "url": "https://www.bilibili.com/sample2524/sample2525/",
+            "icon": "Sample text 2526",
+            "sub": [
+              {
+                "subChannelId": 90002527,
+                "tid": 2096,
+                "route": "Sample text 2528",
+                "name": "Sample text 2529",
+                "tkey": "Sample text 2530",
+                "url": ""
+              },
+              {
+                "subChannelId": 90002531,
+                "tid": 2097,
+                "route": "Sample text 2532",
+                "name": "Sample text 2533",
+                "tkey": "Sample text 2534",
+                "url": ""
+              }
+            ],
+            "config": {
+              "enableSub": 0
+            }
+          },
+          {
+            "channelId": 22,
+            "tid": 1024,
+            "route": "Sample text 2535",
+            "name": "Sample text 2536",
+            "tkey": "Sample text 2537",
+            "url": "https://www.bilibili.com/sample2524/sample2538/",
+            "icon": "Sample text 2539",
+            "sub": [
+              {
+                "subChannelId": 90002540,
+                "tid": 2167,
+                "route": "Sample text 2541",
+                "name": "Sample text 2542",
+                "tkey": "Sample text 2543",
+                "url": ""
+              },
+              {
+                "subChannelId": 90002544,
+                "tid": 2168,
+                "route": "Sample text 2545",
+                "name": "Sample text 2546",
+                "tkey": "Sample text 2547",
+                "url": ""
+              }
+            ],
+            "config": {
+              "enableSub": 0
+            }
+          },
+          {
+            "channelId": 19,
+            "tid": 1013,
+            "route": "Sample text 2548",
+            "name": "Sample text 2549",
+            "tkey": "Sample text 2550",
+            "url": "https://www.bilibili.com/sample2524/sample2551",
+            "icon": "Sample text 2552",
+            "sub": [
+              {
+                "subChannelId": 90002553,
+                "tid": 2106,
+                "route": "Sample text 2554",
+                "name": "Sample text 2555",
+                "tkey": "Sample text 2556",
+                "url": ""
+              },
+              {
+                "subChannelId": 90002557,
+                "tid": 2107,
+                "route": "Sample text 2558",
+                "name": "Sample text 2559",
+                "tkey": "Sample text 2560",
+                "url": ""
+              }
+            ],
+            "config": {
+              "enableSub": 0
+            }
+          }
+        ],
+        "promoBannerKv": {
+          "common": null,
+          "huasheng": {
+            "url": "https://example.com/2561",
+            "title": "Sample text 2562",
+            "desc": "Sample text 2563",
+            "img": "https://media.example.com/2564.png",
+            "small_img": "https://media.example.com/2565.png"
+          }
+        },
+        "customInteractiveLayerKv": {},
+        "customInteractiveLayerKvReadySequence": 0,
+        "videoToy": null,
+        "videoToyAid": 0,
+        "videoToyReadySequence": 0,
+        "toolbarEntryReadySequence": 0,
+        "videoToyRequestId": 0,
+        "customLayerSwitch": null,
+        "aid": 9000002517,
+        "bvid": "BVsample2566",
+        "cid": 9000002567,
+        "p": 1,
+        "cidMap": {
+          "9000002517": {
+            "aid": 9000002517,
+            "bvid": "BVsample2566",
+            "cids": {
+              "1": 1645628975
+            }
+          },
+          "BV1M1421t7hT": {
+            "aid": 9000002517,
+            "bvid": "BVsample2566",
+            "cids": {
+              "1": 1645628975
+            }
+          }
+        },
+        "premiereInfo": null,
+        "user": {},
+        "videoData": {
+          "bvid": "BVsample2566",
+          "aid": 9000002517,
+          "videos": 1,
+          "tid": 85,
+          "tid_v2": 2154,
+          "tname": "",
+          "tname_v2": "",
+          "copyright": 1,
+          "pic": "https://media.example.com/2568.jpg",
+          "title": "Sample text 2569",
+          "pubdate": 1723372800,
+          "ctime": 1723355942,
+          "desc": "",
+          "desc_v2": null,
+          "state": 0,
+          "duration": 353,
+          "mission_id": 90002570,
+          "rights": {
+            "bp": 0,
+            "elec": 0,
+            "download": 1,
+            "movie": 0,
+            "pay": 0,
+            "hd5": 1,
+            "no_reprint": 1,
+            "autoplay": 1,
+            "ugc_pay": 0,
+            "is_cooperation": 0,
+            "ugc_pay_preview": 0,
+            "no_background": 0,
+            "clean_mode": 0,
+            "is_stein_gate": 0,
+            "is_360": 0,
+            "no_share": 0,
+            "arc_pay": 0,
+            "free_watch": 0
+          },
+          "owner": {
+            "mid": 90000007,
+            "name": "Sample text 2448",
+            "face": "https://media.example.com/2571.jpg"
+          },
+          "stat": {
+            "aid": 9000002517,
+            "view": 2928185,
+            "danmaku": 3290,
+            "reply": 2258,
+            "favorite": 14561,
+            "coin": 18393,
+            "share": 996,
+            "now_rank": 0,
+            "his_rank": 0,
+            "like": 71795,
+            "dislike": 0,
+            "evaluation": "",
+            "vt": 0
+          },
+          "argue_info": {
+            "argue_msg": "",
+            "argue_type": 0,
+            "argue_link": ""
+          },
+          "dynamic": "",
+          "cid": 9000002567,
+          "dimension": {
+            "width": 1920,
+            "height": 1080,
+            "rotate": 0
+          },
+          "premiere": null,
+          "teenage_mode": 0,
+          "is_chargeable_season": false,
+          "is_story": false,
+          "is_upower_exclusive": false,
+          "is_upower_play": false,
+          "is_upower_preview": false,
+          "enable_vt": 0,
+          "vt_display": "",
+          "is_upower_exclusive_with_qa": false,
+          "is_hua_sheng": false,
+          "no_cache": false,
+          "pages": [
+            {
+              "cid": 9000002567,
+              "page": 1,
+              "from": "Sample text 2572",
+              "part": "Sample text 2569",
+              "duration": 353,
+              "vid": "",
+              "weblink": "",
+              "dimension": {
+                "width": 1920,
+                "height": 1080,
+                "rotate": 0
+              },
+              "first_frame": "https://media.example.com/2573.jpg",
+              "ctime": 1723355942
+            }
+          ],
+          "subtitle": {
+            "allow_submit": false,
+            "list": []
+          },
+          "is_season_display": false,
+          "user_garb": {
+            "url_image_ani_cut": ""
+          },
+          "honor_reply": {
+            "honor": [
+              {
+                "aid": 9000002517,
+                "type": 4,
+                "desc": "Sample text 2464",
+                "weekly_recommend_num": 0
+              },
+              {
+                "aid": 9000002517,
+                "type": 7,
+                "desc": "Sample text 2574",
+                "weekly_recommend_num": 0
+              }
+            ]
+          },
+          "like_icon": "",
+          "need_jump_bv": false,
+          "disable_show_up_info": false,
+          "is_story_play": 1,
+          "is_view_self": false,
+          "embedPlayer": {
+            "p": 1,
+            "aid": 9000002517,
+            "bvid": "BVsample2566",
+            "cid": 9000002567,
+            "vid": "",
+            "vtype": "vupload",
+            "stats": {
+              "spmId": "sample02575",
+              "spmIdFrom": "Sample text 2576",
+              "trackId": ""
+            },
+            "t": 0,
+            "fromDid": null,
+            "featureList": {}
+          }
+        },
+        "availableVideoList": [
+          {
+            "aid": 9000002517,
+            "bvid": "BVsample2566",
+            "cid": 9000002567,
+            "title": "Sample text 2569",
+            "cover": "https://media.example.com/2568.jpg",
+            "redirect_url": "",
+            "list": [
+              {
+                "aid": 9000002517,
+                "bvid": "BVsample2566",
+                "cid": 9000002567,
+                "p": 1,
+                "title": "Sample text 2569"
+              }
+            ]
+          },
+          {
+            "aid": 900000000002577,
+            "bvid": "BVsample2578",
+            "cid": 90000002579,
+            "title": "Sample text 2580",
+            "cover": "https://media.example.com/2581.jpg",
+            "redirect_url": "",
+            "list": [
+              {
+                "aid": 900000000002577,
+                "bvid": "BVsample2578",
+                "cid": 90000002579,
+                "p": 1,
+                "title": "Sample text 2580"
+              }
+            ]
+          },
+          {
+            "aid": 9000002582,
+            "bvid": "BVsample2583",
+            "cid": 9000002584,
+            "title": "Sample text 2585",
+            "cover": "https://media.example.com/2586.jpg",
+            "redirect_url": "",
+            "list": [
+              {
+                "aid": 9000002582,
+                "bvid": "BVsample2583",
+                "cid": 9000002584,
+                "p": 1,
+                "title": "Sample text 2585"
+              }
+            ]
+          }
+        ],
+        "upData": {
+          "mid": "90000007",
+          "name": "Sample text 2448",
+          "approve": false,
+          "sex": "Sample text 2494",
+          "rank": "10000",
+          "face": "https://media.example.com/2571.jpg",
+          "face_nft": 0,
+          "face_nft_type": 0,
+          "DisplayRank": "0",
+          "regtime": 0,
+          "spacesta": 0,
+          "birthday": "",
+          "place": "",
+          "description": "",
+          "article": 0,
+          "attentions": [],
+          "fans": 3816206,
+          "friend": 19,
+          "attention": 19,
+          "sign": "Sample text 2587",
+          "level_info": {
+            "current_level": 6,
+            "current_min": 0,
+            "current_exp": 0,
+            "next_exp": 0
+          },
+          "pendant": {
+            "pid": 0,
+            "name": "",
+            "image": "",
+            "expire": 0,
+            "image_enhance": "",
+            "image_enhance_frame": "",
+            "n_pid": 0
+          },
+          "nameplate": {
+            "nid": 8,
+            "name": "Sample text 2588",
+            "image": "https://media.example.com/2589.png",
+            "image_small": "https://media.example.com/2590.png",
+            "level": "Sample text 2591",
+            "condition": "Sample text 2592"
+          },
+          "Official": {
+            "role": 1,
+            "title": "Sample text 2593",
+            "desc": "",
+            "type": 0
+          },
+          "official_verify": {
+            "type": 0,
+            "desc": "Sample text 2593"
+          },
+          "vip": {
+            "type": 2,
+            "status": 1,
+            "due_date": 1822406400000,
+            "vip_pay_type": 0,
+            "theme_type": 0,
+            "label": {
+              "path": "https://media.example.com/2594.png",
+              "text": "Sample text 2595",
+              "label_theme": "Sample text 2596",
+              "text_color": "#FFFFFF",
+              "bg_style": 1,
+              "bg_color": "#FB7299",
+              "border_color": "",
+              "use_img_label": true,
+              "img_label_uri_hans": "https://media.example.com/2597.gif",
+              "img_label_uri_hant": "",
+              "img_label_uri_hans_static": "https://media.example.com/2598.png",
+              "img_label_uri_hant_static": "https://media.example.com/2599.png",
+              "label_id": -22,
+              "label_goto": {
+                "mobile": "https://big.bilibili.com/sample2600/sample2601",
+                "pc_web": "https://account.bilibili.com/sample2602"
+              },
+              "img_label_uri_i18n": "",
+              "img_label_uri_i18n_static": "",
+              "label_type": 2
+            },
+            "avatar_subscript": 1,
+            "nickname_color": "#FB7299",
+            "role": 3,
+            "avatar_subscript_url": "",
+            "tv_vip_status": 1,
+            "tv_vip_pay_type": 0,
+            "tv_due_date": 1822406400,
+            "avatar_icon": {
+              "icon_type": 1,
+              "icon_resource": {}
+            },
+            "ott_info": {
+              "vip_type": 1,
+              "pay_type": 0,
+              "pay_channel_id": "",
+              "status": 1,
+              "overdue_time": 1822406400
+            },
+            "super_vip": {
+              "is_super_vip": true
+            },
+            "vipType": 2,
+            "vipStatus": 1
+          },
+          "is_senior_member": 0,
+          "name_render": null,
+          "archiveCount": 2966
+        },
+        "staffData": [],
+        "elecFullInfo": {
+          "show_info": {
+            "show": true,
+            "state": 2,
+            "title": "Sample text 2603",
+            "jump_url": "https://member.bilibili.com/sample2604/sample2605",
+            "icon": "https://media.example.com/2606.png",
+            "high_level": {
+              "privilege_type": 0,
+              "title": "",
+              "sub_title": "",
+              "show_button": false,
+              "button_text": "",
+              "jump_url": {
+                "up_link": "",
+                "paywall_link": "",
+                "previewbar_link": ""
+              },
+              "intro": "",
+              "open": false,
+              "new": false,
+              "question_text": "",
+              "qa_detail_link": ""
+            },
+            "with_qa_id": 0,
+            "jump_url_web": "https://member.bilibili.com/sample2604/sample2605"
+          },
+          "av_count": 0,
+          "count": 0,
+          "total_count": 3856,
+          "special_day": 0,
+          "display_num": 0,
+          "cnt_priv_type": 0,
+          "list": [
+            {
+              "mid": 90000007,
+              "pay_mid": 900002607,
+              "rank": 1,
+              "uname": "Sample text 2608",
+              "avatar": "https://media.example.com/2609.jpg",
+              "message": "",
+              "msg_deleted": 0,
+              "vip_info": {
+                "vipType": 0,
+                "vipDueMsec": 0,
+                "vipStatus": 0
+              },
+              "trend_type": 0
+            },
+            {
+              "mid": 90000007,
+              "pay_mid": 900002610,
+              "rank": 2,
+              "uname": "Sample text 2611",
+              "avatar": "https://media.example.com/2612.jpg",
+              "message": "",
+              "msg_deleted": 0,
+              "vip_info": {
+                "vipType": 0,
+                "vipDueMsec": 0,
+                "vipStatus": 0
+              },
+              "trend_type": 0
+            }
+          ]
+        },
+        "hasShowedOldFan": false,
+        "oldFanContract": {},
+        "sectionsFavState": false,
+        "sectionsInfo": {},
+        "tags": [
+          {
+            "tag_id": 90002613,
+            "tag_name": "Sample text 2614",
+            "music_id": "",
+            "tag_type": "topic",
+            "jump_url": "https://m.bilibili.com/sample002615",
+            "showDetail": false,
+            "showReport": false,
+            "timeOut": null
+          },
+          {
+            "tag_id": 90002616,
+            "tag_name": "Sample text 2448",
+            "music_id": "",
+            "tag_type": "old_channel",
+            "jump_url": "",
+            "showDetail": false,
+            "showReport": false,
+            "timeOut": null
+          },
+          {
+            "tag_id": 90002617,
+            "tag_name": "Sample text 2618",
+            "music_id": "",
+            "tag_type": "old_channel",
+            "jump_url": "",
+            "showDetail": false,
+            "showReport": false,
+            "timeOut": null
+          }
+        ],
+        "queryTags": [],
+        "related": [
+          {
+            "aid": 900000000002577,
+            "cid": 90000002579,
+            "bvid": "BVsample2578",
+            "duration": 459,
+            "pic": "https://media.example.com/2581.jpg",
+            "title": "Sample text 2580",
+            "ai_rcmd": {},
+            "owner": {
+              "name": "Sample text 2448",
+              "mid": 90000007
+            },
+            "stat": {
+              "danmaku": 4136,
+              "view": 3316660,
+              "vt": 0
+            },
+            "season_id": 0,
+            "season_type": 0,
+            "redirect_url": "",
+            "redirected_url": "",
+            "enable_vt": 0,
+            "reportParams": {}
+          },
+          {
+            "aid": 9000002582,
+            "cid": 9000002584,
+            "bvid": "BVsample2583",
+            "duration": 156,
+            "pic": "https://media.example.com/2586.jpg",
+            "title": "Sample text 2585",
+            "ai_rcmd": {},
+            "owner": {
+              "name": "Sample text 2448",
+              "mid": 90000007
+            },
+            "stat": {
+              "danmaku": 1427,
+              "view": 8122079,
+              "vt": 0
+            },
+            "season_id": 0,
+            "season_type": 0,
+            "redirect_url": "",
+            "redirected_url": "",
+            "enable_vt": 0,
+            "reportParams": {}
+          },
+          {
+            "aid": 900000000002619,
+            "cid": 90000002620,
+            "bvid": "BVsample2621",
+            "duration": 246,
+            "pic": "https://media.example.com/2622.jpg",
+            "title": "Sample text 2623",
+            "ai_rcmd": {},
+            "owner": {
+              "name": "Sample text 2448",
+              "mid": 90000007
+            },
+            "stat": {
+              "danmaku": 4735,
+              "view": 10124189,
+              "vt": 0
+            },
+            "season_id": 0,
+            "season_type": 0,
+            "redirect_url": "",
+            "redirected_url": "",
+            "enable_vt": 0,
+            "reportParams": {}
+          }
+        ],
+        "moduleHiddenCtrl": {
+          "adRightTop": false,
+          "rcmdList": false,
+          "rcmdActivity": false,
+          "adLeftBanner": false,
+          "adRightBottom": false,
+          "rcmdLive": false
+        },
+        "spec": null,
+        "loadingRcmdTabData": false,
+        "rcmdTabData": {
+          "tab_name": "",
+          "archives": [],
+          "has_more": false
+        },
+        "rcmdTabNames": [],
+        "currentRcmdTab": {
+          "tab_name": "Sample text 2624",
+          "tab_order": 0,
+          "tab_type": 1
+        },
+        "adData": {
+          "2624": null,
+          "2625": null,
+          "3038": [
+            {
+              "id": 90002625,
+              "contract_id": "",
+              "res_id": 90002626,
+              "asg_id": 90002627,
+              "pos_num": 1,
+              "name": "Sample text 2628",
+              "pic": "https://media.example.com/2629.jpg",
+              "image_urls": null,
+              "litpic": "",
+              "url": "https://www.bilibili.com/sample2630/sample2631/sample000000000002632",
+              "style": 0,
+              "agency": "",
+              "label": "",
+              "intro": "",
+              "creative_type": 0,
+              "request_id": "9000002633",
+              "src_id": 90002634,
+              "area": 1,
+              "is_ad_loc": false,
+              "ad_cb": "",
+              "title": "",
+              "server_type": 0,
+              "cm_mark": 0,
+              "stime": 1795147200,
+              "mid": "",
+              "activity_type": 0,
+              "epid": 0,
+              "season": null,
+              "room": null,
+              "sub_title": "",
+              "ad_desc": "",
+              "adver_name": "",
+              "null_frame": false,
+              "pic_main_color": "",
+              "card_type": 0,
+              "business_mark": null,
+              "inline": {
+                "inline_use_same": 1,
+                "inline_type": 0,
+                "inline_url": "",
+                "inline_barrage_switch": 1
+              },
+              "operater": "Sample text 2635",
+              "jump_target": 0,
+              "show_urls": null,
+              "click_urls": null,
+              "track_id": "",
+              "feedback_panel": null,
+              "sales_type": 0,
+              "wx_program_info": null,
+              "list_type": 0,
+              "crowd_id": 0,
+              "pc_style": 0
+            }
+          ],
+          "4330": null
+        },
+        "adsControl": {
+          "has_danmu": 0,
+          "under_player_scroller_seconds": 0,
+          "has_live_booking_ad": false
+        },
+        "noRecommendLive": false,
+        "noRecommendActivity": false,
+        "noTagAndNote": false,
+        "emergencyBan": {
+          "no_like": false,
+          "no_coin": false,
+          "no_fav": false,
+          "no_share": false
+        },
+        "player": null,
+        "continuousPlay": true,
+        "nanoTheme": {
+          "bpx-primary-color": "Sample text 2636",
+          "bpx-fn-color": "Sample text 2636",
+          "bpx-fn-hover-color": "Sample text 2636",
+          "bpx-box-shadow": "Sample text 2637",
+          "bpx-dmsend-switch-icon": "Sample text 2638",
+          "bpx-dmsend-hint-icon": "Sample text 2639",
+          "bpx-aux-header-icon": "Sample text 2640",
+          "bpx-aux-float-icon": "Sample text 2640",
+          "bpx-aux-block-icon": "Sample text 2641",
+          "bpx-dmsend-info-font": "Sample text 2638",
+          "bpx-dmsend-input-font": "Sample text 2642",
+          "bpx-dmsend-hint-font": "Sample text 2641",
+          "bpx-aux-header-font": "Sample text 2642",
+          "bpx-aux-footer-font": "Sample text 2638",
+          "bpx-aux-footer-font-hover": "Sample text 2642",
+          "bpx-aux-content-font1": "Sample text 2642",
+          "bpx-aux-content-font2": "Sample text 2638",
+          "bpx-aux-content-font3": "Sample text 2638",
+          "bpx-aux-content-font4": "Sample text 2641",
+          "bpx-aux-content-font5": "Sample text 2641",
+          "bpx-dmsend-main-bg": "Sample text 2643",
+          "bpx-dmsend-input-bg": "Sample text 2637",
+          "bpx-aux-header-bg": "Sample text 2644",
+          "bpx-aux-footer-bg": "Sample text 2644",
+          "bpx-aux-content-bg": "Sample text 2643",
+          "bpx-aux-button-bg": "Sample text 2637",
+          "bpx-aux-button-disabled-bg": "Sample text 2645",
+          "bpx-aux-float-bg": "Sample text 2646",
+          "bpx-aux-float-hover-bg": "Sample text 2639",
+          "bpx-aux-cover-bg": "Sample text 2647",
+          "bpx-dmsend-border": "Sample text 2637",
+          "bpx-aux-float-border": "Sample text 2648",
+          "bpx-aux-line-border": "Sample text 2649",
+          "bpx-aux-input-border": "Sample text 2649",
+          "bpx-dmsend-disable-button-bg": "Sample text 2650",
+          "bpx-dmsend-disable-button-text": "Sample text 2641"
+        },
+        "insertScripts": ["https://media.example.com/2651"],
+        "constants": {},
+        "abtest": {},
+        "corePlayer": {
+          "id": 0,
+          "ref": "Sample text 2652",
+          "str": "Sample text 2653",
+          "version": "Sample text 2654"
+        },
+        "dash_info": {
+          "from": "Sample text 2655",
+          "result": "suee",
+          "message": "",
+          "quality": 32,
+          "format": "flv480",
+          "timelength": 352426,
+          "accept_format": "Sample text 2656",
+          "accept_description": ["Sample text 2657", "Sample text 2658"],
+          "accept_quality": [112, 80],
+          "video_codecid": 7,
+          "seek_param": "Sample text 2659",
+          "seek_type": "offset",
+          "dash": {
+            "duration": 353,
+            "minBufferTime": 1.5,
+            "min_buffer_time": 1.5,
+            "video": [
+              {
+                "id": 32,
+                "baseUrl": "https://media.example.com/2660",
+                "base_url": "https://media.example.com/2660",
+                "backupUrl": [
+                  "https://media.example.com/2661",
+                  "https://media.example.com/2662"
+                ],
+                "backup_url": [
+                  "https://media.example.com/2661",
+                  "https://media.example.com/2662"
+                ],
+                "bandwidth": 182281,
+                "mimeType": "video/mp4",
+                "mime_type": "video/mp4",
+                "codecs": "Sample text 2663",
+                "width": 852,
+                "height": 480,
+                "frameRate": "25",
+                "frame_rate": "25",
+                "sar": "Sample text 2664",
+                "startWithSap": 1,
+                "start_with_sap": 1,
+                "SegmentBase": {
+                  "Initialization": "Sample text 2665",
+                  "indexRange": "Sample text 2666"
+                },
+                "segment_base": {
+                  "initialization": "Sample text 2665",
+                  "index_range": "Sample text 2666"
+                },
+                "codecid": 12
+              },
+              {
+                "id": 32,
+                "baseUrl": "https://media.example.com/2667",
+                "base_url": "https://media.example.com/2667",
+                "backupUrl": [
+                  "https://media.example.com/2668",
+                  "https://media.example.com/2669"
+                ],
+                "backup_url": [
+                  "https://media.example.com/2668",
+                  "https://media.example.com/2669"
+                ],
+                "bandwidth": 300748,
+                "mimeType": "video/mp4",
+                "mime_type": "video/mp4",
+                "codecs": "Sample text 2670",
+                "width": 852,
+                "height": 480,
+                "frameRate": "25",
+                "frame_rate": "25",
+                "sar": "Sample text 2664",
+                "startWithSap": 1,
+                "start_with_sap": 1,
+                "SegmentBase": {
+                  "Initialization": "Sample text 2671",
+                  "indexRange": "Sample text 2672"
+                },
+                "segment_base": {
+                  "initialization": "Sample text 2671",
+                  "index_range": "Sample text 2672"
+                },
+                "codecid": 7
+              }
+            ],
+            "audio": [
+              {
+                "id": 90002673,
+                "baseUrl": "https://media.example.com/2674",
+                "base_url": "https://media.example.com/2674",
+                "backupUrl": [
+                  "https://media.example.com/2675",
+                  "https://media.example.com/2676"
+                ],
+                "backup_url": [
+                  "https://media.example.com/2675",
+                  "https://media.example.com/2676"
+                ],
+                "bandwidth": 44631,
+                "mimeType": "audio/mp4",
+                "mime_type": "audio/mp4",
+                "codecs": "Sample text 2677",
+                "width": 0,
+                "height": 0,
+                "frameRate": "",
+                "frame_rate": "",
+                "sar": "",
+                "startWithSap": 0,
+                "start_with_sap": 0,
+                "SegmentBase": {
+                  "Initialization": "Sample text 2678",
+                  "indexRange": "Sample text 2679"
+                },
+                "segment_base": {
+                  "initialization": "Sample text 2678",
+                  "index_range": "Sample text 2679"
+                },
+                "codecid": 0
+              },
+              {
+                "id": 90002680,
+                "baseUrl": "https://media.example.com/2681",
+                "base_url": "https://media.example.com/2681",
+                "backupUrl": [
+                  "https://media.example.com/2682",
+                  "https://media.example.com/2683"
+                ],
+                "backup_url": [
+                  "https://media.example.com/2682",
+                  "https://media.example.com/2683"
+                ],
+                "bandwidth": 113547,
+                "mimeType": "audio/mp4",
+                "mime_type": "audio/mp4",
+                "codecs": "Sample text 2684",
+                "width": 0,
+                "height": 0,
+                "frameRate": "",
+                "frame_rate": "",
+                "sar": "",
+                "startWithSap": 0,
+                "start_with_sap": 0,
+                "SegmentBase": {
+                  "Initialization": "Sample text 2685",
+                  "indexRange": "Sample text 2686"
+                },
+                "segment_base": {
+                  "initialization": "Sample text 2685",
+                  "index_range": "Sample text 2686"
+                },
+                "codecid": 0
+              }
+            ],
+            "dolby": {
+              "type": 0,
+              "audio": null
+            },
+            "flac": null
+          },
+          "support_formats": [
+            {
+              "quality": 112,
+              "format": "hdflv2",
+              "new_description": "Sample text 2687",
+              "display_desc": "Sample text 2688",
+              "superscript": "Sample text 2689",
+              "codecs": ["Sample text 2690", "Sample text 2691"],
+              "can_watch_qn_reason": 0,
+              "limit_watch_reason": 0,
+              "report": {}
+            },
+            {
+              "quality": 80,
+              "format": "flv",
+              "new_description": "Sample text 2692",
+              "display_desc": "Sample text 2688",
+              "superscript": "",
+              "codecs": ["Sample text 2690", "Sample text 2693"],
+              "can_watch_qn_reason": 0,
+              "limit_watch_reason": 0,
+              "report": {}
+            }
+          ],
+          "high_format": null,
+          "last_play_time": 0,
+          "last_play_cid": 0,
+          "view_info": null,
+          "play_conf": {
+            "is_new_description": false
+          },
+          "cur_language": "",
+          "cur_production_type": 0,
+          "auto_qn_resp": {
+            "dyeid": "Sample text 2694"
+          }
+        }
+      },
+      "message": null,
+      "recordTime": "2026-11-20T19:00:43.055556926",
+      "requestId": "sample00000000000000000000002695",
+      "requestParams": {
+        "query": {
+          "bvid": "BVsample2566"
+        },
+        "body": null
+      }
+    }
+  }
+}

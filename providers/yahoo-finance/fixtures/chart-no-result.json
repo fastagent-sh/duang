@@ -1,0 +1,33 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v8/finance/chart/{symbol}",
+  "recorded_at": "2026-11-11T10:34:13.973Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "symbol": "ZZZNOSUCH"
+    },
+    "query": {
+      "range": "5d",
+      "interval": "1d"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZZZNOSUCH?range=5d&interval=1d"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "chart": {
+        "result": null,
+        "error": {
+          "code": "Not Found",
+          "description": "Sample text 16268"
+        }
+      }
+    }
+  }
+}

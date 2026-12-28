@@ -1,0 +1,159 @@
+{
+  "operation": "GET rdap.verisign.com/{tld}/v1/domain/{name}",
+  "recorded_at": "2026-11-11T10:33:01.286Z",
+  "cut_from": {
+    "events": 4
+  },
+  "input": {
+    "path": {
+      "tld": "com",
+      "name": "example.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.verisign.com/com/v1/domain/example.com"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "objectClassName": "Sample text 7897",
+      "handle": "sample00000000000007956",
+      "ldhName": "Sample text 7957",
+      "links": [
+        {
+          "value": "https://example.com/7958",
+          "rel": "Sample text 7852",
+          "href": "https://example.com/7958",
+          "type": "application/rdap+json"
+        }
+      ],
+      "status": [
+        "client delete prohibited",
+        "client transfer prohibited",
+        "client update prohibited"
+      ],
+      "entities": [
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "90007959",
+          "roles": ["Sample text 7907"],
+          "publicIds": [
+            {
+              "type": "IANA Registrar ID",
+              "identifier": "376"
+            }
+          ],
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"]
+            ]
+          ],
+          "entities": [
+            {
+              "objectClassName": "Sample text 7844",
+              "roles": ["Sample text 7906"],
+              "vcardArray": [
+                "Sample text 7846",
+                [
+                  ["Sample text 7847", {}, "Sample text 2225"],
+                  ["Sample text 7848", {}, "Sample text 2225"],
+                  [
+                    "Sample text 7905",
+                    {
+                      "type": "voice"
+                    },
+                    "Sample text 7960"
+                  ]
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "1995-08-14T04:00:00Z"
+        },
+        {
+          "eventAction": "expiration",
+          "eventDate": "2027-08-13T04:00:00Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-08-14T08:01:43Z"
+        }
+      ],
+      "secureDNS": {
+        "delegationSigned": true,
+        "dsData": [
+          {
+            "keyTag": 2371,
+            "algorithm": 13,
+            "digestType": 2,
+            "digest": "Sample text 7961"
+          }
+        ]
+      },
+      "nameservers": [
+        {
+          "objectClassName": "Sample text 7911",
+          "ldhName": "Sample text 7962"
+        },
+        {
+          "objectClassName": "Sample text 7911",
+          "ldhName": "Sample text 7963"
+        }
+      ],
+      "rdapConformance": [
+        "Sample text 7839",
+        "Sample text 7899",
+        "Sample text 7898"
+      ],
+      "notices": [
+        {
+          "title": "Sample text 7831",
+          "description": ["Sample text 7964"],
+          "links": [
+            {
+              "href": "https://example.com/7965",
+              "type": "text/html",
+              "value": "https://example.com/7958",
+              "rel": "Sample text 7829"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7928",
+          "description": ["Sample text 7929"],
+          "links": [
+            {
+              "href": "https://example.com/7932",
+              "type": "text/html",
+              "value": "https://example.com/7958",
+              "rel": "Sample text 7930"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7933",
+          "description": ["Sample text 7934"],
+          "links": [
+            {
+              "href": "https://example.com/7936",
+              "type": "text/html",
+              "value": "https://example.com/7958",
+              "rel": "Sample text 7935"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

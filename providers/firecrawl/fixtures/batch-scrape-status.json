@@ -1,0 +1,69 @@
+{
+  "operation": "GET api.firecrawl.dev/v2/batch/scrape/{id}",
+  "recorded_at": "2026-11-16T16:28:52.522Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "id": "01a1e530-6177-721b-8a0e-1950ca13428d"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.firecrawl.dev/v2/batch/scrape/01a1e530-6177-721b-8a0e-1950ca13428d"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "status": "completed",
+      "completed": 2,
+      "total": 2,
+      "creditsUsed": 2,
+      "expiresAt": "2026-11-17T16:28:52.000Z",
+      "data": [
+        {
+          "markdown": "Sample text 1863",
+          "metadata": {
+            "title": "Sample text 825",
+            "viewport": "Sample text 828",
+            "language": "en",
+            "favicon": "Sample text 826",
+            "scrapeId": "01a1e530-619f-757b-b278-2c552e72e8b5",
+            "sourceURL": "https://example.com/1864",
+            "url": "https://example.com/1865",
+            "statusCode": 200,
+            "contentType": "text/html; charset=utf-8",
+            "proxyUsed": "Sample text 1866",
+            "cacheState": "Sample text 1867",
+            "cachedAt": "2026-11-16T16:03:53.639Z",
+            "creditsUsed": 1
+          }
+        },
+        {
+          "markdown": "Sample text 1863",
+          "metadata": {
+            "title": "Sample text 825",
+            "language": "en",
+            "viewport": "Sample text 828",
+            "favicon": "Sample text 826",
+            "scrapeId": "01a1e530-619f-757b-b278-2b4bd6a2dd57",
+            "sourceURL": "https://example.com/88",
+            "url": "https://example.com/823",
+            "statusCode": 200,
+            "contentType": "text/html; charset=utf-8",
+            "proxyUsed": "Sample text 1866",
+            "cacheState": "Sample text 1867",
+            "cachedAt": "2026-11-16T16:27:49.081Z",
+            "creditsUsed": 1
+          }
+        }
+      ],
+      "createdAt": "2026-11-16T16:28:35.609Z",
+      "completedAt": "2026-11-16T16:28:35.935Z",
+      "duration": 0.326
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_images",
+  "recorded_at": "2026-11-09T01:21:07.969Z",
+  "cut_from": {
+    "suggested_searches": 33,
+    "images_results": 100
+  },
+  "input": {
+    "query": {
+      "q": "coffee",
+      "period_unit": "w",
+      "period_value": 3,
+      "imgar": "w"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_images&q=coffee&period_unit=w&period_value=3&imgar=w"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11fe4e1bead66fb48cbba",
+        "status": "Success",
+        "json_endpoint": "https://example.com/11024",
+        "markdown_endpoint": "https://example.com/11025",
+        "created_at": "Sample text 11026",
+        "processed_at": "Sample text 11026",
+        "google_images_url": "https://www.google.com/search?q=sample1570",
+        "raw_html_file": "https://example.com/11027",
+        "total_time_taken": 1.02
+      },
+      "search_parameters": {
+        "engine": "Sample text 10984",
+        "q": "Sample text 1568",
+        "google_domain": "Sample text 1430",
+        "hl": "Sample text 4177",
+        "gl": "Sample text 256",
+        "device": "Sample text 1050",
+        "imgar": "Sample text 11028",
+        "period_unit": "w",
+        "period_value": 3
+      },
+      "search_information": {
+        "image_results_state": "Results for exact spelling"
+      },
+      "suggested_searches": [
+        {
+          "name": "Sample text 10365",
+          "link": "https://www.google.com/search?q=sample11029",
+          "uds": "Sample text 11030",
+          "q": "Sample text 11031",
+          "serpapi_link": "https://example.com/11032",
+          "thumbnail": "https://media.example.com/11033.jpg"
+        },
+        {
+          "name": "Sample text 11034",
+          "link": "https://www.google.com/search?q=sample0000011035",
+          "uds": "Sample text 11036",
+          "q": "Sample text 11037",
+          "serpapi_link": "https://example.com/11038",
+          "thumbnail": "https://media.example.com/11039.jpg"
+        },
+        {
+          "name": "Sample text 11040",
+          "link": "https://www.google.com/search?q=sample11041",
+          "uds": "Sample text 11042",
+          "q": "Sample text 5152",
+          "serpapi_link": "https://example.com/11043",
+          "thumbnail": "https://media.example.com/11044.jpg"
+        }
+      ],
+      "images_results": [
+        {
+          "position": 1,
+          "thumbnail": "https://media.example.com/11045",
+          "related_content_id": "WHNpang3Qm5sUGJZbk1cIixcIlM4b1ZGRHh0VUZRejVN",
+          "serpapi_related_content_link": "https://example.com/11046",
+          "source": "Sample text 11047",
+          "source_logo": "https://media.example.com/11048.png",
+          "title": "Sample text 11049",
+          "link": "https://example.com/11050",
+          "original": "https://media.example.com/11051.jpg",
+          "original_height": 458,
+          "original_width": 610,
+          "is_product": false
+        },
+        {
+          "position": 2,
+          "thumbnail": "https://media.example.com/11052",
+          "related_content_id": "eWQtdmM0WVRSNUttTE1cIixcImhIVVAyNEVOQzRzQUtN",
+          "serpapi_related_content_link": "https://example.com/11053",
+          "source": "Sample text 11054",
+          "source_logo": "https://media.example.com/11055.png",
+          "title": "Sample text 11056",
+          "link": "https://example.com/11057",
+          "original": "https://media.example.com/11058.png",
+          "original_height": 1024,
+          "original_width": 1536,
+          "is_product": false
+        },
+        {
+          "position": 3,
+          "thumbnail": "https://media.example.com/11059",
+          "related_content_id": "M0IycGZGOEx3RFhyWE1cIixcInZLVkVaZTZ2VWxGRlBN",
+          "serpapi_related_content_link": "https://example.com/11060",
+          "source": "Sample text 11061",
+          "source_logo": "https://media.example.com/11062.png",
+          "title": "Sample text 11063",
+          "link": "https://example.com/11064",
+          "original": "https://media.example.com/11065.webp",
+          "original_height": 788,
+          "original_width": 1400,
+          "is_product": false
+        }
+      ],
+      "serpapi_pagination": {
+        "current": 0,
+        "next": "https://example.com/11066"
+      }
+    }
+  }
+}

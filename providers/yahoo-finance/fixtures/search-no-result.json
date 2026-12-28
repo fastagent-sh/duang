@@ -1,0 +1,36 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v1/finance/search",
+  "recorded_at": "2026-11-11T10:34:14.772Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "q": "zzqxjkvnomatch9981",
+      "quotesCount": 3,
+      "newsCount": 0
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=zzqxjkvnomatch9981&quotesCount=3&newsCount=0"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "explains": [],
+      "count": 0,
+      "quotes": [],
+      "news": [],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 18,
+      "timeTakenForQuotes": 411,
+      "timeTakenForNews": 0,
+      "timeTakenForAlgowatchlist": 400
+    }
+  }
+}

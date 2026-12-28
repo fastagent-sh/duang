@@ -1,0 +1,163 @@
+{
+  "operation": "GET api.justoneapi.com/api/youtube/search/v1",
+  "recorded_at": "2026-11-20T09:18:16.978Z",
+  "input": {
+    "query": {
+      "keyword": "cloudflare workers"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/youtube/search/v1?keyword=cloudflare+workers"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "errorId": "sample5716",
+        "nextToken": "Sample text 5763",
+        "items": [
+          {
+            "type": "video",
+            "id": "sample05688",
+            "title": "Sample text 5764",
+            "description": "Sample text 5765",
+            "channel": {
+              "type": "channel",
+              "id": "UCsample0000000000005766",
+              "name": "Sample text 5767",
+              "isVerified": false,
+              "isVerifiedArtist": false,
+              "avatar": [
+                {
+                  "url": "https://media.example.com/5768",
+                  "width": 68,
+                  "height": 68
+                }
+              ]
+            },
+            "isLiveNow": false,
+            "lengthText": "5:23",
+            "viewCountText": "5,633,156 views",
+            "publishedTimeText": "4 months ago",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/5769.jpg",
+                "width": 360,
+                "height": 202,
+                "moving": false
+              },
+              {
+                "url": "https://media.example.com/5770.jpg",
+                "width": 720,
+                "height": 404,
+                "moving": false
+              },
+              {
+                "url": "https://media.example.com/5771.webp",
+                "width": 320,
+                "height": 180,
+                "moving": true
+              }
+            ]
+          },
+          {
+            "type": "video",
+            "id": "sample05772",
+            "title": "Sample text 5773",
+            "description": "Sample text 5774",
+            "channel": {
+              "type": "channel",
+              "id": "UCsample0000000000005766",
+              "name": "Sample text 5767",
+              "isVerified": false,
+              "isVerifiedArtist": false,
+              "avatar": [
+                {
+                  "url": "https://media.example.com/5768",
+                  "width": 68,
+                  "height": 68
+                }
+              ]
+            },
+            "isLiveNow": false,
+            "lengthText": "1:00:04",
+            "viewCountText": "195,849 views",
+            "publishedTimeText": "2 years ago",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/5775.jpg",
+                "width": 360,
+                "height": 202,
+                "moving": false
+              },
+              {
+                "url": "https://media.example.com/5776.jpg",
+                "width": 720,
+                "height": 404,
+                "moving": false
+              },
+              {
+                "url": "https://media.example.com/5777.webp",
+                "width": 320,
+                "height": 180,
+                "moving": true
+              }
+            ]
+          },
+          {
+            "type": "video",
+            "id": "sample05778",
+            "title": "Sample text 5779",
+            "description": "Sample text 5780",
+            "channel": {
+              "type": "channel",
+              "id": "UCsample0000000000005781",
+              "name": "Sample text 5782",
+              "isVerified": false,
+              "isVerifiedArtist": false,
+              "avatar": [
+                {
+                  "url": "https://media.example.com/5783",
+                  "width": 68,
+                  "height": 68
+                }
+              ]
+            },
+            "isLiveNow": false,
+            "lengthText": "2:20",
+            "viewCountText": "560 views",
+            "publishedTimeText": "2 months ago",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/5784.jpg",
+                "width": 360,
+                "height": 202,
+                "moving": false
+              },
+              {
+                "url": "https://media.example.com/5785.jpg",
+                "width": 720,
+                "height": 404,
+                "moving": false
+              }
+            ]
+          }
+        ]
+      },
+      "message": null,
+      "recordTime": "2026-11-20T17:18:16.814955779",
+      "requestId": "sample00000000000000000000005786",
+      "requestParams": {
+        "query": {
+          "keyword": "Sample text 5787"
+        },
+        "body": null
+      }
+    }
+  }
+}

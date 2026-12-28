@@ -1,0 +1,202 @@
+{
+  "operation": "GET api.justoneapi.com/api/1688/search-item-list/v2",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "keyword": "咖啡机",
+      "page": 1
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/1688/search-item-list/v2?keyword=%E5%92%96%E5%95%A1%E6%9C%BA&page=1",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "page": 1,
+        "page_size": 20,
+        "has_next_page": true,
+        "total_count": 2000,
+        "keyword": "Sample text 2265",
+        "sort": "default",
+        "cat_id": null,
+        "filters": {},
+        "items": [
+          {
+            "item_id": 9000000002266,
+            "product_url": "https://detail.1688.com/sample2267/sample000000002268",
+            "title": "Sample text 2269",
+            "img": "https://media.example.com/2270.jpg",
+            "category_path": ["122636002", "201162703"],
+            "price": "10",
+            "price_info": {
+              "sale_price": "10",
+              "origin_price": null
+            },
+            "moq": null,
+            "quantity_begin": null,
+            "quantity_prices": [],
+            "sale_info": {
+              "sale_quantity": "Sample text 2271",
+              "sale_quantity_int": 200,
+              "orders_count": 23
+            },
+            "delivery_info": {
+              "area_from": ["", ""]
+            },
+            "item_repurchase_rate": "27%",
+            "goods_score": "5.0",
+            "rating_star": "5.0",
+            "tags": ["Sample text 2272", "Sample text 2273"],
+            "shop_info": {
+              "login_id": "sample002274",
+              "member_id": "sample0000000000002275",
+              "company_name": "徐州朗安玻璃制品有限公司",
+              "shop_url": "http://shop058381625t017.1688.com/",
+              "biz_type": "Sample text 2276",
+              "is_factory": true,
+              "is_super_factory": false,
+              "location": ["", ""],
+              "service_tags": [],
+              "shop_years": 1,
+              "factory_inspection": false,
+              "score_info": {
+                "composite_new_score": "4.0",
+                "consultation_score": "5.0",
+                "dispute_score": "5.0",
+                "logistics_score": "5.0",
+                "return_score": "5.0"
+              }
+            },
+            "is_ad": false
+          },
+          {
+            "item_id": 900000002277,
+            "product_url": "https://detail.1688.com/sample2267/sample00000002278",
+            "title": "Sample text 2279",
+            "img": "https://media.example.com/2280.jpg",
+            "category_path": ["201156804", "201162703"],
+            "price": "38",
+            "price_info": {
+              "sale_price": "38",
+              "origin_price": null
+            },
+            "moq": null,
+            "quantity_begin": null,
+            "quantity_prices": [],
+            "sale_info": {
+              "sale_quantity": "Sample text 2281",
+              "sale_quantity_int": 11000,
+              "orders_count": 4516
+            },
+            "delivery_info": {
+              "area_from": ["Sample text 2282", "Sample text 2283"]
+            },
+            "item_repurchase_rate": "13%",
+            "goods_score": "4.67",
+            "rating_star": "4.67",
+            "tags": ["Sample text 2272", "Sample text 2273"],
+            "shop_info": {
+              "login_id": "sample2284",
+              "member_id": "sample0000000000002285",
+              "company_name": "揭阳市优控科技有限公司",
+              "shop_url": "http://jyshanggan.1688.com/",
+              "biz_type": "Sample text 2276",
+              "is_factory": true,
+              "is_super_factory": true,
+              "location": ["Sample text 2282", "Sample text 2283"],
+              "service_tags": ["Sample text 2286"],
+              "shop_years": 8,
+              "factory_inspection": true,
+              "score_info": {
+                "composite_new_score": "5.0",
+                "consultation_score": "4.0",
+                "dispute_score": "4.0",
+                "logistics_score": "4.0",
+                "return_score": "4.67"
+              }
+            },
+            "is_ad": false
+          },
+          {
+            "item_id": 9000000002287,
+            "product_url": "https://detail.1688.com/sample2267/sample000000002288",
+            "title": "Sample text 2289",
+            "img": "https://media.example.com/2290.jpg",
+            "category_path": ["10144", "653"],
+            "price": "59.7",
+            "price_info": {
+              "sale_price": "59.7",
+              "origin_price": null
+            },
+            "moq": 1,
+            "quantity_begin": 1,
+            "quantity_prices": [
+              {
+                "begin_num": 1,
+                "end_num": 1999,
+                "price": "59.70"
+              },
+              {
+                "begin_num": 2000,
+                "end_num": 19999,
+                "price": "59.00"
+              }
+            ],
+            "sale_info": {
+              "sale_quantity": "Sample text 2291",
+              "sale_quantity_int": 2000,
+              "orders_count": 122
+            },
+            "delivery_info": {
+              "area_from": ["Sample text 2292", "Sample text 2293"]
+            },
+            "item_repurchase_rate": "3%",
+            "goods_score": "4.0",
+            "rating_star": "4.0",
+            "tags": ["Sample text 2272", "Sample text 2273"],
+            "shop_info": {
+              "login_id": "sample2294",
+              "member_id": "sample0000000000002295",
+              "company_name": "温州鼎巍电子科技有限公司",
+              "shop_url": "http://shop056y139yb9968.1688.com/",
+              "biz_type": "Sample text 2276",
+              "is_factory": true,
+              "is_super_factory": true,
+              "location": ["Sample text 2292", "Sample text 2293"],
+              "service_tags": ["Sample text 2286"],
+              "shop_years": 1,
+              "factory_inspection": true,
+              "score_info": {
+                "composite_new_score": "5.0",
+                "consultation_score": "4.5",
+                "dispute_score": "5.0",
+                "logistics_score": "3.57",
+                "return_score": "4.33"
+              }
+            },
+            "is_ad": false
+          }
+        ]
+      },
+      "message": null,
+      "recordTime": "2026-11-20T19:42:11.98841451",
+      "requestId": "sample00000000000000000000002296",
+      "requestParams": {
+        "query": {
+          "keyword": "Sample text 2265",
+          "page": "1"
+        },
+        "body": null
+      }
+    }
+  }
+}

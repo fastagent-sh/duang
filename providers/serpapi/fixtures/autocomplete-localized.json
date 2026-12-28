@@ -1,0 +1,68 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_autocomplete",
+  "recorded_at": "2026-11-09T01:15:53.312Z",
+  "cut_from": {
+    "suggestions": 15
+  },
+  "input": {
+    "query": {
+      "q": "coffee",
+      "gl": "de",
+      "hl": "de"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_autocomplete&q=coffee&gl=de&hl=de"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11ec9c8816b3a9b759f59",
+        "status": "Success",
+        "json_endpoint": "https://example.com/10646",
+        "markdown_endpoint": "https://example.com/10647",
+        "created_at": "Sample text 10648",
+        "processed_at": "Sample text 10648",
+        "google_autocomplete_url": "https://www.google.com/sample10649/search?q=sample1570",
+        "raw_html_file": "https://example.com/10650",
+        "prettify_html_file": "https://example.com/10651",
+        "total_time_taken": 0.14
+      },
+      "search_parameters": {
+        "engine": "Sample text 10652",
+        "q": "Sample text 1568",
+        "gl": "Sample text 10653",
+        "hl": "Sample text 10653"
+      },
+      "search_information": {
+        "autocomplete_results_state": "Showing completion results."
+      },
+      "suggestions": [
+        {
+          "value": "Sample text 10654",
+          "relevance": 1250,
+          "type": "QUERY",
+          "serpapi_link": "https://example.com/10655"
+        },
+        {
+          "value": "Sample text 10656",
+          "relevance": 601,
+          "type": "QUERY",
+          "serpapi_link": "https://example.com/10657"
+        },
+        {
+          "value": "Sample text 10658",
+          "relevance": 600,
+          "type": "QUERY",
+          "serpapi_link": "https://example.com/10659"
+        }
+      ],
+      "verbatim_relevance": 1300
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/company/search",
+  "recorded_at": "2026-11-17T02:50:15.001Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "sql": "SELECT * FROM company WHERE location.country='united states' AND industry='computer software'",
+      "size": 2
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/company/search?sql=SELECT+*+FROM+company+WHERE+location.country%3D%27united+states%27+AND+industry%3D%27computer+software%27&size=2"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-call-credits-spent": "2",
+      "x-call-credits-type": "search_company"
+    },
+    "body": {
+      "status": 200,
+      "data": [
+        {
+          "id": "sample0000000000000000007098",
+          "name": "n ask inc",
+          "display_name": "Sample text 7099",
+          "size": "Sample text 2005",
+          "employee_count": 0,
+          "founded": null,
+          "industry": "computer software",
+          "industry_v2": "Sample text 7047",
+          "naics": null,
+          "sic": null,
+          "location": {
+            "name": "Sample text 7100",
+            "locality": "Sample text 7101",
+            "region": "Sample text 7102",
+            "metro": "Sample text 7103",
+            "country": "united states",
+            "continent": "Sample text 7052",
+            "street_address": "Sample text 7104",
+            "address_line_2": "Sample text 7105",
+            "postal_code": "80138",
+            "geo": "Sample text 7106"
+          },
+          "linkedin_id": "90007107",
+          "linkedin_url": "Sample text 7108",
+          "linkedin_slug": "sample7109",
+          "facebook_url": null,
+          "twitter_url": null,
+          "profiles": ["Sample text 7110", "Sample text 7108"],
+          "website": null,
+          "ticker": null,
+          "mic_exchange": null,
+          "type": "private",
+          "summary": null,
+          "tags": null,
+          "headline": null,
+          "alternative_names": [],
+          "alternative_domains": [],
+          "affiliated_profiles": [],
+          "total_funding_raised": null,
+          "latest_funding_stage": null,
+          "last_funding_date": null,
+          "number_funding_rounds": null,
+          "funding_stages": [],
+          "employee_count_by_country": {},
+          "dataset_version": "36.0"
+        },
+        {
+          "id": "sample0000000000000000007111",
+          "name": "bristol-saybrook company",
+          "display_name": "Sample text 7112",
+          "size": "Sample text 7113",
+          "employee_count": null,
+          "founded": null,
+          "industry": "computer software",
+          "industry_v2": "Sample text 7047",
+          "naics": null,
+          "sic": null,
+          "location": {
+            "name": "Sample text 7114",
+            "locality": "Sample text 7115",
+            "region": "Sample text 7116",
+            "metro": "Sample text 7117",
+            "country": "united states",
+            "continent": "Sample text 7052",
+            "street_address": "Sample text 7118",
+            "address_line_2": null,
+            "postal_code": "06475",
+            "geo": "Sample text 7119"
+          },
+          "linkedin_id": "90007120",
+          "linkedin_url": "Sample text 7121",
+          "linkedin_slug": "sample000000000000007122",
+          "facebook_url": null,
+          "twitter_url": null,
+          "profiles": ["Sample text 7123", "Sample text 7121"],
+          "website": null,
+          "ticker": null,
+          "mic_exchange": null,
+          "type": "private",
+          "summary": null,
+          "tags": null,
+          "headline": null,
+          "alternative_names": [],
+          "alternative_domains": [],
+          "affiliated_profiles": [],
+          "total_funding_raised": null,
+          "latest_funding_stage": null,
+          "last_funding_date": null,
+          "number_funding_rounds": null,
+          "funding_stages": [],
+          "employee_count_by_country": null,
+          "dataset_version": "36.0"
+        }
+      ],
+      "scroll_token": "Sample text 7124",
+      "total": 235619,
+      "dataset_version": "Sample text 7125"
+    }
+  }
+}

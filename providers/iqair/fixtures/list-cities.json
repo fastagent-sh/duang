@@ -1,0 +1,40 @@
+{
+  "operation": "GET api.airvisual.com/v2/cities",
+  "recorded_at": "2026-11-20T07:14:25.951Z",
+  "input": {
+    "query": {
+      "state": "California",
+      "country": "USA"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.airvisual.com/v2/cities?state=California&country=USA"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "status": "success",
+      "data": [
+        {
+          "city": "Acampo"
+        },
+        {
+          "city": "Adelanto"
+        },
+        {
+          "city": "Adin"
+        },
+        {
+          "city": "Agoura Hills"
+        },
+        {
+          "city": "Ahwahnee"
+        }
+      ]
+    }
+  }
+}

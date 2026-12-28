@@ -1,0 +1,24 @@
+{
+  "operation": "GET public-api.birdeye.so/defi/price",
+  "recorded_at": "2026-11-17T01:54:37.056Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "address": "nosuchtoken"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://public-api.birdeye.so/defi/price?address=nosuchtoken"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": false,
+      "message": "address is invalid format"
+    }
+  }
+}

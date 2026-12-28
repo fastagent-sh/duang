@@ -1,0 +1,225 @@
+{
+  "operation": "GET rdap.identitydigital.services/rdap/domain/{name}",
+  "recorded_at": "2026-11-12T06:16:24.132Z",
+  "cut_from": {
+    "rdapConformance": 4,
+    "nameservers": 5,
+    "status": 4,
+    "events": 4
+  },
+  "input": {
+    "path": {
+      "name": "nic.info"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.identitydigital.services/rdap/domain/nic.info"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "objectClassName": "Sample text 7897",
+      "rdapConformance": [
+        "Sample text 7839",
+        "Sample text 7898",
+        "Sample text 7899",
+        "Sample text 7874"
+      ],
+      "notices": [
+        {
+          "title": "Sample text 7831",
+          "description": ["Sample text 7994"],
+          "links": [
+            {
+              "value": "https://example.com/7995",
+              "rel": "Sample text 7829",
+              "href": "https://example.com/7996",
+              "type": "text/html"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7928",
+          "description": ["Sample text 7929"],
+          "links": [
+            {
+              "value": "https://example.com/7995",
+              "rel": "Sample text 7930",
+              "href": "https://example.com/7932",
+              "type": "application/rdap+json"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7933",
+          "description": ["Sample text 7934"],
+          "links": [
+            {
+              "value": "https://example.com/7995",
+              "rel": "Sample text 7935",
+              "href": "https://example.com/7936",
+              "type": "application/rdap+json"
+            }
+          ]
+        }
+      ],
+      "ldhName": "Sample text 7997",
+      "unicodeName": "Sample text 7997",
+      "nameservers": [
+        {
+          "objectClassName": "Sample text 7911",
+          "ldhName": "Sample text 7998",
+          "unicodeName": "Sample text 7998",
+          "ipAddresses": {
+            "v4": ["Sample text 7999"],
+            "v6": ["Sample text 8000"]
+          },
+          "handle": "sample000000000000000000000000000008001",
+          "status": ["associated"]
+        },
+        {
+          "objectClassName": "Sample text 7911",
+          "ldhName": "Sample text 8002",
+          "unicodeName": "Sample text 8002",
+          "ipAddresses": {
+            "v4": ["Sample text 8003"],
+            "v6": ["Sample text 8004"]
+          },
+          "handle": "sample000000000000000000000000000008005",
+          "status": ["associated"]
+        },
+        {
+          "objectClassName": "Sample text 7911",
+          "ldhName": "Sample text 8006",
+          "unicodeName": "Sample text 8006",
+          "ipAddresses": {
+            "v4": ["Sample text 8007"],
+            "v6": ["Sample text 8008"]
+          },
+          "handle": "sample000000000000000000000000000008009",
+          "status": ["associated"]
+        }
+      ],
+      "secureDNS": {
+        "delegationSigned": true,
+        "maxSigLife": 1,
+        "dsData": [
+          {
+            "keyTag": 14178,
+            "algorithm": 8,
+            "digest": "Sample text 8010",
+            "digestType": 2
+          },
+          {
+            "keyTag": 14178,
+            "algorithm": 8,
+            "digest": "Sample text 8011",
+            "digestType": 1
+          }
+        ]
+      },
+      "redacted": [
+        {
+          "name": {
+            "type": "Registry Domain ID"
+          },
+          "prePath": "Sample text 7951",
+          "pathLang": "Sample text 7952",
+          "method": "removal"
+        }
+      ],
+      "status": [
+        "server delete prohibited",
+        "server renew prohibited",
+        "server transfer prohibited",
+        "server update prohibited"
+      ],
+      "events": [
+        {
+          "eventAction": "expiration",
+          "eventDate": "2027-07-27T19:05:24Z"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2001-07-27T19:05:24Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-09-10T19:05:58.491Z"
+        }
+      ],
+      "entities": [
+        {
+          "objectClassName": "Sample text 7844",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"]
+            ]
+          ],
+          "roles": ["Sample text 7907"],
+          "publicIds": [
+            {
+              "type": "IANA Registrar ID",
+              "identifier": "9999"
+            }
+          ],
+          "handle": "90007904",
+          "entities": [
+            {
+              "objectClassName": "Sample text 7844",
+              "vcardArray": [
+                "Sample text 7846",
+                [
+                  ["Sample text 7847", {}, "Sample text 2225"],
+                  ["Sample text 7848", {}, "Sample text 2225"],
+                  [
+                    "Sample text 7905",
+                    {
+                      "type": "voice"
+                    },
+                    "Sample text 7960"
+                  ]
+                ]
+              ],
+              "roles": ["Sample text 7906"]
+            }
+          ],
+          "links": [
+            {
+              "value": "https://example.com/8012",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/8012",
+              "type": "application/rdap+json"
+            },
+            {
+              "value": "https://example.com/8013",
+              "rel": "Sample text 7970",
+              "href": "https://example.com/8014",
+              "type": "application/rdap+json"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "value": "https://example.com/7995",
+          "rel": "Sample text 7979",
+          "href": "https://example.com/7995",
+          "type": "application/rdap+json"
+        },
+        {
+          "value": "https://example.com/7995",
+          "rel": "Sample text 7852",
+          "href": "https://example.com/7995",
+          "type": "application/rdap+json"
+        }
+      ]
+    }
+  }
+}

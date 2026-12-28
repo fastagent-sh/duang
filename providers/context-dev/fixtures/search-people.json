@@ -1,0 +1,106 @@
+{
+  "operation": "POST api.context.dev/v1/people/search",
+  "recorded_at": "2026-11-20T05:30:25.002Z",
+  "input": {
+    "body": {
+      "query": "engineering leaders at Notion",
+      "mode": "fast"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.context.dev/v1/people/search",
+    "body": {
+      "query": "engineering leaders at Notion",
+      "mode": "fast"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-used": "10"
+    },
+    "body": {
+      "results": [
+        {
+          "name": "Sample text 868",
+          "description": "Sample text 869",
+          "profiles": ["https://example.com/870"],
+          "location": {
+            "country_code": "US",
+            "region": null,
+            "city": null
+          },
+          "role": {
+            "title": "Sample text 871",
+            "seniority": "Sample text 872",
+            "functions": ["Sample text 873"],
+            "started_on": "2023-12-01",
+            "company": {
+              "name": "Notion",
+              "domain": "notion.com"
+            }
+          },
+          "years_of_experience": 21,
+          "is_founder": false,
+          "skills": [],
+          "schools": []
+        },
+        {
+          "name": "Sample text 874",
+          "description": "Sample text 875",
+          "profiles": ["https://example.com/876"],
+          "location": {
+            "country_code": "US",
+            "region": null,
+            "city": null
+          },
+          "role": {
+            "title": "Sample text 877",
+            "seniority": "Sample text 878",
+            "functions": ["Sample text 873"],
+            "started_on": "2026-02-01",
+            "company": {
+              "name": "Notion",
+              "domain": "notion.com"
+            }
+          },
+          "years_of_experience": 24,
+          "is_founder": false,
+          "skills": ["Sample text 879", "Sample text 880", "Sample text 881"],
+          "schools": []
+        },
+        {
+          "name": "Sample text 882",
+          "description": "Sample text 883",
+          "profiles": ["https://example.com/884"],
+          "location": {
+            "country_code": "US",
+            "region": "Sample text 810",
+            "city": "Sample text 885"
+          },
+          "role": {
+            "title": "Sample text 886",
+            "seniority": "Sample text 878",
+            "functions": ["Sample text 873"],
+            "started_on": "2023-01-01",
+            "company": {
+              "name": "Notion",
+              "domain": "notion.com"
+            }
+          },
+          "years_of_experience": 14,
+          "is_founder": false,
+          "skills": ["Sample text 887", "Sample text 888", "Sample text 889"],
+          "schools": ["Sample text 890", "Sample text 891"]
+        }
+      ],
+      "next_cursor": null,
+      "key_metadata": {
+        "credits_consumed": 10
+      },
+      "request_id": "sample000000000000000000000000000892"
+    }
+  }
+}

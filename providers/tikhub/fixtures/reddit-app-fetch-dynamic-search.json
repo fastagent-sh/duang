@@ -1,0 +1,1531 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/reddit/app/fetch_dynamic_search",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "query": "sample1570"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/reddit/app/fetch_dynamic_search?query=sample1570",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000014440",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:04",
+      "time_stamp": 1795173604,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/14441",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/14442",
+      "router": "Sample text 14443",
+      "params": {
+        "query": "Sample text 1568"
+      },
+      "data": {
+        "search": {
+          "dynamic": {
+            "components": {
+              "__typename": "SearchResultsMainLayout",
+              "appliedState": {
+                "__typename": "SearchAppliedState",
+                "filters": [
+                  {
+                    "key": "Sample text 4461",
+                    "value": "Sample text 4462"
+                  },
+                  {
+                    "key": "Sample text 4463",
+                    "value": "Sample text 4464"
+                  }
+                ],
+                "pane": "Sample text 4466"
+              },
+              "main": {
+                "edges": [
+                  {
+                    "cursor": "",
+                    "node": {
+                      "__typename": "SearchListComponent",
+                      "behaviors": {
+                        "header": null
+                      },
+                      "children": [
+                        {
+                          "__typename": "SearchPost",
+                          "behaviors": {
+                            "community": {
+                              "__typename": "SearchCommunityNavigationBehavior",
+                              "id": "t5_sample14444",
+                              "name": "Sample text 14445",
+                              "telemetry": {
+                                "__typename": "SearchElementTelemetry",
+                                "events": [
+                                  {
+                                    "action": "click",
+                                    "noun": "Sample text 4188",
+                                    "source": "Sample text 1174",
+                                    "trigger": "CLICK",
+                                    "triggerConfiguration": null
+                                  }
+                                ],
+                                "trackingContext": {
+                                  "__typename": "SearchTelemetryTrackingContext",
+                                  "actionInfo": {
+                                    "paneName": "Sample text 4466",
+                                    "position": 0,
+                                    "reason": null,
+                                    "relativePosition": 0,
+                                    "type": "community"
+                                  },
+                                  "answers": null,
+                                  "metaSearch": null,
+                                  "post": {
+                                    "id": "t3_sample14446",
+                                    "isNsfw": false,
+                                    "isSpoiler": false,
+                                    "title": "Sample text 14447",
+                                    "type": "TEXT"
+                                  },
+                                  "profile": {
+                                    "id": "t2_sample364",
+                                    "name": "Sample text 14448"
+                                  },
+                                  "search": {
+                                    "isNsfw": false,
+                                    "query": "Sample text 1568",
+                                    "queryID": "sample000000000000000000000000014449",
+                                    "range": null,
+                                    "safeSearch": "Sample text 4473",
+                                    "scope": {
+                                      "id": null,
+                                      "name": null,
+                                      "path": "Sample text 1403",
+                                      "type": "GLOBAL"
+                                    },
+                                    "snippet": null,
+                                    "snippetId": null,
+                                    "sort": null
+                                  },
+                                  "subreddit": {
+                                    "id": "t5_sample14444",
+                                    "isNsfw": false,
+                                    "isQuarantined": false,
+                                    "name": "NoStupidQuestions"
+                                  }
+                                }
+                              }
+                            },
+                            "default": {
+                              "__typename": "SearchPDPNavigationBehavior",
+                              "id": "t3_sample14446",
+                              "telemetry": {
+                                "__typename": "SearchElementTelemetry",
+                                "events": [
+                                  {
+                                    "action": "click",
+                                    "noun": "Sample text 4188",
+                                    "source": "Sample text 1174",
+                                    "trigger": "CLICK",
+                                    "triggerConfiguration": null
+                                  }
+                                ],
+                                "trackingContext": {
+                                  "__typename": "SearchTelemetryTrackingContext",
+                                  "actionInfo": {
+                                    "paneName": "Sample text 4466",
+                                    "position": 0,
+                                    "reason": null,
+                                    "relativePosition": 0,
+                                    "type": "post"
+                                  },
+                                  "answers": null,
+                                  "metaSearch": null,
+                                  "post": {
+                                    "id": "t3_sample14446",
+                                    "isNsfw": false,
+                                    "isSpoiler": false,
+                                    "title": "Sample text 14447",
+                                    "type": "TEXT"
+                                  },
+                                  "profile": {
+                                    "id": "t2_sample364",
+                                    "name": "Sample text 14448"
+                                  },
+                                  "search": {
+                                    "isNsfw": false,
+                                    "query": "Sample text 1568",
+                                    "queryID": "sample000000000000000000000000014449",
+                                    "range": null,
+                                    "safeSearch": "Sample text 4473",
+                                    "scope": {
+                                      "id": null,
+                                      "name": null,
+                                      "path": "Sample text 1403",
+                                      "type": "GLOBAL"
+                                    },
+                                    "snippet": null,
+                                    "snippetId": null,
+                                    "sort": null
+                                  },
+                                  "subreddit": {
+                                    "id": "t5_sample14444",
+                                    "isNsfw": false,
+                                    "isQuarantined": false,
+                                    "name": "NoStupidQuestions"
+                                  }
+                                }
+                              }
+                            },
+                            "profile": {
+                              "__typename": "SearchProfileNavigationBehavior",
+                              "id": "t5_sample14450",
+                              "name": "Sample text 14451",
+                              "telemetry": {
+                                "__typename": "SearchElementTelemetry",
+                                "events": [
+                                  {
+                                    "action": "click",
+                                    "noun": "Sample text 4188",
+                                    "source": "Sample text 1174",
+                                    "trigger": "CLICK",
+                                    "triggerConfiguration": null
+                                  }
+                                ],
+                                "trackingContext": {
+                                  "__typename": "SearchTelemetryTrackingContext",
+                                  "actionInfo": {
+                                    "paneName": "Sample text 4466",
+                                    "position": 0,
+                                    "reason": null,
+                                    "relativePosition": 0,
+                                    "type": "profile"
+                                  },
+                                  "answers": null,
+                                  "metaSearch": null,
+                                  "post": {
+                                    "id": "t3_sample14446",
+                                    "isNsfw": false,
+                                    "isSpoiler": false,
+                                    "title": "Sample text 14447",
+                                    "type": "TEXT"
+                                  },
+                                  "profile": {
+                                    "id": "t2_sample364",
+                                    "name": "Sample text 14448"
+                                  },
+                                  "search": {
+                                    "isNsfw": false,
+                                    "query": "Sample text 1568",
+                                    "queryID": "sample000000000000000000000000014449",
+                                    "range": null,
+                                    "safeSearch": "Sample text 4473",
+                                    "scope": {
+                                      "id": null,
+                                      "name": null,
+                                      "path": "Sample text 1403",
+                                      "type": "GLOBAL"
+                                    },
+                                    "snippet": null,
+                                    "snippetId": null,
+                                    "sort": null
+                                  },
+                                  "subreddit": {
+                                    "id": "t5_sample14444",
+                                    "isNsfw": false,
+                                    "isQuarantined": false,
+                                    "name": "NoStupidQuestions"
+                                  }
+                                }
+                              }
+                            },
+                            "thumbnail": {
+                              "__typename": "SearchPDPNavigationBehavior",
+                              "id": "t3_sample14446",
+                              "telemetry": {
+                                "__typename": "SearchElementTelemetry",
+                                "events": [
+                                  {
+                                    "action": "click",
+                                    "noun": "Sample text 4188",
+                                    "source": "Sample text 1174",
+                                    "trigger": "CLICK",
+                                    "triggerConfiguration": null
+                                  }
+                                ],
+                                "trackingContext": {
+                                  "__typename": "SearchTelemetryTrackingContext",
+                                  "actionInfo": {
+                                    "paneName": "Sample text 4466",
+                                    "position": 0,
+                                    "reason": null,
+                                    "relativePosition": 0,
+                                    "type": "thumbnail"
+                                  },
+                                  "answers": null,
+                                  "metaSearch": null,
+                                  "post": {
+                                    "id": "t3_sample14446",
+                                    "isNsfw": false,
+                                    "isSpoiler": false,
+                                    "title": "Sample text 14447",
+                                    "type": "TEXT"
+                                  },
+                                  "profile": {
+                                    "id": "t2_sample364",
+                                    "name": "Sample text 14448"
+                                  },
+                                  "search": {
+                                    "isNsfw": false,
+                                    "query": "Sample text 1568",
+                                    "queryID": "sample000000000000000000000000014449",
+                                    "range": null,
+                                    "safeSearch": "Sample text 4473",
+                                    "scope": {
+                                      "id": null,
+                                      "name": null,
+                                      "path": "Sample text 1403",
+                                      "type": "GLOBAL"
+                                    },
+                                    "snippet": null,
+                                    "snippetId": null,
+                                    "sort": null
+                                  },
+                                  "subreddit": {
+                                    "id": "t5_sample14444",
+                                    "isNsfw": false,
+                                    "isQuarantined": false,
+                                    "name": "NoStupidQuestions"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "post": {
+                            "__typename": "SubredditPost",
+                            "attributionInfo": null,
+                            "authorFlair": null,
+                            "authorInfo": {
+                              "__typename": "Redditor",
+                              "accountType": "USER",
+                              "iconSmall": {
+                                "__typename": "MediaSource",
+                                "dimensions": {
+                                  "height": 256,
+                                  "width": 256
+                                },
+                                "url": "https://example.com/4519"
+                              },
+                              "id": "t2_sample364",
+                              "isBlocked": false,
+                              "isCakeDayNow": false,
+                              "name": "Sample text 14448",
+                              "newIcon": {
+                                "__typename": "MediaSource",
+                                "dimensions": {
+                                  "height": 256,
+                                  "width": 256
+                                },
+                                "url": "https://example.com/4519"
+                              },
+                              "profile": {
+                                "isNsfw": true
+                              },
+                              "snoovatarIcon": null
+                            },
+                            "awardings": [],
+                            "commentCount": 9158,
+                            "content": {
+                              "html": "Sample text 14452",
+                              "markdown": "Sample text 14453",
+                              "preview": "Sample text 14454",
+                              "richtext": "{\"document\":[{\"c\":[{\"e\":\"Sample text 2225\",\"t\":\"Sample text 14455\"},{\"e\":\"Sample text 1337\"},{\"e\":\"Sample text 2225\",\"t\":\"Sample text 14456\"}],\"e\":\"Sample text 4483\"}]}",
+                              "richtextMedia": []
+                            },
+                            "createdAt": "2025-04-14T22:43:33.355000+0000",
+                            "crosspostRoot": null,
+                            "crowdControlLevel": "OFF",
+                            "distinguishedAs": null,
+                            "domain": "self.NoStupidQuestions",
+                            "editedAt": null,
+                            "flair": null,
+                            "gallery": null,
+                            "id": "t3_sample14446",
+                            "isArchived": true,
+                            "isCommercialCommunication": false,
+                            "isContestMode": false,
+                            "isCrosspostable": true,
+                            "isCrowdControlFilterEnabled": false,
+                            "isFollowed": false,
+                            "isGildable": true,
+                            "isHidden": false,
+                            "isLocked": false,
+                            "isNsfw": false,
+                            "isPollIncluded": false,
+                            "isReactAllowed": false,
+                            "isSaved": false,
+                            "isScoreHidden": false,
+                            "isSelfPost": true,
+                            "isSpoiler": false,
+                            "isStickied": false,
+                            "isThumbnailEnabled": false,
+                            "isTranslatable": false,
+                            "isTranslated": false,
+                            "languageCode": "en",
+                            "media": null,
+                            "moderationInfo": null,
+                            "outboundLink": {
+                              "expiresAt": "2026-11-20T16:20:03.925533+0000",
+                              "url": "https://www.reddit.com/r/sample00000014457/comments/sample14446/sample0000000000000000000000000000000000014458/"
+                            },
+                            "permalink": "Sample text 14459",
+                            "poll": null,
+                            "postEventInfo": null,
+                            "postHint": null,
+                            "postTitle": "Sample text 14447",
+                            "reactedFrom": null,
+                            "removedByCategory": null,
+                            "score": 13156,
+                            "subreddit": {
+                              "__typename": "Subreddit",
+                              "communityStatus": null,
+                              "id": "t5_sample14444",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "isSubscribed": false,
+                              "isThumbnailsEnabled": false,
+                              "isTitleSafe": true,
+                              "isUserBanned": false,
+                              "modPermissions": null,
+                              "name": "NoStupidQuestions",
+                              "prefixedName": "Sample text 14460",
+                              "styles": {
+                                "bannerBackgroundImage": "https://media.example.com/14461.jpg",
+                                "icon": "https://media.example.com/14462.png",
+                                "legacyIcon": {
+                                  "url": "https://media.example.com/14463.png"
+                                },
+                                "legacyPrimaryColor": "#24A0ED",
+                                "primaryColor": "#005BA1"
+                              },
+                              "subscribersCount": 7649404,
+                              "tippingStatus": null,
+                              "title": "Sample text 14464",
+                              "type": "PUBLIC",
+                              "whitelistStatus": "SOME_ADS"
+                            },
+                            "suggestedCommentSort": null,
+                            "thumbnail": null,
+                            "translatedLanguage": null,
+                            "upvoteRatio": 0.8788910891089109,
+                            "url": "https://www.reddit.com/r/sample00000014457/comments/sample14446/sample0000000000000000000000000000000000014458/",
+                            "viewCount": null,
+                            "voteState": "NONE"
+                          },
+                          "telemetry": {
+                            "__typename": "SearchElementTelemetry",
+                            "events": [
+                              {
+                                "action": "view",
+                                "noun": "Sample text 4188",
+                                "source": "Sample text 1174",
+                                "trigger": "VIEW",
+                                "triggerConfiguration": null
+                              },
+                              {
+                                "action": "consume",
+                                "noun": "Sample text 4188",
+                                "source": "Sample text 4188",
+                                "trigger": "Sample text 4493",
+                                "triggerConfiguration": null
+                              }
+                            ],
+                            "trackingContext": {
+                              "__typename": "SearchTelemetryTrackingContext",
+                              "actionInfo": {
+                                "paneName": "Sample text 4466",
+                                "position": 0,
+                                "reason": null,
+                                "relativePosition": 0,
+                                "type": null
+                              },
+                              "answers": null,
+                              "metaSearch": null,
+                              "post": {
+                                "id": "t3_sample14446",
+                                "isNsfw": false,
+                                "isSpoiler": false,
+                                "title": "Sample text 14447",
+                                "type": "TEXT"
+                              },
+                              "profile": {
+                                "id": "t2_sample364",
+                                "name": "Sample text 14448"
+                              },
+                              "search": {
+                                "isNsfw": false,
+                                "query": "Sample text 1568",
+                                "queryID": "sample000000000000000000000000014449",
+                                "range": null,
+                                "safeSearch": "Sample text 4473",
+                                "scope": {
+                                  "id": null,
+                                  "name": null,
+                                  "path": "Sample text 1403",
+                                  "type": "GLOBAL"
+                                },
+                                "snippet": null,
+                                "snippetId": null,
+                                "sort": null
+                              },
+                              "subreddit": {
+                                "id": "t5_sample14444",
+                                "isNsfw": false,
+                                "isQuarantined": false,
+                                "name": "NoStupidQuestions"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "__typename": "SearchPost",
+                          "behaviors": {
+                            "community": {
+                              "__typename": "SearchCommunityNavigationBehavior",
+                              "id": "t5_sample14465",
+                              "name": "Sample text 14466",
+                              "telemetry": {
+                                "__typename": "SearchElementTelemetry",
+                                "events": [
+                                  {
+                                    "action": "click",
+                                    "noun": "Sample text 4188",
+                                    "source": "Sample text 1174",
+                                    "trigger": "CLICK",
+                                    "triggerConfiguration": null
+                                  }
+                                ],
+                                "trackingContext": {
+                                  "__typename": "SearchTelemetryTrackingContext",
+                                  "actionInfo": {
+                                    "paneName": "Sample text 4466",
+                                    "position": 1,
+                                    "reason": null,
+                                    "relativePosition": 1,
+                                    "type": "community"
+                                  },
+                                  "answers": null,
+                                  "metaSearch": null,
+                                  "post": {
+                                    "id": "t3_sample14467",
+                                    "isNsfw": false,
+                                    "isSpoiler": false,
+                                    "title": "Sample text 14468",
+                                    "type": "TEXT"
+                                  },
+                                  "profile": {
+                                    "id": "t2_sample365",
+                                    "name": "Sample text 14469"
+                                  },
+                                  "search": {
+                                    "isNsfw": false,
+                                    "query": "Sample text 1568",
+                                    "queryID": "sample000000000000000000000000014449",
+                                    "range": null,
+                                    "safeSearch": "Sample text 4473",
+                                    "scope": {
+                                      "id": null,
+                                      "name": null,
+                                      "path": "Sample text 1403",
+                                      "type": "GLOBAL"
+                                    },
+                                    "snippet": null,
+                                    "snippetId": null,
+                                    "sort": null
+                                  },
+                                  "subreddit": {
+                                    "id": "t5_sample14465",
+                                    "isNsfw": false,
+                                    "isQuarantined": false,
+                                    "name": "Biohackers"
+                                  }
+                                }
+                              }
+                            },
+                            "default": {
+                              "__typename": "SearchPDPNavigationBehavior",
+                              "id": "t3_sample14467",
+                              "telemetry": {
+                                "__typename": "SearchElementTelemetry",
+                                "events": [
+                                  {
+                                    "action": "click",
+                                    "noun": "Sample text 4188",
+                                    "source": "Sample text 1174",
+                                    "trigger": "CLICK",
+                                    "triggerConfiguration": null
+                                  }
+                                ],
+                                "trackingContext": {
+                                  "__typename": "SearchTelemetryTrackingContext",
+                                  "actionInfo": {
+                                    "paneName": "Sample text 4466",
+                                    "position": 1,
+                                    "reason": null,
+                                    "relativePosition": 1,
+                                    "type": "post"
+                                  },
+                                  "answers": null,
+                                  "metaSearch": null,
+                                  "post": {
+                                    "id": "t3_sample14467",
+                                    "isNsfw": false,
+                                    "isSpoiler": false,
+                                    "title": "Sample text 14468",
+                                    "type": "TEXT"
+                                  },
+                                  "profile": {
+                                    "id": "t2_sample365",
+                                    "name": "Sample text 14469"
+                                  },
+                                  "search": {
+                                    "isNsfw": false,
+                                    "query": "Sample text 1568",
+                                    "queryID": "sample000000000000000000000000014449",
+                                    "range": null,
+                                    "safeSearch": "Sample text 4473",
+                                    "scope": {
+                                      "id": null,
+                                      "name": null,
+                                      "path": "Sample text 1403",
+                                      "type": "GLOBAL"
+                                    },
+                                    "snippet": null,
+                                    "snippetId": null,
+                                    "sort": null
+                                  },
+                                  "subreddit": {
+                                    "id": "t5_sample14465",
+                                    "isNsfw": false,
+                                    "isQuarantined": false,
+                                    "name": "Biohackers"
+                                  }
+                                }
+                              }
+                            },
+                            "profile": {
+                              "__typename": "SearchProfileNavigationBehavior",
+                              "id": "t5_sample14470",
+                              "name": "Sample text 14471",
+                              "telemetry": {
+                                "__typename": "SearchElementTelemetry",
+                                "events": [
+                                  {
+                                    "action": "click",
+                                    "noun": "Sample text 4188",
+                                    "source": "Sample text 1174",
+                                    "trigger": "CLICK",
+                                    "triggerConfiguration": null
+                                  }
+                                ],
+                                "trackingContext": {
+                                  "__typename": "SearchTelemetryTrackingContext",
+                                  "actionInfo": {
+                                    "paneName": "Sample text 4466",
+                                    "position": 1,
+                                    "reason": null,
+                                    "relativePosition": 1,
+                                    "type": "profile"
+                                  },
+                                  "answers": null,
+                                  "metaSearch": null,
+                                  "post": {
+                                    "id": "t3_sample14467",
+                                    "isNsfw": false,
+                                    "isSpoiler": false,
+                                    "title": "Sample text 14468",
+                                    "type": "TEXT"
+                                  },
+                                  "profile": {
+                                    "id": "t2_sample365",
+                                    "name": "Sample text 14469"
+                                  },
+                                  "search": {
+                                    "isNsfw": false,
+                                    "query": "Sample text 1568",
+                                    "queryID": "sample000000000000000000000000014449",
+                                    "range": null,
+                                    "safeSearch": "Sample text 4473",
+                                    "scope": {
+                                      "id": null,
+                                      "name": null,
+                                      "path": "Sample text 1403",
+                                      "type": "GLOBAL"
+                                    },
+                                    "snippet": null,
+                                    "snippetId": null,
+                                    "sort": null
+                                  },
+                                  "subreddit": {
+                                    "id": "t5_sample14465",
+                                    "isNsfw": false,
+                                    "isQuarantined": false,
+                                    "name": "Biohackers"
+                                  }
+                                }
+                              }
+                            },
+                            "thumbnail": {
+                              "__typename": "SearchPDPNavigationBehavior",
+                              "id": "t3_sample14467",
+                              "telemetry": {
+                                "__typename": "SearchElementTelemetry",
+                                "events": [
+                                  {
+                                    "action": "click",
+                                    "noun": "Sample text 4188",
+                                    "source": "Sample text 1174",
+                                    "trigger": "CLICK",
+                                    "triggerConfiguration": null
+                                  }
+                                ],
+                                "trackingContext": {
+                                  "__typename": "SearchTelemetryTrackingContext",
+                                  "actionInfo": {
+                                    "paneName": "Sample text 4466",
+                                    "position": 1,
+                                    "reason": null,
+                                    "relativePosition": 1,
+                                    "type": "thumbnail"
+                                  },
+                                  "answers": null,
+                                  "metaSearch": null,
+                                  "post": {
+                                    "id": "t3_sample14467",
+                                    "isNsfw": false,
+                                    "isSpoiler": false,
+                                    "title": "Sample text 14468",
+                                    "type": "TEXT"
+                                  },
+                                  "profile": {
+                                    "id": "t2_sample365",
+                                    "name": "Sample text 14469"
+                                  },
+                                  "search": {
+                                    "isNsfw": false,
+                                    "query": "Sample text 1568",
+                                    "queryID": "sample000000000000000000000000014449",
+                                    "range": null,
+                                    "safeSearch": "Sample text 4473",
+                                    "scope": {
+                                      "id": null,
+                                      "name": null,
+                                      "path": "Sample text 1403",
+                                      "type": "GLOBAL"
+                                    },
+                                    "snippet": null,
+                                    "snippetId": null,
+                                    "sort": null
+                                  },
+                                  "subreddit": {
+                                    "id": "t5_sample14465",
+                                    "isNsfw": false,
+                                    "isQuarantined": false,
+                                    "name": "Biohackers"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "post": {
+                            "__typename": "SubredditPost",
+                            "attributionInfo": null,
+                            "authorFlair": null,
+                            "authorInfo": {
+                              "__typename": "Redditor",
+                              "accountType": "USER",
+                              "iconSmall": {
+                                "__typename": "MediaSource",
+                                "dimensions": {
+                                  "height": 50,
+                                  "width": 50
+                                },
+                                "url": "https://example.com/14472"
+                              },
+                              "id": "t2_sample365",
+                              "isBlocked": false,
+                              "isCakeDayNow": false,
+                              "name": "Sample text 14473",
+                              "newIcon": {
+                                "__typename": "MediaSource",
+                                "dimensions": {
+                                  "height": 256,
+                                  "width": 256
+                                },
+                                "url": "https://example.com/14474"
+                              },
+                              "profile": {
+                                "isNsfw": false
+                              },
+                              "snoovatarIcon": {
+                                "__typename": "MediaSource",
+                                "dimensions": {
+                                  "height": 600,
+                                  "width": 380
+                                },
+                                "url": "https://example.com/14475"
+                              }
+                            },
+                            "awardings": [],
+                            "commentCount": 194,
+                            "content": {
+                              "html": "Sample text 14476",
+                              "markdown": "Sample text 14477",
+                              "preview": "Sample text 14478",
+                              "richtext": "{\"document\":[{\"c\":[{\"e\":\"Sample text 2225\",\"f\":[[1,18,4]],\"t\":\"Sample text 14479\"}],\"e\":\"Sample text 4483\"},{\"c\":[{\"e\":\"Sample text 2225\",\"t\":\"Sample text 14480\"}],\"e\":\"Sample text 4483\"},{\"c\":[{\"c\":[{\"c\":[{\"e\":\"Sample text 2225\",\"f\":[[1,0,10],[1,58,29]],\"t\":\"Sample text 14481\"}],\"e\":\"Sample text 4483\"}],\"e\":\"Sample text 14482\"},{\"c\":[{\"c\":[{\"e\":\"Sample text 2225\",\"f\":[[1,0,22],[1,51,17]],\"t\":\"Sample text 14483\"}],\"e\":\"Sample text 4483\"}],\"e\":\"Sample text 14482\"},{\"c\":[{\"c\":[{\"e\":\"Sample text 2225\",\"f\":[[1,0,16],[1,55,13]],\"t\":\"Sample text 14484\"}],\"e\":\"Sample text 4483\"}],\"e\":\"Sample text 14482\"},{\"c\":[{\"c\":[{\"e\":\"Sample text 2225\",\"f\":[[1,0,16],[1,35,29]],\"t\":\"Sample text 14485\"}],\"e\":\"Sample text 4483\"}],\"e\":\"Sample text 14482\"},{\"c\":[{\"c\":[{\"e\":\"Sample text 2225\",\"f\":[[1,0,13],[1,57,3],[1,92,3]],\"t\":\"Sample text 14486\"}],\"e\":\"Sample text 4483\"}],\"e\":\"Sample text 14482\"}],\"e\":\"Sample text 14487\",\"o\":false},{\"c\":[{\"e\":\"Sample text 2225\",\"t\":\"Sample text 14488\"}],\"e\":\"Sample text 4483\"},{\"c\":[{\"e\":\"Sample text 14489\",\"t\":\"https://example.com/14490\",\"u\":\"https://example.com/14490\"},{\"e\":\"Sample text 2225\",\"t\":\"Sample text 1065\"},{\"e\":\"Sample text 14489\",\"t\":\"https://example.com/14491\",\"u\":\"https://example.com/14491\"}],\"e\":\"Sample text 4483\"},{\"c\":[{\"e\":\"Sample text 14489\",\"t\":\"https://example.com/14492\",\"u\":\"https://example.com/14492\"},{\"e\":\"Sample text 2225\",\"t\":\"Sample text 1065\"},{\"e\":\"Sample text 14489\",\"t\":\"https://example.com/14493\",\"u\":\"https://example.com/14493\"}],\"e\":\"Sample text 4483\"},{\"c\":[{\"e\":\"Sample text 14489\",\"t\":\"https://example.com/14494\",\"u\":\"https://example.com/14494\"}],\"e\":\"Sample text 4483\"}]}",
+                              "richtextMedia": []
+                            },
+                            "createdAt": "2026-10-24T08:12:48.297000+0000",
+                            "crosspostRoot": null,
+                            "crowdControlLevel": "OFF",
+                            "distinguishedAs": null,
+                            "domain": "self.Biohackers",
+                            "editedAt": null,
+                            "flair": {
+                              "__typename": "PostFlair",
+                              "richtext": "[{\"e\":\"Sample text 2225\",\"t\":\"Sample text 14495\"}]",
+                              "template": {
+                                "backgroundColor": "#DADADA",
+                                "id": "sample000000000000000000000000014496",
+                                "isEditable": false
+                              },
+                              "text": "Sample text 14495",
+                              "textColor": "DARK",
+                              "type": "richtext"
+                            },
+                            "gallery": null,
+                            "id": "t3_sample14467",
+                            "isArchived": false,
+                            "isCommercialCommunication": false,
+                            "isContestMode": false,
+                            "isCrosspostable": true,
+                            "isCrowdControlFilterEnabled": false,
+                            "isFollowed": false,
+                            "isGildable": true,
+                            "isHidden": false,
+                            "isLocked": false,
+                            "isNsfw": false,
+                            "isPollIncluded": false,
+                            "isReactAllowed": false,
+                            "isSaved": false,
+                            "isScoreHidden": false,
+                            "isSelfPost": true,
+                            "isSpoiler": false,
+                            "isStickied": false,
+                            "isThumbnailEnabled": false,
+                            "isTranslatable": false,
+                            "isTranslated": false,
+                            "languageCode": "en",
+                            "media": null,
+                            "moderationInfo": null,
+                            "outboundLink": {
+                              "expiresAt": "2026-11-20T16:20:03.925555+0000",
+                              "url": "https://www.reddit.com/r/sample14497/comments/sample14467/sample00000000000000000000000000000000014498/"
+                            },
+                            "permalink": "Sample text 14499",
+                            "poll": null,
+                            "postEventInfo": null,
+                            "postHint": null,
+                            "postTitle": "Sample text 14468",
+                            "reactedFrom": null,
+                            "removedByCategory": null,
+                            "score": 98,
+                            "subreddit": {
+                              "__typename": "Subreddit",
+                              "communityStatus": {
+                                "description": {
+                                  "markdown": "Sample text 14500",
+                                  "richtext": "{\"document\":[{\"c\":[{\"e\":\"Sample text 14489\",\"t\":\"Sample text 14501\",\"u\":\"https://example.com/14502\"}],\"e\":\"Sample text 4483\"}]}"
+                                },
+                                "emoji": {
+                                  "name": "Sample text 14503",
+                                  "url": "https://media.example.com/14504"
+                                }
+                              },
+                              "id": "t5_sample14465",
+                              "isNsfw": false,
+                              "isQuarantined": false,
+                              "isSubscribed": false,
+                              "isThumbnailsEnabled": false,
+                              "isTitleSafe": true,
+                              "isUserBanned": false,
+                              "modPermissions": null,
+                              "name": "Biohackers",
+                              "prefixedName": "Sample text 14505",
+                              "styles": {
+                                "bannerBackgroundImage": "https://media.example.com/14506.png",
+                                "icon": "https://media.example.com/14507.png",
+                                "legacyIcon": null,
+                                "legacyPrimaryColor": "#A5A4A4",
+                                "primaryColor": "#BF9340"
+                              },
+                              "subscribersCount": 930981,
+                              "tippingStatus": null,
+                              "title": "Sample text 14508",
+                              "type": "PUBLIC",
+                              "whitelistStatus": "ALL_ADS"
+                            },
+                            "suggestedCommentSort": null,
+                            "thumbnail": null,
+                            "translatedLanguage": null,
+                            "upvoteRatio": 0.7916666666666666,
+                            "url": "https://www.reddit.com/r/sample14497/comments/sample14467/sample00000000000000000000000000000000014498/",
+                            "viewCount": null,
+                            "voteState": "NONE"
+                          },
+                          "telemetry": {
+                            "__typename": "SearchElementTelemetry",
+                            "events": [
+                              {
+                                "action": "view",
+                                "noun": "Sample text 4188",
+                                "source": "Sample text 1174",
+                                "trigger": "VIEW",
+                                "triggerConfiguration": null
+                              },
+                              {
+                                "action": "consume",
+                                "noun": "Sample text 4188",
+                                "source": "Sample text 4188",
+                                "trigger": "Sample text 4493",
+                                "triggerConfiguration": null
+                              }
+                            ],
+                            "trackingContext": {
+                              "__typename": "SearchTelemetryTrackingContext",
+                              "actionInfo": {
+                                "paneName": "Sample text 4466",
+                                "position": 1,
+                                "reason": null,
+                                "relativePosition": 1,
+                                "type": null
+                              },
+                              "answers": null,
+                              "metaSearch": null,
+                              "post": {
+                                "id": "t3_sample14467",
+                                "isNsfw": false,
+                                "isSpoiler": false,
+                                "title": "Sample text 14468",
+                                "type": "TEXT"
+                              },
+                              "profile": {
+                                "id": "t2_sample365",
+                                "name": "Sample text 14469"
+                              },
+                              "search": {
+                                "isNsfw": false,
+                                "query": "Sample text 1568",
+                                "queryID": "sample000000000000000000000000014449",
+                                "range": null,
+                                "safeSearch": "Sample text 4473",
+                                "scope": {
+                                  "id": null,
+                                  "name": null,
+                                  "path": "Sample text 1403",
+                                  "type": "GLOBAL"
+                                },
+                                "snippet": null,
+                                "snippetId": null,
+                                "sort": null
+                              },
+                              "subreddit": {
+                                "id": "t5_sample14465",
+                                "isNsfw": false,
+                                "isQuarantined": false,
+                                "name": "Biohackers"
+                              }
+                            }
+                          }
+                        }
+                      ],
+                      "presentation": {
+                        "__typename": "SearchListComponentDefaultPresentation",
+                        "isDefaultPresentation": false
+                      }
+                    }
+                  },
+                  {
+                    "cursor": "",
+                    "node": {
+                      "__typename": "SearchRowComponent",
+                      "behaviors": {
+                        "header": null
+                      },
+                      "children": [
+                        {
+                          "__typename": "SearchQuerySuggestion"
+                        },
+                        {
+                          "__typename": "SearchQuerySuggestion"
+                        }
+                      ],
+                      "presentation": {
+                        "__typename": "SearchRowOverflowHeaderPresentation"
+                      },
+                      "telemetry": {
+                        "__typename": "SearchElementTelemetry",
+                        "events": [
+                          {
+                            "action": "view",
+                            "noun": "Sample text 4539",
+                            "source": "Sample text 1174",
+                            "trigger": "VIEW",
+                            "triggerConfiguration": null
+                          }
+                        ],
+                        "trackingContext": {
+                          "__typename": "SearchTelemetryTrackingContext",
+                          "actionInfo": {
+                            "paneName": "Sample text 4466",
+                            "position": null,
+                            "reason": null,
+                            "relativePosition": null,
+                            "type": "query_suggestion_row"
+                          },
+                          "answers": null,
+                          "metaSearch": null,
+                          "post": null,
+                          "profile": null,
+                          "search": {
+                            "isNsfw": false,
+                            "query": "Sample text 1568",
+                            "queryID": "sample000000000000000000000000014449",
+                            "range": null,
+                            "safeSearch": "Sample text 4473",
+                            "scope": {
+                              "id": null,
+                              "name": null,
+                              "path": "Sample text 1403",
+                              "type": "GLOBAL"
+                            },
+                            "snippet": null,
+                            "snippetId": null,
+                            "sort": null
+                          },
+                          "subreddit": null
+                        }
+                      }
+                    }
+                  }
+                ],
+                "pageInfo": {
+                  "endCursor": "Sample text 4540",
+                  "hasNextPage": true,
+                  "hasPreviousPage": false,
+                  "startCursor": ""
+                }
+              },
+              "telemetry": {
+                "__typename": "SearchElementTelemetry",
+                "events": [
+                  {
+                    "action": "load",
+                    "noun": "Sample text 4541",
+                    "source": "Sample text 1174",
+                    "trigger": "LOAD",
+                    "triggerConfiguration": null
+                  },
+                  {
+                    "action": "view",
+                    "noun": "Sample text 4542",
+                    "source": "Sample text 1174",
+                    "trigger": "DWELL",
+                    "triggerConfiguration": {
+                      "timerDurations": [3000, 5000]
+                    }
+                  }
+                ],
+                "trackingContext": {
+                  "__typename": "SearchTelemetryTrackingContext",
+                  "actionInfo": {
+                    "paneName": "Sample text 4466",
+                    "position": null,
+                    "reason": null,
+                    "relativePosition": null,
+                    "type": null
+                  },
+                  "answers": null,
+                  "metaSearch": null,
+                  "post": null,
+                  "profile": null,
+                  "search": {
+                    "isNsfw": false,
+                    "query": "Sample text 1568",
+                    "queryID": "sample000000000000000000000000014449",
+                    "range": null,
+                    "safeSearch": "Sample text 4473",
+                    "scope": {
+                      "id": null,
+                      "name": null,
+                      "path": "Sample text 1403",
+                      "type": "GLOBAL"
+                    },
+                    "snippet": null,
+                    "snippetId": null,
+                    "sort": null
+                  },
+                  "subreddit": null
+                }
+              },
+              "top": {
+                "filterBar": [
+                  {
+                    "__typename": "SearchDropdown",
+                    "behaviors": [
+                      {
+                        "__typename": "SearchFilterBehavior",
+                        "filters": [
+                          {
+                            "key": "Sample text 4543",
+                            "value": "Sample text 4544"
+                          }
+                        ],
+                        "id": "sample4545",
+                        "isAppliedFiltersRemoved": false,
+                        "isAppliedOptionsRemoved": false,
+                        "options": [],
+                        "pane": "Sample text 4466",
+                        "query": "Sample text 1568",
+                        "telemetry": {
+                          "__typename": "SearchElementTelemetry",
+                          "events": [
+                            {
+                              "action": "click",
+                              "noun": "Sample text 4543",
+                              "source": "Sample text 1174",
+                              "trigger": "CLICK",
+                              "triggerConfiguration": null
+                            }
+                          ],
+                          "trackingContext": {
+                            "__typename": "SearchTelemetryTrackingContext",
+                            "actionInfo": {
+                              "paneName": "Sample text 4466",
+                              "position": null,
+                              "reason": null,
+                              "relativePosition": null,
+                              "type": "bottom_sheet"
+                            },
+                            "answers": null,
+                            "metaSearch": null,
+                            "post": null,
+                            "profile": null,
+                            "search": {
+                              "isNsfw": false,
+                              "query": "Sample text 1568",
+                              "queryID": "sample000000000000000000000000014449",
+                              "range": null,
+                              "safeSearch": "Sample text 4473",
+                              "scope": {
+                                "id": null,
+                                "name": null,
+                                "path": "Sample text 1403",
+                                "type": "GLOBAL"
+                              },
+                              "snippet": null,
+                              "snippetId": null,
+                              "sort": "relevance"
+                            },
+                            "subreddit": null
+                          }
+                        }
+                      },
+                      {
+                        "__typename": "SearchFilterBehavior",
+                        "filters": [
+                          {
+                            "key": "Sample text 4543",
+                            "value": "HOT"
+                          },
+                          {
+                            "key": "Sample text 4546",
+                            "value": ""
+                          }
+                        ],
+                        "id": "sample4547",
+                        "isAppliedFiltersRemoved": false,
+                        "isAppliedOptionsRemoved": false,
+                        "options": [],
+                        "pane": "Sample text 4466",
+                        "query": "Sample text 1568",
+                        "telemetry": {
+                          "__typename": "SearchElementTelemetry",
+                          "events": [
+                            {
+                              "action": "click",
+                              "noun": "Sample text 4543",
+                              "source": "Sample text 1174",
+                              "trigger": "CLICK",
+                              "triggerConfiguration": null
+                            }
+                          ],
+                          "trackingContext": {
+                            "__typename": "SearchTelemetryTrackingContext",
+                            "actionInfo": {
+                              "paneName": "Sample text 4466",
+                              "position": null,
+                              "reason": null,
+                              "relativePosition": null,
+                              "type": "bottom_sheet"
+                            },
+                            "answers": null,
+                            "metaSearch": null,
+                            "post": null,
+                            "profile": null,
+                            "search": {
+                              "isNsfw": false,
+                              "query": "Sample text 1568",
+                              "queryID": "sample000000000000000000000000014449",
+                              "range": "",
+                              "safeSearch": "Sample text 4473",
+                              "scope": {
+                                "id": null,
+                                "name": null,
+                                "path": "Sample text 1403",
+                                "type": "GLOBAL"
+                              },
+                              "snippet": null,
+                              "snippetId": null,
+                              "sort": "hot"
+                            },
+                            "subreddit": null
+                          }
+                        }
+                      }
+                    ],
+                    "presentation": {
+                      "__typename": "SearchFilterOptionListPresentation",
+                      "buttonText": "Sample text 4549",
+                      "id": "sample4550",
+                      "options": [
+                        {
+                          "isSelected": true,
+                          "secondaryText": null,
+                          "text": "Sample text 4549"
+                        },
+                        {
+                          "isSelected": false,
+                          "secondaryText": null,
+                          "text": "Sample text 4551"
+                        }
+                      ],
+                      "title": "Sample text 4553"
+                    }
+                  },
+                  {
+                    "__typename": "SearchDropdown",
+                    "behaviors": [
+                      {
+                        "__typename": "SearchFilterBehavior",
+                        "filters": [
+                          {
+                            "key": "Sample text 4546",
+                            "value": "Sample text 4554"
+                          }
+                        ],
+                        "id": "sample4555",
+                        "isAppliedFiltersRemoved": false,
+                        "isAppliedOptionsRemoved": false,
+                        "options": [],
+                        "pane": "Sample text 4466",
+                        "query": "Sample text 1568",
+                        "telemetry": {
+                          "__typename": "SearchElementTelemetry",
+                          "events": [
+                            {
+                              "action": "click",
+                              "noun": "Sample text 4556",
+                              "source": "Sample text 1174",
+                              "trigger": "CLICK",
+                              "triggerConfiguration": null
+                            }
+                          ],
+                          "trackingContext": {
+                            "__typename": "SearchTelemetryTrackingContext",
+                            "actionInfo": {
+                              "paneName": "Sample text 4466",
+                              "position": null,
+                              "reason": null,
+                              "relativePosition": null,
+                              "type": "bottom_sheet"
+                            },
+                            "answers": null,
+                            "metaSearch": null,
+                            "post": null,
+                            "profile": null,
+                            "search": {
+                              "isNsfw": false,
+                              "query": "Sample text 1568",
+                              "queryID": "sample000000000000000000000000014449",
+                              "range": "Sample text 4554",
+                              "safeSearch": "Sample text 4473",
+                              "scope": {
+                                "id": null,
+                                "name": null,
+                                "path": "Sample text 1403",
+                                "type": "GLOBAL"
+                              },
+                              "snippet": null,
+                              "snippetId": null,
+                              "sort": null
+                            },
+                            "subreddit": null
+                          }
+                        }
+                      },
+                      {
+                        "__typename": "SearchFilterBehavior",
+                        "filters": [
+                          {
+                            "key": "Sample text 4546",
+                            "value": "Sample text 4557"
+                          }
+                        ],
+                        "id": "sample4558",
+                        "isAppliedFiltersRemoved": false,
+                        "isAppliedOptionsRemoved": false,
+                        "options": [],
+                        "pane": "Sample text 4466",
+                        "query": "Sample text 1568",
+                        "telemetry": {
+                          "__typename": "SearchElementTelemetry",
+                          "events": [
+                            {
+                              "action": "click",
+                              "noun": "Sample text 4556",
+                              "source": "Sample text 1174",
+                              "trigger": "CLICK",
+                              "triggerConfiguration": null
+                            }
+                          ],
+                          "trackingContext": {
+                            "__typename": "SearchTelemetryTrackingContext",
+                            "actionInfo": {
+                              "paneName": "Sample text 4466",
+                              "position": null,
+                              "reason": null,
+                              "relativePosition": null,
+                              "type": "bottom_sheet"
+                            },
+                            "answers": null,
+                            "metaSearch": null,
+                            "post": null,
+                            "profile": null,
+                            "search": {
+                              "isNsfw": false,
+                              "query": "Sample text 1568",
+                              "queryID": "sample000000000000000000000000014449",
+                              "range": "Sample text 4557",
+                              "safeSearch": "Sample text 4473",
+                              "scope": {
+                                "id": null,
+                                "name": null,
+                                "path": "Sample text 1403",
+                                "type": "GLOBAL"
+                              },
+                              "snippet": null,
+                              "snippetId": null,
+                              "sort": null
+                            },
+                            "subreddit": null
+                          }
+                        }
+                      }
+                    ],
+                    "presentation": {
+                      "__typename": "SearchFilterOptionListPresentation",
+                      "buttonText": "Sample text 4561",
+                      "id": "sample4562",
+                      "options": [
+                        {
+                          "isSelected": true,
+                          "secondaryText": null,
+                          "text": "Sample text 4561"
+                        },
+                        {
+                          "isSelected": false,
+                          "secondaryText": null,
+                          "text": "Sample text 4563"
+                        }
+                      ],
+                      "title": "Sample text 4565"
+                    }
+                  }
+                ],
+                "filterModal": null,
+                "navigation": {
+                  "__typename": "SearchNavigationList",
+                  "behaviors": [
+                    {
+                      "__typename": "SearchFilterBehavior",
+                      "filters": [
+                        {
+                          "key": "Sample text 4566",
+                          "value": "Sample text 4567"
+                        }
+                      ],
+                      "id": "sample4555",
+                      "isAppliedFiltersRemoved": true,
+                      "isAppliedOptionsRemoved": false,
+                      "options": [
+                        {
+                          "key": "Sample text 4568",
+                          "value": "Sample text 1174"
+                        }
+                      ],
+                      "pane": "Sample text 4554",
+                      "query": "Sample text 1568",
+                      "telemetry": {
+                        "__typename": "SearchElementTelemetry",
+                        "events": [
+                          {
+                            "action": "click",
+                            "noun": "Sample text 4569",
+                            "source": "Sample text 1174",
+                            "trigger": "CLICK",
+                            "triggerConfiguration": null
+                          }
+                        ],
+                        "trackingContext": {
+                          "__typename": "SearchTelemetryTrackingContext",
+                          "actionInfo": {
+                            "paneName": "Sample text 4466",
+                            "position": null,
+                            "reason": null,
+                            "relativePosition": null,
+                            "type": "all"
+                          },
+                          "answers": null,
+                          "metaSearch": null,
+                          "post": null,
+                          "profile": null,
+                          "search": {
+                            "isNsfw": false,
+                            "query": "Sample text 1568",
+                            "queryID": "sample000000000000000000000000014449",
+                            "range": null,
+                            "safeSearch": "Sample text 4473",
+                            "scope": {
+                              "id": null,
+                              "name": null,
+                              "path": "Sample text 1403",
+                              "type": "GLOBAL"
+                            },
+                            "snippet": null,
+                            "snippetId": null,
+                            "sort": null
+                          },
+                          "subreddit": null
+                        }
+                      }
+                    },
+                    {
+                      "__typename": "SearchFilterBehavior",
+                      "filters": [
+                        {
+                          "key": "Sample text 4566",
+                          "value": "Sample text 4567"
+                        }
+                      ],
+                      "id": "sample4570",
+                      "isAppliedFiltersRemoved": true,
+                      "isAppliedOptionsRemoved": false,
+                      "options": [
+                        {
+                          "key": "Sample text 4568",
+                          "value": "Sample text 1174"
+                        }
+                      ],
+                      "pane": "Sample text 4466",
+                      "query": "Sample text 1568",
+                      "telemetry": {
+                        "__typename": "SearchElementTelemetry",
+                        "events": [
+                          {
+                            "action": "click",
+                            "noun": "Sample text 4569",
+                            "source": "Sample text 1174",
+                            "trigger": "CLICK",
+                            "triggerConfiguration": null
+                          }
+                        ],
+                        "trackingContext": {
+                          "__typename": "SearchTelemetryTrackingContext",
+                          "actionInfo": {
+                            "paneName": "Sample text 4466",
+                            "position": null,
+                            "reason": null,
+                            "relativePosition": null,
+                            "type": "posts"
+                          },
+                          "answers": null,
+                          "metaSearch": null,
+                          "post": null,
+                          "profile": null,
+                          "search": {
+                            "isNsfw": false,
+                            "query": "Sample text 1568",
+                            "queryID": "sample000000000000000000000000014449",
+                            "range": null,
+                            "safeSearch": "Sample text 4473",
+                            "scope": {
+                              "id": null,
+                              "name": null,
+                              "path": "Sample text 1403",
+                              "type": "GLOBAL"
+                            },
+                            "snippet": null,
+                            "snippetId": null,
+                            "sort": null
+                          },
+                          "subreddit": null
+                        }
+                      }
+                    }
+                  ],
+                  "listPresentation": {
+                    "items": [
+                      {
+                        "id": "sample4555",
+                        "isSelected": false,
+                        "text": "Sample text 4573"
+                      },
+                      {
+                        "id": "sample4570",
+                        "isSelected": true,
+                        "text": "Sample text 4574"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

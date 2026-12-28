@@ -1,0 +1,37 @@
+{
+  "operation": "POST api.strale.io/v1/do",
+  "recorded_at": "2026-11-20T07:14:24.208Z",
+  "input": {
+    "body": {
+      "capability_slug": "dns-lookup",
+      "inputs": {
+        "domain": "example.com"
+      },
+      "max_price_cents": 10
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.strale.io/v1/do",
+    "body": {
+      "capability_slug": "dns-lookup",
+      "inputs": {
+        "domain": "example.com"
+      },
+      "max_price_cents": 10
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error_code": "unauthorized",
+      "message": "Sample text 12951",
+      "details": {
+        "fix": "Sample text 12952"
+      }
+    }
+  }
+}

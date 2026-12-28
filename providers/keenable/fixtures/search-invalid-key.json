@@ -1,0 +1,34 @@
+{
+  "operation": "POST api.keenable.ai/v1/search",
+  "recorded_at": "2026-11-19T10:34:59.083Z",
+  "input": {
+    "body": {
+      "query": "post-training quantization LLM"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.keenable.ai/v1/search",
+    "body": {
+      "query": "post-training quantization LLM"
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "error": "Authentication failed",
+      "message": "Invalid API key",
+      "type": "authentication_error",
+      "code": "invalid_api_key",
+      "fix": "Sample text 6018",
+      "docs_url": "https://example.com/6019",
+      "retryable": false,
+      "keyless": "Sample text 6020",
+      "api_keys_url": "https://example.com/6021",
+      "request_id": "01a1f35f-b856-7371-8f2f-02a435fad242"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "operation": "GET yields.llama.fi/chart/{pool}",
+  "recorded_at": "2026-11-12T06:01:21.995Z",
+  "cut_from": {
+    "data": 1655
+  },
+  "input": {
+    "path": {
+      "pool": "747c1d2a-c668-4682-b9f9-296708a3dd90"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://yields.llama.fi/chart/747c1d2a-c668-4682-b9f9-296708a3dd90"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "status": "success",
+      "data": [
+        {
+          "timestamp": "2022-05-03T00:00:00.000Z",
+          "tvlUsd": 11074372760,
+          "apy": 3.6,
+          "apyBase": 3.6,
+          "apyReward": null,
+          "il7d": null,
+          "apyBase7d": null,
+          "pricePerShare": null
+        },
+        {
+          "timestamp": "2022-05-04T00:00:00.000Z",
+          "tvlUsd": 11744709791,
+          "apy": 3.6,
+          "apyBase": 3.6,
+          "apyReward": null,
+          "il7d": null,
+          "apyBase7d": null,
+          "pricePerShare": null
+        },
+        {
+          "timestamp": "2022-05-05T00:00:00.000Z",
+          "tvlUsd": 11008298772,
+          "apy": 3.6,
+          "apyBase": 3.6,
+          "apyReward": null,
+          "il7d": null,
+          "apyBase7d": null,
+          "pricePerShare": null
+        }
+      ]
+    }
+  }
+}

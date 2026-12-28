@@ -1,0 +1,46 @@
+{
+  "operation": "POST api.jina.ai/v1/embeddings",
+  "recorded_at": "2026-12-07T06:22:44.241Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "model": "jina-embeddings-v3",
+      "task": "retrieval.passage",
+      "input": ["Organic skincare for sensitive skin", "Bio-Hautpflege"]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.jina.ai/v1/embeddings",
+    "body": {
+      "model": "jina-embeddings-v3",
+      "task": "retrieval.passage",
+      "input": ["Organic skincare for sensitive skin", "Bio-Hautpflege"]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "model": "Sample text 2223",
+      "object": "list",
+      "usage": {
+        "total_tokens": 33
+      },
+      "data": [
+        {
+          "object": "embedding",
+          "index": 0,
+          "embedding": [-0.0347934, 0.07958554, 0.0003689]
+        },
+        {
+          "object": "embedding",
+          "index": 1,
+          "embedding": [-0.05257506, 0.06867465, -0.00100406]
+        }
+      ]
+    }
+  }
+}

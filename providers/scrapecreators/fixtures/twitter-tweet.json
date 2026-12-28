@@ -1,0 +1,168 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/twitter/tweet",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "url": "https://x.com/sample10124/status/900000000005202"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/twitter/tweet?url=https%3A%2F%2Fx.com%2Fsample10124%2Fstatus%2F900000000005202",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "__typename": "Tweet",
+      "core": {
+        "user_results": {
+          "result": {
+            "__typename": "User",
+            "affiliates_highlighted_label": {},
+            "avatar": {
+              "image_url": "https://media.example.com/10178.jpg"
+            },
+            "core": {
+              "created_at": "Sun Nov 08 12:13:50 +0000 2009",
+              "name": "Sample text 5205",
+              "screen_name": "sample00005203"
+            },
+            "dm_permissions": {
+              "can_dm": false
+            },
+            "follow_request_sent": false,
+            "has_graduated_access": true,
+            "id": "sample00000000010179",
+            "is_blue_verified": true,
+            "legacy": {
+              "default_profile": false,
+              "default_profile_image": false,
+              "description": "Sample text 10180",
+              "entities": {
+                "description": {},
+                "url": {
+                  "urls": [
+                    {
+                      "display_url": "Sample text 10181",
+                      "expanded_url": "https://example.com/10182",
+                      "indices": [0, 23],
+                      "url": "https://t.co/sample10183"
+                    }
+                  ]
+                }
+              },
+              "fast_followers_count": 0,
+              "favourites_count": 286992,
+              "follow_request_sent": false,
+              "followers_count": 1184,
+              "friends_count": 2635,
+              "has_custom_timelines": true,
+              "is_translator": false,
+              "listed_count": 45,
+              "media_count": 23810,
+              "needs_phone_verification": false,
+              "normal_followers_count": 1184,
+              "notifications": false,
+              "pinned_tweet_ids_str": ["1472047622907396098"],
+              "possibly_sensitive": false,
+              "profile_banner_url": "https://media.example.com/10184",
+              "profile_interstitial_type": "",
+              "statuses_count": 571412,
+              "time_zone": "",
+              "translator_type": "none",
+              "url": "https://t.co/sample10183",
+              "utc_offset": 0,
+              "withheld_description": "",
+              "withheld_scope": ""
+            },
+            "location": {
+              "location": ""
+            },
+            "media_permissions": {
+              "can_media_tag": false
+            },
+            "parody_commentary_fan_label": "None",
+            "privacy": {
+              "protected": false
+            },
+            "profile_bio": {
+              "description": "Sample text 10180"
+            },
+            "profile_description_language": "ja",
+            "profile_image_shape": "Sample text 10185",
+            "relationship_perspectives": {
+              "blocked_by": false,
+              "blocking": false,
+              "followed_by": false,
+              "following": false,
+              "muting": false
+            },
+            "rest_id": "90000161",
+            "super_follow_eligible": false,
+            "super_followed_by": false,
+            "super_following": false,
+            "verification": {
+              "verified": false
+            }
+          }
+        }
+      },
+      "edit_control": {
+        "edit_tweet_ids": ["900000000005202"],
+        "editable_until_msecs": "1794883591000",
+        "edits_remaining": "5",
+        "is_edit_eligible": true
+      },
+      "grok_analysis_button": true,
+      "grok_annotations": {},
+      "is_translatable": true,
+      "legacy": {
+        "bookmark_count": 0,
+        "bookmarked": false,
+        "conversation_id_str": "2122506638385119544",
+        "created_at": "Tue Nov 17 01:46:31 +0000 2026",
+        "display_text_range": [0, 154],
+        "entities": {},
+        "favorite_count": 1,
+        "favorited": false,
+        "full_text": "Sample text 5211",
+        "id_str": "2122506638385119544",
+        "is_quote_status": false,
+        "lang": "ja",
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "retweeted": false,
+        "user_id_str": "90000161"
+      },
+      "note_tweet": {
+        "is_expandable": true,
+        "note_tweet_results": {
+          "result": {
+            "entity_set": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "id": "sample0000000000000000000000000000010186",
+            "text": "Sample text 5210"
+          }
+        }
+      },
+      "rest_id": "900000000005202",
+      "unmention_data": {},
+      "views": {
+        "count": "671",
+        "state": "EnabledWithCount"
+      }
+    }
+  }
+}

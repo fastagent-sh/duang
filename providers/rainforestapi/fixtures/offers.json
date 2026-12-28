@@ -1,0 +1,106 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=offers",
+  "recorded_at": "2026-12-03T06:14:53.916Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "amazon_domain": "amazon.com",
+      "asin": "B073JYC4XM",
+      "offers_prime": true,
+      "offers_condition_new": true
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=offers&amazon_domain=amazon.com&asin=B073JYC4XM&offers_prime=true&offers_condition_new=true"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": true,
+        "demo": true
+      },
+      "request_parameters": {
+        "type": "offers",
+        "amazon_domain": "Sample text 1052",
+        "asin": "B073JYC4XM",
+        "offers_prime": "true",
+        "offers_condition_new": "true"
+      },
+      "request_metadata": {
+        "amazon_url": "https://www.amazon.com/gp/product/sample7647/sample07648/sample000000007649"
+      },
+      "product": {
+        "title": "Sample text 197",
+        "rating": 4.5,
+        "reviews_total": 865041,
+        "image": "https://media.example.com/1163.jpg",
+        "asin": "B073JYC4XM",
+        "link": "https://www.amazon.com/dp/sample0205"
+      },
+      "offers": [
+        {
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 31.5,
+            "currency": "USD",
+            "raw": "$31.50"
+          },
+          "minimum_order_quantity": {
+            "value": 1
+          },
+          "maximum_order_quantity": {
+            "value": 30
+          },
+          "condition": {
+            "is_new": true,
+            "title": "New"
+          },
+          "delivery": {
+            "fulfilled_by_amazon": true,
+            "comments": "Sample text 7566",
+            "price": {
+              "raw": "Sample text 7651",
+              "symbol": "Sample text 469",
+              "currency": "USD",
+              "value": 0,
+              "is_free": true
+            }
+          },
+          "seller": {
+            "name": "Sample text 198",
+            "link": "https://www.amazon.com/gp/sample236/sample237?seller=A35BKAA6VXTYCT",
+            "id": "A35BKAA6VXTYCT",
+            "rating": 5,
+            "ratings_percentage_positive": 96,
+            "ratings_total": 68310
+          },
+          "offer_id": "Sample text 7652",
+          "is_prime": true,
+          "position": 1,
+          "buybox_winner": true,
+          "offer_asin": "Sample text 7532"
+        }
+      ],
+      "pagination": {
+        "current_page": 1,
+        "offers_count": 1,
+        "total_results": 1,
+        "total_pages": 1
+      },
+      "available_filters": {
+        "offers_free_shipping": false,
+        "offers_prime": false,
+        "offers_condition_new": false,
+        "offers_condition_used_like_new": false,
+        "offers_condition_used_very_good": false,
+        "offers_condition_used_good": false,
+        "offers_condition_used_acceptable": false
+      }
+    }
+  }
+}

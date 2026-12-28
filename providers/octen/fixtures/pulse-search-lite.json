@@ -1,0 +1,57 @@
+{
+  "operation": "POST api.octen.ai/pulse-search",
+  "recorded_at": "2026-11-19T12:21:44.137Z",
+  "input": {
+    "body": {
+      "query": "cloudflare workers",
+      "mode": "lite",
+      "count": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.octen.ai/pulse-search",
+    "body": {
+      "query": "cloudflare workers",
+      "mode": "lite",
+      "count": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_id": "20261119122144244MTG7WE7L81",
+      "code": 0,
+      "msg": "success",
+      "data": {
+        "query": "Sample text 5787",
+        "results": [
+          {
+            "title": "Sample text 760",
+            "url": "Sample text 6194"
+          },
+          {
+            "title": "Sample text 760",
+            "url": "Sample text 6195"
+          },
+          {
+            "title": "Sample text 763",
+            "url": "Sample text 6196"
+          }
+        ]
+      },
+      "meta": {
+        "latency": 2,
+        "warning": "",
+        "usage": {
+          "num_search_queries": 1,
+          "full_content_extra_count": 0,
+          "billed_mode": "lite"
+        }
+      }
+    }
+  }
+}

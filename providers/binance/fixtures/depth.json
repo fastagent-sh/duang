@@ -1,0 +1,37 @@
+{
+  "operation": "GET data-api.binance.vision/api/v3/depth",
+  "recorded_at": "2026-11-11T10:22:39.690Z",
+  "cut_from": {
+    "bids": 5,
+    "asks": 5
+  },
+  "input": {
+    "query": {
+      "symbol": "BTCUSDT",
+      "limit": 5
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data-api.binance.vision/api/v3/depth?symbol=BTCUSDT&limit=5"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "lastUpdateId": 102624803386,
+      "bids": [
+        ["73932.00000000", "0.17957000"],
+        ["73931.99000000", "0.00084000"],
+        ["73931.23000000", "0.00007000"]
+      ],
+      "asks": [
+        ["73932.01000000", "5.37301000"],
+        ["73932.80000000", "0.00007000"],
+        ["73933.00000000", "0.01580000"]
+      ]
+    }
+  }
+}

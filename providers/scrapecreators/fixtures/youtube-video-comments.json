@@ -1,0 +1,85 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/youtube/video/comments",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "url": "https://www.youtube.com/watch?v=sample05715"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/youtube/video/comments?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dsample05715",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "comments": [
+        {
+          "id": "sample00000000000000010285",
+          "content": "Sample text 10286",
+          "publishedTimeText": "6 years ago",
+          "publishedTime": "2020-11-20T10:31:50.068Z",
+          "replyLevel": 0,
+          "author": {
+            "name": "Sample text 10287",
+            "channelId": "sample0010288",
+            "isVerified": false,
+            "isCreator": false,
+            "avatarUrl": "https://media.example.com/10289.jpg",
+            "channelUrl": "https://example.com/10290"
+          },
+          "engagement": {
+            "likes": 223000,
+            "replies": 659
+          }
+        },
+        {
+          "id": "sample00000000000000010291",
+          "content": "Sample text 10292",
+          "publishedTimeText": "Sample text 10293",
+          "publishedTime": "2020-11-20T10:31:50.068Z",
+          "replyLevel": 0,
+          "author": {
+            "name": "Sample text 10294",
+            "channelId": "sample0010295",
+            "isVerified": false,
+            "isCreator": false,
+            "avatarUrl": "https://media.example.com/10296.jpg",
+            "channelUrl": "https://example.com/10297"
+          },
+          "engagement": {
+            "likes": 429000,
+            "replies": 784
+          }
+        },
+        {
+          "id": "sample00000000000000010298",
+          "content": "Sample text 10299",
+          "publishedTimeText": "7 years ago",
+          "publishedTime": "2019-11-20T10:31:50.068Z",
+          "replyLevel": 0,
+          "author": {
+            "name": "Sample text 10300",
+            "channelId": "sample0010301",
+            "isVerified": false,
+            "isCreator": false,
+            "avatarUrl": "https://media.example.com/10302.jpg",
+            "channelUrl": "https://example.com/10303"
+          },
+          "engagement": {
+            "likes": 72000,
+            "replies": 702
+          }
+        }
+      ],
+      "continuationToken": "Sample text 10304"
+    }
+  }
+}

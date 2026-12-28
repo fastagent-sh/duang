@@ -1,0 +1,1 @@
+ALTER TABLE "teams"."connections" ADD COLUMN "account_avatar" text;

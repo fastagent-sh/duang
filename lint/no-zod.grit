@@ -1,0 +1,11 @@
+language js
+
+// zod is confined to Better Auth and MCP adapters; domain and API validation use effect/Schema.
+
+or {
+  JsModuleSource() as $source,
+  `import($source)`
+} where {
+  $source <: r"^[\"']zod(?:/.*)?[\"']$",
+  register_diagnostic(span=$source, message="zod is confined to teams/devices/auth.ts and MCP adapters.", severity="error")
+}

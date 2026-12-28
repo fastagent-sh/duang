@@ -1,0 +1,14 @@
+language js
+
+// Where focus is, is said by a line (`focus-line`) for the keyboard and by a field's border for
+// anyone, and never by a ring that glows around the thing. A component made by shadcn comes with
+// one, and has it taken out.
+
+or {
+  JsStringLiteralExpression(),
+  JsxString(),
+  JsTemplateChunkElement()
+} as $classes where {
+  $classes <: r".*(?:focus(?:-visible|-within)?\]?:ring-|\bring-ring\b|\bring-sidebar-ring\b).*",
+  register_diagnostic(span=$classes, message="Focus is not a ring: use `focus-line` (see styles.css), or `focus-visible:border-ring` on a field.", severity="error")
+}

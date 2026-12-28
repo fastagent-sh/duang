@@ -1,0 +1,94 @@
+{
+  "operation": "GET efts.sec.gov/LATEST/search-index",
+  "recorded_at": "2026-11-12T04:24:05.069Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "keysTyped": "zzqxkv"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://efts.sec.gov/LATEST/search-index?keysTyped=zzqxkv"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "took": 68,
+      "timed_out": false,
+      "_shards": {
+        "total": 1,
+        "successful": 1,
+        "skipped": 0,
+        "failed": 0
+      },
+      "hits": {
+        "total": {
+          "value": 0,
+          "relation": "Sample text 6435"
+        },
+        "max_score": null,
+        "hits": []
+      },
+      "query": {
+        "query": {
+          "bool": {
+            "should": [
+              {
+                "match": {
+                  "entity": {
+                    "query": "Sample text 10437",
+                    "operator": "Sample text 10438"
+                  }
+                }
+              },
+              {
+                "match": {
+                  "tickers": {
+                    "query": "Sample text 10437",
+                    "operator": "Sample text 10438",
+                    "boost": 100
+                  }
+                }
+              },
+              {
+                "exists": {
+                  "field": "Sample text 10439",
+                  "boost": 10
+                }
+              }
+            ],
+            "must": [
+              {
+                "bool": {
+                  "should": [
+                    {
+                      "match": {
+                        "entity": {
+                          "query": "Sample text 10437",
+                          "operator": "Sample text 10438"
+                        }
+                      }
+                    },
+                    {
+                      "match": {
+                        "_id": {
+                          "query": "Sample text 10437"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "from": 0,
+        "size": 10
+      }
+    }
+  }
+}

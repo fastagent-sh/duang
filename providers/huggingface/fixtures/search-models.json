@@ -1,0 +1,105 @@
+{
+  "operation": "GET huggingface.co/api/models",
+  "recorded_at": "2026-12-07T10:52:31.914Z",
+  "input": {
+    "query": {
+      "search": "qwen",
+      "limit": 3,
+      "sort": "downloads",
+      "direction": -1
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://huggingface.co/api/models?search=qwen&limit=3&sort=downloads&direction=-1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "_id": "6891e3bb084ce75acffb033d",
+        "id": "Qwen/Qwen3-4B-Instruct-2507",
+        "likes": 1061,
+        "private": false,
+        "downloads": 17165370,
+        "tags": [
+          "Sample text 2197",
+          "Sample text 2198",
+          "Sample text 2199",
+          "Sample text 2200",
+          "Sample text 2201",
+          "Sample text 2202",
+          "Sample text 2203",
+          "Sample text 2204",
+          "Sample text 2205",
+          "Sample text 2206",
+          "Sample text 2207",
+          "Sample text 2208",
+          "Sample text 2209"
+        ],
+        "pipeline_tag": "Sample text 2200",
+        "library_name": "Sample text 2197",
+        "createdAt": "2025-08-05T10:58:03.000Z",
+        "modelId": "Qwen/Qwen3-4B-Instruct-2507"
+      },
+      {
+        "_id": "680da7b53a9818192728e751",
+        "id": "Qwen/Qwen3-14B",
+        "likes": 557,
+        "private": false,
+        "downloads": 12892327,
+        "tags": [
+          "Sample text 2197",
+          "Sample text 2198",
+          "Sample text 2199",
+          "Sample text 2200",
+          "Sample text 2201",
+          "Sample text 2210",
+          "Sample text 2202",
+          "Sample text 2211",
+          "Sample text 2212",
+          "Sample text 2203",
+          "Sample text 2205",
+          "Sample text 2206",
+          "Sample text 2207",
+          "Sample text 2208",
+          "Sample text 2209"
+        ],
+        "pipeline_tag": "Sample text 2200",
+        "library_name": "Sample text 2197",
+        "createdAt": "2025-04-27T03:42:45.000Z",
+        "modelId": "Qwen/Qwen3-14B"
+      },
+      {
+        "_id": "680da718233834890aa01f51",
+        "id": "Qwen/Qwen3-0.6B",
+        "likes": 1852,
+        "private": false,
+        "downloads": 12191325,
+        "tags": [
+          "Sample text 2197",
+          "Sample text 2198",
+          "Sample text 2199",
+          "Sample text 2200",
+          "Sample text 2201",
+          "Sample text 2202",
+          "Sample text 2213",
+          "Sample text 2214",
+          "Sample text 2203",
+          "Sample text 2205",
+          "Sample text 2206",
+          "Sample text 2207",
+          "Sample text 2208",
+          "Sample text 2209"
+        ],
+        "pipeline_tag": "Sample text 2200",
+        "library_name": "Sample text 2197",
+        "createdAt": "2025-04-27T03:40:08.000Z",
+        "modelId": "Qwen/Qwen3-0.6B"
+      }
+    ]
+  }
+}

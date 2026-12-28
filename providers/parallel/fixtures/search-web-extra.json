@@ -1,0 +1,68 @@
+{
+  "operation": "POST api.parallel.ai/v1/search",
+  "recorded_at": "2026-11-20T03:18:19.768Z",
+  "input": {
+    "body": {
+      "objective": "Open source TypeScript web frameworks",
+      "search_queries": ["typescript web frameworks", "bun runtime frameworks"],
+      "mode": "fast",
+      "advanced_settings": {
+        "max_results": 12
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.parallel.ai/v1/search",
+    "body": {
+      "objective": "Open source TypeScript web frameworks",
+      "search_queries": ["typescript web frameworks", "bun runtime frameworks"],
+      "mode": "fast",
+      "advanced_settings": {
+        "max_results": 12
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_id": "search_c510193e26b626d3f884687f4e6e3c54",
+      "results": [
+        {
+          "url": "https://github.com/sample7021/sample007022",
+          "title": "Sample text 7023",
+          "publish_date": null,
+          "excerpts": ["Sample text 7024"]
+        },
+        {
+          "url": "https://example.com/7025",
+          "title": "Sample text 7026",
+          "publish_date": null,
+          "excerpts": ["Sample text 7027"]
+        },
+        {
+          "url": "https://example.com/7028",
+          "title": "Sample text 7029",
+          "publish_date": "2026-05-11",
+          "excerpts": ["Sample text 7030"]
+        }
+      ],
+      "warnings": null,
+      "usage": [
+        {
+          "name": "sku_search",
+          "count": 1
+        },
+        {
+          "name": "sku_additional_search_results",
+          "count": 2
+        }
+      ],
+      "metadata": null,
+      "session_id": "session_c510193e26b626d3f884687f4e6e3c54"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/tiktok/web/fetch_user_profile",
+  "recorded_at": "2026-11-17T03:14:19.181Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "uniqueId": "sample4618"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/tiktok/web/fetch_user_profile?uniqueId=sample4618"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015157",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-16 19:14:19",
+      "time_stamp": 1794885259,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15158",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15159",
+      "router": "Sample text 15156",
+      "params": {
+        "uniqueId": "sample4618"
+      },
+      "data": {
+        "userInfo": {
+          "user": {
+            "id": "90004699",
+            "shortId": "",
+            "uniqueId": "sample4618",
+            "nickname": "Sample text 4653",
+            "avatarLarger": "https://media.example.com/15160.jpg",
+            "avatarMedium": "https://media.example.com/15161.jpg",
+            "avatarThumb": "https://media.example.com/15162.jpg",
+            "signature": "Sample text 4703",
+            "createTime": 1425144149,
+            "verified": true,
+            "secUid": "MS4wsample000000000000000000000000000000000000000004654",
+            "ftc": false,
+            "relation": 0,
+            "openFavorite": false,
+            "commentSetting": 0,
+            "commerceUserInfo": {
+              "commerceUser": true,
+              "downLoadLink": {
+                "ios": "",
+                "android": ""
+              },
+              "category": "Others",
+              "categoryButton": false
+            },
+            "duetSetting": 0,
+            "stitchSetting": 0,
+            "privateAccount": false,
+            "secret": false,
+            "isADVirtual": false,
+            "roomId": "",
+            "uniqueIdModifyTime": 0,
+            "ttSeller": false,
+            "downloadSetting": 0,
+            "profileTab": {
+              "showMusicTab": false,
+              "showQuestionTab": true,
+              "showPlayListTab": true
+            },
+            "followingVisibility": 1,
+            "recommendReason": "",
+            "nowInvitationCardUrl": "",
+            "nickNameModifyTime": 1638559600,
+            "isEmbedBanned": false,
+            "canExpPlaylist": true,
+            "profileEmbedPermission": 1,
+            "language": "en",
+            "eventList": [],
+            "suggestAccountBind": false,
+            "isOrganization": 1,
+            "UserStoryStatus": 0,
+            "shortDramaCreator": {}
+          },
+          "stats": {
+            "followerCount": 96900000,
+            "followingCount": 2,
+            "heart": 468700000,
+            "heartCount": 468700000,
+            "videoCount": 1519,
+            "diggCount": 0,
+            "friendCount": 2
+          },
+          "statsV2": {
+            "followerCount": "96871876",
+            "followingCount": "2",
+            "heart": "468650388",
+            "heartCount": "468650388",
+            "videoCount": "1519",
+            "diggCount": "0",
+            "friendCount": "2"
+          },
+          "itemList": []
+        },
+        "shareMeta": {
+          "title": "Sample text 4697",
+          "desc": "Sample text 15163"
+        },
+        "statusCode": 0,
+        "statusMsg": "",
+        "needFix": false
+      }
+    }
+  }
+}

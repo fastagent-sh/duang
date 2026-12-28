@@ -1,0 +1,32 @@
+{
+  "operation": "POST r.jina.ai/",
+  "recorded_at": "2026-12-07T06:22:33.272Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://zzqxjkv-no-such-host-9981.example"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://r.jina.ai/",
+    "body": {
+      "url": "https://zzqxjkv-no-such-host-9981.example"
+    }
+  },
+  "response": {
+    "status": 422,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": null,
+      "path": "Sample text 353",
+      "code": 422,
+      "name": "SubmittedDataMalformedError",
+      "status": 42203,
+      "message": "Domain 'zzqxjkv-no-such-host-9981.example' could not be resolved",
+      "readableMessage": "SubmittedDataMalformedError: Domain 'zzqxjkv-no-such-host-9981.example' could not be resolved"
+    }
+  }
+}

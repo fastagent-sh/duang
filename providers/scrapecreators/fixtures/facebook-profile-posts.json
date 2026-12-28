@@ -1,0 +1,157 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/facebook/profile/posts",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "url": "https://www.facebook.com/sample8299"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/facebook/profile/posts?url=https%3A%2F%2Fwww.facebook.com%2Fsample8299",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "posts": [
+        {
+          "id": "900000000008284",
+          "is_paid_partnership": null,
+          "text": "Sample text 8285",
+          "url": "https://www.facebook.com/reel/900000000008286/",
+          "permalink": "https://www.facebook.com/reel/900000000008286/",
+          "author": {
+            "__typename": "User",
+            "name": "Sample text 8287",
+            "short_name": "Sample text 8287",
+            "id": "900000000008288"
+          },
+          "videoDetails": {
+            "sdUrl": "https://media.example.com/8289.mp4",
+            "hdUrl": "https://media.example.com/8290.mp4",
+            "thumbnailUrl": "https://media.example.com/8291.jpg"
+          },
+          "image": "https://media.example.com/8292.jpg",
+          "images": ["https://media.example.com/8292.jpg"],
+          "reactionCount": 1930,
+          "share_count": 159,
+          "reaction_counts": {
+            "thankful": 0,
+            "like": 1501,
+            "love": 371,
+            "care": 35,
+            "haha": 2,
+            "wow": 18,
+            "sad": 2,
+            "anger": 1,
+            "pride": 0,
+            "confused": 0
+          },
+          "commentCount": 59,
+          "videoViewCount": 106619,
+          "publishTime": 1795101590,
+          "creation_time": "2026-11-19T15:19:50.000Z",
+          "topComments": [
+            {
+              "id": "sample00000000000000000000000000000000000000000000008293",
+              "text": "Sample text 8294",
+              "publishTime": 1795114511,
+              "author": {
+                "id": "90000000000229",
+                "name": "Sample text 8295",
+                "gender": "UNKNOWN",
+                "url": "https://example.com/8296"
+              }
+            }
+          ]
+        },
+        {
+          "id": "900000000008297",
+          "is_paid_partnership": null,
+          "text": "Sample text 8298",
+          "url": "https://www.facebook.com/sample8299/posts/sample00000000000000000000000000000000000000000000000000000000000008300",
+          "author": {
+            "__typename": "User",
+            "name": "Sample text 8287",
+            "short_name": "Sample text 8287",
+            "id": "900000000008288"
+          },
+          "reactionCount": 2369,
+          "reaction_counts": {
+            "thankful": 0,
+            "like": 1678,
+            "love": 607,
+            "care": 43,
+            "haha": 5,
+            "wow": 32,
+            "sad": 2,
+            "anger": 2,
+            "pride": 0,
+            "confused": 0
+          },
+          "commentCount": 78,
+          "videoViewCount": null,
+          "publishTime": 1794953014,
+          "creation_time": "2026-11-17T22:03:34.000Z",
+          "videoDetails": {},
+          "image": "https://media.example.com/8301.jpg",
+          "topComments": [
+            {
+              "id": "sample00000000000000000000000000000000000000000000008302",
+              "text": "Sample text 8303",
+              "publishTime": 1795017855,
+              "author": {
+                "id": "sample0008304",
+                "name": "Sample text 8305",
+                "gender": "MALE",
+                "url": null
+              }
+            }
+          ],
+          "share_count": 245
+        },
+        {
+          "id": "900000000008306",
+          "is_paid_partnership": null,
+          "text": "Sample text 8307",
+          "url": "https://www.facebook.com/sample8299/posts/sample00000000000000000000000000000000000000000000000000000000000008308",
+          "author": {
+            "__typename": "User",
+            "name": "Sample text 8287",
+            "short_name": "Sample text 8287",
+            "id": "900000000008288"
+          },
+          "reactionCount": 853,
+          "reaction_counts": {
+            "thankful": 0,
+            "like": 665,
+            "love": 160,
+            "care": 16,
+            "haha": 5,
+            "wow": 5,
+            "sad": 0,
+            "anger": 2,
+            "pride": 0,
+            "confused": 0
+          },
+          "commentCount": 74,
+          "videoViewCount": null,
+          "publishTime": 1794863881,
+          "creation_time": "2026-11-16T21:18:01.000Z",
+          "videoDetails": {},
+          "image": "https://media.example.com/8309.jpg",
+          "topComments": [],
+          "share_count": 99
+        }
+      ],
+      "cursor": "Sample text 8310"
+    }
+  }
+}

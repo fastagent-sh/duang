@@ -1,0 +1,33 @@
+{
+  "operation": "GET dapi.binance.com/dapi/v1/premiumIndex",
+  "recorded_at": "2026-11-12T05:41:24.106Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "BTCUSD_PERP"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://dapi.binance.com/dapi/v1/premiumIndex?symbol=BTCUSD_PERP"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "symbol": "BTCUSD_PERP",
+        "pair": "BTCUSD",
+        "markPrice": "73445.29621271",
+        "indexPrice": "73466.42980782",
+        "estimatedSettlePrice": "73505.24526269",
+        "lastFundingRate": "0.00010000",
+        "interestRate": "0.00010000",
+        "nextFundingTime": 1794470400000,
+        "time": 1794462083000
+      }
+    ]
+  }
+}

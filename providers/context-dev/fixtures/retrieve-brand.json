@@ -1,0 +1,209 @@
+{
+  "operation": "POST api.context.dev/v1/brand/retrieve",
+  "recorded_at": "2026-11-20T05:30:15.016Z",
+  "input": {
+    "body": {
+      "type": "by_domain",
+      "domain": "stripe.com"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.context.dev/v1/brand/retrieve",
+    "body": {
+      "type": "by_domain",
+      "domain": "stripe.com"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-used": "10"
+    },
+    "body": {
+      "status": "ok",
+      "brand": {
+        "domain": "stripe.com",
+        "title": "Sample text 790",
+        "description": "Sample text 791",
+        "slogan": "Sample text 792",
+        "colors": [
+          {
+            "hex": "#533afd",
+            "name": "Sample text 793",
+            "source": "Sample text 794"
+          },
+          {
+            "hex": "#ae9cfc",
+            "name": "Sample text 795",
+            "source": "Sample text 796"
+          },
+          {
+            "hex": "#040404",
+            "name": "Sample text 797",
+            "source": "Sample text 796"
+          }
+        ],
+        "logos": [
+          {
+            "url": "https://media.example.com/798.svg",
+            "mode": "dark",
+            "colors": [
+              {
+                "hex": "#543cfc",
+                "name": "Sample text 793"
+              },
+              {
+                "hex": "#a494fc",
+                "name": "Sample text 799"
+              }
+            ],
+            "resolution": {
+              "width": 512,
+              "height": 512,
+              "aspect_ratio": 1
+            },
+            "type": "icon"
+          },
+          {
+            "url": "https://media.example.com/800.png",
+            "mode": "dark",
+            "colors": [
+              {
+                "hex": "#533bfb",
+                "name": "Sample text 793"
+              },
+              {
+                "hex": "#ae9cfc",
+                "name": "Sample text 795"
+              }
+            ],
+            "resolution": {
+              "width": 180,
+              "height": 180,
+              "aspect_ratio": 1
+            },
+            "type": "icon"
+          },
+          {
+            "url": "https://media.example.com/801.svg",
+            "mode": "light",
+            "colors": [
+              {
+                "hex": "#040404",
+                "name": "Sample text 797"
+              }
+            ],
+            "resolution": {
+              "width": 60,
+              "height": 25,
+              "aspect_ratio": 2.4
+            },
+            "type": "logo"
+          }
+        ],
+        "backdrops": [
+          {
+            "url": "https://media.example.com/802.jpg",
+            "colors": [
+              {
+                "hex": "#f57b2d",
+                "name": "Sample text 803"
+              },
+              {
+                "hex": "#f4bc8c",
+                "name": "Sample text 804"
+              }
+            ],
+            "resolution": {
+              "width": 1000,
+              "height": 169,
+              "aspect_ratio": 5.92
+            }
+          },
+          {
+            "url": "https://media.example.com/805.jpg",
+            "colors": [
+              {
+                "hex": "#fb8c15",
+                "name": "Sample text 806"
+              },
+              {
+                "hex": "#fb9f68",
+                "name": "Sample text 807"
+              }
+            ],
+            "resolution": {
+              "width": 1000,
+              "height": 500,
+              "aspect_ratio": 2
+            }
+          }
+        ],
+        "address": {
+          "street": "Sample text 808",
+          "city": "Sample text 809",
+          "country": "United States",
+          "country_code": "US",
+          "state_province": "Sample text 810",
+          "state_code": "CA",
+          "postal_code": "94080"
+        },
+        "socials": [
+          {
+            "type": "x",
+            "url": "https://x.com/sample811"
+          },
+          {
+            "type": "github",
+            "url": "https://github.com/sample811"
+          },
+          {
+            "type": "linkedin",
+            "url": "https://linkedin.com/company/sample811"
+          }
+        ],
+        "employees": {
+          "range": "Sample text 812"
+        },
+        "email": "jane.doe@example.com",
+        "is_nsfw": false,
+        "industries": {
+          "eic": [
+            {
+              "industry": "Finance",
+              "subindustry": "Sample text 813"
+            },
+            {
+              "industry": "Finance",
+              "subindustry": "Sample text 814"
+            },
+            {
+              "industry": "Technology",
+              "subindustry": "Sample text 815"
+            }
+          ]
+        },
+        "links": {
+          "contact": "https://example.com/816",
+          "privacy": "https://example.com/817",
+          "blog": "https://example.com/818",
+          "pricing": "https://example.com/819",
+          "careers": "https://example.com/820",
+          "terms": null
+        },
+        "primary_language": "english"
+      },
+      "code": 200,
+      "cache_metadata": {
+        "status": "hit",
+        "age_ms": 23442764
+      },
+      "key_metadata": {
+        "credits_consumed": 10
+      },
+      "request_id": "sample000000000000000000000000000821"
+    }
+  }
+}

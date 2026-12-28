@@ -1,0 +1,25 @@
+{
+  "operation": "GET fapi.binance.com/fapi/v1/openInterest",
+  "recorded_at": "2026-11-12T05:41:22.720Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "BTCUSDT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=BTCUSDT"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "symbol": "BTCUSDT",
+      "openInterest": "98137.137",
+      "time": 1794462079365
+    }
+  }
+}

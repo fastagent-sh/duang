@@ -1,0 +1,139 @@
+{
+  "operation": "GET hn.algolia.com/api/v1/search_by_date",
+  "recorded_at": "2026-11-09T00:09:03.008Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "tags": "story",
+      "hitsPerPage": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "exhaustive": {
+        "nbHits": false,
+        "typo": true
+      },
+      "exhaustiveNbHits": false,
+      "exhaustiveTypo": true,
+      "hits": [
+        {
+          "_highlightResult": {
+            "author": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "Sample text 2123"
+            },
+            "title": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "Sample text 2124"
+            },
+            "url": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "https://example.com/2125"
+            }
+          },
+          "_tags": ["Sample text 2126", "Sample text 2127", "Sample text 2128"],
+          "author": "Sample text 2123",
+          "created_at": "2026-11-08T23:55:46Z",
+          "created_at_i": 1794182146,
+          "num_comments": 0,
+          "objectID": "90002129",
+          "points": 1,
+          "story_id": 90002129,
+          "title": "Sample text 2124",
+          "updated_at": "2026-11-09T00:00:21Z",
+          "url": "https://example.com/2125"
+        },
+        {
+          "_highlightResult": {
+            "author": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "Sample text 2130"
+            },
+            "title": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "Sample text 2131"
+            },
+            "url": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "https://example.com/2132"
+            }
+          },
+          "_tags": ["Sample text 2126", "Sample text 2133", "Sample text 2134"],
+          "author": "Sample text 2130",
+          "created_at": "2026-11-08T23:55:30Z",
+          "created_at_i": 1794182130,
+          "num_comments": 0,
+          "objectID": "90002135",
+          "points": 1,
+          "story_id": 90002135,
+          "title": "Sample text 2131",
+          "updated_at": "2026-11-09T00:00:21Z",
+          "url": "https://example.com/2132"
+        },
+        {
+          "_highlightResult": {
+            "author": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "Sample text 2136"
+            },
+            "title": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "Sample text 2137"
+            },
+            "url": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "https://example.com/2138"
+            }
+          },
+          "_tags": ["Sample text 2126", "Sample text 2139", "Sample text 2140"],
+          "author": "Sample text 2141",
+          "children": [50419091],
+          "created_at": "2026-11-08T23:52:53Z",
+          "created_at_i": 1794181973,
+          "num_comments": 2,
+          "objectID": "90002142",
+          "points": 1,
+          "story_id": 90002142,
+          "title": "Sample text 2137",
+          "updated_at": "2026-11-09T00:00:35Z",
+          "url": "https://example.com/2138"
+        }
+      ],
+      "hitsPerPage": 3,
+      "nbHits": 3898489,
+      "nbPages": 334,
+      "page": 0,
+      "params": "Sample text 2143",
+      "processingTimeMS": 2,
+      "processingTimingsMS": {
+        "_request": {
+          "roundTrip": 16
+        },
+        "fetch": {
+          "total": 1
+        },
+        "total": 2
+      },
+      "query": "",
+      "serverTimeMS": 2
+    }
+  }
+}

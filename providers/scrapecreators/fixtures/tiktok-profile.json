@@ -1,0 +1,97 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/tiktok/profile",
+  "recorded_at": "2026-11-17T02:00:25.625Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "handle": "sample4618"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/tiktok/profile?handle=sample4618"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_remaining": 75,
+      "credits_charged": 1,
+      "user": {
+        "id": "90004652",
+        "shortId": "",
+        "uniqueId": "sample4618",
+        "nickname": "Sample text 4653",
+        "avatarLarger": "https://media.example.com/9530.jpeg",
+        "avatarMedium": "https://media.example.com/9531.jpeg",
+        "avatarThumb": "https://media.example.com/9532.jpeg",
+        "signature": "Sample text 4655",
+        "createTime": 1425144149,
+        "verified": true,
+        "secUid": "MS4wsample000000000000000000000000000000000000000004654",
+        "ftc": false,
+        "relation": 0,
+        "openFavorite": false,
+        "commentSetting": 0,
+        "commerceUserInfo": {
+          "commerceUser": true,
+          "downLoadLink": {
+            "ios": "",
+            "android": ""
+          },
+          "category": "Others",
+          "categoryButton": false
+        },
+        "duetSetting": 0,
+        "stitchSetting": 0,
+        "privateAccount": false,
+        "secret": false,
+        "isADVirtual": false,
+        "roomId": "",
+        "uniqueIdModifyTime": 0,
+        "ttSeller": false,
+        "downloadSetting": 0,
+        "profileTab": {
+          "showMusicTab": false,
+          "showQuestionTab": true,
+          "showPlayListTab": true
+        },
+        "followingVisibility": 1,
+        "recommendReason": "",
+        "nowInvitationCardUrl": "",
+        "nickNameModifyTime": 1638559600,
+        "isEmbedBanned": false,
+        "canExpPlaylist": true,
+        "profileEmbedPermission": 1,
+        "language": "en",
+        "eventList": [],
+        "suggestAccountBind": false,
+        "isOrganization": 1,
+        "UserStoryStatus": 0,
+        "shortDramaCreator": {}
+      },
+      "stats": {
+        "followerCount": 96900000,
+        "followingCount": 2,
+        "heart": 468600000,
+        "heartCount": 468600000,
+        "videoCount": 1519,
+        "diggCount": 0,
+        "friendCount": 2
+      },
+      "statsV2": {
+        "followerCount": "96872876",
+        "followingCount": "2",
+        "heart": "468644819",
+        "heartCount": "468644819",
+        "videoCount": "1519",
+        "diggCount": "0",
+        "friendCount": "2"
+      },
+      "itemList": []
+    }
+  }
+}

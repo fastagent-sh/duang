@@ -1,0 +1,39 @@
+{
+  "operation": "GET api.airvisual.com/v2/states",
+  "recorded_at": "2026-11-20T07:14:25.533Z",
+  "input": {
+    "query": {
+      "country": "USA"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.airvisual.com/v2/states?country=USA"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "status": "success",
+      "data": [
+        {
+          "state": "Alabama"
+        },
+        {
+          "state": "Alaska"
+        },
+        {
+          "state": "Arizona"
+        },
+        {
+          "state": "Arkansas"
+        },
+        {
+          "state": "California"
+        }
+      ]
+    }
+  }
+}

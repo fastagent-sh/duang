@@ -1,0 +1,46 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v1/finance/lookup",
+  "recorded_at": "2026-11-12T06:03:01.174Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "query": "zzqxnone",
+      "type": "all",
+      "count": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v1/finance/lookup?query=zzqxnone&type=all&count=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "finance": {
+        "result": [
+          {
+            "start": 0,
+            "count": 3,
+            "total": 0,
+            "documents": [],
+            "lookupTotals": {
+              "all": 0,
+              "equity": 0,
+              "mutualfund": 0,
+              "etf": 0,
+              "index": 0,
+              "currency": 0,
+              "future": 0,
+              "cryptocurrency": 0,
+              "privateCompany": 0
+            }
+          }
+        ],
+        "error": null
+      }
+    }
+  }
+}

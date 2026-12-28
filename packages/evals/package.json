@@ -1,0 +1,24 @@
+{
+  "name": "@duang-ai/evals",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "evals": "node scripts/run.ts",
+    "test": "vitest run",
+    "typecheck": "effect-tsgo tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@duang-ai/server": "workspace:*",
+    "@hono/node-server": "^2.1.8",
+    "drizzle-orm": "1.0.0-rc.5",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/pg": "^8.23.1",
+    "esbuild": "0.28.2",
+    "vitest": "^5.1.0"
+  }
+}

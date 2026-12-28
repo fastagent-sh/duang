@@ -1,0 +1,24 @@
+{
+  "operation": "GET api.twitterapi.io/twitter/user/info",
+  "recorded_at": "2026-11-12T10:51:55.672Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "userName": "sample16077"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.twitterapi.io/twitter/user/info?userName=sample16077"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": "Unauthorized",
+      "message": "API key is invalid"
+    }
+  }
+}

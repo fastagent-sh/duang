@@ -1,0 +1,48 @@
+{
+  "operation": "POST mainnet.helius-rpc.com/:getAssetsByOwner",
+  "recorded_at": "2026-11-17T01:52:26.842Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getAssetsByOwner",
+      "params": {
+        "ownerAddress": "83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri",
+        "page": 1,
+        "limit": 3
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://mainnet.helius-rpc.com/",
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getAssetsByOwner",
+      "params": {
+        "ownerAddress": "83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri",
+        "page": 1,
+        "limit": 3
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "result": {
+        "last_indexed_slot": 470356169,
+        "total": 0,
+        "limit": 3,
+        "page": 1,
+        "items": []
+      },
+      "id": 1
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "operation": "POST api.search1api.com/search",
+  "recorded_at": "2026-11-19T12:32:11.626Z",
+  "input": {
+    "body": {
+      "query": "EU AI Act 2026",
+      "max_results": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.search1api.com/search",
+    "body": {
+      "query": "EU AI Act 2026",
+      "max_results": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-search1api-credits": "1"
+    },
+    "body": {
+      "searchParameters": {
+        "query": "Sample text 903",
+        "max_results": 3,
+        "page": 1,
+        "crawl_results": 0,
+        "image": false,
+        "include_sites": [],
+        "exclude_sites": []
+      },
+      "results": [
+        {
+          "title": "Sample text 10391",
+          "link": "https://example.com/10392",
+          "snippet": "Sample text 10393"
+        },
+        {
+          "title": "Sample text 901",
+          "link": "https://example.com/900",
+          "snippet": "Sample text 10394"
+        },
+        {
+          "title": "Sample text 10395",
+          "link": "https://example.com/10396",
+          "snippet": "Sample text 10397"
+        }
+      ]
+    }
+  }
+}

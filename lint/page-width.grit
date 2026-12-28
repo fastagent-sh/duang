@@ -1,0 +1,12 @@
+language js
+
+// The width of a page and its place on the screen are the Page block's.
+
+or {
+  JsStringLiteralExpression(),
+  JsxString(),
+  JsTemplateChunkElement()
+} as $width where {
+  $width <: r".*\b(?:max-w-[5-7]xl|mx-auto)\b.*",
+  register_diagnostic(span=$width, message="The width and the place of a page are the Page block's (@duang-ai/ui/blocks/page); do not set them on a page.", severity="error")
+}

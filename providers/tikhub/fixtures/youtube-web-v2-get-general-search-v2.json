@@ -1,0 +1,118 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/youtube/web_v2/get_general_search_v2",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "keyword": "sample1570"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/youtube/web_v2/get_general_search_v2?keyword=sample1570",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015844",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:04",
+      "time_stamp": 1795173604,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15845",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15846",
+      "router": "Sample text 15847",
+      "params": {
+        "keyword": "Sample text 1568"
+      },
+      "data": {
+        "keyword": "Sample text 1568",
+        "videos": [
+          {
+            "video_id": "sample15848",
+            "title": "Sample text 15849",
+            "duration": "42:07",
+            "view_count": "2,761,558 views",
+            "published_time": "5 days ago",
+            "author": "Sample text 15850",
+            "channel_id": "UCsample0000000000015851",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/15852.jpg",
+                "width": 360,
+                "height": 202
+              },
+              {
+                "url": "https://media.example.com/15853.jpg",
+                "width": 720,
+                "height": 404
+              }
+            ],
+            "description_snippet": "Sample text 15854",
+            "url": "https://www.youtube.com/watch?v=sample15848"
+          },
+          {
+            "video_id": "sample15855",
+            "title": "Sample text 15856",
+            "duration": "4:49",
+            "view_count": "17,272,444 views",
+            "published_time": "6 years ago",
+            "author": "Sample text 15857",
+            "channel_id": "UCsample0000000000015858",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/15859.jpg",
+                "width": 360,
+                "height": 202
+              },
+              {
+                "url": "https://media.example.com/15860.jpg",
+                "width": 720,
+                "height": 404
+              }
+            ],
+            "description_snippet": "Sample text 15861",
+            "url": "https://www.youtube.com/watch?v=sample15855"
+          },
+          {
+            "video_id": "sample15862",
+            "title": "Sample text 15863",
+            "duration": "3:55:35",
+            "view_count": "",
+            "published_time": "",
+            "author": "Sample text 15864",
+            "channel_id": "UCsample0000000000015865",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/15866.jpg",
+                "width": 360,
+                "height": 202
+              },
+              {
+                "url": "https://media.example.com/15867.jpg",
+                "width": 720,
+                "height": 404
+              }
+            ],
+            "description_snippet": "",
+            "url": "https://www.youtube.com/watch?v=sample15862"
+          }
+        ],
+        "shorts": [],
+        "channels": [],
+        "playlists": [],
+        "continuation_token": "Sample text 15868",
+        "completion_suggestions": []
+      }
+    }
+  }
+}

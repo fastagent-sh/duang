@@ -1,0 +1,68 @@
+{
+  "operation": "GET en.wikipedia.org/api/rest_v1/page/summary/{title}",
+  "recorded_at": "2026-12-10T04:25:01.044Z",
+  "input": {
+    "path": {
+      "title": "PostgreSQL"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://en.wikipedia.org/api/rest_v1/page/summary/PostgreSQL"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "type": "standard",
+      "title": "Sample text 16229",
+      "displaytitle": "Sample text 16230",
+      "namespace": {
+        "id": 0,
+        "text": ""
+      },
+      "wikibase_item": "Sample text 16231",
+      "titles": {
+        "canonical": "Sample text 16229",
+        "normalized": "Sample text 16229",
+        "display": "Sample text 16230"
+      },
+      "pageid": 23824,
+      "thumbnail": {
+        "source": "https://media.example.com/16232.png",
+        "width": 330,
+        "height": 340
+      },
+      "originalimage": {
+        "source": "https://media.example.com/16233.png",
+        "width": 540,
+        "height": 557
+      },
+      "lang": "en",
+      "dir": "Sample text 16234",
+      "revision": "1390541543",
+      "tid": "Sample text 16235",
+      "timestamp": "2026-12-09T21:19:42Z",
+      "description": "Sample text 16236",
+      "description_source": "Sample text 2655",
+      "content_urls": {
+        "desktop": {
+          "page": "https://en.wikipedia.org/wiki/sample16237",
+          "revisions": "https://en.wikipedia.org/wiki/sample16237",
+          "edit": "https://en.wikipedia.org/wiki/sample16237",
+          "talk": "https://en.wikipedia.org/wiki/sample000016238"
+        },
+        "mobile": {
+          "page": "https://en.wikipedia.org/wiki/sample16237",
+          "revisions": "https://en.wikipedia.org/wiki/sample000016239/sample16237",
+          "edit": "https://en.wikipedia.org/wiki/sample16237",
+          "talk": "https://en.wikipedia.org/wiki/sample000016238"
+        }
+      },
+      "extract": "Sample text 16240",
+      "extract_html": "Sample text 16241"
+    }
+  }
+}

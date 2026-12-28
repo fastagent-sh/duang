@@ -1,0 +1,267 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=amazon",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "cut_from": 16,
+  "input": {
+    "query": {
+      "k": "wireless earbuds",
+      "amazon_domain": "amazon.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=amazon&k=wireless+earbuds&amazon_domain=amazon.com",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b0122a9708a37dc3a7a344d",
+        "status": "Success",
+        "created_at": "Sample text 10504",
+        "processed_at": "Sample text 10504",
+        "amazon_url": "https://www.amazon.com/s?k=sample0000001084",
+        "total_time_taken": 1.14
+      },
+      "search_parameters": {
+        "engine": "Sample text 1048",
+        "k": "Sample text 265",
+        "amazon_domain": "Sample text 1052",
+        "device": "Sample text 1050"
+      },
+      "search_information": {
+        "total_results": 28820,
+        "query_displayed": "Sample text 265",
+        "store": "Sample text 10505",
+        "page": 1
+      },
+      "organic_results": [
+        {
+          "position": 1,
+          "asin": "B0FQFB8FMG",
+          "badges": ["Sample text 10506"],
+          "title": "Sample text 581",
+          "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000582/dp/sample0583/sample0579",
+          "link_clean": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000582/dp/sample0583/",
+          "serpapi_link": "https://example.com/10507",
+          "thumbnail": "https://media.example.com/584.jpg",
+          "rating": 4.4,
+          "reviews": 18100,
+          "bought_last_month": "Sample text 2302",
+          "price": "$179.00",
+          "extracted_price": 179,
+          "old_price": "$249.00",
+          "extracted_old_price": 249,
+          "delivery": ["Sample text 10508", "Sample text 10509"],
+          "more_buying_choices": "Sample text 10510",
+          "more_buying_choices_link": "https://www.amazon.com/gp/sample0010511/sample0583/sample00010512",
+          "purchase_options": [
+            {
+              "primary_price": "$179.00",
+              "extracted_primary_price": 179,
+              "old_primary_price": "$249.00",
+              "extracted_old_primary_price": 249,
+              "more_buying_choices": "Sample text 10510",
+              "more_buying_choices_link": "https://www.amazon.com/gp/sample0010511/sample0583/sample00010512"
+            }
+          ]
+        },
+        {
+          "position": 2,
+          "asin": "B0BQPNMXQV",
+          "badges": ["Sample text 7791"],
+          "variants": {
+            "options": [
+              {
+                "position": 1,
+                "asin": "B0BQPNMXQV",
+                "title": "Sample text 622",
+                "link": "https://www.amazon.com/sample000000000000000000000000267/dp/sample0268/sample000000010513"
+              },
+              {
+                "position": 2,
+                "asin": "B0C3PQ4DG5",
+                "title": "Sample text 620",
+                "link": "https://www.amazon.com/sample000000000000000000000000267/dp/sample10514/sample000000010515"
+              },
+              {
+                "position": 3,
+                "asin": "B0BQPGJ9LQ",
+                "title": "Sample text 10516",
+                "link": "https://www.amazon.com/sample000000000000000000000000267/dp/sample10517/sample000000010518"
+              }
+            ]
+          },
+          "title": "Sample text 270",
+          "link": "https://www.amazon.com/sample000000000000000000000000267/dp/sample0268/sample0580",
+          "link_clean": "https://www.amazon.com/sample000000000000000000000000267/dp/sample0268/",
+          "serpapi_link": "https://example.com/10519",
+          "thumbnail": "https://media.example.com/272.jpg",
+          "rating": 4.2,
+          "reviews": 41700,
+          "bought_last_month": "Sample text 2302",
+          "price": "$29.95",
+          "extracted_price": 29.95,
+          "old_price": "$49.95",
+          "extracted_old_price": 49.95,
+          "offers": ["Sample text 1096"],
+          "delivery": ["Sample text 10508", "Sample text 10520"],
+          "more_buying_choices": "Sample text 10521",
+          "more_buying_choices_link": "https://www.amazon.com/gp/sample0010511/sample0268/sample00010522",
+          "purchase_options": [
+            {
+              "primary_price": "$29.95",
+              "extracted_primary_price": 29.95,
+              "secondary_price": "Sample text 1096",
+              "extracted_secondary_price": 90,
+              "old_primary_price": "$49.95",
+              "extracted_old_primary_price": 49.95,
+              "more_buying_choices": "Sample text 10521",
+              "more_buying_choices_link": "https://www.amazon.com/gp/sample0010511/sample0268/sample00010522"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "asin": "B0HQBJBK7H",
+          "options": "Sample text 10523",
+          "options_link": "https://www.amazon.com/sample000000000000000000000000000000000000000000001088/dp/sample1089/sample000000000000010524",
+          "badges": ["Sample text 10525"],
+          "variants": {
+            "more_variants": "Sample text 262",
+            "more_variants_link": "https://www.amazon.com/sample000000000000000000000000000000000000000000001088/dp/sample1089/sample0000010526"
+          },
+          "title": "Sample text 1087",
+          "link": "https://www.amazon.com/sample000000000000000000000000000000000000000000001088/dp/sample1089/sample0274",
+          "link_clean": "https://www.amazon.com/sample000000000000000000000000000000000000000000001088/dp/sample1089/",
+          "serpapi_link": "https://example.com/10527",
+          "thumbnail": "https://media.example.com/1090.jpg",
+          "rating": 4.5,
+          "reviews": 3000,
+          "price": "$16.14",
+          "extracted_price": 16.14,
+          "old_price": "$159.99",
+          "extracted_old_price": 159.99,
+          "offers": ["Sample text 1091"],
+          "delivery": ["Sample text 10528", "Sample text 10520"],
+          "purchase_options": [
+            {
+              "primary_price": "$16.14",
+              "extracted_primary_price": 16.14,
+              "old_primary_price": "$159.99",
+              "extracted_old_primary_price": 159.99
+            }
+          ]
+        },
+        {
+          "position": 4,
+          "asin": "B0HP97T616",
+          "options": "Sample text 10523",
+          "options_link": "https://www.amazon.com/sample00000000000000000000000000000000000000001099/dp/sample1100/sample000000000000010529",
+          "badges": ["Sample text 10525"],
+          "variants": {
+            "more_variants": "Sample text 262",
+            "more_variants_link": "https://www.amazon.com/sample00000000000000000000000000000000000000001099/dp/sample1100/sample0000010526"
+          },
+          "title": "Sample text 1098",
+          "link": "https://www.amazon.com/sample00000000000000000000000000000000000000001099/dp/sample1100/sample1101",
+          "link_clean": "https://www.amazon.com/sample00000000000000000000000000000000000000001099/dp/sample1100/",
+          "serpapi_link": "https://example.com/10530",
+          "thumbnail": "https://media.example.com/1102.jpg",
+          "rating": 5,
+          "reviews": 20,
+          "bought_last_month": "Sample text 10531",
+          "price": "$19.99",
+          "extracted_price": 19.99,
+          "old_price": "$65.99",
+          "extracted_old_price": 65.99,
+          "offers": ["Sample text 1091"],
+          "delivery": ["Sample text 10508", "Sample text 10520"],
+          "purchase_options": [
+            {
+              "primary_price": "$19.99",
+              "extracted_primary_price": 19.99,
+              "old_primary_price": "$65.99",
+              "extracted_old_primary_price": 65.99
+            }
+          ]
+        },
+        {
+          "position": 5,
+          "asin": "B0HJTS6LXB",
+          "variants": {
+            "options": [
+              {
+                "position": 1,
+                "asin": "B0HJTS6LXB",
+                "title": "Sample text 10532",
+                "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample10533/sample000000010513"
+              },
+              {
+                "position": 2,
+                "asin": "B0HKWGVZKZ",
+                "title": "Sample text 277",
+                "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample10534/sample000000010515"
+              },
+              {
+                "position": 3,
+                "asin": "B0H9S627S5",
+                "title": "Sample text 278",
+                "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample10535/sample000000010518"
+              },
+              {
+                "position": 4,
+                "asin": "B0HQHSYQP9",
+                "title": "Sample text 10536",
+                "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample10537/sample000000010538"
+              },
+              {
+                "position": 5,
+                "asin": "B0HKW7XWKM",
+                "title": "Sample text 10539",
+                "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample10540/sample000000010541"
+              },
+              {
+                "position": 6,
+                "asin": "B0H8NFRF3S",
+                "title": "Sample text 10542",
+                "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample10543/sample000000010544"
+              }
+            ],
+            "more_variants": "+1",
+            "more_variants_link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample10533/sample000000010545"
+          },
+          "title": "Sample text 10546",
+          "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample10533/sample1107",
+          "link_clean": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample10533/",
+          "serpapi_link": "https://example.com/10547",
+          "thumbnail": "https://media.example.com/10548.jpg",
+          "rating": 4.7,
+          "reviews": 694,
+          "bought_last_month": "Sample text 2422",
+          "price": "$18.98",
+          "extracted_price": 18.98,
+          "delivery": ["Sample text 10508", "Sample text 10520"],
+          "more_buying_choices": "Sample text 10549",
+          "more_buying_choices_link": "https://www.amazon.com/gp/sample0010511/sample10533/sample00010550",
+          "purchase_options": [
+            {
+              "primary_price": "$18.98",
+              "extracted_primary_price": 18.98,
+              "more_buying_choices": "Sample text 10549",
+              "more_buying_choices_link": "https://www.amazon.com/gp/sample0010511/sample10533/sample00010550"
+            }
+          ]
+        }
+      ],
+      "serpapi_pagination": {
+        "current": 1,
+        "next": "https://example.com/10551"
+      }
+    }
+  }
+}

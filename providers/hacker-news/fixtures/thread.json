@@ -1,0 +1,131 @@
+{
+  "operation": "GET hn.algolia.com/api/v1/items/{id}",
+  "recorded_at": "2026-11-09T00:09:03.582Z",
+  "cut_from": {
+    "children": 32
+  },
+  "input": {
+    "path": {
+      "id": 8863
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://hn.algolia.com/api/v1/items/8863"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "author": "Sample text 2174",
+      "children": [
+        {
+          "author": "Sample text 2174",
+          "children": [
+            {
+              "author": "Sample text 2175",
+              "children": [],
+              "created_at": "2007-04-05T01:48:11.000Z",
+              "created_at_i": 1175737691,
+              "id": 90002176,
+              "options": [],
+              "parent_id": 90002177,
+              "points": null,
+              "story_id": 90002120,
+              "text": "Sample text 2178",
+              "title": null,
+              "type": "comment",
+              "url": null
+            }
+          ],
+          "created_at": "2007-04-04T19:22:55.000Z",
+          "created_at_i": 1175714575,
+          "id": 90002177,
+          "options": [],
+          "parent_id": 90002120,
+          "points": null,
+          "story_id": 90002120,
+          "text": "Sample text 2179",
+          "title": null,
+          "type": "comment",
+          "url": null
+        },
+        {
+          "author": "Sample text 2180",
+          "children": [
+            {
+              "author": "Sample text 2181",
+              "children": [
+                {
+                  "author": "Sample text 2182",
+                  "children": [],
+                  "created_at": "2007-04-04T23:17:47.000Z",
+                  "created_at_i": 1175728667,
+                  "id": 90002183,
+                  "options": [],
+                  "parent_id": 90002184,
+                  "points": null,
+                  "story_id": 90002120,
+                  "text": "Sample text 2185",
+                  "title": null,
+                  "type": "comment",
+                  "url": null
+                }
+              ],
+              "created_at": "2007-04-04T22:50:38.000Z",
+              "created_at_i": 1175727038,
+              "id": 90002184,
+              "options": [],
+              "parent_id": 90002186,
+              "points": null,
+              "story_id": 90002120,
+              "text": "Sample text 2187",
+              "title": null,
+              "type": "comment",
+              "url": null
+            }
+          ],
+          "created_at": "2007-04-04T19:36:20.000Z",
+          "created_at_i": 1175715380,
+          "id": 90002186,
+          "options": [],
+          "parent_id": 90002120,
+          "points": null,
+          "story_id": 90002120,
+          "text": "Sample text 2188",
+          "title": null,
+          "type": "comment",
+          "url": null
+        },
+        {
+          "author": "Sample text 2189",
+          "children": [],
+          "created_at": "2007-04-04T19:38:05.000Z",
+          "created_at_i": 1175715485,
+          "id": 90002190,
+          "options": [],
+          "parent_id": 90002120,
+          "points": null,
+          "story_id": 90002120,
+          "text": "Sample text 2191",
+          "title": null,
+          "type": "comment",
+          "url": null
+        }
+      ],
+      "created_at": "2007-04-04T19:16:40.000Z",
+      "created_at_i": 1175714200,
+      "id": 90002120,
+      "options": [],
+      "parent_id": null,
+      "points": 104,
+      "story_id": 90002120,
+      "text": null,
+      "title": "Sample text 2121",
+      "type": "story",
+      "url": "https://example.com/2122"
+    }
+  }
+}

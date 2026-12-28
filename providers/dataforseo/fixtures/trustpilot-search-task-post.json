@@ -1,0 +1,66 @@
+{
+  "operation": "POST api.dataforseo.com/v3/business_data/trustpilot/search/task_post",
+  "recorded_at": "2026-12-09T06:35:39.424Z",
+  "cut_from": {},
+  "input": {
+    "body": [
+      {
+        "keyword": "shopify",
+        "depth": 10
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/business_data/trustpilot/search/task_post",
+    "body": [
+      {
+        "keyword": "shopify",
+        "depth": 10
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1628",
+      "cost": 0.00075,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "12090635-3113-0374-0000-f5513704d9f5",
+          "status_code": 20100,
+          "status_message": "Sample text 1561",
+          "time": "Sample text 1617",
+          "cost": 0.00075,
+          "result_count": 0,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1574",
+            "Sample text 1575",
+            "Sample text 1174",
+            "Sample text 1563"
+          ],
+          "data": {
+            "api": "Sample text 1574",
+            "function": "Sample text 1174",
+            "keyword": "Sample text 1620",
+            "depth": 10,
+            "se_type": "search",
+            "se": "Sample text 1575",
+            "device": "Sample text 1050",
+            "os": "Sample text 1051"
+          },
+          "result": null
+        }
+      ]
+    }
+  }
+}

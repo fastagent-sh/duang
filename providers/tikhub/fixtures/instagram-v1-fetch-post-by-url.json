@@ -1,0 +1,211 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/instagram/v1/fetch_post_by_url",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "post_url": "https://www.instagram.com/p/sample04147/"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/instagram/v1/fetch_post_by_url?post_url=https%3A%2F%2Fwww.instagram.com%2Fp%2Fsample04147%2F",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000014138",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:01",
+      "time_stamp": 1795173601,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/14139",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/14140",
+      "router": "Sample text 14141",
+      "params": {
+        "post_url": "https://www.instagram.com/p/sample04147/"
+      },
+      "data": {
+        "status": true,
+        "__typename": "GraphVideo",
+        "id": "900000000004109",
+        "shortcode": "sample04147",
+        "thumbnail_src": "https://media.example.com/14142.jpg",
+        "dimensions": {
+          "height": 1280,
+          "width": 720
+        },
+        "gating_info": null,
+        "fact_check_overall_rating": null,
+        "fact_check_information": null,
+        "sensitivity_friction_info": null,
+        "sharing_friction_info": {
+          "should_have_sharing_friction": false,
+          "bloks_app_url": null,
+          "sharing_friction_payload": null
+        },
+        "media_overlay_info": null,
+        "media_preview": null,
+        "display_url": "https://media.example.com/14143.jpg",
+        "display_resources": [
+          {
+            "src": "https://media.example.com/14144.jpg",
+            "config_width": 150,
+            "config_height": 150
+          },
+          {
+            "src": "https://media.example.com/14145.jpg",
+            "config_width": 240,
+            "config_height": 427
+          },
+          {
+            "src": "https://media.example.com/14146.jpg",
+            "config_width": 240,
+            "config_height": 240
+          }
+        ],
+        "is_video": true,
+        "upcoming_event": null,
+        "edge_media_to_tagged_user": {
+          "edges": []
+        },
+        "owner": {
+          "id": "900000111",
+          "username": "sample4114",
+          "is_verified": true,
+          "profile_pic_url": "https://media.example.com/14147.jpg",
+          "blocked_by_viewer": false,
+          "restricted_by_viewer": null,
+          "followed_by_viewer": false,
+          "full_name": "NASA",
+          "has_blocked_viewer": false,
+          "is_embeds_disabled": false,
+          "is_private": false,
+          "is_unpublished": false,
+          "requested_by_viewer": false,
+          "pass_tiering_recommendation": true,
+          "edge_owner_to_timeline_media": {
+            "count": null
+          },
+          "edge_followed_by": {
+            "count": null
+          }
+        },
+        "accessibility_caption": "Sample text 4111",
+        "edge_media_to_caption": {
+          "edges": [
+            {
+              "node": {
+                "created_at": "1794076543",
+                "text": "Sample text 4111",
+                "id": "900000000004110"
+              }
+            }
+          ]
+        },
+        "can_see_insights_as_brand": false,
+        "caption_is_edited": false,
+        "has_ranked_comments": false,
+        "like_and_view_counts_disabled": false,
+        "edge_media_to_parent_comment": {
+          "count": 1575,
+          "page_info": {
+            "has_next_page": false,
+            "end_cursor": null
+          },
+          "edges": []
+        },
+        "edge_media_to_hoisted_comment": {
+          "edges": []
+        },
+        "edge_media_preview_comment": {
+          "count": 1575,
+          "edges": []
+        },
+        "comments_disabled": false,
+        "commenting_disabled_for_viewer": false,
+        "taken_at_timestamp": 1794076541,
+        "edge_media_preview_like": {
+          "count": 104713,
+          "edges": []
+        },
+        "edge_media_to_sponsor_user": {
+          "edges": []
+        },
+        "is_affiliate": false,
+        "is_paid_partnership": false,
+        "location": null,
+        "nft_asset_info": null,
+        "viewer_has_liked": false,
+        "viewer_has_saved": false,
+        "viewer_has_saved_to_collection": false,
+        "viewer_in_photo_of_you": false,
+        "viewer_can_reshare": true,
+        "is_ad": false,
+        "edge_web_media_to_related_media": {
+          "edges": []
+        },
+        "coauthor_producers": [],
+        "pinned_for_users": [900000111],
+        "attempts": "471",
+        "video_url": "https://media.example.com/14148.mp4",
+        "video_view_count": 4325377,
+        "video_play_count": 4325377,
+        "reshare_count": 8831,
+        "video_duration": 63.465999603271484,
+        "has_audio": true,
+        "video_dash_manifest": "Sample text 14149",
+        "video_versions": [
+          {
+            "bandwidth": 1540233,
+            "height": 1280,
+            "id": "sample000000004156",
+            "progressive_identifier": "Sample text 4157",
+            "type": 101,
+            "url": "https://media.example.com/14148.mp4",
+            "url_expiration_timestamp_us": null,
+            "width": 720,
+            "fallback": null
+          },
+          {
+            "bandwidth": 1540233,
+            "height": 1280,
+            "id": "sample000000004156",
+            "progressive_identifier": "Sample text 4157",
+            "type": 102,
+            "url": "https://media.example.com/14148.mp4",
+            "url_expiration_timestamp_us": null,
+            "width": 720,
+            "fallback": null
+          },
+          {
+            "bandwidth": 1540233,
+            "height": 1280,
+            "id": "sample000000004156",
+            "progressive_identifier": "Sample text 4157",
+            "type": 103,
+            "url": "https://media.example.com/14148.mp4",
+            "url_expiration_timestamp_us": null,
+            "width": 720,
+            "fallback": null
+          }
+        ],
+        "dash_info": {
+          "is_dash_eligible": true,
+          "video_dash_manifest": "Sample text 14149",
+          "number_of_qualities": 2,
+          "video_codec": null
+        }
+      }
+    }
+  }
+}

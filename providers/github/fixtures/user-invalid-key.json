@@ -1,0 +1,21 @@
+{
+  "operation": "GET api.github.com/user",
+  "recorded_at": "2026-11-13T09:15:39.263Z",
+  "cut_from": {},
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.github.com/user"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "message": "Bad credentials",
+      "documentation_url": "https://docs.github.com/sample2069",
+      "status": "401"
+    }
+  }
+}

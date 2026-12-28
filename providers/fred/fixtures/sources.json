@@ -1,0 +1,53 @@
+{
+  "operation": "GET api.stlouisfed.org/fred/sources",
+  "recorded_at": "2026-11-19T10:24:57.873Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "file_type": "json",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/sources?file_type=json&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "realtime_start": "2026-11-19",
+      "realtime_end": "2026-11-19",
+      "order_by": "source_id",
+      "sort_order": "asc",
+      "count": 127,
+      "offset": 0,
+      "limit": 3,
+      "sources": [
+        {
+          "id": 1,
+          "realtime_start": "2026-11-19",
+          "realtime_end": "2026-11-19",
+          "name": "Board of Governors of the Federal Reserve System (US)",
+          "link": "https://www.federalreserve.gov"
+        },
+        {
+          "id": 2,
+          "realtime_start": "2026-11-19",
+          "realtime_end": "2026-11-19",
+          "name": "Federal Reserve Banks (Fed Small Business)",
+          "link": "https://www.fedsmallbusiness.org"
+        },
+        {
+          "id": 3,
+          "realtime_start": "2026-11-19",
+          "realtime_end": "2026-11-19",
+          "name": "Federal Reserve Bank of Philadelphia",
+          "link": "https://www.philadelphiafed.org/"
+        }
+      ]
+    }
+  }
+}

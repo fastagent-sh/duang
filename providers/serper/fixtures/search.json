@@ -1,0 +1,82 @@
+{
+  "operation": "POST google.serper.dev/search",
+  "recorded_at": "2026-11-09T10:23:32.452Z",
+  "cut_from": {
+    "organic": 9,
+    "peopleAlsoAsk": 4,
+    "relatedSearches": 8
+  },
+  "input": {
+    "body": {
+      "q": "cloudflare workers"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/search",
+    "body": {
+      "q": "cloudflare workers"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 5787",
+        "type": "search",
+        "engine": "Sample text 1224"
+      },
+      "organic": [
+        {
+          "title": "Sample text 760",
+          "link": "https://example.com/6197",
+          "displayedLink": "Sample text 12891",
+          "snippet": "Sample text 762",
+          "position": 1
+        },
+        {
+          "title": "Sample text 763",
+          "link": "https://example.com/764",
+          "displayedLink": "Sample text 12892",
+          "snippet": "Sample text 766",
+          "date": "Sample text 767",
+          "position": 2
+        },
+        {
+          "title": "Sample text 768",
+          "link": "https://example.com/8383",
+          "displayedLink": "Sample text 12893",
+          "snippet": "Sample text 770",
+          "date": "Sample text 12260",
+          "position": 3
+        }
+      ],
+      "peopleAlsoAsk": [
+        {
+          "question": "Sample text 771"
+        },
+        {
+          "question": "Sample text 772"
+        },
+        {
+          "question": "Sample text 12894"
+        }
+      ],
+      "relatedSearches": [
+        {
+          "query": "Sample text 776"
+        },
+        {
+          "query": "Sample text 778"
+        },
+        {
+          "query": "Sample text 12895"
+        }
+      ],
+      "credits": 1
+    }
+  }
+}

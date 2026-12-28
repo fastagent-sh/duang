@@ -1,0 +1,188 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/bestsellers",
+  "recorded_at": "2026-12-03T11:42:30.000Z",
+  "cut_from": {
+    "data.amazonBestSellers.productResults.results": 50
+  },
+  "input": {
+    "query": {
+      "url": "https://www.amazon.com/gp/bestsellers/electronics"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/bestsellers?url=https%3A%2F%2Fwww.amazon.com%2Fgp%2Fbestsellers%2Felectronics"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "data": {
+        "amazonBestSellers": {
+          "productResults": {
+            "results": [
+              {
+                "title": "Sample text 464",
+                "url": "https://www.amazon.com/sample000000000000000000000000000465/dp/sample0466/sample00000000000000000000000467/sample0000000000468",
+                "asin": "B08JHCVHTY",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 11.99,
+                  "currency": "USD",
+                  "display": "$11.99"
+                },
+                "mainImageUrl": "https://media.example.com/470.png",
+                "rating": 4.4,
+                "ratingsTotal": 282379,
+                "bestSellersRank": 1
+              },
+              {
+                "title": "Sample text 471",
+                "url": "https://www.amazon.com/sample0000000000000000000000000000472/dp/sample0473/sample00000000000000000000000474/sample0000000000468",
+                "asin": "B0GJTFXNRX",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 24.99,
+                  "currency": "USD",
+                  "display": "$24.99"
+                },
+                "mainImageUrl": "https://media.example.com/475.jpg",
+                "rating": 4.6,
+                "ratingsTotal": 13795,
+                "bestSellersRank": 2
+              },
+              {
+                "title": "Sample text 476",
+                "url": "https://www.amazon.com/sample00000000000000000000000000000477/dp/sample0478/sample00000000000000000000000479/sample0000000000468",
+                "asin": "B0DCH8VDXF",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 19,
+                  "currency": "USD",
+                  "display": "$19.00"
+                },
+                "mainImageUrl": "https://media.example.com/480.jpg",
+                "rating": 4.5,
+                "ratingsTotal": 20826,
+                "bestSellersRank": 3
+              }
+            ],
+            "pageInfo": {
+              "currentPage": 1,
+              "totalPages": 2,
+              "hasNextPage": true,
+              "hasPrevPage": false,
+              "totalResults": null
+            }
+          },
+          "categoryInfo": {
+            "currentCategory": {
+              "name": "Sample text 201",
+              "url": "https://www.amazon.com/sample000000000000000481/sample482/sample00483",
+              "id": "electronics"
+            },
+            "parentCategory": {
+              "name": "Sample text 484",
+              "url": "https://www.amazon.com/sample000485/sample482/sample00000000000000000000486",
+              "id": "zgbs"
+            },
+            "childCategories": [
+              {
+                "name": "Sample text 487",
+                "url": "https://www.amazon.com/sample000000000000000000000000000000000000000000000000488/sample482/sample00483/9000489/sample000000000000000000490",
+                "id": "281407"
+              },
+              {
+                "name": "Sample text 491",
+                "url": "https://www.amazon.com/sample0000000000000000000000000000000000000492/sample482/sample00483/9000493/sample000000000000000000490",
+                "id": "502394"
+              },
+              {
+                "name": "Sample text 494",
+                "url": "https://www.amazon.com/sample0000000000000000000000000000000495/sample482/sample00483/9000496/sample000000000000000000490",
+                "id": "1077068"
+              },
+              {
+                "name": "Sample text 497",
+                "url": "https://www.amazon.com/sample000000000000000000000000000000000000000498/sample482/sample00483/9000000499/sample000000000000000000490",
+                "id": "2811119011"
+              },
+              {
+                "name": "Sample text 202",
+                "url": "https://www.amazon.com/sample0000000000000000000000000000000000000500/sample482/sample00483/9000501/sample000000000000000000490",
+                "id": "541966"
+              },
+              {
+                "name": "Sample text 502",
+                "url": "https://www.amazon.com/sample000000000000000000000000000000000000000503/sample482/sample00483/9000504/sample000000000000000000490",
+                "id": "172526"
+              },
+              {
+                "name": "Sample text 505",
+                "url": "https://www.amazon.com/sample0000000000000000000000000000000000506/sample482/sample00483/9000507/sample000000000000000000490",
+                "id": "172541"
+              },
+              {
+                "name": "Sample text 508",
+                "url": "https://www.amazon.com/sample0000000000000000000000000000000000000000000509/sample482/sample00483/900000510/sample000000000000000000490",
+                "id": "667846011"
+              },
+              {
+                "name": "Sample text 511",
+                "url": "https://www.amazon.com/sample0000000000000000000000000000000000512/sample482/sample00483/900000513/sample000000000000000000490",
+                "id": "319574011"
+              },
+              {
+                "name": "Sample text 514",
+                "url": "https://www.amazon.com/sample0000000000000000000000000000000000000000000515/sample482/sample00483/9000516/sample000000000000000000490",
+                "id": "172574"
+              },
+              {
+                "name": "Sample text 517",
+                "url": "https://www.amazon.com/sample000000000000000000000000000000000000518/sample482/sample00483/9000519/sample000000000000000000490",
+                "id": "172623"
+              },
+              {
+                "name": "Sample text 520",
+                "url": "https://www.amazon.com/sample00000000000000000000000000000000000000000000000521/sample482/sample00483/9000522/sample000000000000000000490",
+                "id": "524136"
+              },
+              {
+                "name": "Sample text 523",
+                "url": "https://www.amazon.com/sample000000000000000000000000000000000000000000000000000524/sample482/sample00483/90000525/sample000000000000000000490",
+                "id": "16285901"
+              },
+              {
+                "name": "Sample text 526",
+                "url": "https://www.amazon.com/sample000000000000000000000000000000000000000000527/sample482/sample00483/9000000528/sample000000000000000000490",
+                "id": "1266092011"
+              },
+              {
+                "name": "Sample text 529",
+                "url": "https://www.amazon.com/sample00000000000000000000000000000000000000000000000530/sample482/sample00483/9000000531/sample000000000000000000490",
+                "id": "7926841011"
+              },
+              {
+                "name": "Sample text 532",
+                "url": "https://www.amazon.com/sample00000000000000000000000000000000533/sample482/sample00483/9000534/sample000000000000000000490",
+                "id": "300334"
+              },
+              {
+                "name": "Sample text 535",
+                "url": "https://www.amazon.com/sample00000000000000000000000000000000000536/sample482/sample00483/90000000537/sample000000000000000000490",
+                "id": "10048700011"
+              },
+              {
+                "name": "Sample text 538",
+                "url": "https://www.amazon.com/sample00000000000000000000000000000000000000000539/sample482/sample00483/9000000540/sample000000000000000000490",
+                "id": "2642125011"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

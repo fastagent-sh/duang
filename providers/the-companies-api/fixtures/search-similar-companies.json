@@ -1,0 +1,415 @@
+{
+  "operation": "GET api.thecompaniesapi.com/v2/companies/similar",
+  "recorded_at": "2026-11-20T06:06:51.299Z",
+  "input": {
+    "query": {
+      "domains": ["linear.app", "figma.com"],
+      "size": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.thecompaniesapi.com/v2/companies/similar?domains=linear.app&domains=figma.com&size=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "companies": [
+        {
+          "about": {
+            "industries": [
+              "computer-software",
+              "software",
+              "software-development-analytics-tools"
+            ],
+            "industry": "computer-software",
+            "languages": ["Sample text 13147"],
+            "name": "LinearB",
+            "nameAlts": ["Sample text 13216", "Sample text 13217"],
+            "totalEmployees": "Sample text 3923",
+            "totalEmployeesExact": 83,
+            "yearFounded": 2018
+          },
+          "analytics": {
+            "monthlyVisitors": "Sample text 13168"
+          },
+          "assets": {
+            "cover": {
+              "height": 1290,
+              "src": "https://media.example.com/13218.jpg",
+              "width": 2510
+            },
+            "logoSquare": {
+              "height": 200,
+              "src": "https://media.example.com/13219.jpg",
+              "width": 200
+            }
+          },
+          "descriptions": {
+            "primary": "Sample text 13220",
+            "tagline": "Sample text 13221",
+            "website": "Sample text 13222"
+          },
+          "domain": {
+            "domain": "linearb.io",
+            "domainName": "Sample text 13217",
+            "registrantCountry": "US",
+            "registrar": "Name.com, Inc.",
+            "status": 200,
+            "tld": "Sample text 13223"
+          },
+          "locations": {
+            "headquarters": {
+              "city": {
+                "code": "Sample text 13224",
+                "name": "Sample text 13225"
+              },
+              "continent": {
+                "code": "na",
+                "name": "Sample text 179"
+              },
+              "country": {
+                "code": "us",
+                "name": "Sample text 180"
+              },
+              "state": {
+                "code": "Sample text 13124",
+                "name": "Sample text 810"
+              }
+            }
+          },
+          "meta": {
+            "mysqlId": 23612255,
+            "score": 50,
+            "similarAttributes": [
+              {
+                "attribute": "Sample text 13226",
+                "value": "Sample text 13227"
+              },
+              {
+                "attribute": "Sample text 13228",
+                "value": "Sample text 13229"
+              },
+              {
+                "attribute": "Sample text 13230",
+                "value": "Sample text 13124"
+              }
+            ],
+            "similarity": 0.943,
+            "syncedAt": "2024-09-20T05:24:17.294Z"
+          },
+          "socials": {
+            "facebook": {
+              "id": "linearbinc",
+              "url": "https://facebook.com/sample13231"
+            },
+            "github": {
+              "id": "linear-b",
+              "url": "https://github.com/sample13232"
+            },
+            "linkedin": {
+              "id": "linearb",
+              "url": "https://linkedin.com/company/sample13233"
+            },
+            "substack": {
+              "id": "devinterrupted",
+              "url": "https://example.com/13234"
+            },
+            "twitter": {
+              "id": "LinearB_Inc",
+              "url": "https://twitter.com/sample13235"
+            }
+          },
+          "technologies": {
+            "active": [
+              "Sample text 13236",
+              "Sample text 13185",
+              "Sample text 13237"
+            ],
+            "categories": [
+              "Sample text 13238",
+              "Sample text 13239",
+              "Sample text 13240"
+            ],
+            "details": [
+              {
+                "categories": [
+                  "Sample text 13238",
+                  "Sample text 13239",
+                  "Sample text 13240"
+                ],
+                "detectedAt": "2024-09-20T05:19:45.401Z",
+                "detectionTypes": ["Sample text 13190", "Sample text 13241"],
+                "slug": "adobe-marketo-engage"
+              },
+              {
+                "categories": ["Sample text 13193"],
+                "detectedAt": "2024-09-20T05:19:45.401Z",
+                "detectionTypes": ["Sample text 13190"],
+                "slug": "facebook-social-plugins"
+              },
+              {
+                "categories": [
+                  "Sample text 13133",
+                  "Sample text 13242",
+                  "Sample text 13243"
+                ],
+                "detectedAt": "2024-09-20T05:19:45.401Z",
+                "detectionTypes": ["Sample text 13241"],
+                "slug": "google-analytics"
+              }
+            ]
+          },
+          "urls": {
+            "about": "https://example.com/13244",
+            "blog": "https://example.com/13245",
+            "careers": "https://example.com/13246",
+            "contact": "https://example.com/13247",
+            "developers": "https://example.com/13248",
+            "pricing": "https://example.com/13249",
+            "salesNavigator": "https://www.linkedin.com/sample13128/company/900013250"
+          }
+        },
+        {
+          "about": {
+            "industries": [
+              "computer-software",
+              "information-technology",
+              "secured-storage"
+            ],
+            "industry": "computer-software",
+            "name": "Linear Systems",
+            "nameAlts": ["Sample text 13251", "Sample text 13252"],
+            "totalEmployees": "Sample text 2005",
+            "totalEmployeesExact": 6,
+            "yearFounded": 1988
+          },
+          "analytics": {
+            "monthlyVisitors": "Sample text 13168"
+          },
+          "descriptions": {
+            "primary": "Sample text 13253"
+          },
+          "domain": {
+            "domain": "linear-systems.com",
+            "domainName": "Sample text 13254",
+            "redirection": "Sample text 13255",
+            "tld": "Sample text 13119"
+          },
+          "locations": {
+            "headquarters": {
+              "city": {
+                "code": "Sample text 13256",
+                "geopoint": {
+                  "lat": 34.1033192,
+                  "lon": -117.5751735
+                },
+                "name": "Sample text 13257"
+              },
+              "continent": {
+                "code": "na",
+                "geopoint": {
+                  "lat": 51.0000002,
+                  "lon": -109
+                },
+                "name": "Sample text 179"
+              },
+              "country": {
+                "code": "us",
+                "geopoint": {
+                  "lat": 39.7837304,
+                  "lon": -100.4458825
+                },
+                "name": "Sample text 180"
+              },
+              "county": {
+                "code": "Sample text 13258",
+                "geopoint": {
+                  "lat": 34.8253019,
+                  "lon": -116.0833144
+                },
+                "name": "Sample text 13259"
+              },
+              "state": {
+                "code": "Sample text 13124",
+                "geopoint": {
+                  "lat": 36.7014631,
+                  "lon": -118.755997
+                },
+                "name": "Sample text 810"
+              }
+            }
+          },
+          "meta": {
+            "mysqlId": 18033776,
+            "score": 23,
+            "similarAttributes": [
+              {
+                "attribute": "Sample text 13226",
+                "value": "Sample text 13260"
+              },
+              {
+                "attribute": "Sample text 13228",
+                "value": "Sample text 13229"
+              },
+              {
+                "attribute": "Sample text 13261",
+                "value": "Sample text 2005"
+              }
+            ],
+            "similarity": 0.924,
+            "syncedAt": "2024-08-28T20:14:25.099Z"
+          },
+          "secondaries": {
+            "emailPatterns": [
+              {
+                "pattern": "Sample text 13125",
+                "usagePercentage": 54.5455
+              },
+              {
+                "pattern": "Sample text 13126",
+                "usagePercentage": 45.4545
+              }
+            ]
+          },
+          "socials": {
+            "linkedin": {
+              "idNumeric": "398364",
+              "url": "https://www.linkedin.com/company/900013262"
+            }
+          },
+          "urls": {
+            "salesNavigator": "https://www.linkedin.com/sample13128/company/900013262"
+          }
+        },
+        {
+          "about": {
+            "industries": ["computer-software"],
+            "industry": "computer-software",
+            "name": "LinearCode",
+            "nameAlts": [
+              "Sample text 13263",
+              "Sample text 13264",
+              "Sample text 13265"
+            ],
+            "totalEmployees": "Sample text 3883",
+            "yearFounded": 1999
+          },
+          "analytics": {
+            "monthlyVisitors": "Sample text 13168"
+          },
+          "assets": {
+            "logoSquare": {
+              "height": 200,
+              "src": "https://media.example.com/13266.jpg",
+              "width": 200
+            }
+          },
+          "descriptions": {
+            "tagline": "Sample text 13267"
+          },
+          "domain": {
+            "domain": "linearcode.com.br",
+            "domainName": "Sample text 13263",
+            "status": 200,
+            "tld": "Sample text 13268"
+          },
+          "locations": {
+            "headquarters": {
+              "city": {
+                "code": "Sample text 13269",
+                "name": "Sample text 13270"
+              },
+              "continent": {
+                "code": "na",
+                "name": "Sample text 179"
+              },
+              "country": {
+                "code": "us",
+                "name": "Sample text 180"
+              },
+              "county": {
+                "code": "Sample text 13271",
+                "name": "Sample text 13272"
+              },
+              "state": {
+                "code": "Sample text 13273",
+                "name": "Sample text 13274"
+              }
+            }
+          },
+          "meta": {
+            "mysqlId": 1193654,
+            "score": 31,
+            "similarAttributes": [
+              {
+                "attribute": "Sample text 13226",
+                "value": "Sample text 13275"
+              },
+              {
+                "attribute": "Sample text 13228",
+                "value": "Sample text 13229"
+              },
+              {
+                "attribute": "Sample text 13276",
+                "value": "Sample text 256"
+              }
+            ],
+            "similarity": 0.915,
+            "syncedAt": "2024-12-07T18:05:01.156Z"
+          },
+          "secondaries": {
+            "emailPatterns": [
+              {
+                "pattern": "Sample text 13180",
+                "usagePercentage": 100
+              }
+            ]
+          },
+          "socials": {
+            "facebook": {
+              "id": "linearcode",
+              "url": "https://facebook.com/sample13277"
+            },
+            "linkedin": {
+              "id": "linearcode-sistemas",
+              "url": "https://linkedin.com/company/sample0000000013278"
+            },
+            "twitter": {
+              "id": "linearcode",
+              "url": "https://twitter.com/sample13277"
+            }
+          },
+          "technologies": {
+            "active": ["Sample text 13279"],
+            "categories": ["Sample text 13280", "Sample text 13137"],
+            "details": [
+              {
+                "categories": ["Sample text 13280", "Sample text 13137"],
+                "detectedAt": "2024-04-17T00:02:22.523Z",
+                "detectionTypes": ["Sample text 12936"],
+                "slug": "microsoft-365"
+              }
+            ]
+          },
+          "urls": {
+            "contact": "https://example.com/13281",
+            "salesNavigator": "https://www.linkedin.com/sample13128/company/900013282"
+          }
+        }
+      ],
+      "meta": {
+        "cost": 3,
+        "currentPage": 1,
+        "firstPage": 1,
+        "freeRequest": false,
+        "lastPage": 667,
+        "perPage": 3,
+        "total": 2000
+      }
+    }
+  }
+}

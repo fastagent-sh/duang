@@ -1,0 +1,83 @@
+{
+  "operation": "POST api.cloro.dev/v1/monitor/aimode",
+  "recorded_at": "2026-11-19T10:52:12.144Z",
+  "input": {
+    "body": {
+      "prompt": "best open source CRM for startups",
+      "country": "DE"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.cloro.dev/v1/monitor/aimode",
+    "body": {
+      "prompt": "best open source CRM for startups",
+      "country": "DE"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-charged": "6"
+    },
+    "body": {
+      "success": true,
+      "result": {
+        "text": "Sample text 737",
+        "sources": [
+          {
+            "position": 1,
+            "label": "Sample text 738",
+            "url": "https://example.com/739",
+            "description": "Sample text 740",
+            "redirectLink": "https://www.google.com/sample741"
+          },
+          {
+            "position": 2,
+            "label": "Sample text 742",
+            "url": "https://www.reddit.com/r/sample743/comments/sample744/sample0000000000000000000000000000000000745/",
+            "description": "Sample text 746",
+            "redirectLink": "https://www.google.com/sample741"
+          },
+          {
+            "position": 3,
+            "label": "Sample text 747",
+            "url": "https://example.com/748",
+            "description": "Sample text 749",
+            "redirectLink": "https://www.google.com/sample741"
+          }
+        ],
+        "citationPills": [
+          {
+            "label": "Sample text 742",
+            "citationPillId": 1,
+            "url": "https://www.reddit.com/r/sample743/comments/sample744/sample0000000000000000000000000000000000745/",
+            "domain": "reddit.com",
+            "description": "Sample text 746",
+            "position": 2,
+            "redirectLink": "https://www.google.com/sample741"
+          },
+          {
+            "label": "Sample text 738",
+            "citationPillId": 1,
+            "url": "https://example.com/739",
+            "domain": "twenty.com",
+            "description": "Sample text 740",
+            "position": 1,
+            "redirectLink": "https://www.google.com/sample741"
+          },
+          {
+            "label": "Sample text 747",
+            "citationPillId": 1,
+            "url": "https://example.com/748",
+            "domain": "suitecrm.com",
+            "description": "Sample text 749",
+            "position": 3,
+            "redirectLink": "https://www.google.com/sample741"
+          }
+        ]
+      }
+    }
+  }
+}

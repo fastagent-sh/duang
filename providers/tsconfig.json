@@ -1,0 +1,15 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["@cloudflare/workers-types"]
+  },
+  "include": ["**/*.ts"],
+  "exclude": [
+    "check.ts",
+    "**/record.ts",
+    "**/generate.ts",
+    "tikhub/costs.ts",
+    "generate-openapi.ts",
+    "generate-app.ts"
+  ]
+}

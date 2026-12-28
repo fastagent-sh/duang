@@ -1,0 +1,33 @@
+{
+  "operation": "GET api.cloudflare.com/client/v4/zones",
+  "recorded_at": "2026-11-13T09:28:02.277Z",
+  "cut_from": {},
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.cloudflare.com/client/v4/zones"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": false,
+      "errors": [
+        {
+          "code": 6003,
+          "message": "Invalid request headers",
+          "error_chain": [
+            {
+              "code": 6111,
+              "message": "Sample text 780"
+            }
+          ]
+        }
+      ],
+      "messages": [],
+      "result": null
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "operation": "GET clob.polymarket.com/midpoint",
+  "recorded_at": "2026-11-11T10:25:07.963Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "token_id": "42865728742506860386768556888821101266630139112044622335353850919229585308601"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://clob.polymarket.com/midpoint?token_id=42865728742506860386768556888821101266630139112044622335353850919229585308601"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "mid": "sample7349"
+    }
+  }
+}

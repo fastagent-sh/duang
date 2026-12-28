@@ -1,0 +1,208 @@
+{
+  "operation": "GET rdap.sidn.nl/domain/{name}",
+  "recorded_at": "2026-11-12T06:16:22.459Z",
+  "cut_from": {
+    "rdapConformance": 4,
+    "notices": 4,
+    "entities": 4,
+    "redacted": 17
+  },
+  "input": {
+    "path": {
+      "name": "sidn.nl"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.sidn.nl/domain/sidn.nl"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "objectClassName": "Sample text 7897",
+      "rdapConformance": [
+        "Sample text 7839",
+        "Sample text 7898",
+        "Sample text 7899",
+        "Sample text 7874"
+      ],
+      "notices": [
+        {
+          "title": "Sample text 7928",
+          "description": ["Sample text 8021", "Sample text 7929"],
+          "links": [
+            {
+              "value": "https://example.com/8030",
+              "rel": "Sample text 7930",
+              "href": "https://example.com/7932",
+              "type": "text/html"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 8023",
+          "description": ["Sample text 8024", "Sample text 8025"]
+        },
+        {
+          "title": "Sample text 8026",
+          "description": ["Sample text 8027", "Sample text 8028"]
+        }
+      ],
+      "lang": "nl-NL",
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "1999-11-18T12:47:20Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-05-12T07:16:39Z"
+        },
+        {
+          "eventAction": "last update of RDAP database",
+          "eventDate": "2026-11-12T06:16:21Z"
+        }
+      ],
+      "status": ["locked"],
+      "handle": "sample0000008031",
+      "ldhName": "Sample text 8032",
+      "secureDNS": {
+        "delegationSigned": true,
+        "dsData": [
+          {
+            "keyTag": 62949,
+            "algorithm": 13,
+            "digestType": 2,
+            "digest": "Sample text 8033"
+          }
+        ]
+      },
+      "entities": [
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "sample00008034",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"]
+            ]
+          ],
+          "links": [
+            {
+              "value": "https://example.com/8035",
+              "rel": "Sample text 7970",
+              "href": "https://example.com/8035",
+              "type": "application/rdap+json"
+            }
+          ],
+          "roles": ["Sample text 7850"]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "sample00008036",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"]
+            ]
+          ],
+          "links": [
+            {
+              "value": "https://example.com/8037",
+              "rel": "Sample text 7970",
+              "href": "https://example.com/8037",
+              "type": "application/rdap+json"
+            }
+          ],
+          "roles": ["Sample text 7857"]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "sample00008034",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"]
+            ]
+          ],
+          "links": [
+            {
+              "value": "https://example.com/8035",
+              "rel": "Sample text 7970",
+              "href": "https://example.com/8035",
+              "type": "application/rdap+json"
+            }
+          ],
+          "roles": ["Sample text 7860"]
+        }
+      ],
+      "nameservers": [
+        {
+          "objectClassName": "Sample text 7911",
+          "ldhName": "Sample text 8038",
+          "unicodeName": "Sample text 8038",
+          "ipAddresses": {
+            "v6": ["Sample text 8039"],
+            "v4": ["Sample text 8040"]
+          },
+          "links": [
+            {
+              "value": "https://example.com/8041",
+              "rel": "Sample text 7970",
+              "href": "https://example.com/8041",
+              "type": "application/rdap+json"
+            }
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7911",
+          "ldhName": "Sample text 8042",
+          "unicodeName": "Sample text 8042",
+          "ipAddresses": {
+            "v6": ["Sample text 8043"],
+            "v4": ["Sample text 8044"]
+          },
+          "links": [
+            {
+              "value": "https://example.com/8045",
+              "rel": "Sample text 7970",
+              "href": "https://example.com/8045",
+              "type": "application/rdap+json"
+            }
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7911",
+          "ldhName": "Sample text 8046",
+          "unicodeName": "Sample text 8046",
+          "ipAddresses": {
+            "v6": ["Sample text 8047"],
+            "v4": ["Sample text 8048"]
+          },
+          "links": [
+            {
+              "value": "https://example.com/8049",
+              "rel": "Sample text 7970",
+              "href": "https://example.com/8049",
+              "type": "application/rdap+json"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "value": "https://example.com/8030",
+          "rel": "Sample text 7852",
+          "href": "https://example.com/8030",
+          "type": "application/rdap+json"
+        }
+      ]
+    }
+  }
+}

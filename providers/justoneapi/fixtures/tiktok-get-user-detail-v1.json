@@ -1,0 +1,136 @@
+{
+  "operation": "GET api.justoneapi.com/api/tiktok/get-user-detail/v1",
+  "recorded_at": "2026-11-20T09:18:14.682Z",
+  "input": {
+    "query": {
+      "uniqueId": "sample4618"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/tiktok/get-user-detail/v1?uniqueId=sample4618"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "userInfo": {
+          "user": {
+            "id": "90004699",
+            "shortId": "",
+            "uniqueId": "sample4618",
+            "nickname": "Sample text 4653",
+            "avatarLarger": "https://media.example.com/4700.jpg",
+            "avatarMedium": "https://media.example.com/4701.jpg",
+            "avatarThumb": "https://media.example.com/4702.jpg",
+            "signature": "Sample text 4703",
+            "createTime": 1425144149,
+            "verified": true,
+            "secUid": "MS4wsample000000000000000000000000000000000000000004654",
+            "ftc": false,
+            "relation": 0,
+            "openFavorite": false,
+            "commentSetting": 0,
+            "commerceUserInfo": {
+              "commerceUser": true,
+              "downLoadLink": {
+                "ios": "",
+                "android": ""
+              },
+              "category": "Others",
+              "categoryButton": false
+            },
+            "duetSetting": 0,
+            "stitchSetting": 0,
+            "privateAccount": false,
+            "secret": false,
+            "isADVirtual": false,
+            "roomId": "",
+            "uniqueIdModifyTime": 0,
+            "ttSeller": false,
+            "downloadSetting": 0,
+            "profileTab": {
+              "showMusicTab": false,
+              "showQuestionTab": true,
+              "showPlayListTab": true
+            },
+            "followingVisibility": 1,
+            "recommendReason": "",
+            "nowInvitationCardUrl": "",
+            "nickNameModifyTime": 1638559600,
+            "isEmbedBanned": false,
+            "canExpPlaylist": true,
+            "profileEmbedPermission": 1,
+            "language": "en",
+            "eventList": [
+              {
+                "id": "9000000000000000139",
+                "start_time": "1795449600",
+                "duration": "0",
+                "title": "Sample text 4704",
+                "desc": "",
+                "status": 0,
+                "subscriber_count": "0",
+                "type": 0,
+                "enable_update": false,
+                "has_subscribed": false,
+                "under_review_desc": "",
+                "is_paid_event": false,
+                "ticket_amount": "0",
+                "is_promoting": false,
+                "write_acl": {
+                  "update_block": null,
+                  "delete_block": null
+                },
+                "promote_video_count": 0
+              }
+            ],
+            "suggestAccountBind": false,
+            "isOrganization": 1,
+            "UserStoryStatus": 0,
+            "shortDramaCreator": {}
+          },
+          "stats": {
+            "followerCount": 97000000,
+            "followingCount": 2,
+            "heart": 469400000,
+            "heartCount": 469400000,
+            "videoCount": 1519,
+            "diggCount": 0,
+            "friendCount": 2
+          },
+          "statsV2": {
+            "followerCount": "96986853",
+            "followingCount": "2",
+            "heart": "469407591",
+            "heartCount": "469407591",
+            "videoCount": "1519",
+            "diggCount": "0",
+            "friendCount": "2"
+          },
+          "itemList": []
+        },
+        "shareMeta": {
+          "title": "Sample text 4697",
+          "desc": "Sample text 4705"
+        },
+        "statusCode": 0,
+        "statusMsg": "",
+        "needFix": false
+      },
+      "message": null,
+      "recordTime": "2026-11-20T17:18:14.640680481",
+      "requestId": "sample00000000000000000000004706",
+      "requestParams": {
+        "query": {
+          "uniqueId": "sample4618"
+        },
+        "body": null
+      }
+    }
+  }
+}

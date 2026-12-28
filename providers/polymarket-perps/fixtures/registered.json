@@ -1,0 +1,23 @@
+{
+  "operation": "GET api.perpetuals.polymarket.com/v1/info/registered",
+  "recorded_at": "2026-11-12T06:18:54.848Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "address": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.perpetuals.polymarket.com/v1/info/registered?address=0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "registered": false
+    }
+  }
+}

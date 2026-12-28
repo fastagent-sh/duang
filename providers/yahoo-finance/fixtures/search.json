@@ -1,0 +1,74 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v1/finance/search",
+  "recorded_at": "2026-11-11T10:34:14.372Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "q": "apple",
+      "quotesCount": 3,
+      "newsCount": 0
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=apple&quotesCount=3&newsCount=0"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "explains": [],
+      "count": 3,
+      "quotes": [
+        {
+          "exchange": "NMS",
+          "shortname": "Sample text 10401",
+          "quoteType": "EQUITY",
+          "symbol": "AAPL",
+          "index": "Sample text 16297",
+          "score": 470865,
+          "typeDisp": "Sample text 16295",
+          "longname": "Sample text 10401",
+          "exchDisp": "Sample text 16298",
+          "sector": "Sample text 159",
+          "sectorDisp": "Sample text 159",
+          "industry": "Consumer Electronics"
+        },
+        {
+          "exchange": "CME",
+          "shortname": "Sample text 16299",
+          "quoteType": "FUTURE",
+          "symbol": "Sample text 16300",
+          "index": "Sample text 16297",
+          "score": 30167,
+          "typeDisp": "Sample text 16275",
+          "longname": "Sample text 16301",
+          "exchDisp": "Sample text 16302",
+          "isYahooFinance": true
+        },
+        {
+          "exchange": "CME",
+          "shortname": "Sample text 16303",
+          "quoteType": "FUTURE",
+          "symbol": "Sample text 16304",
+          "index": "Sample text 16297",
+          "score": 30022,
+          "typeDisp": "Sample text 16275",
+          "exchDisp": "Sample text 16302",
+          "isYahooFinance": true
+        }
+      ],
+      "news": [],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 20,
+      "timeTakenForQuotes": 413,
+      "timeTakenForNews": 0,
+      "timeTakenForAlgowatchlist": 400
+    }
+  }
+}

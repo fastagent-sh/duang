@@ -1,0 +1,64 @@
+{
+  "operation": "GET api.twitterapi.io/twitter/trends",
+  "recorded_at": "2026-11-17T02:47:31.717Z",
+  "cut_from": {
+    "trends": 30
+  },
+  "input": {
+    "query": {
+      "woeid": 1
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.twitterapi.io/twitter/trends?woeid=1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "status": "success",
+      "msg": "success",
+      "trends": [
+        {
+          "trend": {
+            "name": "Sample text 16019",
+            "target": {
+              "query": "Sample text 16019"
+            },
+            "rank": 1
+          }
+        },
+        {
+          "trend": {
+            "name": "Sample text 16020",
+            "target": {
+              "query": "Sample text 16020"
+            },
+            "rank": 2
+          }
+        },
+        {
+          "trend": {
+            "name": "Sample text 16021",
+            "target": {
+              "query": "Sample text 16021"
+            },
+            "rank": 3
+          }
+        }
+      ],
+      "metadata": {
+        "timestamp": 1794883651837,
+        "refresh_interval_millis": 300000,
+        "woeid": {
+          "name": "Sample text 16022",
+          "id": 1
+        },
+        "context_mode": "full"
+      }
+    }
+  }
+}

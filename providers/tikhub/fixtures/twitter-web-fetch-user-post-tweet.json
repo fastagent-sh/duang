@@ -1,0 +1,343 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/twitter/web/fetch_user_post_tweet",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "screen_name": "sample4114"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/twitter/web/fetch_user_post_tweet?screen_name=sample4114",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015230",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:09",
+      "time_stamp": 1795173609,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15231",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15232",
+      "router": "Sample text 15233",
+      "params": {
+        "screen_name": "sample4114"
+      },
+      "data": {
+        "timeline": [
+          {
+            "tweet_id": "900000000010187",
+            "bookmarks": 40,
+            "created_at": "Thu Nov 19 20:57:11 +0000 2026",
+            "favorites": 964,
+            "text": "Sample text 10200",
+            "lang": "en",
+            "sensitive": false,
+            "source": null,
+            "views": "251432",
+            "quotes": 10,
+            "entities": {
+              "urls": [
+                {
+                  "display_url": "Sample text 10193",
+                  "expanded_url": "https://example.com/10194",
+                  "url": "https://t.co/sample10195"
+                }
+              ],
+              "user_mentions": [
+                {
+                  "id_str": "15840909",
+                  "name": "Sample text 10196",
+                  "screen_name": "sample000010197"
+                },
+                {
+                  "id_str": "1451773004",
+                  "name": "Sample text 10198",
+                  "screen_name": "sample0010199"
+                }
+              ]
+            },
+            "replies": 78,
+            "retweets": 133,
+            "conversation_id": "900000000010187",
+            "media": {
+              "photo": [
+                {
+                  "media_url_https": "https://media.example.com/10191.jpg",
+                  "id": "900000000015234",
+                  "sizes": {
+                    "h": 799,
+                    "w": 1200
+                  }
+                }
+              ]
+            },
+            "author": {
+              "rest_id": "900010104",
+              "name": "NASA",
+              "screen_name": "sample8299",
+              "avatar": "https://media.example.com/10094.jpg",
+              "followers_count": 92207032,
+              "blue_verified": true
+            }
+          },
+          {
+            "tweet_id": "900000000010201",
+            "bookmarks": 0,
+            "created_at": "Thu Nov 19 20:09:07 +0000 2026",
+            "favorites": 0,
+            "text": "Sample text 10205",
+            "lang": "en",
+            "sensitive": null,
+            "source": "Sample text 10202",
+            "views": "45970",
+            "quotes": 0,
+            "entities": {
+              "user_mentions": [
+                {
+                  "id_str": "15165493",
+                  "name": "Sample text 10203",
+                  "screen_name": "sample000010204"
+                }
+              ]
+            },
+            "replies": 0,
+            "retweets": 2625,
+            "conversation_id": "900000000010201",
+            "media": [],
+            "author": {
+              "rest_id": "900010104",
+              "name": "NASA",
+              "screen_name": "sample8299",
+              "avatar": "https://media.example.com/10094.jpg",
+              "followers_count": 92207032,
+              "blue_verified": true
+            },
+            "retweeted": {
+              "id": "900000000010216"
+            },
+            "retweeted_tweet": {
+              "tweet_id": "900000000010216",
+              "bookmarks": 1662,
+              "created_at": "Thu Nov 19 19:43:06 +0000 2026",
+              "favorites": 12275,
+              "text": "Sample text 10230",
+              "lang": "en",
+              "sensitive": false,
+              "views": "384268",
+              "quotes": 194,
+              "entities": {
+                "media": [
+                  {
+                    "additional_media_info": {
+                      "monetizable": false
+                    },
+                    "allow_download_status": {
+                      "allow_download": true
+                    },
+                    "display_url": "Sample text 10217",
+                    "expanded_url": "https://x.com/sample000010204/status/900000000010216/video/90005217",
+                    "ext_media_availability": {
+                      "status": "Available"
+                    },
+                    "features": {
+                      "all": {
+                        "tags": [
+                          {
+                            "name": "Sample text 10218",
+                            "screen_name": "sample10219",
+                            "type": "user",
+                            "user_id": "900010220"
+                          }
+                        ]
+                      }
+                    },
+                    "id_str": "2123501403067052032",
+                    "indices": [145, 168],
+                    "media_key": "Sample text 10221",
+                    "media_results": {
+                      "result": {
+                        "media_key": "Sample text 10221"
+                      }
+                    },
+                    "media_url_https": "https://media.example.com/10222.jpg",
+                    "original_info": {
+                      "focus_rects": [],
+                      "height": 2160,
+                      "width": 3840
+                    },
+                    "sizes": {
+                      "large": {
+                        "h": 1152,
+                        "resize": "Sample text 5220",
+                        "w": 2048
+                      },
+                      "medium": {
+                        "h": 675,
+                        "resize": "Sample text 5220",
+                        "w": 1200
+                      },
+                      "small": {
+                        "h": 383,
+                        "resize": "Sample text 5220",
+                        "w": 680
+                      },
+                      "thumb": {
+                        "h": 150,
+                        "resize": "Sample text 5221",
+                        "w": 150
+                      }
+                    },
+                    "type": "video",
+                    "url": "https://t.co/sample10223",
+                    "video_info": {
+                      "aspect_ratio": [16, 9],
+                      "duration_millis": 100700,
+                      "variants": [
+                        {
+                          "content_type": "application/x-mpegURL",
+                          "url": "https://media.example.com/10224.m3u8"
+                        },
+                        {
+                          "bitrate": 256000,
+                          "content_type": "video/mp4",
+                          "url": "https://media.example.com/10225.mp4"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              "replies": 79,
+              "retweets": 2625,
+              "conversation_id": "900000000010216",
+              "author": {
+                "rest_id": "900010215",
+                "name": "Sample text 10203",
+                "screen_name": "sample000010204",
+                "avatar": "https://media.example.com/10214.jpg",
+                "blue_verified": true
+              },
+              "media": {
+                "video": [
+                  {
+                    "media_url_https": "https://media.example.com/10222.jpg",
+                    "variants": [
+                      {
+                        "content_type": "application/x-mpegURL",
+                        "url": "https://media.example.com/10224.m3u8"
+                      },
+                      {
+                        "bitrate": 256000,
+                        "content_type": "video/mp4",
+                        "url": "https://media.example.com/10225.mp4"
+                      }
+                    ],
+                    "aspect_ratio": [16, 9],
+                    "duration": 100700,
+                    "original_info": {
+                      "focus_rects": [],
+                      "height": 2160,
+                      "width": 3840
+                    },
+                    "id": "900000000015235"
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "tweet_id": "900000000010231",
+            "bookmarks": 115,
+            "created_at": "Thu Nov 19 17:00:42 +0000 2026",
+            "favorites": 1210,
+            "text": "Sample text 10235",
+            "lang": "en",
+            "sensitive": false,
+            "source": null,
+            "views": "407332",
+            "quotes": 20,
+            "entities": {
+              "urls": [
+                {
+                  "display_url": "Sample text 10232",
+                  "expanded_url": "https://x.com/sample10124/sample10125/sample00010233",
+                  "url": "https://t.co/sample10234"
+                }
+              ]
+            },
+            "replies": 78,
+            "retweets": 225,
+            "conversation_id": "900000000010231",
+            "media": [],
+            "author": {
+              "rest_id": "900010104",
+              "name": "NASA",
+              "screen_name": "sample8299",
+              "avatar": "https://media.example.com/10094.jpg",
+              "followers_count": 92207032,
+              "blue_verified": true
+            }
+          }
+        ],
+        "next_cursor": "Sample text 15236",
+        "prev_cursor": "Sample text 15237",
+        "status": "ok",
+        "user": {
+          "status": "active",
+          "profile": "NASA",
+          "rest_id": "900010104",
+          "blue_verified": true,
+          "verification_type": {
+            "is_identity_verified": false,
+            "reason": {
+              "description": {
+                "entities": [
+                  {
+                    "from_index": 91,
+                    "ref": {
+                      "url": "https://help.twitter.com/en/sample000000010105/sample00010106",
+                      "url_type": "ExternalUrl"
+                    },
+                    "to_index": 101
+                  }
+                ],
+                "text": "Sample text 10107"
+              },
+              "verified_since_msec": "1249674830941"
+            }
+          },
+          "affiliates": [],
+          "business_account": {
+            "affiliates_count": 85
+          },
+          "avatar": "https://media.example.com/10094.jpg",
+          "header_image": "https://media.example.com/10100",
+          "desc": "Sample text 10096",
+          "name": "NASA",
+          "website": "Sample text 10097",
+          "protected": false,
+          "location": "Sample text 10101",
+          "friends": 115,
+          "sub_count": 92207032,
+          "statuses_count": 74566,
+          "media_count": 28259,
+          "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+          "pinned_tweet_ids_str": null,
+          "id": "900010104"
+        }
+      }
+    }
+  }
+}

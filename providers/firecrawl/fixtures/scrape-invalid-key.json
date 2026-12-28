@@ -1,0 +1,27 @@
+{
+  "operation": "POST api.firecrawl.dev/v2/scrape",
+  "recorded_at": "2026-11-09T02:22:44.395Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://example.com"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "body": {
+      "url": "https://example.com"
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": false,
+      "error": "Unauthorized: Invalid token"
+    }
+  }
+}

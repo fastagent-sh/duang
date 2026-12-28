@@ -1,0 +1,78 @@
+{
+  "operation": "GET api.openalex.org/countries",
+  "recorded_at": "2026-11-12T05:54:11.992Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "search": "switzerland",
+      "per_page": 2
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/countries?search=switzerland&per_page=2"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "meta": {
+        "count": 1,
+        "db_response_time_ms": 2,
+        "page": 1,
+        "per_page": 2,
+        "groups_count": null,
+        "x_query": {
+          "oql": "Sample text 6247",
+          "x_new_oql": "Sample text 6247",
+          "oqo": {
+            "get_rows": "Sample text 6248",
+            "filter_rows": [
+              {
+                "column_id": "text.search",
+                "value": "Sample text 6249",
+                "operator": "Sample text 6242"
+              }
+            ]
+          },
+          "url": "Sample text 6250",
+          "order": "Sample text 6244",
+          "order_default": true
+        },
+        "cost_usd": 0.001
+      },
+      "results": [
+        {
+          "id": "https://openalex.org/countries/CH",
+          "display_name": "Sample text 6251",
+          "country_code": "CH",
+          "alpha_3": "CHE",
+          "description": "Sample text 6252",
+          "ids": {
+            "openalex": "https://example.com/6253",
+            "iso": "https://example.com/6254",
+            "wikidata": "https://example.com/6255",
+            "wikipedia": "https://en.wikipedia.org/wiki/sample06256"
+          },
+          "display_name_alternatives": ["SUI", "Sample text 6257", "CHE"],
+          "relevance_score": 138467.5,
+          "continent": {
+            "id": "https://openalex.org/continents/Q46",
+            "display_name": "Sample text 173"
+          },
+          "is_global_south": false,
+          "works_count": 1877957,
+          "cited_by_count": 65696052,
+          "authors_api_url": "https://example.com/6258",
+          "institutions_api_url": "https://example.com/6259",
+          "works_api_url": "https://example.com/6260",
+          "updated_date": "2026-11-11T06:03:18",
+          "created_date": "2024-02-12T14:29:17"
+        }
+      ],
+      "group_by": []
+    }
+  }
+}

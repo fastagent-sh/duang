@@ -1,0 +1,68 @@
+{
+  "operation": "POST api.tavily.com/search",
+  "recorded_at": "2026-11-09T02:18:54.827Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "solid-state battery breakthroughs",
+      "topic": "news",
+      "time_range": "week",
+      "max_results": 3,
+      "include_answer": true
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.tavily.com/search",
+    "body": {
+      "query": "solid-state battery breakthroughs",
+      "topic": "news",
+      "time_range": "week",
+      "max_results": 3,
+      "include_answer": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "query": "Sample text 13086",
+      "follow_up_questions": null,
+      "answer": "Sample text 13087",
+      "images": [],
+      "results": [
+        {
+          "url": "https://example.com/13088",
+          "title": "Sample text 13089",
+          "content": "Sample text 13090",
+          "score": 0.8646883,
+          "published_date": "Sat, 07 Nov 2026 02:00:00 GMT",
+          "raw_content": null,
+          "id": "3f8ee6-00"
+        },
+        {
+          "url": "https://example.com/13091",
+          "title": "Sample text 13092",
+          "content": "Sample text 13093",
+          "score": 0.846159,
+          "published_date": "Sat, 07 Nov 2026 06:44:01 GMT",
+          "raw_content": null,
+          "id": "8d3d15-01"
+        },
+        {
+          "url": "https://example.com/13094",
+          "title": "Sample text 13095",
+          "content": "Sample text 13096",
+          "score": 0.82895297,
+          "published_date": "Wed, 04 Nov 2026 16:09:30 GMT",
+          "raw_content": null,
+          "id": "4b5b8a-02"
+        }
+      ],
+      "response_time": 1.73,
+      "request_id": "5c1f7ad0-4203-4ed1-902e-b328ff985df4"
+    }
+  }
+}

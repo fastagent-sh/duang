@@ -1,0 +1,33 @@
+{
+  "operation": "GET api.cloro.dev/v1/states",
+  "recorded_at": "2026-11-19T10:51:59.095Z",
+  "input": {
+    "query": {
+      "country": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.cloro.dev/v1/states?country=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "code": "AL",
+        "name": "Sample text 734"
+      },
+      {
+        "code": "AK",
+        "name": "Sample text 735"
+      },
+      {
+        "code": "AZ",
+        "name": "Sample text 736"
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/xiaohongshu/app_v2/get_note_comments",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "note_id": "sample000000000000005390"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/xiaohongshu/app_v2/get_note_comments?note_id=sample000000000000005390",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015731",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:41",
+      "time_stamp": 1795173641,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15732",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15733",
+      "router": "Sample text 15734",
+      "params": {
+        "note_id": "sample000000000000005390"
+      },
+      "data": {
+        "code": 0,
+        "success": true,
+        "data": {
+          "comments": [
+            {
+              "friend_liked_msg": "",
+              "status": -2,
+              "time": 1794628334,
+              "liked": false,
+              "hidden": false,
+              "downvoted": false,
+              "show_type": "common",
+              "show_tags": [],
+              "note_id": "sample000000000000005390",
+              "sub_comments": [],
+              "score": 0,
+              "like_count": 0,
+              "collected": false,
+              "translation_strategy": 9,
+              "comment_type": 0,
+              "user": {
+                "userid": "sample0005382",
+                "original_name": "Sample text 15735",
+                "images": "https://example.com/15736",
+                "nickname": "Sample text 5383",
+                "red_id": "90000000171",
+                "level": {
+                  "image": ""
+                },
+                "ai_agent": false,
+                "current_user": "false",
+                "additional_tags": {}
+              },
+              "hash_tags": [
+                {
+                  "disable_jump": false,
+                  "name": "Sample text 5385",
+                  "type": "Sample text 5387",
+                  "link": "Sample text 15737"
+                }
+              ],
+              "share_strategy": 0,
+              "ip_location": "Sample text 2805",
+              "track_id": "sample0000000000000005389",
+              "relatable_to_note": false,
+              "at_users": [],
+              "biz_label": {
+                "product_review": false,
+                "group_invite": "false",
+                "rich_text": "true"
+              },
+              "show_tags_v2": [],
+              "id": "sample000000000000005388",
+              "invalid": false,
+              "content": "Sample text 5391",
+              "sub_comment_count": 0
+            },
+            {
+              "friend_liked_msg": "",
+              "liked": false,
+              "status": 0,
+              "time": 1793782623,
+              "hidden": false,
+              "downvoted": false,
+              "show_type": "common",
+              "show_tags": [],
+              "note_id": "sample000000000000005390",
+              "like_count": 1,
+              "score": 0,
+              "collected": false,
+              "sub_comments": [],
+              "translation_strategy": 10,
+              "comment_type": 2,
+              "user": {
+                "red_id": "90000000173",
+                "original_name": "Sample text 15738",
+                "userid": "sample0005398",
+                "nickname": "Sample text 5399",
+                "ai_agent": false,
+                "level": {
+                  "image": ""
+                },
+                "images": "https://example.com/15739",
+                "current_user": "false",
+                "additional_tags": {}
+              },
+              "id": "sample000000000000005392",
+              "share_strategy": 0,
+              "biz_label": {
+                "product_review": false,
+                "group_invite": "false",
+                "rich_text": "Sample text 5396"
+              },
+              "ip_location": "Sample text 2805",
+              "relatable_to_note": false,
+              "at_users": [],
+              "track_id": "sample0000000000000005389",
+              "show_tags_v2": [],
+              "pictures": [
+                {
+                  "height": 1811,
+                  "box_h": 160,
+                  "meme_package": {
+                    "height": 1080,
+                    "width": 801,
+                    "image_url": "https://media.example.com/5395"
+                  },
+                  "file_id": "",
+                  "box_w": 120,
+                  "width": 1344,
+                  "origin_url": "https://example.com/15740",
+                  "url": "https://example.com/15741"
+                }
+              ],
+              "media_source_type": 0,
+              "invalid": false,
+              "content": "",
+              "sub_comment_count": 0
+            }
+          ],
+          "cursor": "{\"contextId\":\"sample00000000000000000000015742\",\"cursor\":\"Sample text 5409\",\"index\":2,\"pageArea\":\"ALL\"}",
+          "comment_count_l1": 31,
+          "all_sort_strategies": [
+            {
+              "type": "default",
+              "optional_name": "Sample text 14181",
+              "suffix_name": ""
+            },
+            {
+              "type": "latest_v2",
+              "optional_name": "Sample text 15743",
+              "suffix_name": ""
+            }
+          ],
+          "comment_count": 31,
+          "user_id": "sample0005407",
+          "current_sort_strategy": "Sample text 5406",
+          "page_context": "{\"highlight\":[\"Sample text 5385\"],\"exposed_l1_ids\":\"sample000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005405\"}",
+          "has_more": true
+        },
+        "msg": "",
+        "debug_id": "sample15744",
+        "debug_info": "Sample text 15745"
+      }
+    }
+  }
+}

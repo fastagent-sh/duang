@@ -1,0 +1,45 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/google/search",
+  "recorded_at": "2026-11-17T02:00:49.805Z",
+  "cut_from": {
+    "results": 10
+  },
+  "input": {
+    "query": {
+      "query": "cloudflare workers"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/google/search?query=cloudflare+workers"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_remaining": 67,
+      "credits_charged": 1,
+      "results": [
+        {
+          "title": "Sample text 760",
+          "url": "https://example.com/6197",
+          "description": "Sample text 8381"
+        },
+        {
+          "title": "Sample text 763",
+          "url": "https://example.com/764",
+          "description": "Sample text 8382"
+        },
+        {
+          "title": "Sample text 768",
+          "url": "https://example.com/8383",
+          "description": "Sample text 8384"
+        }
+      ],
+      "next_page": 2
+    }
+  }
+}

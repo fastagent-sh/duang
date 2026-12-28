@@ -1,0 +1,47 @@
+{
+  "operation": "GET api.frankfurter.dev/v1/{range}",
+  "recorded_at": "2026-12-10T04:24:58.515Z",
+  "input": {
+    "path": {
+      "range": "2026-12-01..2026-12-05"
+    },
+    "query": {
+      "base": "USD",
+      "symbols": "EUR,GBP"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.frankfurter.dev/v1/2026-12-01..2026-12-05?base=USD&symbols=EUR%2CGBP"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "amount": 1,
+      "base": "USD",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-04",
+      "rates": {
+        "2026-12-01": {
+          "EUR": 0.91684,
+          "GBP": 0.76596
+        },
+        "2026-12-02": {
+          "EUR": 0.92115,
+          "GBP": 0.7681
+        },
+        "2026-12-03": {
+          "EUR": 0.92362,
+          "GBP": 0.7703
+        },
+        "2026-12-04": {
+          "EUR": 0.92584,
+          "GBP": 0.77227
+        }
+      }
+    }
+  }
+}

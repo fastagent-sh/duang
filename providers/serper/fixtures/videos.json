@@ -1,0 +1,73 @@
+{
+  "operation": "POST google.serper.dev/videos",
+  "recorded_at": "2026-11-16T15:20:27.016Z",
+  "cut_from": {
+    "videos": 10
+  },
+  "input": {
+    "body": {
+      "q": "how to make sourdough bread"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/videos",
+    "body": {
+      "q": "how to make sourdough bread"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 12905",
+        "type": "videos",
+        "num": 10,
+        "page": 1,
+        "engine": "Sample text 1224"
+      },
+      "videos": [
+        {
+          "title": "Sample text 12906",
+          "link": "https://www.youtube.com/watch?v=sample12907",
+          "snippet": "Sample text 12908",
+          "imageUrl": "https://media.example.com/12909",
+          "videoUrl": "https://media.example.com/12910",
+          "duration": "12:48",
+          "source": "Sample text 1439",
+          "channel": "Sample text 12911",
+          "date": "Sample text 12912",
+          "position": 1
+        },
+        {
+          "title": "Sample text 12913",
+          "link": "https://www.youtube.com/watch?v=sample12914",
+          "snippet": "Sample text 12915",
+          "imageUrl": "https://media.example.com/12916",
+          "videoUrl": "https://media.example.com/12917",
+          "duration": "17:42",
+          "source": "Sample text 1439",
+          "channel": "Sample text 12918",
+          "date": "Sample text 12919",
+          "position": 2
+        },
+        {
+          "title": "Sample text 12920",
+          "link": "https://www.youtube.com/sample12650/sample12921",
+          "snippet": "Sample text 12654",
+          "imageUrl": "https://media.example.com/12922",
+          "videoUrl": "https://media.example.com/12923",
+          "duration": "1:30",
+          "source": "Sample text 1439",
+          "channel": "Sample text 12924",
+          "date": "Sample text 12925",
+          "position": 3
+        }
+      ],
+      "credits": 1
+    }
+  }
+}

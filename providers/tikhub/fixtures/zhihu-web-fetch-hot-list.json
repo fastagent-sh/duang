@@ -1,0 +1,235 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/zhihu/web/fetch_hot_list",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "limit": "10"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/zhihu/web/fetch_hot_list?limit=10",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015935",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:00:54",
+      "time_stamp": 1795172454,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15936",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15937",
+      "router": "Sample text 15938",
+      "params": {
+        "limit": "10"
+      },
+      "data": {
+        "data": [
+          {
+            "type": "hot_list_feed",
+            "style_type": "1",
+            "id": "sample0000000015939",
+            "card_id": "sample000000000015940",
+            "card_label": {
+              "type": "boiling",
+              "icon": "https://media.example.com/15941.png",
+              "night_icon": "https://media.example.com/15942.png"
+            },
+            "target": {
+              "id": 900000000015943,
+              "title": "Sample text 15944",
+              "url": "https://api.zhihu.com/questions/900000000015945",
+              "type": "question",
+              "created": 1795105953,
+              "answer_count": 188,
+              "follower_count": 534,
+              "author": {
+                "type": "people",
+                "user_type": "people",
+                "id": "0",
+                "url_token": "",
+                "url": "",
+                "name": "Sample text 15946",
+                "headline": "",
+                "avatar_url": "https://media.example.com/15947.jpg"
+              },
+              "bound_topic_ids": [900015948, 900015949],
+              "comment_count": 0,
+              "is_following": false,
+              "excerpt": "Sample text 15950"
+            },
+            "attached_info": "Sample text 15951",
+            "detail_text": "Sample text 15952",
+            "trend": 0,
+            "debut": false,
+            "children": [
+              {
+                "type": "answer",
+                "thumbnail": "https://media.example.com/15953.png"
+              }
+            ]
+          },
+          {
+            "type": "hot_list_feed",
+            "style_type": "1",
+            "id": "sample0000000015954",
+            "card_id": "sample000000000015955",
+            "card_label": {
+              "type": "boiling",
+              "icon": "https://media.example.com/15941.png",
+              "night_icon": "https://media.example.com/15942.png"
+            },
+            "target": {
+              "id": 900000000015956,
+              "title": "Sample text 15957",
+              "url": "https://api.zhihu.com/questions/900000000015958",
+              "type": "question",
+              "created": 1795091877,
+              "answer_count": 327,
+              "follower_count": 915,
+              "author": {
+                "type": "people",
+                "user_type": "people",
+                "id": "0",
+                "url_token": "",
+                "url": "",
+                "name": "Sample text 15946",
+                "headline": "",
+                "avatar_url": "https://media.example.com/15947.jpg"
+              },
+              "bound_topic_ids": [215, 400],
+              "comment_count": 0,
+              "is_following": false,
+              "excerpt": "Sample text 15959"
+            },
+            "attached_info": "Sample text 15960",
+            "detail_text": "Sample text 15961",
+            "trend": 0,
+            "debut": false,
+            "children": [
+              {
+                "type": "answer",
+                "thumbnail": "https://media.example.com/15962.png"
+              }
+            ]
+          },
+          {
+            "type": "hot_list_feed",
+            "style_type": "1",
+            "id": "sample0000000015963",
+            "card_id": "sample000000000015964",
+            "target": {
+              "id": 900000000015965,
+              "title": "Sample text 15966",
+              "url": "https://api.zhihu.com/questions/900000000015967",
+              "type": "question",
+              "created": 1795093589,
+              "answer_count": 69,
+              "follower_count": 84,
+              "author": {
+                "type": "people",
+                "user_type": "people",
+                "id": "0",
+                "url_token": "",
+                "url": "",
+                "name": "Sample text 15946",
+                "headline": "",
+                "avatar_url": "https://media.example.com/15947.jpg"
+              },
+              "bound_topic_ids": [],
+              "comment_count": 0,
+              "is_following": false,
+              "excerpt": "Sample text 15968"
+            },
+            "attached_info": "Sample text 15969",
+            "detail_text": "Sample text 15970",
+            "trend": 0,
+            "debut": false,
+            "children": [
+              {
+                "type": "answer",
+                "thumbnail": "https://media.example.com/15971.jpg"
+              }
+            ]
+          }
+        ],
+        "paging": {
+          "is_end": true,
+          "is_start": false,
+          "next": "",
+          "previous": "",
+          "totals": 0
+        },
+        "kanshan": {
+          "image_url": "https://media.example.com/15972.png",
+          "guide_text": "Sample text 15973",
+          "query": "Sample text 15974"
+        },
+        "fresh_text": "Sample text 15975",
+        "display_num": 15,
+        "display_first": true,
+        "fb_bill_main_rise": 0,
+        "head_zone": {
+          "type": "billboard_lantern",
+          "data": [
+            {
+              "id": "900000000015976",
+              "link_url": "https://www.zhihu.com/sample15977/sample00000000000000000000015978",
+              "title": "Sample text 15979",
+              "source_type": 0,
+              "attached_info": "Sample text 15980",
+              "tag": "Sample text 15981",
+              "tag_bg_color": "Sample text 15982"
+            },
+            {
+              "id": "900000000015983",
+              "link_url": "https://www.zhihu.com/sample15984/sample0000000000015985",
+              "title": "Sample text 15986",
+              "source_type": 0,
+              "attached_info": "Sample text 15987",
+              "tag": "Sample text 15988",
+              "tag_bg_color": "Sample text 15989"
+            }
+          ]
+        },
+        "head_zones": [
+          {
+            "type": "billboard_lantern",
+            "data": [
+              {
+                "id": "900000000015976",
+                "link_url": "https://www.zhihu.com/sample15977/sample00000000000000000000015978",
+                "title": "Sample text 15979",
+                "source_type": 0,
+                "attached_info": "Sample text 15980",
+                "tag": "Sample text 15981",
+                "tag_bg_color": "Sample text 15982"
+              },
+              {
+                "id": "900000000015983",
+                "link_url": "https://www.zhihu.com/sample15984/sample0000000000015985",
+                "title": "Sample text 15986",
+                "source_type": 0,
+                "attached_info": "Sample text 15987",
+                "tag": "Sample text 15988",
+                "tag_bg_color": "Sample text 15989"
+              }
+            ]
+          }
+        ],
+        "prefer_hot_topics_top_card": false
+      }
+    }
+  }
+}

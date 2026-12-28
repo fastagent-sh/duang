@@ -1,0 +1,35 @@
+{
+  "operation": "POST api.vaquill.ai/api/v1/us/statutes/count",
+  "recorded_at": "2026-11-20T06:32:59.778Z",
+  "input": {
+    "body": {
+      "corpusType": "USC",
+      "titleNumber": 15
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.vaquill.ai/api/v1/us/statutes/count",
+    "body": {
+      "corpusType": "USC",
+      "titleNumber": 15
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "count": 2702,
+      "isExact": true,
+      "scope": {
+        "corpusType": ["USC"],
+        "titleNumber": 15,
+        "countBasis": "Sample text 16145"
+      },
+      "processingTimeMs": 1197.8,
+      "creditsConsumed": 1
+    }
+  }
+}

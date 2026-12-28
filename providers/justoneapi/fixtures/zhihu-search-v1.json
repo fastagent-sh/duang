@@ -1,0 +1,967 @@
+{
+  "operation": "GET api.justoneapi.com/api/zhihu/search/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "keyword": "人工智能"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/zhihu/search/v1?keyword=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "paging": {
+          "is_end": false,
+          "next": "https://api.zhihu.com/search_v3?advert_count=0&correction=1&filter_fields=&gk_version=gz-gaokao&lc_idx=0&limit=20&offset=20&q=%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&search_hash_id=9729f1c9ed223939a809383ac6d49bc6&search_source=Normal&show_all_topics=0&sort=&t=general&time_interval=&vertical=&vertical_info=0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C2%2C0%2C0"
+        },
+        "data": [
+          {
+            "type": "gaokao",
+            "highlight": {},
+            "object": {
+              "type": "major",
+              "major_info": {
+                "name": "Sample text 5804",
+                "id": "sample000000000000000000000000005805",
+                "degree": ["Sample text 5806"],
+                "genre": ["Sample text 5807"],
+                "years": ["Sample text 5808"],
+                "classification": "Sample text 5809",
+                "top_area": "",
+                "top_industry": "",
+                "top_position": "",
+                "avg_salary": 0,
+                "topic_id": "90005810",
+                "top_majors": [
+                  {
+                    "name": "Sample text 5811"
+                  },
+                  {
+                    "name": "Sample text 5812"
+                  }
+                ],
+                "discussions": {
+                  "contents": [
+                    {
+                      "id": "sample5813",
+                      "name": "Sample text 5814",
+                      "items": [
+                        {
+                          "type": "search_result",
+                          "highlight": {
+                            "description": "Sample text 5815",
+                            "title": "Sample text 5816"
+                          },
+                          "object": {
+                            "id": "900000000005817",
+                            "type": "answer",
+                            "excerpt": "Sample text 5815",
+                            "url": "https://api.zhihu.com/sample5818/900000000005817",
+                            "voteup_count": 21,
+                            "comment_count": 5,
+                            "favorites_count": 13,
+                            "created_time": 1767749630,
+                            "updated_time": 1767749680,
+                            "content": "Sample text 5819",
+                            "thumbnail_info": {
+                              "count": 0,
+                              "thumbnails": [],
+                              "type": "thumbnail_info",
+                              "total_count": 0
+                            },
+                            "relationship": {
+                              "voting": 0,
+                              "is_author": false,
+                              "is_thanked": false,
+                              "is_nothelp": false,
+                              "following_upvoter": [],
+                              "following_upvoter_count": 0,
+                              "following_collect": [],
+                              "following_collect_count": 0,
+                              "high_level_creator": [],
+                              "high_level_creator_count": 0,
+                              "is_following": false
+                            },
+                            "question": {
+                              "id": "900005820",
+                              "type": "question",
+                              "name": "Sample text 5816",
+                              "url": "https://api.zhihu.com/questions/900005820",
+                              "answer_count": 0,
+                              "follow_count": 0,
+                              "attached_info_bytes": ""
+                            },
+                            "author": {
+                              "id": "sample0005821",
+                              "url_token": "Sample text 5822",
+                              "name": "Sample text 5823",
+                              "headline": "Sample text 5824",
+                              "gender": 1,
+                              "is_followed": false,
+                              "is_following": false,
+                              "user_type": "people",
+                              "url": "https://example.com/5825",
+                              "type": "people",
+                              "avatar_url": "https://media.example.com/5826.jpg",
+                              "badge": [],
+                              "authority_info": null,
+                              "voteup_count": 24,
+                              "follower_count": 6,
+                              "badge_v2": {
+                                "title": "",
+                                "merged_badges": [],
+                                "detail_badges": [],
+                                "icon": "",
+                                "night_icon": ""
+                              },
+                              "badge_v2_string": "{\"title\":\"\",\"merged_badges\":[],\"detail_badges\":null,\"icon\":\"\",\"night_icon\":\"\"}",
+                              "topic_bayes_map": null,
+                              "topic_map": {},
+                              "verify_bayes": ""
+                            },
+                            "is_anonymous": false,
+                            "is_zhi_plus": false,
+                            "is_zhi_plus_content": false,
+                            "extra": "",
+                            "health_tag": "",
+                            "answer_type": "normal",
+                            "sub_content_type": "",
+                            "settings": {
+                              "table_of_contents": {
+                                "enabled": false
+                              }
+                            },
+                            "attached_info_bytes": "Sample text 5827",
+                            "biz_encoded_params": "Sample text 5828",
+                            "answer_count": 43,
+                            "visits_count": 333044,
+                            "description": "",
+                            "title": "Sample text 5829",
+                            "native": 0
+                          },
+                          "hit_labels": null
+                        },
+                        {
+                          "type": "search_result",
+                          "highlight": {
+                            "description": "Sample text 5830",
+                            "title": "Sample text 5831"
+                          },
+                          "object": {
+                            "id": "900000000005832",
+                            "type": "answer",
+                            "excerpt": "Sample text 5830",
+                            "url": "https://api.zhihu.com/sample5818/900000000005832",
+                            "voteup_count": 92,
+                            "comment_count": 19,
+                            "favorites_count": 81,
+                            "created_time": 1793201646,
+                            "updated_time": 1793202303,
+                            "content": "Sample text 5833",
+                            "thumbnail_info": {
+                              "count": 0,
+                              "thumbnails": [],
+                              "type": "thumbnail_info",
+                              "total_count": 0
+                            },
+                            "relationship": {
+                              "voting": 0,
+                              "is_author": false,
+                              "is_thanked": false,
+                              "is_nothelp": false,
+                              "following_upvoter": [],
+                              "following_upvoter_count": 0,
+                              "following_collect": [],
+                              "following_collect_count": 0,
+                              "high_level_creator": [],
+                              "high_level_creator_count": 0,
+                              "is_following": false
+                            },
+                            "question": {
+                              "id": "90005834",
+                              "type": "question",
+                              "name": "Sample text 5831",
+                              "url": "https://api.zhihu.com/questions/90005834",
+                              "answer_count": 0,
+                              "follow_count": 0,
+                              "attached_info_bytes": ""
+                            },
+                            "author": {
+                              "id": "sample0005835",
+                              "url_token": "Sample text 5836",
+                              "name": "Sample text 5837",
+                              "headline": "",
+                              "gender": 0,
+                              "is_followed": false,
+                              "is_following": false,
+                              "user_type": "people",
+                              "url": "https://example.com/5838",
+                              "type": "people",
+                              "avatar_url": "https://media.example.com/5839.jpg",
+                              "badge": [],
+                              "authority_info": null,
+                              "voteup_count": 3642,
+                              "follower_count": 38,
+                              "badge_v2": {
+                                "title": "",
+                                "merged_badges": [],
+                                "detail_badges": [],
+                                "icon": "",
+                                "night_icon": ""
+                              },
+                              "badge_v2_string": "{\"title\":\"\",\"merged_badges\":[],\"detail_badges\":null,\"icon\":\"\",\"night_icon\":\"\"}",
+                              "topic_bayes_map": null,
+                              "topic_map": {},
+                              "verify_bayes": ""
+                            },
+                            "is_anonymous": false,
+                            "is_zhi_plus": false,
+                            "is_zhi_plus_content": false,
+                            "extra": "",
+                            "health_tag": "",
+                            "answer_type": "normal",
+                            "sub_content_type": "",
+                            "settings": {
+                              "table_of_contents": {
+                                "enabled": false
+                              }
+                            },
+                            "attached_info_bytes": "Sample text 5840",
+                            "biz_encoded_params": "Sample text 5828",
+                            "answer_count": 87,
+                            "visits_count": 216783,
+                            "description": "Sample text 5841",
+                            "title": "Sample text 5842",
+                            "native": 0
+                          },
+                          "hit_labels": null
+                        }
+                      ],
+                      "has_more": false
+                    },
+                    {
+                      "id": "sample5843",
+                      "name": "Sample text 5844",
+                      "items": [
+                        {
+                          "type": "search_result",
+                          "highlight": {
+                            "description": "Sample text 5845",
+                            "title": "Sample text 5846"
+                          },
+                          "object": {
+                            "id": "900000000005847",
+                            "type": "answer",
+                            "excerpt": "Sample text 5845",
+                            "url": "https://api.zhihu.com/sample5818/900000000005847",
+                            "voteup_count": 5,
+                            "comment_count": 1,
+                            "favorites_count": 2,
+                            "created_time": 1785062022,
+                            "updated_time": 1785063155,
+                            "content": "Sample text 5848",
+                            "thumbnail_info": {
+                              "count": 0,
+                              "thumbnails": [],
+                              "type": "thumbnail_info",
+                              "total_count": 0
+                            },
+                            "relationship": {
+                              "voting": 0,
+                              "is_author": false,
+                              "is_thanked": false,
+                              "is_nothelp": false,
+                              "following_upvoter": [],
+                              "following_upvoter_count": 0,
+                              "following_collect": [],
+                              "following_collect_count": 0,
+                              "high_level_creator": [],
+                              "high_level_creator_count": 0,
+                              "is_following": false
+                            },
+                            "question": {
+                              "id": "900000000005849",
+                              "type": "question",
+                              "name": "Sample text 5846",
+                              "url": "https://api.zhihu.com/questions/900000000005849",
+                              "answer_count": 0,
+                              "follow_count": 0,
+                              "attached_info_bytes": ""
+                            },
+                            "author": {
+                              "id": "sample0005850",
+                              "url_token": "Sample text 5851",
+                              "name": "Sample text 5851",
+                              "headline": "Sample text 5852",
+                              "gender": -1,
+                              "is_followed": false,
+                              "is_following": false,
+                              "user_type": "people",
+                              "url": "https://example.com/5853",
+                              "type": "people",
+                              "avatar_url": "https://media.example.com/5854.jpg",
+                              "badge": [],
+                              "authority_info": null,
+                              "voteup_count": 5536,
+                              "follower_count": 1538,
+                              "badge_v2": {
+                                "title": "",
+                                "merged_badges": [],
+                                "detail_badges": [],
+                                "icon": "",
+                                "night_icon": ""
+                              },
+                              "badge_v2_string": "{\"title\":\"\",\"merged_badges\":[],\"detail_badges\":null,\"icon\":\"\",\"night_icon\":\"\"}",
+                              "topic_bayes_map": null,
+                              "topic_map": {},
+                              "verify_bayes": ""
+                            },
+                            "is_anonymous": false,
+                            "is_zhi_plus": false,
+                            "is_zhi_plus_content": false,
+                            "extra": "",
+                            "health_tag": "",
+                            "answer_type": "normal",
+                            "sub_content_type": "",
+                            "settings": {
+                              "table_of_contents": {
+                                "enabled": false
+                              }
+                            },
+                            "attached_info_bytes": "Sample text 5855",
+                            "biz_encoded_params": "Sample text 5828",
+                            "answer_count": 3,
+                            "visits_count": 728,
+                            "description": "Sample text 5856",
+                            "title": "Sample text 5857",
+                            "native": 0
+                          },
+                          "hit_labels": null
+                        },
+                        {
+                          "type": "search_result",
+                          "highlight": {
+                            "description": "Sample text 5858",
+                            "title": "Sample text 5859"
+                          },
+                          "object": {
+                            "id": "900000000005860",
+                            "type": "answer",
+                            "excerpt": "Sample text 5858",
+                            "url": "https://api.zhihu.com/sample5818/900000000005860",
+                            "voteup_count": 11,
+                            "comment_count": 5,
+                            "favorites_count": 9,
+                            "created_time": 1782983031,
+                            "updated_time": 1782983031,
+                            "content": "Sample text 5861",
+                            "thumbnail_info": {
+                              "count": 0,
+                              "thumbnails": [],
+                              "type": "thumbnail_info",
+                              "total_count": 0
+                            },
+                            "relationship": {
+                              "voting": 0,
+                              "is_author": false,
+                              "is_thanked": false,
+                              "is_nothelp": false,
+                              "following_upvoter": [],
+                              "following_upvoter_count": 0,
+                              "following_collect": [],
+                              "following_collect_count": 0,
+                              "high_level_creator": [],
+                              "high_level_creator_count": 0,
+                              "is_following": false
+                            },
+                            "question": {
+                              "id": "900000000005862",
+                              "type": "question",
+                              "name": "Sample text 5859",
+                              "url": "https://api.zhihu.com/questions/900000000005862",
+                              "answer_count": 0,
+                              "follow_count": 0,
+                              "attached_info_bytes": ""
+                            },
+                            "author": {
+                              "id": "sample0005863",
+                              "url_token": "Sample text 5864",
+                              "name": "Sample text 5865",
+                              "headline": "Sample text 5866",
+                              "gender": -1,
+                              "is_followed": false,
+                              "is_following": false,
+                              "user_type": "people",
+                              "url": "https://example.com/5867",
+                              "type": "people",
+                              "avatar_url": "https://media.example.com/5868.jpg",
+                              "badge": [],
+                              "authority_info": null,
+                              "voteup_count": 1781,
+                              "follower_count": 165,
+                              "badge_v2": {
+                                "title": "",
+                                "merged_badges": [],
+                                "detail_badges": [],
+                                "icon": "",
+                                "night_icon": ""
+                              },
+                              "badge_v2_string": "{\"title\":\"\",\"merged_badges\":[],\"detail_badges\":null,\"icon\":\"\",\"night_icon\":\"\"}",
+                              "topic_bayes_map": null,
+                              "topic_map": {},
+                              "verify_bayes": ""
+                            },
+                            "is_anonymous": false,
+                            "is_zhi_plus": false,
+                            "is_zhi_plus_content": false,
+                            "extra": "",
+                            "health_tag": "",
+                            "answer_type": "normal",
+                            "sub_content_type": "",
+                            "settings": {
+                              "table_of_contents": {
+                                "enabled": false
+                              }
+                            },
+                            "attached_info_bytes": "Sample text 5869",
+                            "biz_encoded_params": "Sample text 5828",
+                            "answer_count": 9,
+                            "visits_count": 2069,
+                            "description": "Sample text 5870",
+                            "title": "Sample text 5871",
+                            "native": 0
+                          },
+                          "hit_labels": null
+                        }
+                      ],
+                      "has_more": false
+                    }
+                  ],
+                  "default_tab_id": "sample5813"
+                }
+              },
+              "attached_info_bytes": "Sample text 5872"
+            },
+            "hit_labels": null,
+            "index": 0,
+            "id": "sample000000000000000000000000005805"
+          },
+          {
+            "type": "hot_timing",
+            "highlight": null,
+            "object": {
+              "title": "",
+              "type": "hot_timing",
+              "image_url": "",
+              "redirect_url": "",
+              "background_color": "",
+              "campaign_type": "normal",
+              "icon_title": "Sample text 5873",
+              "expert": "",
+              "has_more": true,
+              "content_items": [
+                {
+                  "object": {
+                    "id": "900000000005874",
+                    "title": "Sample text 5875",
+                    "type": "article",
+                    "url": "https://api.zhihu.com/articles/900000000005874",
+                    "excerpt": "Sample text 5876",
+                    "voteup_count": 62,
+                    "comment_count": 8,
+                    "zfav_count": 0,
+                    "created_time": 1795156124,
+                    "updated_time": 1795156129,
+                    "content": "Sample text 5877",
+                    "thumbnail_info": {
+                      "count": 2,
+                      "thumbnails": [
+                        {
+                          "data_url": "",
+                          "url": "https://media.example.com/5878.jpg",
+                          "type": "image",
+                          "width": 900,
+                          "height": 1161
+                        },
+                        {
+                          "data_url": "",
+                          "url": "https://media.example.com/5879.jpg",
+                          "type": "image",
+                          "width": 400,
+                          "height": 400
+                        }
+                      ],
+                      "type": "thumbnail_info",
+                      "total_count": 2
+                    },
+                    "author": {
+                      "id": "sample0005880",
+                      "url_token": "Sample text 5881",
+                      "name": "Sample text 5882",
+                      "headline": "Sample text 5883",
+                      "gender": 0,
+                      "is_followed": false,
+                      "is_following": false,
+                      "user_type": "people",
+                      "url": "https://example.com/5884",
+                      "type": "people",
+                      "avatar_url": "https://media.example.com/5885.jpg",
+                      "badge": [
+                        {
+                          "type": "best_answerer",
+                          "description": "Sample text 5886",
+                          "topics": [
+                            {
+                              "id": "90000195",
+                              "name": "Sample text 5887",
+                              "introduction": "Sample text 5888",
+                              "excerpt": "Sample text 5888",
+                              "type": "topic",
+                              "url": "https://example.com/5889",
+                              "avatar_url": "https://media.example.com/5890.jpg"
+                            },
+                            {
+                              "id": "90000196",
+                              "name": "Sample text 5891",
+                              "introduction": "Sample text 5892",
+                              "excerpt": "Sample text 5892",
+                              "type": "topic",
+                              "url": "https://example.com/5893",
+                              "avatar_url": "https://media.example.com/5894.jpg"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "identity",
+                          "description": "Sample text 5895",
+                          "topics": []
+                        }
+                      ],
+                      "authority_info": null,
+                      "voteup_count": 6351178,
+                      "follower_count": 901953,
+                      "badge_v2": {
+                        "title": "Sample text 5896",
+                        "merged_badges": [
+                          {
+                            "type": "best",
+                            "detail_type": "best",
+                            "title": "Sample text 5897",
+                            "description": "Sample text 5898",
+                            "url": "https://example.com/5899",
+                            "sources": [],
+                            "icon": "",
+                            "night_icon": ""
+                          }
+                        ],
+                        "detail_badges": [
+                          {
+                            "type": "reward",
+                            "detail_type": "zhihu_yearly_answerer",
+                            "title": "Sample text 5897",
+                            "description": "Sample text 5898",
+                            "url": "https://example.com/5899",
+                            "sources": [
+                              {
+                                "id": "90005900",
+                                "type": "year",
+                                "url": "",
+                                "name": "",
+                                "avatar_path": "",
+                                "avatar_url": "",
+                                "description": "",
+                                "priority": 2023
+                              }
+                            ],
+                            "icon": "https://example.com/5901",
+                            "night_icon": "https://example.com/5902"
+                          },
+                          {
+                            "type": "best",
+                            "detail_type": "best_answerer",
+                            "title": "Sample text 5903",
+                            "description": "Sample text 5904",
+                            "url": "https://example.com/5905",
+                            "sources": [
+                              {
+                                "id": "90000198",
+                                "type": "topic",
+                                "url": "https://example.com/5906",
+                                "name": "Sample text 5907",
+                                "avatar_path": "Sample text 5908",
+                                "avatar_url": "https://media.example.com/5909.jpg",
+                                "description": "",
+                                "priority": 0
+                              },
+                              {
+                                "id": "90000196",
+                                "type": "topic",
+                                "url": "https://example.com/5910",
+                                "name": "Sample text 5891",
+                                "avatar_path": "Sample text 5911",
+                                "avatar_url": "https://media.example.com/5912.jpg",
+                                "description": "",
+                                "priority": 0
+                              }
+                            ],
+                            "icon": "https://example.com/5902",
+                            "night_icon": "https://example.com/5901"
+                          }
+                        ],
+                        "icon": "https://example.com/5901",
+                        "night_icon": "https://example.com/5913"
+                      },
+                      "old_badges": [
+                        {
+                          "type": "best_answerer",
+                          "description": "Sample text 5914",
+                          "topics": [
+                            {
+                              "id": "90000198",
+                              "type": "topic",
+                              "url": "https://example.com/5906",
+                              "name": "Sample text 5907",
+                              "avatar_url": "https://media.example.com/5909.jpg"
+                            },
+                            {
+                              "id": "90000196",
+                              "type": "topic",
+                              "url": "https://example.com/5910",
+                              "name": "Sample text 5891",
+                              "avatar_url": "https://media.example.com/5912.jpg"
+                            }
+                          ]
+                        }
+                      ],
+                      "badge_v2_string": "{\"title\":\"Sample text 5896\",\"merged_badges\":[{\"type\":\"best\",\"detail_type\":\"best\",\"title\":\"Sample text 5897\",\"description\":\"Sample text 5896\",\"url\":\"https://www.zhihu.com/question/900005915\",\"sources\":null,\"icon\":\"\",\"night_icon\":\"\",\"badge_status\":\"passed\"}],\"detail_badges\":[{\"type\":\"reward\",\"detail_type\":\"zhihu_yearly_answerer\",\"title\":\"Sample text 5897\",\"description\":\"Sample text 5896\",\"url\":\"https://www.zhihu.com/question/900005915\",\"sources\":[{\"id\":\"90005916\",\"token\":\"\",\"type\":\"year\",\"url\":\"\",\"name\":\"\",\"avatar_path\":\"\",\"avatar_url\":\"\",\"description\":\"\",\"priority\":2023}],\"icon\":\"https://media.example.com/5917.png\",\"night_icon\":\"https://media.example.com/5918.png\",\"badge_status\":\"passed\"},{\"type\":\"best\",\"detail_type\":\"best_answerer\",\"title\":\"Sample text 5903\",\"description\":\"Sample text 5919\",\"url\":\"https://www.zhihu.com/question/90005920\",\"sources\":[{\"id\":\"90000198\",\"token\":\"90000198\",\"type\":\"topic\",\"url\":\"https://www.zhihu.com/sample5921/90000198\",\"name\":\"Sample text 5907\",\"avatar_path\":\"Sample text 5908\",\"avatar_url\":\"https://media.example.com/5922.jpg\",\"description\":\"\",\"priority\":0},{\"id\":\"90000196\",\"token\":\"90000196\",\"type\":\"topic\",\"url\":\"https://www.zhihu.com/sample5921/90000196\",\"name\":\"Sample text 5891\",\"avatar_path\":\"Sample text 5911\",\"avatar_url\":\"https://media.example.com/5923.jpg\",\"description\":\"\",\"priority\":0},{\"id\":\"90000195\",\"token\":\"90000195\",\"type\":\"topic\",\"url\":\"https://www.zhihu.com/sample5921/90000195\",\"name\":\"Sample text 5887\",\"avatar_path\":\"Sample text 5924\",\"avatar_url\":\"https://media.example.com/5925.jpg\",\"description\":\"\",\"priority\":0}],\"icon\":\"https://media.example.com/5918.png\",\"night_icon\":\"https://media.example.com/5917.png\",\"badge_status\":\"passed\"},{\"type\":\"reward\",\"detail_type\":\"super_activity\",\"title\":\"Sample text 5926\",\"description\":\"Sample text 5927\",\"url\":\"\",\"sources\":[{\"id\":\"90005928\",\"token\":\"\",\"type\":\"content_potential_category\",\"url\":\"\",\"name\":\"Sample text 5929\",\"avatar_path\":\"\",\"avatar_url\":\"\",\"description\":\"\",\"priority\":27}],\"icon\":\"https://media.example.com/5917.png\",\"night_icon\":\"https://media.example.com/5918.png\",\"badge_status\":\"passed\"}],\"icon\":\"https://media.example.com/5917.png\",\"night_icon\":\"https://media.example.com/5930.png\"}",
+                      "topic_bayes_map": null,
+                      "topic_map": {
+                        "Sample text 5887": "Sample text 5887",
+                        "Sample text 5907": "Sample text 5907",
+                        "Sample text 5891": "Sample text 5891"
+                      },
+                      "verify_bayes": ""
+                    },
+                    "voting": 0,
+                    "relationship": {
+                      "is_voted": false,
+                      "is_author": false,
+                      "following_upvoter": [],
+                      "following_upvoter_count": 0,
+                      "following_collect": [],
+                      "following_collect_count": 0,
+                      "high_level_creator": [],
+                      "high_level_creator_count": 0
+                    },
+                    "flag": {
+                      "flag_type": "best_answerer",
+                      "flag_text": "Sample text 5897"
+                    },
+                    "is_zhi_plus": false,
+                    "is_zhi_plus_content": false,
+                    "extra": "",
+                    "settings": {
+                      "table_of_contents": {
+                        "enabled": false
+                      }
+                    },
+                    "attached_info_bytes": "Sample text 5931",
+                    "article_type": "normal",
+                    "subtype": "normal",
+                    "biz_encoded_params": "Sample text 5828",
+                    "native": 0
+                  },
+                  "type": "article",
+                  "index": 0
+                },
+                {
+                  "object": {
+                    "id": "900000000005932",
+                    "title": "Sample text 5933",
+                    "description": "Sample text 5934",
+                    "url": "https://api.zhihu.com/questions/900000000005932",
+                    "type": "question",
+                    "follower_count": 805,
+                    "comment_count": 8,
+                    "answer_count": 313,
+                    "visits_count": 1361518,
+                    "updated_time": 1791247312,
+                    "relationship": {
+                      "is_following": false
+                    },
+                    "is_anonymous": false,
+                    "thumbnail_info": {
+                      "count": 0,
+                      "thumbnails": [],
+                      "type": "thumbnail_info",
+                      "total_count": 0
+                    },
+                    "attached_info_bytes": "Sample text 5935"
+                  },
+                  "type": "question",
+                  "index": 2,
+                  "sub_contents": [
+                    {
+                      "object": {
+                        "id": "900000000005936",
+                        "type": "answer",
+                        "excerpt": "Sample text 5937",
+                        "url": "https://api.zhihu.com/sample5818/900000000005936",
+                        "voteup_count": 0,
+                        "comment_count": 0,
+                        "favorites_count": 0,
+                        "created_time": 1795115054,
+                        "updated_time": 1795115054,
+                        "content": "Sample text 5938",
+                        "thumbnail_info": {
+                          "count": 7,
+                          "thumbnails": [
+                            {
+                              "data_url": "",
+                              "url": "https://media.example.com/5939.jpg",
+                              "type": "image",
+                              "width": 567,
+                              "height": 576
+                            },
+                            {
+                              "data_url": "",
+                              "url": "https://media.example.com/5940.jpg",
+                              "type": "image",
+                              "width": 4096,
+                              "height": 1856
+                            }
+                          ],
+                          "type": "thumbnail_info",
+                          "total_count": 7
+                        },
+                        "relationship": {
+                          "voting": 0,
+                          "is_author": false,
+                          "is_thanked": false,
+                          "is_nothelp": false,
+                          "following_upvoter": [],
+                          "following_upvoter_count": 0,
+                          "following_collect": [],
+                          "following_collect_count": 0,
+                          "high_level_creator": [],
+                          "high_level_creator_count": 0,
+                          "is_following": false
+                        },
+                        "question": {
+                          "id": "900000000005932",
+                          "type": "question",
+                          "name": "Sample text 5933",
+                          "url": "https://api.zhihu.com/questions/900000000005932",
+                          "answer_count": 0,
+                          "follow_count": 0,
+                          "attached_info_bytes": ""
+                        },
+                        "author": {
+                          "id": "sample0005941",
+                          "url_token": "Sample text 5942",
+                          "name": "Sample text 5943",
+                          "headline": "Sample text 5944",
+                          "gender": 1,
+                          "is_followed": false,
+                          "is_following": false,
+                          "user_type": "people",
+                          "url": "https://example.com/5945",
+                          "type": "people",
+                          "avatar_url": "https://media.example.com/5946.jpg",
+                          "badge": [],
+                          "authority_info": null,
+                          "voteup_count": 28744,
+                          "follower_count": 2092,
+                          "badge_v2": {
+                            "title": "",
+                            "merged_badges": [],
+                            "detail_badges": [],
+                            "icon": "",
+                            "night_icon": ""
+                          },
+                          "badge_v2_string": "{\"title\":\"\",\"merged_badges\":[],\"detail_badges\":null,\"icon\":\"\",\"night_icon\":\"\"}",
+                          "topic_bayes_map": null,
+                          "topic_map": {},
+                          "verify_bayes": ""
+                        },
+                        "is_anonymous": false,
+                        "is_zhi_plus": false,
+                        "is_zhi_plus_content": false,
+                        "extra": "",
+                        "health_tag": "",
+                        "answer_type": "normal",
+                        "sub_content_type": "",
+                        "settings": {
+                          "table_of_contents": {
+                            "enabled": false
+                          }
+                        },
+                        "attached_info_bytes": "Sample text 5947",
+                        "biz_encoded_params": "Sample text 5828",
+                        "answer_count": 313,
+                        "visits_count": 1361518,
+                        "description": "Sample text 5948",
+                        "title": "Sample text 5949",
+                        "native": 0
+                      },
+                      "type": "answer",
+                      "index": 0
+                    }
+                  ]
+                }
+              ],
+              "questions_pv_count": 1361518,
+              "attached_info_bytes": "Sample text 5950"
+            },
+            "hit_labels": null,
+            "index": 1
+          },
+          {
+            "type": "search_result",
+            "highlight": {
+              "description": "Sample text 5951",
+              "title": "Sample text 5952"
+            },
+            "object": {
+              "id": "900000000005953",
+              "type": "answer",
+              "excerpt": "Sample text 5951",
+              "url": "https://api.zhihu.com/sample5818/900000000005953",
+              "voteup_count": 211,
+              "comment_count": 107,
+              "favorites_count": 43,
+              "created_time": 1791759782,
+              "updated_time": 1791759782,
+              "content": "Sample text 5954",
+              "thumbnail_info": {
+                "count": 0,
+                "thumbnails": [],
+                "type": "thumbnail_info",
+                "total_count": 0
+              },
+              "relationship": {
+                "voting": 0,
+                "is_author": false,
+                "is_thanked": false,
+                "is_nothelp": false,
+                "following_upvoter": [],
+                "following_upvoter_count": 0,
+                "following_collect": [],
+                "following_collect_count": 0,
+                "high_level_creator": [],
+                "high_level_creator_count": 0,
+                "is_following": false
+              },
+              "question": {
+                "id": "900000000005955",
+                "type": "question",
+                "name": "Sample text 5952",
+                "url": "https://api.zhihu.com/questions/900000000005955",
+                "answer_count": 0,
+                "follow_count": 0,
+                "attached_info_bytes": ""
+              },
+              "author": {
+                "id": "sample0005956",
+                "url_token": "Sample text 5957",
+                "name": "Sample text 5958",
+                "headline": "",
+                "gender": 1,
+                "is_followed": false,
+                "is_following": false,
+                "user_type": "people",
+                "url": "https://example.com/5959",
+                "type": "people",
+                "avatar_url": "https://media.example.com/5960.jpg",
+                "badge": [],
+                "authority_info": null,
+                "voteup_count": 143047,
+                "follower_count": 3102,
+                "badge_v2": {
+                  "title": "",
+                  "merged_badges": [],
+                  "detail_badges": [],
+                  "icon": "",
+                  "night_icon": ""
+                },
+                "badge_v2_string": "{\"title\":\"\",\"merged_badges\":[],\"detail_badges\":null,\"icon\":\"\",\"night_icon\":\"\"}",
+                "topic_bayes_map": null,
+                "topic_map": {},
+                "verify_bayes": ""
+              },
+              "is_anonymous": false,
+              "is_zhi_plus": false,
+              "is_zhi_plus_content": false,
+              "extra": "",
+              "health_tag": "",
+              "answer_type": "normal",
+              "sub_content_type": "",
+              "settings": {
+                "table_of_contents": {
+                  "enabled": false
+                }
+              },
+              "attached_info_bytes": "Sample text 5961",
+              "biz_encoded_params": "Sample text 5828",
+              "answer_count": 213,
+              "visits_count": 2124436,
+              "description": "Sample text 5962",
+              "title": "Sample text 5963",
+              "native": 0
+            },
+            "hit_labels": null,
+            "index": 2
+          }
+        ],
+        "hit_labels": null,
+        "related_search_result": [],
+        "search_action_info": {
+          "attached_info_bytes": "Sample text 5950",
+          "lc_idx": 20,
+          "search_hash_id": "sample00000000000000000000005964",
+          "isfeed": false
+        },
+        "is_brand_word": false,
+        "pendant": null,
+        "sensitive_level": -1,
+        "warning": "",
+        "filter_items": null,
+        "ab_params": "Sample text 5965",
+        "item_in_view": [
+          {
+            "type": "user_survey",
+            "index": 5
+          },
+          {
+            "type": "ask_question",
+            "index": 9
+          }
+        ],
+        "domain_info": {
+          "first_category": "Sample text 3989"
+        },
+        "is_koc_words": false,
+        "strategy_res_list": ["Sample text 5966", "Sample text 5967"]
+      },
+      "message": null,
+      "recordTime": "2026-11-20T19:01:02.294632366",
+      "requestId": "sample00000000000000000000005968",
+      "requestParams": {
+        "query": {
+          "keyword": "Sample text 2522"
+        },
+        "body": null
+      }
+    }
+  }
+}

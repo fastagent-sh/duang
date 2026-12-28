@@ -1,0 +1,217 @@
+{
+  "operation": "GET api.dataforseo.com/v3/business_data/trustpilot/reviews/task_get/{id}",
+  "recorded_at": "2026-12-09T06:36:02.302Z",
+  "cut_from": {
+    "tasks[0].path": 6,
+    "tasks[0].result[0].items": 20
+  },
+  "input": {
+    "path": {
+      "id": "12090000-0000-0000-0001-4f662ca21cb2"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.dataforseo.com/v3/business_data/trustpilot/reviews/task_get/12090000-0000-0000-0001-4f662ca21cb2"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1572",
+      "cost": 0,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "12090635-3113-0358-0000-4f662ca21cb2",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1573",
+          "cost": 0,
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1574",
+            "Sample text 1575",
+            "Sample text 577",
+            "Sample text 1550"
+          ],
+          "data": {
+            "api": "Sample text 1574",
+            "function": "Sample text 577",
+            "se": "Sample text 1575",
+            "domain": "shopify.com",
+            "depth": 20,
+            "sort_by": "Sample text 1576",
+            "language_name": "Sample text 1577",
+            "language_code": "en",
+            "device": "Sample text 1050",
+            "os": "Sample text 1051"
+          },
+          "result": [
+            {
+              "domain": "shopify.com",
+              "type": "trustpilot_reviews",
+              "se_domain": "Sample text 1578",
+              "check_url": "https://www.trustpilot.com/sample1579/sample01580",
+              "datetime": "Sample text 1581",
+              "title": "Sample text 1582",
+              "location": "CA",
+              "reviews_count": 5418,
+              "rating": {
+                "rating_type": "Max5",
+                "value": 1.2,
+                "votes_count": null,
+                "rating_max": 5
+              },
+              "items_count": 20,
+              "items": [
+                {
+                  "type": "trustpilot_review_search",
+                  "rank_group": 1,
+                  "rank_absolute": 1,
+                  "position": "Sample text 1061",
+                  "url": "https://www.trustpilot.com/sample1583/sample000000000000001584",
+                  "rating": {
+                    "rating_type": "Max5",
+                    "value": 1,
+                    "votes_count": null,
+                    "rating_max": 5
+                  },
+                  "verified": false,
+                  "language": "en",
+                  "timestamp": "Sample text 1585",
+                  "title": "Sample text 1586",
+                  "review_text": "Sample text 1587",
+                  "review_images": null,
+                  "user_profile": {
+                    "name": "Sample text 1588",
+                    "url": "https://example.com/1589",
+                    "image_url": null,
+                    "location": "Sample text 1590",
+                    "reviews_count": 4
+                  },
+                  "responses": null
+                },
+                {
+                  "type": "trustpilot_review_search",
+                  "rank_group": 2,
+                  "rank_absolute": 2,
+                  "position": "Sample text 1061",
+                  "url": "https://www.trustpilot.com/sample1583/sample000000000000001591",
+                  "rating": {
+                    "rating_type": "Max5",
+                    "value": 1,
+                    "votes_count": null,
+                    "rating_max": 5
+                  },
+                  "verified": false,
+                  "language": "fr",
+                  "timestamp": "Sample text 1592",
+                  "title": "Sample text 1593",
+                  "review_text": "Sample text 1594",
+                  "review_images": null,
+                  "user_profile": {
+                    "name": "Sample text 1595",
+                    "url": "https://example.com/1596",
+                    "image_url": "https://example.com/1597",
+                    "location": "Sample text 1590",
+                    "reviews_count": 1
+                  },
+                  "responses": null
+                },
+                {
+                  "type": "trustpilot_review_search",
+                  "rank_group": 3,
+                  "rank_absolute": 3,
+                  "position": "Sample text 1061",
+                  "url": "https://www.trustpilot.com/sample1583/sample000000000000001598",
+                  "rating": {
+                    "rating_type": "Max5",
+                    "value": 5,
+                    "votes_count": null,
+                    "rating_max": 5
+                  },
+                  "verified": false,
+                  "language": "fr",
+                  "timestamp": "Sample text 1599",
+                  "title": "Sample text 1600",
+                  "review_text": "Sample text 1601",
+                  "review_images": null,
+                  "user_profile": {
+                    "name": "Sample text 1602",
+                    "url": "https://example.com/1603",
+                    "image_url": null,
+                    "location": "Sample text 1590",
+                    "reviews_count": 4
+                  },
+                  "responses": null
+                },
+                {
+                  "type": "trustpilot_review_search",
+                  "rank_group": 4,
+                  "rank_absolute": 4,
+                  "position": "Sample text 1061",
+                  "url": "https://www.trustpilot.com/sample1583/sample000000000000001604",
+                  "rating": {
+                    "rating_type": "Max5",
+                    "value": 1,
+                    "votes_count": null,
+                    "rating_max": 5
+                  },
+                  "verified": false,
+                  "language": "en",
+                  "timestamp": "Sample text 1605",
+                  "title": "Sample text 1606",
+                  "review_text": "Sample text 1607",
+                  "review_images": null,
+                  "user_profile": {
+                    "name": "Sample text 1608",
+                    "url": "https://example.com/1609",
+                    "image_url": null,
+                    "location": "Sample text 1590",
+                    "reviews_count": 31
+                  },
+                  "responses": null
+                },
+                {
+                  "type": "trustpilot_review_search",
+                  "rank_group": 5,
+                  "rank_absolute": 5,
+                  "position": "Sample text 1061",
+                  "url": "https://www.trustpilot.com/sample1583/sample000000000000001610",
+                  "rating": {
+                    "rating_type": "Max5",
+                    "value": 1,
+                    "votes_count": null,
+                    "rating_max": 5
+                  },
+                  "verified": false,
+                  "language": "en",
+                  "timestamp": "Sample text 1611",
+                  "title": "Sample text 1612",
+                  "review_text": "Sample text 1613",
+                  "review_images": null,
+                  "user_profile": {
+                    "name": "Sample text 1614",
+                    "url": "https://example.com/1615",
+                    "image_url": null,
+                    "location": "Sample text 1590",
+                    "reviews_count": 9
+                  },
+                  "responses": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

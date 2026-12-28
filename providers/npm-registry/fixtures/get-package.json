@@ -1,0 +1,53 @@
+{
+  "operation": "GET registry.npmjs.org/{package}/latest",
+  "recorded_at": "2026-12-07T10:40:03.532Z",
+  "cut_from": {
+    "keys": 30
+  },
+  "input": {
+    "path": {
+      "package": "hono"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://registry.npmjs.org/hono/latest"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "name": "Sample text 6082",
+      "version": "Sample text 6083",
+      "description": "Sample text 6084",
+      "license": "MIT",
+      "homepage": "https://example.com/6085",
+      "repository": {
+        "url": "Sample text 6086",
+        "type": "git"
+      },
+      "bugs": {
+        "url": "https://github.com/sample6087/sample6088/sample6089"
+      },
+      "keywords": [
+        "Sample text 6082",
+        "Sample text 6090",
+        "Sample text 6091",
+        "Sample text 6092",
+        "Sample text 6093",
+        "Sample text 6094",
+        "Sample text 6095",
+        "Sample text 1338",
+        "Sample text 6096",
+        "Sample text 6097",
+        "Sample text 6098",
+        "Sample text 6099",
+        "Sample text 6100",
+        "Sample text 6101",
+        "Sample text 6102"
+      ]
+    }
+  }
+}

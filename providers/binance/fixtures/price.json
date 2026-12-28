@@ -1,0 +1,24 @@
+{
+  "operation": "GET data-api.binance.vision/api/v3/ticker/price",
+  "recorded_at": "2026-11-11T10:22:38.598Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "BTCUSDT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "symbol": "BTCUSDT",
+      "price": "73934.01000000"
+    }
+  }
+}

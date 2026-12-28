@@ -1,0 +1,21 @@
+{
+  "operation": "GET api.brightdata.com/datasets/v3/progress/{snapshot_id}",
+  "recorded_at": "2026-11-17T02:58:57.509Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "snapshot_id": "s_m4x7enmven8djfqak"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.brightdata.com/datasets/v3/progress/s_m4x7enmven8djfqak"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "text/html; charset=utf-8"
+    },
+    "body": "Sample text 459"
+  }
+}

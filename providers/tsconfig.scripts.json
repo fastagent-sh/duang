@@ -1,0 +1,13 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["node"]
+  },
+  "include": [
+    "check.ts",
+    "**/record.ts",
+    "**/generate.ts",
+    "generate-openapi.ts",
+    "generate-app.ts"
+  ]
+}

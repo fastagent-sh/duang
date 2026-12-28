@@ -1,0 +1,17 @@
+{
+  "operation": "GET hacker-news.firebaseio.com/v0/maxitem.json",
+  "recorded_at": "2026-11-09T00:09:01.285Z",
+  "cut_from": {},
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://hacker-news.firebaseio.com/v0/maxitem.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": 50419192
+  }
+}

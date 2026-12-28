@@ -1,0 +1,37 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "016e7412-5c84-4329-9bce-275bed900684",
+  "prevIds": ["73957429-5713-4b69-a5cd-b3daa28b67b8"],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": ["column", "teams", "connection_links", "wanted"],
+      "writes": [
+        "s|col|teams.connection_links.wanted",
+        "n|col|teams.connection_links.wanted",
+        "e|col|teams.connection_links.wanted"
+      ],
+      "reads": ["n|tbl|teams.connection_links", "n|sch|teams"]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "connection_links",
+        "name": "wanted",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}

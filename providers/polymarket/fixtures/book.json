@@ -1,0 +1,61 @@
+{
+  "operation": "GET clob.polymarket.com/book",
+  "recorded_at": "2026-11-11T10:25:07.000Z",
+  "cut_from": {
+    "bids": 33,
+    "asks": 143
+  },
+  "input": {
+    "query": {
+      "token_id": "42865728742506860386768556888821101266630139112044622335353850919229585308601"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://clob.polymarket.com/book?token_id=42865728742506860386768556888821101266630139112044622335353850919229585308601"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "market": "Sample text 7278",
+      "asset_id": "42865728742506860386768556888821101266630139112044622335353850919229585308601",
+      "timestamp": "1794392688690",
+      "hash": "507002ea5ef84e3caacb65a2e3ea98e1085a2144",
+      "bids": [
+        {
+          "price": "0.001",
+          "size": "5228309.03"
+        },
+        {
+          "price": "0.002",
+          "size": "57705.39"
+        },
+        {
+          "price": "0.003",
+          "size": "47645.73"
+        }
+      ],
+      "asks": [
+        {
+          "price": "0.999",
+          "size": "23220.13"
+        },
+        {
+          "price": "0.998",
+          "size": "10562.5"
+        },
+        {
+          "price": "0.997",
+          "size": "4755.18"
+        }
+      ],
+      "min_order_size": "5",
+      "tick_size": "0.001",
+      "neg_risk": true,
+      "last_trade_price": "0.960"
+    }
+  }
+}

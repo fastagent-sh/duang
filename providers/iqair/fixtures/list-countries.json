@@ -1,0 +1,35 @@
+{
+  "operation": "GET api.airvisual.com/v2/countries",
+  "recorded_at": "2026-11-20T07:14:25.256Z",
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.airvisual.com/v2/countries"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "status": "success",
+      "data": [
+        {
+          "country": "Afghanistan"
+        },
+        {
+          "country": "Albania"
+        },
+        {
+          "country": "Algeria"
+        },
+        {
+          "country": "Andorra"
+        },
+        {
+          "country": "Angola"
+        }
+      ]
+    }
+  }
+}

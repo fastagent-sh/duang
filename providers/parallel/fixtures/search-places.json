@@ -1,0 +1,207 @@
+{
+  "operation": "POST api.parallel.ai/v1/places/search",
+  "recorded_at": "2026-11-20T03:18:22.429Z",
+  "input": {
+    "body": {
+      "query": "coffee shops",
+      "location": "Shibuya, Tokyo",
+      "mode": "fast"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.parallel.ai/v1/places/search",
+    "body": {
+      "query": "coffee shops",
+      "location": "Shibuya, Tokyo",
+      "mode": "fast"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_id": "search_1aac42e54c3f06c19d29ba670778de78",
+      "session_id": "session_1aac42e54c3f06c19d29ba670778de78",
+      "results": [
+        {
+          "url": "https://example.com/6999",
+          "name": "Sample text 7000",
+          "address": "Sample text 7001",
+          "latitude": 35.6642972,
+          "longitude": 139.70305159999998,
+          "distance_km": 0.49,
+          "rating": "Sample text 7002",
+          "opening_hours": {
+            "monday": [
+              {
+                "opens": "09:00",
+                "closes": "19:00"
+              }
+            ],
+            "tuesday": [
+              {
+                "opens": "09:00",
+                "closes": "19:00"
+              }
+            ],
+            "wednesday": [
+              {
+                "opens": "09:00",
+                "closes": "19:00"
+              }
+            ],
+            "thursday": [
+              {
+                "opens": "09:00",
+                "closes": "19:00"
+              }
+            ],
+            "friday": [
+              {
+                "opens": "09:00",
+                "closes": "19:00"
+              }
+            ],
+            "saturday": [
+              {
+                "opens": "10:00",
+                "closes": "18:00"
+              }
+            ],
+            "sunday": [
+              {
+                "opens": "10:00",
+                "closes": "18:00"
+              }
+            ]
+          },
+          "timezone": "Asia/Tokyo",
+          "open_now": true,
+          "description": "Sample text 7003"
+        },
+        {
+          "url": "https://www.instagram.com/sample07004/",
+          "name": "Sample text 7005",
+          "address": "Sample text 7006",
+          "latitude": 35.6619969,
+          "longitude": 139.6992611,
+          "distance_km": 0.24,
+          "rating": "Sample text 7002",
+          "opening_hours": {
+            "monday": [
+              {
+                "opens": "11:00",
+                "closes": "21:00"
+              }
+            ],
+            "tuesday": [
+              {
+                "opens": "11:00",
+                "closes": "21:00"
+              }
+            ],
+            "wednesday": [
+              {
+                "opens": "11:00",
+                "closes": "21:00"
+              }
+            ],
+            "thursday": [
+              {
+                "opens": "11:00",
+                "closes": "21:00"
+              }
+            ],
+            "friday": [
+              {
+                "opens": "11:00",
+                "closes": "21:00"
+              }
+            ],
+            "saturday": [
+              {
+                "opens": "11:00",
+                "closes": "21:00"
+              }
+            ],
+            "sunday": [
+              {
+                "opens": "11:00",
+                "closes": "21:00"
+              }
+            ]
+          },
+          "timezone": "Asia/Tokyo",
+          "open_now": true,
+          "description": "Sample text 7007"
+        },
+        {
+          "url": "https://example.com/7008",
+          "name": "Sample text 7009",
+          "address": "Sample text 7010",
+          "phone": "Sample text 7011",
+          "latitude": 35.659658,
+          "longitude": 139.6936742,
+          "distance_km": 0.58,
+          "rating": "Sample text 7002",
+          "opening_hours": {
+            "monday": [
+              {
+                "opens": "10:00",
+                "closes": "19:00"
+              }
+            ],
+            "tuesday": [
+              {
+                "opens": "10:00",
+                "closes": "19:00"
+              }
+            ],
+            "wednesday": [
+              {
+                "opens": "10:00",
+                "closes": "19:00"
+              }
+            ],
+            "thursday": [
+              {
+                "opens": "10:00",
+                "closes": "19:00"
+              }
+            ],
+            "friday": [
+              {
+                "opens": "10:00",
+                "closes": "19:00"
+              }
+            ],
+            "saturday": [
+              {
+                "opens": "10:00",
+                "closes": "19:00"
+              }
+            ],
+            "sunday": [
+              {
+                "opens": "10:00",
+                "closes": "19:00"
+              }
+            ]
+          },
+          "timezone": "Asia/Tokyo",
+          "open_now": true,
+          "description": "Sample text 7012"
+        }
+      ],
+      "usage": [
+        {
+          "name": "sku_search",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

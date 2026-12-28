@@ -1,0 +1,514 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=search",
+  "recorded_at": "2026-12-03T06:14:52.440Z",
+  "cut_from": {
+    "search_results": 18
+  },
+  "input": {
+    "query": {
+      "amazon_domain": "amazon.com",
+      "search_term": "memory cards",
+      "sort_by": "price_high_to_low"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=search&amazon_domain=amazon.com&search_term=memory+cards&sort_by=price_high_to_low"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": true,
+        "demo": true
+      },
+      "request_parameters": {
+        "type": "search",
+        "amazon_domain": "Sample text 1052",
+        "search_term": "Sample text 7581",
+        "sort_by": "Sample text 7689"
+      },
+      "request_metadata": {
+        "amazon_url": "https://www.amazon.com/s/?k=sample007690"
+      },
+      "search_results": [
+        {
+          "position": 1,
+          "title": "Sample text 7691",
+          "asin": "B00TT5BU0G",
+          "link": "https://www.amazon.com/sample00000000000000000000000000000007692/dp/sample7693/sample0579",
+          "availability": {
+            "raw": "Sample text 7694"
+          },
+          "categories": [
+            {
+              "name": "Sample text 2416",
+              "id": "aps"
+            }
+          ],
+          "image": "https://media.example.com/7695.jpg",
+          "is_prime": false,
+          "is_amazon_fresh": false,
+          "is_whole_foods_market": false,
+          "prices": [
+            {
+              "symbol": "Sample text 469",
+              "value": 2883,
+              "currency": "USD",
+              "raw": "$2,883.00",
+              "asin": "B00TT5BU0G",
+              "link": "https://www.amazon.com/sample00000000000000000000000000000007692/dp/sample7693/sample0579"
+            }
+          ],
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 2883,
+            "currency": "USD",
+            "raw": "$2,883.00",
+            "asin": "B00TT5BU0G",
+            "link": "https://www.amazon.com/sample00000000000000000000000000000007692/dp/sample7693/sample0579"
+          },
+          "delivery": {
+            "tagline": "Sample text 7696",
+            "price": {
+              "raw": "$2,883.00",
+              "symbol": "Sample text 469",
+              "value": 2883,
+              "currency": "USD",
+              "is_free": false
+            }
+          }
+        },
+        {
+          "position": 2,
+          "title": "Sample text 7697",
+          "asin": "B0H1WFGXWM",
+          "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000000007698/dp/sample7699/sample0580",
+          "availability": {
+            "raw": "Sample text 7694"
+          },
+          "categories": [
+            {
+              "name": "Sample text 2416",
+              "id": "aps"
+            }
+          ],
+          "image": "https://media.example.com/7700.jpg",
+          "is_prime": false,
+          "is_amazon_fresh": false,
+          "is_whole_foods_market": false,
+          "prices": [
+            {
+              "symbol": "Sample text 469",
+              "value": 2299.99,
+              "currency": "USD",
+              "raw": "$2,299.99",
+              "asin": "B0H1WFGXWM",
+              "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000000007698/dp/sample7699/sample0580"
+            }
+          ],
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 2299.99,
+            "currency": "USD",
+            "raw": "$2,299.99",
+            "asin": "B0H1WFGXWM",
+            "link": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000000007698/dp/sample7699/sample0580"
+          },
+          "delivery": {
+            "tagline": "Sample text 7701",
+            "price": {
+              "raw": "$2,299.99",
+              "symbol": "Sample text 469",
+              "value": 2299.99,
+              "currency": "USD",
+              "is_free": false
+            }
+          }
+        },
+        {
+          "position": 3,
+          "title": "Sample text 7702",
+          "asin": "B0H1WHXJ74",
+          "link": "https://www.amazon.com/sample0000000000000000000000000000000000000007703/dp/sample7704/sample0274",
+          "availability": {
+            "raw": null
+          },
+          "categories": [
+            {
+              "name": "Sample text 2416",
+              "id": "aps"
+            }
+          ],
+          "image": "https://media.example.com/7705.jpg",
+          "is_prime": false,
+          "is_amazon_fresh": false,
+          "is_whole_foods_market": false,
+          "rating": 4.8,
+          "ratings_total": 25,
+          "prices": [
+            {
+              "symbol": "Sample text 469",
+              "value": 2199.99,
+              "currency": "USD",
+              "raw": "$2,199.99",
+              "asin": "B0H1WHXJ74",
+              "link": "https://www.amazon.com/sample0000000000000000000000000000000000000007703/dp/sample7704/sample0274"
+            }
+          ],
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 2199.99,
+            "currency": "USD",
+            "raw": "$2,199.99",
+            "asin": "B0H1WHXJ74",
+            "link": "https://www.amazon.com/sample0000000000000000000000000000000000000007703/dp/sample7704/sample0274"
+          },
+          "delivery": {
+            "tagline": "Sample text 7706",
+            "price": {
+              "raw": "$2,199.99",
+              "symbol": "Sample text 469",
+              "value": 2199.99,
+              "currency": "USD",
+              "is_free": false
+            }
+          }
+        }
+      ],
+      "search_information": {
+        "results_text_raw": "Sample text 7707",
+        "results_begin": 1,
+        "results_end": 16,
+        "total_results": 6000,
+        "search_term": "Sample text 7581"
+      },
+      "category_information": {
+        "is_landing_page": false
+      },
+      "pagination": {
+        "current_page": 1,
+        "current_page_link": "https://www.amazon.com/s/?k=sample007690",
+        "next_page_link": "https://www.amazon.com/s/?k=sample007690",
+        "total_pages": 20
+      },
+      "refinements": {
+        "prime": [
+          {
+            "name": "Sample text 574",
+            "value": "Sample text 7708",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7709"
+          }
+        ],
+        "delivery": [
+          {
+            "name": "Sample text 576",
+            "value": "Sample text 7710",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7711"
+          }
+        ],
+        "reviews": [
+          {
+            "name": "Sample text 578",
+            "value": "Sample text 7712",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7713"
+          }
+        ],
+        "brand": [
+          {
+            "name": "SANDISK",
+            "value": "Sample text 7714",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 568"
+          },
+          {
+            "name": "Lexar",
+            "value": "Sample text 7715",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 568"
+          },
+          {
+            "name": "Sony",
+            "value": "Sample text 7716",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 568"
+          }
+        ],
+        "eligible_for_free_shipping": [
+          {
+            "name": "Sample text 574",
+            "value": "Sample text 7708",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7717"
+          }
+        ],
+        "delivery_day": [
+          {
+            "name": "Sample text 576",
+            "value": "Sample text 7710",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7718"
+          }
+        ],
+        "brands": [
+          {
+            "name": "SANDISK",
+            "value": "Sample text 7714",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7719"
+          },
+          {
+            "name": "Lexar",
+            "value": "Sample text 7715",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7719"
+          },
+          {
+            "name": "Sony",
+            "value": "Sample text 7716",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7719"
+          }
+        ],
+        "customer_review": [
+          {
+            "name": "Sample text 578",
+            "value": "Sample text 7712",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7720"
+          }
+        ],
+        "deals_discounts": [
+          {
+            "name": "Sample text 7721",
+            "value": "Sample text 7722",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7723"
+          },
+          {
+            "name": "Sample text 7724",
+            "value": "Sample text 7725",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7723"
+          },
+          {
+            "name": "Sample text 7726",
+            "value": "Sample text 7727",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7723"
+          }
+        ],
+        "features": [
+          {
+            "name": "Sample text 7728",
+            "value": "Sample text 7729",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7730"
+          },
+          {
+            "name": "Sample text 7731",
+            "value": "Sample text 7732",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7730"
+          },
+          {
+            "name": "Sample text 639",
+            "value": "Sample text 7733",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7730"
+          }
+        ],
+        "top_brands": [
+          {
+            "name": "Sample text 7734",
+            "value": "Sample text 7735",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7734"
+          }
+        ],
+        "seller": [
+          {
+            "name": "Sample text 7736",
+            "value": "Sample text 7737",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7738"
+          },
+          {
+            "name": "Sample text 7739",
+            "value": "Sample text 7740",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7738"
+          },
+          {
+            "name": "Sample text 7741",
+            "value": "Sample text 7742",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7738"
+          }
+        ],
+        "premium_brands": [
+          {
+            "name": "Sample text 7743",
+            "value": "Sample text 7744",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7743"
+          }
+        ],
+        "flash_memory_video_speed_class": [
+          {
+            "name": "Sample text 7745",
+            "value": "Sample text 7746",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7747"
+          },
+          {
+            "name": "Sample text 7748",
+            "value": "Sample text 7749",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7747"
+          },
+          {
+            "name": "Sample text 7750",
+            "value": "Sample text 7751",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7747"
+          }
+        ],
+        "read_speed": [
+          {
+            "name": "Sample text 7752",
+            "value": "Sample text 7753",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7754"
+          },
+          {
+            "name": "Sample text 7755",
+            "value": "Sample text 7756",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7754"
+          },
+          {
+            "name": "Sample text 7757",
+            "value": "Sample text 7758",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7754"
+          }
+        ],
+        "storage_capacity": [
+          {
+            "name": "Sample text 7759",
+            "value": "Sample text 7760",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7761"
+          },
+          {
+            "name": "Sample text 7762",
+            "value": "Sample text 7763",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7761"
+          },
+          {
+            "name": "Sample text 7764",
+            "value": "Sample text 7765",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7761"
+          }
+        ],
+        "memory_type": [
+          {
+            "name": "Sample text 7766",
+            "value": "Sample text 7767",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7768"
+          },
+          {
+            "name": "Sample text 7769",
+            "value": "Sample text 7770",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7768"
+          },
+          {
+            "name": "Sample text 7771",
+            "value": "Sample text 7772",
+            "link": "https://www.amazon.com/s?k=sample007690",
+            "refinement_display_name": "Sample text 7768"
+          }
+        ]
+      },
+      "ad_blocks": [
+        {
+          "campaign_id": "300028911085606",
+          "advertiser_id": "300607659012002",
+          "ad_id": "300607659012002",
+          "link": "https://sponsored-ads.amazon.com/sample7773/?v=sample7774",
+          "products": [
+            {
+              "title": "Sample text 7775"
+            },
+            {
+              "title": "Sample text 7776"
+            },
+            {
+              "title": "Sample text 7777"
+            }
+          ]
+        },
+        {
+          "campaign_id": "200198656047371",
+          "brand_logo": "https://media.example.com/7778.png",
+          "advertiser_id": "301699280866402",
+          "ad_id": "301699280866402",
+          "link": "https://sponsored-ads.amazon.com/sample7773/?v=sample7774",
+          "products": [
+            {
+              "asin": "B0BZS4G11Z",
+              "link": "https://www.amazon.com/dp/sample7779",
+              "image": "https://media.example.com/7780.jpg",
+              "title": "Sample text 7781",
+              "rating": 4.5,
+              "ratings_total": 25,
+              "price": {
+                "symbol": "Sample text 469",
+                "value": 29.99,
+                "currency": "USD",
+                "raw": "$29.99"
+              }
+            },
+            {
+              "asin": "B093BTSZ55",
+              "link": "https://www.amazon.com/dp/sample7782",
+              "image": "https://media.example.com/7783.jpg",
+              "title": "Sample text 7784",
+              "rating": 4.5,
+              "ratings_total": 5149,
+              "price": {
+                "symbol": "Sample text 469",
+                "value": 49.99,
+                "currency": "USD",
+                "raw": "$49.99"
+              }
+            },
+            {
+              "asin": "B0HQ4JWD22",
+              "link": "https://www.amazon.com/dp/sample7785",
+              "image": "https://media.example.com/7786.jpg",
+              "title": "Sample text 7787",
+              "price": {
+                "symbol": "Sample text 469",
+                "value": 48.99,
+                "currency": "USD",
+                "raw": "$48.99"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

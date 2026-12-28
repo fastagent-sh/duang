@@ -1,0 +1,54 @@
+{
+  "operation": "GET www.okx.com/api/v5/market/trades",
+  "recorded_at": "2026-11-11T10:23:56.078Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "instId": "BTC-USDT",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.okx.com/api/v5/market/trades?instId=BTC-USDT&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": "0",
+      "data": [
+        {
+          "instId": "BTC-USDT",
+          "tradeId": "1081420724",
+          "px": "73887.5",
+          "sz": "0.00138047",
+          "side": "buy",
+          "ts": "1794392636995",
+          "source": "0"
+        },
+        {
+          "instId": "BTC-USDT",
+          "tradeId": "1081420723",
+          "px": "73884.2",
+          "sz": "0.00007444",
+          "side": "buy",
+          "ts": "1794392635603",
+          "source": "0"
+        },
+        {
+          "instId": "BTC-USDT",
+          "tradeId": "1081420722",
+          "px": "73887.4",
+          "sz": "0.00001143",
+          "side": "sell",
+          "ts": "1794392633651",
+          "source": "0"
+        }
+      ],
+      "msg": ""
+    }
+  }
+}

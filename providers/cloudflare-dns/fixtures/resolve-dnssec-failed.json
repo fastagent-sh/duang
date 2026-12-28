@@ -1,0 +1,38 @@
+{
+  "operation": "GET cloudflare-dns.com/dns-query",
+  "recorded_at": "2026-11-11T10:20:34.169Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "name": "bad.dnssec-failed.org",
+      "type": "A"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://cloudflare-dns.com/dns-query?name=bad.dnssec-failed.org&type=A"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/dns-json"
+    },
+    "body": {
+      "Status": 2,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": false,
+      "CD": false,
+      "Question": [
+        {
+          "name": "bad.dnssec-failed.org",
+          "type": 1
+        }
+      ],
+      "Comment": [
+        "EDE(9): DNSKEY Missing no SEP matching the DS found for dnssec-failed.org."
+      ]
+    }
+  }
+}

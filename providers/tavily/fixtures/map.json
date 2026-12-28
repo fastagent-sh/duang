@@ -1,0 +1,58 @@
+{
+  "operation": "POST api.tavily.com/map",
+  "recorded_at": "2026-11-16T15:42:36.142Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://docs.tavily.com",
+      "limit": 30,
+      "include_usage": true
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.tavily.com/map",
+    "body": {
+      "url": "https://docs.tavily.com",
+      "limit": 30,
+      "include_usage": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "base_url": "https://example.com/13038",
+      "results": [
+        "https://example.com/13039",
+        "https://example.com/13043",
+        "https://example.com/13045",
+        "https://example.com/13041",
+        "https://example.com/13061",
+        "https://example.com/13062",
+        "https://example.com/13063",
+        "https://example.com/13064",
+        "https://example.com/13060",
+        "https://example.com/13065",
+        "https://example.com/13066",
+        "https://example.com/13067",
+        "https://example.com/13068",
+        "https://example.com/13047",
+        "https://example.com/13069",
+        "https://example.com/13070",
+        "https://example.com/13071",
+        "https://example.com/13072",
+        "https://example.com/13073",
+        "https://example.com/13074",
+        "https://example.com/13075"
+      ],
+      "response_time": 0.08,
+      "usage": {
+        "credits": 2
+      },
+      "request_id": "04d06458-026b-4775-afb8-e1ccb8862ace"
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "operation": "GET rdap.arin.net/registry/ip/{ip}",
+  "recorded_at": "2026-11-12T06:16:25.549Z",
+  "cut_from": {
+    "rdapConformance": 4
+  },
+  "input": {
+    "path": {
+      "ip": "8.8.8.8"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.arin.net/registry/ip/8.8.8.8"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "objectClassName": "Sample text 8104",
+      "arin_originas0_originautnums": [],
+      "cidr0_cidrs": [
+        {
+          "v4prefix": "Sample text 8151",
+          "length": 24
+        }
+      ],
+      "endAddress": "Sample text 8152",
+      "entities": [
+        {
+          "objectClassName": "Sample text 7844",
+          "entities": [
+            {
+              "objectClassName": "Sample text 7844",
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2026-08-19T14:34:18-04:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2015-11-06T15:36:35-05:00"
+                }
+              ],
+              "handle": "sample00008153",
+              "links": [
+                {
+                  "href": "https://example.com/8154",
+                  "rel": "Sample text 7852",
+                  "type": "application/rdap+json",
+                  "value": "https://example.com/8155"
+                },
+                {
+                  "href": "https://example.com/8156",
+                  "rel": "Sample text 8133",
+                  "type": "application/xml",
+                  "value": "https://example.com/8155"
+                }
+              ],
+              "port43": "Sample text 8134",
+              "remarks": [
+                {
+                  "description": [
+                    "Sample text 8157",
+                    "",
+                    "Sample text 8158",
+                    "",
+                    "Sample text 8159",
+                    "",
+                    "Sample text 8160",
+                    "Sample text 8161"
+                  ],
+                  "title": "Sample text 8136"
+                }
+              ],
+              "roles": ["Sample text 7906"],
+              "status": ["validated"],
+              "vcardArray": [
+                "Sample text 7846",
+                [
+                  ["Sample text 7847", {}, "Sample text 2225"],
+                  [
+                    "Sample text 7903",
+                    {
+                      "label": "Sample text 8162"
+                    },
+                    "Sample text 2225"
+                  ],
+                  ["Sample text 7848", {}, "Sample text 2225"]
+                ]
+              ]
+            },
+            {
+              "objectClassName": "Sample text 7844",
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2026-11-10T07:16:42-05:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2000-11-30T13:54:08-05:00"
+                }
+              ],
+              "handle": "sample8163",
+              "links": [
+                {
+                  "href": "https://example.com/8164",
+                  "rel": "Sample text 7852",
+                  "type": "application/rdap+json",
+                  "value": "https://example.com/8155"
+                },
+                {
+                  "href": "https://example.com/8165",
+                  "rel": "Sample text 8133",
+                  "type": "application/xml",
+                  "value": "https://example.com/8155"
+                }
+              ],
+              "port43": "Sample text 8134",
+              "roles": ["Sample text 7857", "Sample text 7850"],
+              "status": ["validated"],
+              "vcardArray": [
+                "Sample text 7846",
+                [
+                  ["Sample text 7847", {}, "Sample text 2225"],
+                  [
+                    "Sample text 7903",
+                    {
+                      "label": "Sample text 8162"
+                    },
+                    "Sample text 2225"
+                  ],
+                  ["Sample text 7848", {}, "Sample text 2225"]
+                ]
+              ]
+            }
+          ],
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2019-10-31T15:45:45-04:00"
+            },
+            {
+              "eventAction": "registration",
+              "eventDate": "2000-03-30T00:00:00-05:00"
+            }
+          ],
+          "handle": "sample8166",
+          "links": [
+            {
+              "href": "https://example.com/8167",
+              "rel": "Sample text 7852",
+              "type": "application/rdap+json",
+              "value": "https://example.com/8155"
+            },
+            {
+              "href": "https://example.com/8168",
+              "rel": "Sample text 8133",
+              "type": "application/xml",
+              "value": "https://example.com/8155"
+            }
+          ],
+          "port43": "Sample text 8134",
+          "remarks": [
+            {
+              "description": [
+                "Sample text 8169",
+                "",
+                "Sample text 8158",
+                "",
+                "Sample text 8159",
+                "",
+                "Sample text 8170",
+                "Sample text 8161"
+              ],
+              "title": "Sample text 8136"
+            }
+          ],
+          "roles": ["Sample text 7860"],
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              [
+                "Sample text 7903",
+                {
+                  "label": "Sample text 8162"
+                },
+                "Sample text 2225"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2023-12-28T17:24:56-05:00"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2023-12-28T17:24:33-05:00"
+        }
+      ],
+      "handle": "sample0008171",
+      "ipVersion": "Sample text 8145",
+      "links": [
+        {
+          "href": "https://example.com/8172",
+          "rel": "Sample text 7852",
+          "type": "application/rdap+json",
+          "value": "https://example.com/8155"
+        },
+        {
+          "href": "https://example.com/8173",
+          "rel": "Sample text 8133",
+          "type": "application/xml",
+          "value": "https://example.com/8155"
+        }
+      ],
+      "name": "GOGL",
+      "notices": [
+        {
+          "description": ["Sample text 7827"],
+          "links": [
+            {
+              "href": "https://example.com/7828",
+              "rel": "Sample text 7829",
+              "type": "text/html",
+              "value": "https://example.com/8155"
+            }
+          ],
+          "title": "Sample text 7831"
+        },
+        {
+          "description": ["Sample text 7832"],
+          "links": [
+            {
+              "href": "https://example.com/7833",
+              "rel": "Sample text 7834",
+              "type": "text/html",
+              "value": "https://example.com/8155"
+            }
+          ],
+          "title": "Sample text 7835"
+        },
+        {
+          "description": ["Sample text 7836"],
+          "title": "Sample text 7837"
+        }
+      ],
+      "parentHandle": "NET-8-0-0-0-0"
+    }
+  }
+}

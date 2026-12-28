@@ -1,0 +1,32 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/product/sales",
+  "recorded_at": "2026-12-03T11:42:30.000Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "asin": "B073JYC4XM",
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/product/sales?asin=B073JYC4XM&domain=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "data": {
+        "amazonProduct": {
+          "salesEstimate": {
+            "weeklyUnitSales": 32,
+            "monthlyUnitSales": 140,
+            "annualUnitSales": 1680
+          }
+        }
+      }
+    }
+  }
+}

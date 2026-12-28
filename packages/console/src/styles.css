@@ -1,0 +1,5 @@
+@import "@duang-ai/ui/styles.css";
+
+/* Tailwind builds the classes the shared components use as well as the console's own. */
+@source "../../ui/src";
+@source ".";

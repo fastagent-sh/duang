@@ -1,0 +1,100 @@
+{
+  "operation": "POST api.exa.ai/contents",
+  "recorded_at": "2026-11-16T15:46:18.020Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "urls": ["https://example.com"],
+      "text": true
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.exa.ai/contents",
+    "body": {
+      "urls": ["https://example.com"],
+      "text": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "requestId": "903213c3c90a895a37df7cddc1738c7f",
+      "results": [
+        {
+          "id": "https://example.com",
+          "title": "Sample text 825",
+          "url": "https://example.com/88",
+          "author": null,
+          "text": "Sample text 1804",
+          "entities": [
+            {
+              "id": "https://exa.ai/library/organization/qwk5djxtm8s",
+              "type": "company",
+              "version": 1,
+              "properties": {
+                "name": "Buquebus",
+                "foundedYear": 1979,
+                "description": "Sample text 1805",
+                "workforce": {
+                  "total": 579
+                },
+                "headquarters": {
+                  "address": "Sample text 1806",
+                  "city": "Sample text 1807",
+                  "postalCode": null,
+                  "country": "Argentina"
+                },
+                "financials": {
+                  "revenueAnnual": 10000000,
+                  "fundingTotal": null,
+                  "fundingLatestRound": null
+                },
+                "webTraffic": {
+                  "visitsMonthly": 495777,
+                  "countryRank": 1743,
+                  "avgDurationSeconds": 154,
+                  "history": [
+                    {
+                      "value": 527794,
+                      "dateFrom": "2026-04",
+                      "dateTo": "2026-04"
+                    },
+                    {
+                      "value": 419093,
+                      "dateFrom": "2026-05",
+                      "dateTo": "2026-05"
+                    },
+                    {
+                      "value": 370931,
+                      "dateFrom": "2026-06",
+                      "dateTo": "2026-06"
+                    }
+                  ]
+                },
+                "research": null
+              }
+            }
+          ]
+        }
+      ],
+      "statuses": [
+        {
+          "id": "https://example.com",
+          "status": "success",
+          "source": "Sample text 1808"
+        }
+      ],
+      "costDollars": {
+        "total": 0.001,
+        "contents": {
+          "text": 0.001
+        }
+      },
+      "searchTime": 8.077451999299228
+    }
+  }
+}

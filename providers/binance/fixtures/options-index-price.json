@@ -1,0 +1,24 @@
+{
+  "operation": "GET eapi.binance.com/eapi/v1/index",
+  "recorded_at": "2026-11-12T05:41:25.133Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "underlying": "BTCUSDT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://eapi.binance.com/eapi/v1/index?underlying=BTCUSDT"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "indexPrice": "73561.18717391",
+      "time": 1794462084000
+    }
+  }
+}

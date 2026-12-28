@@ -1,0 +1,77 @@
+{
+  "operation": "POST api.dataforseo.com/v3/dataforseo_labs/google/keyword_ideas/live",
+  "recorded_at": "2026-11-09T08:13:45.508Z",
+  "cut_from": {
+    "tasks[0].path": 5
+  },
+  "input": {
+    "body": [
+      {
+        "keywords": ["zxqvbnmkjhgfdsa qwpoeiruty"],
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 10
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/dataforseo_labs/google/keyword_ideas/live",
+    "body": [
+      {
+        "keywords": ["zxqvbnmkjhgfdsa qwpoeiruty"],
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 10
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1347",
+      "cost": 0.012,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11090813-3087-0400-0000-ab9c7a98b118",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1348",
+          "cost": 0.012,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1077"],
+          "data": {
+            "api": "Sample text 1077",
+            "function": "Sample text 1344",
+            "se_type": "google",
+            "keywords": ["Sample text 1349"],
+            "location_code": 2840,
+            "language_code": "en",
+            "limit": 10
+          },
+          "result": [
+            {
+              "se_type": "google",
+              "seed_keywords": ["Sample text 1349"],
+              "location_code": 2840,
+              "language_code": "en",
+              "total_count": null,
+              "items_count": 0,
+              "offset": 0,
+              "offset_token": "Sample text 1350",
+              "items": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

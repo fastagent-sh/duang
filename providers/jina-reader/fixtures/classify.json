@@ -1,0 +1,66 @@
+{
+  "operation": "POST api.jina.ai/v1/classify",
+  "recorded_at": "2026-12-07T06:22:45.106Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "model": "jina-embeddings-v3",
+      "input": ["The battery lasts all day", "The screen cracked at once"],
+      "labels": ["praise", "complaint"]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.jina.ai/v1/classify",
+    "body": {
+      "model": "jina-embeddings-v3",
+      "input": ["The battery lasts all day", "The screen cracked at once"],
+      "labels": ["praise", "complaint"]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": [
+        {
+          "object": "classification",
+          "index": 0,
+          "prediction": "Sample text 2221",
+          "score": 0.5053864562922303,
+          "predictions": [
+            {
+              "label": "Sample text 2221",
+              "score": 0.5053864562922303
+            },
+            {
+              "label": "Sample text 2222",
+              "score": 0.4946135437077697
+            }
+          ]
+        },
+        {
+          "object": "classification",
+          "index": 1,
+          "prediction": "Sample text 2222",
+          "score": 0.5162722886641129,
+          "predictions": [
+            {
+              "label": "Sample text 2221",
+              "score": 0.48372771133588705
+            },
+            {
+              "label": "Sample text 2222",
+              "score": 0.5162722886641129
+            }
+          ]
+        }
+      ],
+      "usage": {
+        "total_tokens": 23
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "operation": "GET apply.workable.com/api/v1/widget/accounts/{account}",
+  "recorded_at": "2026-12-07T12:41:59.194Z",
+  "input": {
+    "path": {
+      "account": "careers"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://apply.workable.com/api/v1/widget/accounts/careers"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "name": "Sample text 16256",
+      "description": "Sample text 16257",
+      "jobs": [
+        {
+          "title": "Sample text 16258",
+          "shortcode": "sample16259",
+          "code": null,
+          "employment_type": "Full-time",
+          "telecommuting": false,
+          "department": "Sample text 16260",
+          "url": "https://example.com/16261",
+          "shortlink": "https://example.com/16261",
+          "application_url": "https://example.com/16262",
+          "published_on": "2026-11-05",
+          "created_at": "2026-10-05",
+          "country": "United Kingdom",
+          "city": "Sample text 16263",
+          "state": "England",
+          "education": null,
+          "experience": "Sample text 16264",
+          "function": "Sample text 343",
+          "industry": "Computer Software",
+          "locations": [
+            {
+              "country": "United Kingdom",
+              "countryCode": "GB",
+              "city": "Sample text 16263",
+              "region": "Sample text 16265",
+              "hidden": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

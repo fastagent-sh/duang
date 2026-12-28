@@ -1,0 +1,308 @@
+{
+  "operation": "POST api.vaquill.ai/api/v1/us/statutes/search",
+  "recorded_at": "2026-11-20T06:32:58.133Z",
+  "input": {
+    "body": {
+      "query": "civil action for deprivation of rights",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.vaquill.ai/api/v1/us/statutes/search",
+    "body": {
+      "query": "civil action for deprivation of rights",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "results": [
+        {
+          "actId": "USC_T42_C21_S1983",
+          "citation": "Sample text 16171",
+          "citationShort": "Sample text 16172",
+          "title": "Sample text 16173",
+          "corpusType": "USC",
+          "state": "federal",
+          "source": null,
+          "year": 2026,
+          "relevanceScore": 0.92,
+          "excerpt": "Sample text 16174",
+          "body": null,
+          "titleNumber": "42",
+          "titleName": "Sample text 16175",
+          "chapter": "21",
+          "chapterName": "Sample text 16176",
+          "sectionNumber": "1983",
+          "sectionTitle": "Sample text 16173",
+          "displayPath": "Sample text 16177",
+          "breadcrumb": [
+            {
+              "type": "title",
+              "num": "42",
+              "label": "Sample text 1666",
+              "name": "Sample text 16175"
+            },
+            {
+              "type": "chapter",
+              "num": "21",
+              "label": "Sample text 16178",
+              "name": "Sample text 16176"
+            },
+            {
+              "type": "subchapter",
+              "num": "Sample text 16179",
+              "label": "Sample text 16180",
+              "name": "Sample text 16181"
+            }
+          ],
+          "parent": {
+            "corpusType": "USC",
+            "titleNumber": 42,
+            "chapter": "21"
+          },
+          "subchapter": "Sample text 16179",
+          "subchapterName": "Sample text 16181",
+          "part": null,
+          "partName": null,
+          "subpart": null,
+          "subpartName": null,
+          "popularName": "Sample text 16182",
+          "actStatus": "in_force",
+          "goodLawStatus": "good_law",
+          "goodLawBasis": "Sample text 16183",
+          "currencyNote": null,
+          "issueDate": null,
+          "crossReferencesUsc": ["8:43", "Sample text 16184"],
+          "sourceCredit": "Sample text 16185",
+          "amendmentYears": [1996, 1979],
+          "lastAmendedYear": 1996,
+          "amendmentsCount": 2,
+          "currentThrough": "2026-11-10",
+          "effectiveDate": "1979-12-29",
+          "historyEffectiveDate": null,
+          "history": "Sample text 16186",
+          "publicLaws": ["Sample text 16187", "Sample text 16188"],
+          "htmlUrl": null,
+          "pdfUrl": null,
+          "xmlUrl": null,
+          "textUrl": "https://example.com/16189",
+          "stateHtmlUrl": null,
+          "wordCount": 339,
+          "originalEnactmentDate": "1979-12-29",
+          "originalEnactmentDateRaw": "Sample text 16190",
+          "publisherKey": "420000000198300000000000000000000",
+          "matchSegment": null,
+          "matchNoteYear": null,
+          "displayLabel": "Sample text 16172",
+          "publicLawCites": [
+            {
+              "type": "revised_statutes",
+              "section": "1979",
+              "display": "Sample text 16191"
+            },
+            {
+              "type": "public_law",
+              "congress": 96,
+              "law": 170,
+              "displayId": "Sample text 16188",
+              "date": "1979-12-29",
+              "statVolume": 93,
+              "statPage": 1284,
+              "statAtLarge": "Sample text 16192",
+              "section": "1",
+              "display": "Sample text 16193"
+            },
+            {
+              "type": "public_law",
+              "congress": 104,
+              "law": 317,
+              "displayId": "Sample text 16187",
+              "date": "1996-10-19",
+              "statVolume": 110,
+              "statPage": 3853,
+              "statAtLarge": "Sample text 16194",
+              "titleRoman": "III",
+              "section": "Sample text 16195",
+              "display": "Sample text 16196"
+            }
+          ],
+          "externalUrl": "https://example.com/16197",
+          "sourceUrl": "https://example.com/16197",
+          "sourceUrlNote": null
+        },
+        {
+          "actId": "STATE_CO_T13_A21_P1_S13-21-131",
+          "citation": "Sample text 16198",
+          "citationShort": "Sample text 16198",
+          "title": "Sample text 16199",
+          "corpusType": "STATE",
+          "state": "co",
+          "source": null,
+          "year": 2026,
+          "relevanceScore": 0.866,
+          "excerpt": "Sample text 16200",
+          "body": null,
+          "titleNumber": "13",
+          "titleName": "Sample text 16201",
+          "chapter": null,
+          "chapterName": null,
+          "sectionNumber": "Sample text 16202",
+          "sectionTitle": "Sample text 16199",
+          "displayPath": "Sample text 16203",
+          "breadcrumb": [
+            {
+              "type": "title",
+              "num": "13",
+              "label": "Sample text 16204",
+              "name": "Sample text 16201"
+            },
+            {
+              "type": "article",
+              "num": "21",
+              "label": "Sample text 16205",
+              "name": "Sample text 16206"
+            },
+            {
+              "type": "part",
+              "num": "1",
+              "label": "Sample text 16207",
+              "name": "Sample text 16208"
+            }
+          ],
+          "parent": {
+            "corpusType": "STATE",
+            "state": "co",
+            "code": "co_13"
+          },
+          "subchapter": null,
+          "subchapterName": null,
+          "part": "1",
+          "partName": "Sample text 16208",
+          "subpart": null,
+          "subpartName": null,
+          "popularName": null,
+          "actStatus": "in_force",
+          "goodLawStatus": "good_law",
+          "goodLawBasis": "Sample text 16183",
+          "currencyNote": null,
+          "issueDate": null,
+          "amendmentYears": [2021, 2020],
+          "lastAmendedYear": 2021,
+          "amendmentsCount": 2,
+          "currentThrough": null,
+          "effectiveDate": null,
+          "historyEffectiveDate": "2021-07-06",
+          "history": "Sample text 16209",
+          "htmlUrl": null,
+          "pdfUrl": null,
+          "xmlUrl": null,
+          "textUrl": "https://example.com/16210",
+          "stateHtmlUrl": null,
+          "wordCount": 627,
+          "articleName": "Sample text 16206",
+          "matchSegment": null,
+          "matchNoteYear": null,
+          "displayLabel": "Sample text 16198",
+          "externalUrl": "https://example.com/16211",
+          "sourceUrl": "https://example.com/16211",
+          "sourceUrlNote": null
+        },
+        {
+          "actId": "STATE_VT_T12_C205_S5797",
+          "citation": "Sample text 16212",
+          "citationShort": "Sample text 16212",
+          "title": "Sample text 16213",
+          "corpusType": "STATE",
+          "state": "vt",
+          "source": null,
+          "year": 2026,
+          "relevanceScore": 0.828,
+          "excerpt": "Sample text 16214",
+          "body": null,
+          "titleNumber": "12",
+          "titleName": "Sample text 16215",
+          "chapter": "205",
+          "chapterName": "Sample text 16216",
+          "sectionNumber": "5797",
+          "sectionTitle": "Sample text 16217",
+          "displayPath": "Sample text 16218",
+          "breadcrumb": [
+            {
+              "type": "title",
+              "num": "12",
+              "label": "Sample text 16219",
+              "name": "Sample text 16215"
+            },
+            {
+              "type": "chapter",
+              "num": "205",
+              "label": "Sample text 16220",
+              "name": "Sample text 16216"
+            },
+            {
+              "type": "section",
+              "num": "5797",
+              "label": "Sample text 16221"
+            }
+          ],
+          "parent": {
+            "corpusType": "STATE",
+            "state": "vt",
+            "code": "vt_12",
+            "chapter": "205"
+          },
+          "subchapter": null,
+          "subchapterName": null,
+          "part": null,
+          "partName": null,
+          "subpart": null,
+          "subpartName": null,
+          "popularName": null,
+          "actStatus": "in_force",
+          "goodLawStatus": "good_law",
+          "goodLawBasis": "Sample text 16183",
+          "currencyNote": null,
+          "issueDate": null,
+          "crossReferencesUsc": ["Sample text 16222"],
+          "amendmentYears": [2026],
+          "lastAmendedYear": 2026,
+          "amendmentsCount": 1,
+          "currentThrough": null,
+          "effectiveDate": null,
+          "historyEffectiveDate": "2026-07-01",
+          "history": "Sample text 16223",
+          "htmlUrl": "https://example.com/16224",
+          "pdfUrl": null,
+          "xmlUrl": null,
+          "textUrl": "https://example.com/16225",
+          "stateHtmlUrl": "https://example.com/16224",
+          "wordCount": 254,
+          "matchSegment": null,
+          "matchNoteYear": null,
+          "displayLabel": "Sample text 16212",
+          "externalUrl": "https://example.com/16226",
+          "sourceUrl": "https://example.com/16226",
+          "sourceUrlNote": null
+        }
+      ],
+      "count": 3,
+      "total": 3,
+      "offset": 0,
+      "hasMore": true,
+      "changedSectionCount": null,
+      "rankingDegraded": false,
+      "noGoodMatch": false,
+      "matchQuality": "Sample text 16227",
+      "citationOutsideFilters": null,
+      "query": "Sample text 16228",
+      "processingTimeMs": 4031.1,
+      "creditsConsumed": 4
+    }
+  }
+}

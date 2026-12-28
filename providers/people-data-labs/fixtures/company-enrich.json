@@ -1,0 +1,168 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/company/enrich",
+  "recorded_at": "2026-11-17T02:50:13.570Z",
+  "cut_from": {
+    "profiles": 5,
+    "tags": 10,
+    "affiliated_profiles": 23,
+    "funding_stages": 14
+  },
+  "input": {
+    "query": {
+      "website": "stripe.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/company/enrich?website=stripe.com"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-call-credits-spent": "1",
+      "x-call-credits-type": "enrich_company"
+    },
+    "body": {
+      "status": 200,
+      "id": "sample0000000000000000007059",
+      "name": "stripe",
+      "display_name": "Sample text 790",
+      "size": "Sample text 7060",
+      "employee_count": 12488,
+      "founded": 2010,
+      "industry": "internet",
+      "industry_v2": "Sample text 7061",
+      "naics": [
+        {
+          "naics_code": "5112",
+          "sector": "Sample text 2532",
+          "sub_sector": "Sample text 7062",
+          "industry_group": "Sample text 7063",
+          "naics_industry": null,
+          "national_industry": null
+        }
+      ],
+      "sic": [
+        {
+          "sic_code": "7372",
+          "major_group": "Sample text 7064",
+          "industry_group": "Sample text 7065",
+          "industry_sector": "Sample text 7066"
+        }
+      ],
+      "location": {
+        "name": "Sample text 7067",
+        "locality": "Sample text 7068",
+        "region": "Sample text 7050",
+        "metro": "Sample text 7069",
+        "country": "united states",
+        "continent": "Sample text 7052",
+        "street_address": "Sample text 7070",
+        "address_line_2": null,
+        "postal_code": "94080",
+        "geo": "Sample text 7071"
+      },
+      "linkedin_id": "90004357",
+      "linkedin_url": "Sample text 7072",
+      "linkedin_slug": "sample811",
+      "facebook_url": "Sample text 7073",
+      "twitter_url": "Sample text 7074",
+      "profiles": ["Sample text 7073", "Sample text 7075", "Sample text 7072"],
+      "website": "Sample text 1281",
+      "ticker": null,
+      "mic_exchange": null,
+      "type": "private",
+      "summary": "Sample text 7076",
+      "tags": ["Sample text 7077", "Sample text 7078", "Sample text 7079"],
+      "headline": "Sample text 4359",
+      "alternative_names": ["Sample text 7080"],
+      "alternative_domains": [],
+      "affiliated_profiles": [
+        "Sample text 7081",
+        "Sample text 7082",
+        "Sample text 7083"
+      ],
+      "total_funding_raised": 11134407503,
+      "latest_funding_stage": "Sample text 7084",
+      "last_funding_date": "2026-03-09",
+      "number_funding_rounds": 33,
+      "funding_stages": [
+        "Sample text 7085",
+        "Sample text 7086",
+        "Sample text 7084"
+      ],
+      "employee_count_by_country": {
+        "argentina": 1,
+        "australia": 173,
+        "austria": 2,
+        "bangladesh": 9,
+        "belgium": 13,
+        "brazil": 36,
+        "Sample text 7087": 1,
+        "canada": 786,
+        "china": 3,
+        "colombia": 18,
+        "Sample text 7088": 3,
+        "croatia": 1,
+        "cyprus": 1,
+        "denmark": 1,
+        "ecuador": 1,
+        "egypt": 4,
+        "estonia": 2,
+        "ethiopia": 1,
+        "finland": 1,
+        "france": 109,
+        "germany": 133,
+        "greece": 3,
+        "guadeloupe": 1,
+        "Sample text 7089": 4,
+        "iceland": 1,
+        "india": 1300,
+        "indonesia": 9,
+        "ireland": 994,
+        "israel": 6,
+        "italy": 13,
+        "japan": 77,
+        "kenya": 2,
+        "lithuania": 2,
+        "luxembourg": 1,
+        "malaysia": 14,
+        "malta": 1,
+        "mexico": 440,
+        "morocco": 5,
+        "netherlands": 42,
+        "Sample text 7090": 1,
+        "Sample text 7091": 8,
+        "nigeria": 6,
+        "norway": 2,
+        "other_uncategorized": 24,
+        "pakistan": 6,
+        "peru": 2,
+        "philippines": 27,
+        "poland": 15,
+        "portugal": 4,
+        "romania": 117,
+        "senegal": 1,
+        "serbia": 1,
+        "singapore": 447,
+        "Sample text 7092": 1,
+        "Sample text 7093": 3,
+        "spain": 139,
+        "Sample text 7094": 1,
+        "sweden": 26,
+        "switzerland": 11,
+        "taiwan": 21,
+        "thailand": 5,
+        "ukraine": 1,
+        "Sample text 7095": 22,
+        "Sample text 7096": 479,
+        "Sample text 7097": 6898,
+        "uruguay": 1,
+        "vietnam": 5
+      },
+      "dataset_version": "36.0",
+      "likelihood": 6
+    }
+  }
+}

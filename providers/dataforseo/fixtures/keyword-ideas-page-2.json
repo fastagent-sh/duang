@@ -1,0 +1,204 @@
+{
+  "operation": "POST api.dataforseo.com/v3/dataforseo_labs/google/keyword_ideas/live",
+  "recorded_at": "2026-11-09T08:13:44.946Z",
+  "cut_from": {
+    "tasks[0].path": 5,
+    "tasks[0].result[0].items": 10,
+    "tasks[0].result[0].items[0].keyword_info.categories": 10,
+    "tasks[0].result[0].items[0].keyword_info.monthly_searches": 12,
+    "tasks[0].result[0].items[1].keyword_info.categories": 3,
+    "tasks[0].result[0].items[1].keyword_info.monthly_searches": 12
+  },
+  "input": {
+    "body": [
+      {
+        "keywords": ["coffee maker"],
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 10,
+        "offset": 10
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/dataforseo_labs/google/keyword_ideas/live",
+    "body": [
+      {
+        "keywords": ["coffee maker"],
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 10,
+        "offset": 10
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1351",
+      "cost": 0.0132,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11090813-3087-0400-0000-25fa2a810c09",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1352",
+          "cost": 0.0132,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1077"],
+          "data": {
+            "api": "Sample text 1077",
+            "function": "Sample text 1344",
+            "se_type": "google",
+            "keywords": ["Sample text 1345"],
+            "location_code": 2840,
+            "language_code": "en",
+            "limit": 10,
+            "offset": 10
+          },
+          "result": [
+            {
+              "se_type": "google",
+              "seed_keywords": ["Sample text 1345"],
+              "location_code": 2840,
+              "language_code": "en",
+              "total_count": 1172806,
+              "items_count": 10,
+              "offset": 10,
+              "offset_token": "Sample text 1353",
+              "items": [
+                {
+                  "se_type": "google",
+                  "keyword": "Sample text 1354",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "keyword_info": {
+                    "se_type": "google",
+                    "last_updated_time": "Sample text 1355",
+                    "competition": 0.01,
+                    "competition_level": "LOW",
+                    "cpc": 0.2,
+                    "search_volume": 246000,
+                    "low_top_of_page_bid": 0.02,
+                    "high_top_of_page_bid": 0.04,
+                    "categories": [10004, 10009],
+                    "monthly_searches": [
+                      {
+                        "year": 2026,
+                        "month": 9,
+                        "search_volume": 301000
+                      },
+                      {
+                        "year": 2026,
+                        "month": 8,
+                        "search_volume": 301000
+                      }
+                    ],
+                    "search_volume_trend": {
+                      "monthly": 0,
+                      "quarterly": 22,
+                      "yearly": 0
+                    }
+                  },
+                  "keyword_info_normalized_with_bing": null,
+                  "keyword_info_normalized_with_clickstream": null,
+                  "clickstream_keyword_info": null,
+                  "keyword_properties": {
+                    "se_type": "google",
+                    "core_keyword": "Sample text 1356",
+                    "synonym_clustering_algorithm": "Sample text 1357",
+                    "keyword_difficulty": null,
+                    "detected_language": "en",
+                    "is_another_language": false,
+                    "words_count": 4
+                  },
+                  "serp_info": null,
+                  "avg_backlinks_info": null,
+                  "search_intent_info": {
+                    "se_type": "google",
+                    "main_intent": "Sample text 1358",
+                    "foreign_intent": null,
+                    "last_updated_time": "Sample text 1359"
+                  }
+                },
+                {
+                  "se_type": "google",
+                  "keyword": "Sample text 1360",
+                  "location_code": 2840,
+                  "language_code": "en",
+                  "keyword_info": {
+                    "se_type": "google",
+                    "last_updated_time": "Sample text 1361",
+                    "competition": 1,
+                    "competition_level": "HIGH",
+                    "cpc": 0.78,
+                    "search_volume": 90500,
+                    "low_top_of_page_bid": 0.22,
+                    "high_top_of_page_bid": 0.91,
+                    "categories": [10004, 10301],
+                    "monthly_searches": [
+                      {
+                        "year": 2026,
+                        "month": 9,
+                        "search_volume": 90500
+                      },
+                      {
+                        "year": 2026,
+                        "month": 8,
+                        "search_volume": 90500
+                      }
+                    ],
+                    "search_volume_trend": {
+                      "monthly": 0,
+                      "quarterly": 22,
+                      "yearly": 22
+                    }
+                  },
+                  "keyword_info_normalized_with_bing": null,
+                  "keyword_info_normalized_with_clickstream": null,
+                  "clickstream_keyword_info": null,
+                  "keyword_properties": {
+                    "se_type": "google",
+                    "core_keyword": null,
+                    "synonym_clustering_algorithm": "Sample text 1357",
+                    "keyword_difficulty": 20,
+                    "detected_language": "it",
+                    "is_another_language": true,
+                    "words_count": 3
+                  },
+                  "serp_info": null,
+                  "avg_backlinks_info": {
+                    "se_type": "google",
+                    "backlinks": 103,
+                    "dofollow": 56,
+                    "referring_pages": 91.4,
+                    "referring_domains": 51.4,
+                    "referring_main_domains": 50.7,
+                    "rank": 129.5,
+                    "main_domain_rank": 567,
+                    "last_updated_time": "Sample text 1362"
+                  },
+                  "search_intent_info": {
+                    "se_type": "google",
+                    "main_intent": "Sample text 1363",
+                    "foreign_intent": null,
+                    "last_updated_time": "Sample text 1364"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

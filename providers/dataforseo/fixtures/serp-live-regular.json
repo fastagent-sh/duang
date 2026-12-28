@@ -1,0 +1,110 @@
+{
+  "operation": "POST api.dataforseo.com/v3/serp/google/organic/live/regular",
+  "recorded_at": "2026-11-17T03:06:52.890Z",
+  "cut_from": {
+    "tasks[0].path": 6,
+    "tasks[0].result[0].item_types": 6,
+    "tasks[0].result[0].items": 8
+  },
+  "input": {
+    "body": [
+      {
+        "keyword": "coffee maker",
+        "location_code": 2840,
+        "language_code": "en",
+        "depth": 10
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/serp/google/organic/live/regular",
+    "body": [
+      {
+        "keyword": "coffee maker",
+        "location_code": 2840,
+        "language_code": "en",
+        "depth": 10
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1539",
+      "cost": 0.002,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11170306-3113-0121-0000-0df459a1c15f",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1540",
+          "cost": 0.002,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1428"],
+          "data": {
+            "api": "Sample text 1428",
+            "function": "Sample text 1079",
+            "se": "Sample text 1224",
+            "se_type": "organic",
+            "keyword": "Sample text 1345",
+            "location_code": 2840,
+            "language_code": "en",
+            "depth": 10,
+            "device": "Sample text 1050",
+            "os": "Sample text 1051"
+          },
+          "result": [
+            {
+              "keyword": "Sample text 1345",
+              "type": "organic",
+              "se_domain": "Sample text 1430",
+              "location_code": 2840,
+              "language_code": "en",
+              "check_url": "https://www.google.com/search?q=sample001431",
+              "datetime": "Sample text 1541",
+              "spell": null,
+              "refinement_chips": null,
+              "item_types": ["ai_overview", "popular_products"],
+              "se_results_count": 66,
+              "pages_count": 1,
+              "items_count": 8,
+              "items": [
+                {
+                  "type": "organic",
+                  "rank_group": 1,
+                  "rank_absolute": 4,
+                  "page": 1,
+                  "domain": "google.com",
+                  "title": "Sample text 1542",
+                  "description": "Sample text 1543",
+                  "url": "https://google.com/sample741",
+                  "breadcrumb": "Sample text 1544"
+                },
+                {
+                  "type": "organic",
+                  "rank_group": 2,
+                  "rank_absolute": 5,
+                  "page": 1,
+                  "domain": "google.com",
+                  "title": "Sample text 1545",
+                  "description": "Sample text 1546",
+                  "url": "https://google.com/sample741",
+                  "breadcrumb": "Sample text 1547"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

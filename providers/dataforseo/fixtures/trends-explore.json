@@ -1,0 +1,121 @@
+{
+  "operation": "POST api.dataforseo.com/v3/keywords_data/google_trends/explore/live",
+  "recorded_at": "2026-11-17T03:11:46.403Z",
+  "cut_from": {
+    "tasks[0].result[0].items[0].data": 53
+  },
+  "input": {
+    "body": [
+      {
+        "keywords": ["coffee"],
+        "location_name": "United States"
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/keywords_data/google_trends/explore/live",
+    "body": [
+      {
+        "keywords": ["coffee"],
+        "location_name": "United States"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1564",
+      "cost": 0.011,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11170311-3113-0173-0000-ba66902d73cc",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1565",
+          "cost": 0.011,
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1420",
+            "Sample text 1566",
+            "Sample text 1567",
+            "Sample text 1079"
+          ],
+          "data": {
+            "api": "Sample text 1420",
+            "function": "Sample text 1567",
+            "se": "Sample text 1566",
+            "keywords": ["Sample text 1568"],
+            "location_name": "Sample text 180"
+          },
+          "result": [
+            {
+              "keywords": ["Sample text 1568"],
+              "type": "trends",
+              "location_code": 2840,
+              "language_code": "en",
+              "check_url": "https://trends.google.com/sample1569/explore?q=sample1570",
+              "datetime": "Sample text 1571",
+              "items_count": 1,
+              "items": [
+                {
+                  "position": 1,
+                  "type": "google_trends_graph",
+                  "title": null,
+                  "keywords": ["Sample text 1568"],
+                  "data": [
+                    {
+                      "date_from": "2025-11-16",
+                      "date_to": "2025-11-22",
+                      "timestamp": 1763251200,
+                      "missing_data": false,
+                      "values": [70]
+                    },
+                    {
+                      "date_from": "2025-11-23",
+                      "date_to": "2025-11-29",
+                      "timestamp": 1763856000,
+                      "missing_data": false,
+                      "values": [75]
+                    },
+                    {
+                      "date_from": "2025-11-30",
+                      "date_to": "2025-12-06",
+                      "timestamp": 1764460800,
+                      "missing_data": false,
+                      "values": [71]
+                    },
+                    {
+                      "date_from": "2025-12-07",
+                      "date_to": "2025-12-13",
+                      "timestamp": 1765065600,
+                      "missing_data": false,
+                      "values": [72]
+                    },
+                    {
+                      "date_from": "2025-12-14",
+                      "date_to": "2025-12-20",
+                      "timestamp": 1765670400,
+                      "missing_data": false,
+                      "values": [72]
+                    }
+                  ],
+                  "averages": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

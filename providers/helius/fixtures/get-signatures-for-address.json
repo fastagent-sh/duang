@@ -1,0 +1,79 @@
+{
+  "operation": "POST mainnet.helius-rpc.com/:getSignaturesForAddress",
+  "recorded_at": "2026-11-17T01:52:26.279Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getSignaturesForAddress",
+      "params": [
+        "83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri",
+        {
+          "limit": 3
+        }
+      ]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://mainnet.helius-rpc.com/",
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getSignaturesForAddress",
+      "params": [
+        "83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri",
+        {
+          "limit": 3
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": [
+        {
+          "signature": "sqXZSozDAbxQCG1vkrGBZCmoWuPjmg9rdAqQUUuFXXjp5PnuYAXYzQzLR2qjerQob5SKRN2BwSaw7AyKtid2sYw",
+          "slot": 336959992,
+          "err": {
+            "InstructionError": [
+              1,
+              {
+                "Custom": 101
+              }
+            ]
+          },
+          "memo": null,
+          "blockTime": 1746041002,
+          "confirmationStatus": "finalized",
+          "transactionIndex": 1538
+        },
+        {
+          "signature": "5qyWG36FzwDHkQi8EuXvGfco1BnmPHw1hdSbUZj8hRAjMJkg4hgnc2Qot1s2SWanMjk1gAtj5q6vsfUsTydbJvL2",
+          "slot": 268714328,
+          "err": null,
+          "memo": null,
+          "blockTime": 1717019931,
+          "confirmationStatus": "finalized",
+          "transactionIndex": 1672
+        },
+        {
+          "signature": "8hfmNmTS5zTG9Vr5Q71xUbyZmmain4dN4okbYHjkPqMHfzxKTR393gMA3B2sBzxMaxUBKuL4ygyGgNPdAoes9fk",
+          "slot": 268714085,
+          "err": null,
+          "memo": null,
+          "blockTime": 1717019827,
+          "confirmationStatus": "finalized",
+          "transactionIndex": 99
+        }
+      ]
+    }
+  }
+}

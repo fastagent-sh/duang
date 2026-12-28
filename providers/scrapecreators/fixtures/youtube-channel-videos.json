@@ -1,0 +1,120 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/youtube/channel-videos",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "channelId": "UCsample0000000000005652"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/youtube/channel-videos?channelId=UCsample0000000000005652",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "videos": [
+        {
+          "type": "video",
+          "id": "sample05660",
+          "url": "https://www.youtube.com/watch?v=sample05660",
+          "title": "Sample text 5661",
+          "thumbnail": "https://media.example.com/10236.jpg",
+          "channel": {
+            "id": "UCsample0000000000005652",
+            "title": "Sample text 5653",
+            "handle": "sample5655",
+            "thumbnail": "https://media.example.com/10237"
+          },
+          "viewCountText": "3,428,103",
+          "viewCountInt": 3428103,
+          "publishedTimeText": "2 days ago",
+          "publishedTime": "2026-11-18T10:31:49.086Z",
+          "lengthText": "14:19",
+          "lengthSeconds": 859,
+          "badges": [],
+          "description": "Sample text 10238",
+          "commentCountText": "6.2K",
+          "commentCountInt": 6200,
+          "likeCountInt": 84456,
+          "likeCountText": "84456",
+          "publishDate": "2026-11-17T10:39:57-08:00",
+          "genre": "Sample text 10239",
+          "durationMs": 858000,
+          "durationFormatted": "00:14:18"
+        },
+        {
+          "type": "video",
+          "id": "sample05668",
+          "url": "https://www.youtube.com/watch?v=sample05668",
+          "title": "Sample text 5669",
+          "thumbnail": "https://media.example.com/10240.jpg",
+          "channel": {
+            "id": "UCsample0000000000005652",
+            "title": "Sample text 5653",
+            "handle": "sample5655",
+            "thumbnail": "https://media.example.com/10237"
+          },
+          "viewCountText": "6,518,681",
+          "viewCountInt": 6518681,
+          "publishedTimeText": "8 days ago",
+          "publishedTime": "2026-11-12T10:31:49.086Z",
+          "lengthText": "15:14",
+          "lengthSeconds": 914,
+          "badges": [],
+          "description": "Sample text 10241",
+          "commentCountText": "4.1K",
+          "commentCountInt": 4100,
+          "likeCountInt": 77707,
+          "likeCountText": "77707",
+          "publishDate": "2026-11-11T10:43:56-08:00",
+          "genre": "Sample text 10239",
+          "durationMs": 913000,
+          "durationFormatted": "00:15:13"
+        },
+        {
+          "type": "video",
+          "id": "sample05677",
+          "url": "https://www.youtube.com/watch?v=sample05677",
+          "title": "Sample text 5678",
+          "thumbnail": "https://media.example.com/10242.jpg",
+          "channel": {
+            "id": "UCsample0000000000005652",
+            "title": "Sample text 5653",
+            "handle": "sample5655",
+            "thumbnail": "https://media.example.com/10237"
+          },
+          "viewCountText": "7,854,865",
+          "viewCountInt": 7854865,
+          "publishedTimeText": "13 days ago",
+          "publishedTime": "2026-11-07T10:31:49.086Z",
+          "lengthText": "8:01",
+          "lengthSeconds": 481,
+          "badges": [],
+          "description": "Sample text 10243",
+          "commentCountText": "4K",
+          "commentCountInt": 4000,
+          "likeCountInt": 69221,
+          "likeCountText": "69221",
+          "publishDate": "2026-11-06T13:29:30-08:00",
+          "genre": "Sample text 10239",
+          "durationMs": 480000,
+          "durationFormatted": "00:08:00"
+        }
+      ],
+      "channels": [],
+      "playlists": [],
+      "shorts": [],
+      "shelves": [],
+      "lives": [],
+      "continuationToken": "Sample text 10244"
+    }
+  }
+}

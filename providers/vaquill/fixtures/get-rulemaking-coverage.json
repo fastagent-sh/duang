@@ -1,0 +1,94 @@
+{
+  "operation": "GET api.vaquill.ai/api/v1/us/rulemaking/coverage",
+  "recorded_at": "2026-11-20T06:33:01.721Z",
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.vaquill.ai/api/v1/us/rulemaking/coverage"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "processingTimeMs": 393.7,
+      "creditsConsumed": 0,
+      "sources": [
+        {
+          "name": "Sample text 16146",
+          "rowCounts": {
+            "docket": 280666,
+            "document": 1996326
+          },
+          "latestChange": null,
+          "lastRefreshAt": "2026-10-30T20:16:20.119945Z",
+          "measuredAt": "2026-10-30T20:16:20.119945Z",
+          "status": "stale",
+          "limitations": ["Sample text 16147"]
+        },
+        {
+          "name": "Sample text 16148",
+          "rowCounts": {
+            "oira_review": 49054,
+            "oira_meeting": 358,
+            "oira_review_fr_link": 49054
+          },
+          "latestChange": null,
+          "lastRefreshAt": "2026-10-30T20:46:45.181347Z",
+          "measuredAt": "2026-10-30T20:46:45.181347Z",
+          "status": "stale",
+          "limitations": ["Sample text 16149"]
+        },
+        {
+          "name": "Sample text 16150",
+          "rowCounts": {
+            "agenda_cfr": 438913,
+            "agency_xref": 305,
+            "agenda_entry": 241726,
+            "agenda_naics": 32143,
+            "agenda_edition": 60,
+            "agenda_deadline": 34469,
+            "agenda_authority": 755727,
+            "agenda_timetable": 671923,
+            "agenda_related_rin": 28720,
+            "agenda_related_agency": 6045
+          },
+          "latestChange": null,
+          "lastRefreshAt": "2026-10-30T20:50:03.630193Z",
+          "measuredAt": "2026-10-30T20:50:03.630193Z",
+          "status": "ok",
+          "limitations": ["Sample text 16151"]
+        }
+      ],
+      "agendaEditions": [
+        {
+          "editionId": "199510",
+          "season": "Sample text 16152",
+          "year": 1995,
+          "runDate": "2015-05-18",
+          "entryCount": 4999
+        },
+        {
+          "editionId": "199604",
+          "season": "Sample text 16153",
+          "year": 1996,
+          "runDate": "2015-05-18",
+          "entryCount": 4831
+        },
+        {
+          "editionId": "199610",
+          "season": "Sample text 16152",
+          "year": 1996,
+          "runDate": "2015-05-18",
+          "entryCount": 4939
+        }
+      ],
+      "limitations": [
+        "Sample text 16154",
+        "Sample text 16155",
+        "Sample text 16156"
+      ]
+    }
+  }
+}

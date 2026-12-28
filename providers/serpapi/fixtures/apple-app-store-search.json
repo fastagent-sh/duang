@@ -1,0 +1,242 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=apple_app_store",
+  "recorded_at": "2026-12-07",
+  "cut_from": {
+    "organic_results": 47
+  },
+  "input": {
+    "query": {
+      "term": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=apple_app_store&term=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b1639c3a6cfac95e51066ca",
+        "status": "Success",
+        "json_endpoint": "https://example.com/10552",
+        "markdown_endpoint": "https://example.com/10553",
+        "created_at": "Sample text 10554",
+        "processed_at": "Sample text 10554",
+        "apple_app_store_url": "https://itunes.apple.com/search",
+        "raw_html_file": "https://example.com/10555",
+        "prettify_html_file": "https://example.com/10556",
+        "total_time_taken": 1.08
+      },
+      "search_parameters": {
+        "engine": "Sample text 10557",
+        "term": "Sample text 1568",
+        "country": "us",
+        "lang": "en-us",
+        "device": "Sample text 10558"
+      },
+      "search_information": {
+        "organic_results_state": "Results for exact spelling",
+        "results_count": 47
+      },
+      "organic_results": [
+        {
+          "position": 1,
+          "id": 1603584945,
+          "title": "Sample text 10559",
+          "bundle_id": "com.tapblaze.coffeebusiness",
+          "version": "Sample text 10560",
+          "vpp_license": true,
+          "age_rating": "4+",
+          "release_note": "Sample text 10561",
+          "seller_link": "https://example.com/10562",
+          "minimum_os_version": "15.0",
+          "description": "Sample text 10563",
+          "game_center_enabled": true,
+          "link": "https://apps.apple.com/us/sample1177/sample000000000000010564/sample010565",
+          "serpapi_product_link": "https://example.com/10566",
+          "serpapi_reviews_link": "https://example.com/10567",
+          "release_date": "Sample text 10568",
+          "latest_version_release_date": "Sample text 10569",
+          "price": {
+            "type": "Free"
+          },
+          "rating": [
+            {
+              "type": "All Times",
+              "rating": 4.69,
+              "count": 39379
+            }
+          ],
+          "genres": [
+            {
+              "name": "Sample text 7327",
+              "id": 6014,
+              "primary": true
+            },
+            {
+              "name": "Sample text 629",
+              "id": 7003,
+              "primary": false
+            },
+            {
+              "name": "Sample text 10570",
+              "id": 6023,
+              "primary": false
+            },
+            {
+              "name": "Sample text 10571",
+              "id": 7015,
+              "primary": false
+            }
+          ],
+          "developer": {
+            "name": "Sample text 10572",
+            "id": 1055223695,
+            "link": "https://apps.apple.com/us/sample1186/sample010573"
+          },
+          "size_in_bytes": 1099572224,
+          "supported_languages": ["EN", "ZH", "ZH"],
+          "logos": [
+            {
+              "size": "Sample text 10574",
+              "link": "https://media.example.com/10575.jpg"
+            },
+            {
+              "size": "Sample text 10576",
+              "link": "https://media.example.com/10577.jpg"
+            },
+            {
+              "size": "Sample text 10578",
+              "link": "https://media.example.com/10579.jpg"
+            }
+          ],
+          "features": ["Sample text 10580", "Sample text 10581"]
+        },
+        {
+          "position": 2,
+          "id": 1151532978,
+          "title": "Sample text 10582",
+          "bundle_id": "com.firstdata.Scooters",
+          "version": "Sample text 10583",
+          "vpp_license": true,
+          "age_rating": "4+",
+          "release_note": "Sample text 10584",
+          "seller_link": "https://example.com/10585",
+          "minimum_os_version": "15.6",
+          "description": "Sample text 10586",
+          "game_center_enabled": false,
+          "link": "https://apps.apple.com/us/sample1177/sample000010587/sample010588",
+          "serpapi_product_link": "https://example.com/10589",
+          "serpapi_reviews_link": "https://example.com/10590",
+          "release_date": "Sample text 10591",
+          "latest_version_release_date": "Sample text 10592",
+          "price": {
+            "type": "Free"
+          },
+          "rating": [
+            {
+              "type": "All Times",
+              "rating": 4.85,
+              "count": 71121
+            }
+          ],
+          "genres": [
+            {
+              "name": "Sample text 10570",
+              "id": 6023,
+              "primary": true
+            },
+            {
+              "name": "Sample text 10593",
+              "id": 6012,
+              "primary": false
+            }
+          ],
+          "developer": {
+            "name": "Sample text 10594",
+            "id": 1465759788,
+            "link": "https://apps.apple.com/us/sample1186/sample010595"
+          },
+          "size_in_bytes": 81565696,
+          "supported_languages": ["EN"],
+          "logos": [
+            {
+              "size": "Sample text 10574",
+              "link": "https://media.example.com/10596.jpg"
+            },
+            {
+              "size": "Sample text 10576",
+              "link": "https://media.example.com/10597.jpg"
+            },
+            {
+              "size": "Sample text 10578",
+              "link": "https://media.example.com/10598.jpg"
+            }
+          ]
+        },
+        {
+          "position": 3,
+          "id": 6762023973,
+          "title": "Sample text 10599",
+          "bundle_id": "com.7brew.loyalty.app",
+          "version": "Sample text 10600",
+          "vpp_license": true,
+          "age_rating": "12+",
+          "release_note": "Sample text 10601",
+          "seller_link": "https://example.com/10602",
+          "minimum_os_version": "15.0",
+          "description": "Sample text 10603",
+          "game_center_enabled": false,
+          "link": "https://apps.apple.com/us/sample1177/sample0010604/sample010605",
+          "serpapi_product_link": "https://example.com/10606",
+          "serpapi_reviews_link": "https://example.com/10607",
+          "release_date": "Sample text 10608",
+          "latest_version_release_date": "Sample text 10609",
+          "price": {
+            "type": "Free"
+          },
+          "rating": [
+            {
+              "type": "All Times",
+              "rating": 4.96,
+              "count": 131867
+            }
+          ],
+          "genres": [
+            {
+              "name": "Sample text 10570",
+              "id": 6023,
+              "primary": true
+            }
+          ],
+          "developer": {
+            "name": "Sample text 10610",
+            "id": 1709719208,
+            "link": "https://apps.apple.com/us/sample1186/sample010611"
+          },
+          "size_in_bytes": 60995584,
+          "supported_languages": ["EN"],
+          "logos": [
+            {
+              "size": "Sample text 10574",
+              "link": "https://media.example.com/10612.jpg"
+            },
+            {
+              "size": "Sample text 10576",
+              "link": "https://media.example.com/10613.jpg"
+            },
+            {
+              "size": "Sample text 10578",
+              "link": "https://media.example.com/10614.jpg"
+            }
+          ],
+          "features": ["Sample text 10581"]
+        }
+      ]
+    }
+  }
+}

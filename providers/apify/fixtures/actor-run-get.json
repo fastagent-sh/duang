@@ -1,0 +1,113 @@
+{
+  "operation": "GET api.apify.com/v2/actor-runs/{runId}",
+  "recorded_at": "2026-11-17T01:56:41.891Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "runId": "sample00000000028"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.apify.com/v2/actor-runs/sample00000000028"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "id": "sample00000000028",
+        "actId": "sample00000000001",
+        "userId": "sample00000000029",
+        "startedAt": "2026-11-17T01:56:38.472Z",
+        "finishedAt": "2026-11-17T01:56:40.065Z",
+        "status": "SUCCEEDED",
+        "meta": {
+          "origin": "API",
+          "userAgent": "Sample text 30"
+        },
+        "stats": {
+          "inputBodyLen": 2,
+          "migrationCount": 0,
+          "rebootCount": 0,
+          "restartCount": 0,
+          "durationMillis": 1477,
+          "resurrectCount": 0,
+          "runTimeSecs": 1.477,
+          "metamorph": 0,
+          "computeUnits": 0.00010256944444444445,
+          "memAvgBytes": 52486614.418375716,
+          "memMaxBytes": 60923904,
+          "memCurrentBytes": 0,
+          "cpuAvgUsage": 42.839515558382814,
+          "cpuMaxUsage": 52.06517394383714,
+          "cpuCurrentUsage": 0,
+          "netRxBytes": 1196,
+          "netTxBytes": 956
+        },
+        "options": {
+          "build": "Sample text 10",
+          "timeoutSecs": 0,
+          "memoryMbytes": 256,
+          "isMaxTotalChargeUsdSetByUser": false,
+          "diskMbytes": 512
+        },
+        "buildId": "sample00000000006",
+        "exitCode": 0,
+        "defaultKeyValueStoreId": "sample00000000031",
+        "defaultDatasetId": "sample00000000032",
+        "defaultRequestQueueId": "sample00000000033",
+        "storageIds": {
+          "keyValueStores": {
+            "default": "Sample text 34"
+          },
+          "datasets": {
+            "default": "Sample text 35"
+          },
+          "requestQueues": {
+            "default": "Sample text 36"
+          }
+        },
+        "platformUsageBillingModel": "USER",
+        "standby": null,
+        "generalAccess": "Sample text 37",
+        "buildNumber": "Sample text 7",
+        "containerUrl": "https://example.com/38",
+        "usage": {
+          "ACTOR_COMPUTE_UNITS": 0.00010256944444444445,
+          "DATASET_READS": 0,
+          "DATASET_WRITES": 0,
+          "KEY_VALUE_STORE_READS": 0,
+          "KEY_VALUE_STORE_WRITES": 1,
+          "KEY_VALUE_STORE_LISTS": 0,
+          "REQUEST_QUEUE_READS": 0,
+          "REQUEST_QUEUE_WRITES": 0,
+          "DATA_TRANSFER_INTERNAL_GBYTES": 0,
+          "DATA_TRANSFER_EXTERNAL_GBYTES": 8.903443813323975e-7,
+          "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+          "PROXY_SERPS": 0,
+          "PROXY_UNBLOCKER_UNITS": 0
+        },
+        "usageTotalUsd": 0.00007069195776515537,
+        "usageUsd": {
+          "ACTOR_COMPUTE_UNITS": 0.00002051388888888889,
+          "DATASET_READS": 0,
+          "DATASET_WRITES": 0,
+          "KEY_VALUE_STORE_READS": 0,
+          "KEY_VALUE_STORE_WRITES": 0.00005,
+          "KEY_VALUE_STORE_LISTS": 0,
+          "REQUEST_QUEUE_READS": 0,
+          "REQUEST_QUEUE_WRITES": 0,
+          "DATA_TRANSFER_INTERNAL_GBYTES": 0,
+          "DATA_TRANSFER_EXTERNAL_GBYTES": 1.780688762664795e-7,
+          "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+          "PROXY_SERPS": 0,
+          "PROXY_UNBLOCKER_UNITS": 0
+        },
+        "consoleUrl": "https://example.com/39"
+      }
+    }
+  }
+}

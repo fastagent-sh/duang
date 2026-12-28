@@ -1,0 +1,21 @@
+{
+  "operation": "GET hacker-news.firebaseio.com/v0/user/{id}.json",
+  "recorded_at": "2026-11-09T00:09:01.020Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "id": "zzzzz-nobody99"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://hacker-news.firebaseio.com/v0/user/zzzzz-nobody99.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": null
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "operation": "GET api.twitterapi.io/twitter/tweets",
+  "recorded_at": "2026-11-17T02:47:11.555Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "tweet_ids": ["1846987139428634858"]
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.twitterapi.io/twitter/tweets?tweet_ids=1846987139428634858"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "tweets": [],
+      "status": "success",
+      "msg": "success",
+      "code": 0
+    }
+  }
+}

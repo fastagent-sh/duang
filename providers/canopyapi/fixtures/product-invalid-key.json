@@ -1,0 +1,30 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/product",
+  "recorded_at": "2026-12-03T07:18:08.926Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "asin": "B073JYC4XM",
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/product?asin=B073JYC4XM&domain=US"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": false,
+      "errors": [
+        {
+          "code": 7003,
+          "message": "`[REDACTED]` is not a valid API key. Double-check it against the API key in your dashboard at https://www.canopyapi.co/dashboard. See http://docs.canopyapi.co/ for more info."
+        }
+      ]
+    }
+  }
+}

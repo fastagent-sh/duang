@@ -1,0 +1,204 @@
+{
+  "operation": "GET rdap.apnic.net/ip/{ip}",
+  "recorded_at": "2026-11-12T06:16:28.135Z",
+  "cut_from": {
+    "rdapConformance": 4
+  },
+  "input": {
+    "path": {
+      "ip": "1.1.1.1"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.apnic.net/ip/1.1.1.1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "objectClassName": "Sample text 8104",
+      "rdapConformance": [
+        "Sample text 8105",
+        "Sample text 7838",
+        "Sample text 7873",
+        "Sample text 7839"
+      ],
+      "notices": [
+        {
+          "title": "Sample text 7879",
+          "description": ["Sample text 7880", "APNIC"]
+        },
+        {
+          "title": "Sample text 8106",
+          "description": ["Sample text 8107"],
+          "links": [
+            {
+              "value": "https://example.com/8108",
+              "rel": "Sample text 7829",
+              "href": "https://example.com/8109",
+              "type": "text/html"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7835",
+          "description": ["Sample text 7832"],
+          "links": [
+            {
+              "value": "https://example.com/8108",
+              "rel": "Sample text 7834",
+              "href": "https://example.com/8110",
+              "type": "text/html"
+            }
+          ]
+        }
+      ],
+      "country": "AU",
+      "name": "Sample text 8111",
+      "status": ["active"],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2011-08-10T23:12:35Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2023-04-26T22:57:58Z"
+        }
+      ],
+      "links": [
+        {
+          "value": "https://example.com/8108",
+          "rel": "Sample text 7852",
+          "href": "https://example.com/8112",
+          "type": "application/rdap+json"
+        }
+      ],
+      "remarks": [
+        {
+          "description": [
+            "Sample text 8113",
+            "Sample text 8114",
+            "Sample text 8115"
+          ],
+          "title": "Sample text 403"
+        },
+        {
+          "description": [
+            "Sample text 8116",
+            "Sample text 8117",
+            "jane.doe@example.com",
+            "Sample text 8116"
+          ],
+          "title": "Sample text 8118"
+        }
+      ],
+      "entities": [
+        {
+          "objectClassName": "Sample text 7844",
+          "roles": ["Sample text 7857", "Sample text 7850"],
+          "events": [
+            {
+              "eventAction": "registration",
+              "eventDate": "2023-04-26T00:42:16Z"
+            },
+            {
+              "eventAction": "last changed",
+              "eventDate": "2024-07-18T04:37:37Z"
+            }
+          ],
+          "links": [
+            {
+              "value": "https://example.com/8108",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/8119",
+              "type": "application/rdap+json"
+            }
+          ],
+          "handle": "sample8120",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              ["Sample text 7849", {}, "Sample text 2225"]
+            ]
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "roles": ["Sample text 7906"],
+          "events": [
+            {
+              "eventAction": "registration",
+              "eventDate": "2011-04-12T17:56:54Z"
+            },
+            {
+              "eventAction": "last changed",
+              "eventDate": "2025-11-18T00:26:57Z"
+            }
+          ],
+          "links": [
+            {
+              "value": "https://example.com/8108",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/8121",
+              "type": "application/rdap+json"
+            }
+          ],
+          "remarks": [
+            {
+              "description": ["Sample text 8122"],
+              "title": "Sample text 8118"
+            }
+          ],
+          "handle": "sample0000000008123",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              ["Sample text 7849", {}, "Sample text 2225"]
+            ]
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "roles": ["Sample text 7860"],
+          "events": [
+            {
+              "eventAction": "registration",
+              "eventDate": "2017-08-08T23:21:55Z"
+            },
+            {
+              "eventAction": "last changed",
+              "eventDate": "2023-09-05T02:15:19Z"
+            }
+          ],
+          "links": [
+            {
+              "value": "https://example.com/8108",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/8124",
+              "type": "application/rdap+json"
+            }
+          ],
+          "handle": "sample008125",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              ["Sample text 7849", {}, "Sample text 2225"]
+            ]
+          ]
+        }
+      ],
+      "handle": "sample0000000008126",
+      "type": "ASSIGNED PORTABLE"
+    }
+  }
+}

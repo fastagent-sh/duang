@@ -1,0 +1,114 @@
+{
+  "operation": "GET api.ashbyhq.com/posting-api/job-board/{board}",
+  "recorded_at": "2026-12-07T12:41:59.194Z",
+  "input": {
+    "path": {
+      "board": "linear"
+    },
+    "query": {
+      "includeCompensation": true
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/linear?includeCompensation=true"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "jobs": [
+        {
+          "id": "d3bc1ced-3ce4-4086-a050-555055dbb1ff",
+          "title": "Sample text 170",
+          "department": "Sample text 171",
+          "team": "Sample text 172",
+          "employmentType": "FullTime",
+          "location": "Sample text 173",
+          "shouldDisplayCompensationOnJobPostings": false,
+          "secondaryLocations": [],
+          "publishedAt": "2021-04-27T20:13:45.158+00:00",
+          "isListed": true,
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Sample text 174"
+            }
+          },
+          "jobUrl": "https://example.com/175",
+          "applyUrl": "https://example.com/176",
+          "descriptionHtml": "Sample text 177",
+          "descriptionPlain": "Sample text 178",
+          "compensation": {
+            "compensationTierSummary": null,
+            "scrapeableCompensationSalarySummary": null,
+            "compensationTiers": [],
+            "summaryComponents": []
+          }
+        },
+        {
+          "id": "cd5ae036-0223-427a-b038-ba16ef9dcb32",
+          "title": "Sample text 170",
+          "department": "Sample text 171",
+          "team": "Sample text 172",
+          "employmentType": "FullTime",
+          "location": "Sample text 179",
+          "shouldDisplayCompensationOnJobPostings": false,
+          "secondaryLocations": [],
+          "publishedAt": "2021-08-18T20:48:26.891+00:00",
+          "isListed": true,
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Sample text 180"
+            }
+          },
+          "jobUrl": "https://example.com/181",
+          "applyUrl": "https://example.com/182",
+          "descriptionHtml": "Sample text 183",
+          "descriptionPlain": "Sample text 184",
+          "compensation": {
+            "compensationTierSummary": null,
+            "scrapeableCompensationSalarySummary": null,
+            "compensationTiers": [],
+            "summaryComponents": []
+          }
+        },
+        {
+          "id": "069c4628-88d7-4e4d-b393-c996fc7f3076",
+          "title": "Sample text 185",
+          "department": "Sample text 171",
+          "team": "Sample text 172",
+          "employmentType": "FullTime",
+          "location": "Sample text 173",
+          "shouldDisplayCompensationOnJobPostings": false,
+          "secondaryLocations": [],
+          "publishedAt": "2022-01-22T08:49:37.626+00:00",
+          "isListed": true,
+          "isRemote": true,
+          "workplaceType": "Remote",
+          "address": {
+            "postalAddress": {
+              "addressCountry": "Sample text 174"
+            }
+          },
+          "jobUrl": "https://example.com/186",
+          "applyUrl": "https://example.com/187",
+          "descriptionHtml": "Sample text 188",
+          "descriptionPlain": "Sample text 189",
+          "compensation": {
+            "compensationTierSummary": null,
+            "scrapeableCompensationSalarySummary": null,
+            "compensationTiers": [],
+            "summaryComponents": []
+          }
+        }
+      ],
+      "apiVersion": "1"
+    }
+  }
+}

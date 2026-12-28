@@ -1,0 +1,229 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_scholar",
+  "recorded_at": "2026-11-09T01:24:54.975Z",
+  "cut_from": {
+    "organic_results": 10,
+    "related_searches": 8
+  },
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_scholar&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11e3c1389b113b91d2a73",
+        "status": "Success",
+        "json_endpoint": "https://example.com/11593",
+        "markdown_endpoint": "https://example.com/11594",
+        "created_at": "Sample text 11595",
+        "processed_at": "Sample text 11595",
+        "google_scholar_url": "https://scholar.google.com/sample11551?q=sample1570",
+        "raw_html_file": "https://example.com/11596",
+        "total_time_taken": 0.68
+      },
+      "search_parameters": {
+        "engine": "Sample text 11553",
+        "q": "Sample text 1568",
+        "hl": "Sample text 4177"
+      },
+      "search_information": {
+        "organic_results_state": "Results for exact spelling",
+        "total_results": 4590000,
+        "time_taken_displayed": 0.19,
+        "query_displayed": "Sample text 1568"
+      },
+      "organic_results": [
+        {
+          "position": 1,
+          "title": "Sample text 11597",
+          "result_id": "KVT-hW9IrDoJ",
+          "link": "https://example.com/11598",
+          "snippet": "Sample text 11599",
+          "publication_info": {
+            "summary": "Sample text 11600",
+            "authors": [
+              {
+                "name": "Sample text 11601"
+              }
+            ]
+          },
+          "resources": [
+            {
+              "title": "",
+              "file_format": "PDF",
+              "link": null
+            },
+            {
+              "title": "Sample text 11602",
+              "file_format": "PDF",
+              "link": "https://media.example.com/11603.pdf"
+            }
+          ],
+          "inline_links": {
+            "serpapi_cite_link": "https://example.com/11604",
+            "cited_by": {
+              "total": 404,
+              "link": "https://scholar.google.com/sample11551",
+              "cites_id": "4227833794020660265",
+              "serpapi_scholar_link": "https://example.com/11605"
+            },
+            "related_pages_link": "https://scholar.google.com/sample11551?q=sample0000000000000000000000000000011606",
+            "serpapi_related_pages_link": "https://example.com/11607",
+            "versions": {
+              "total": 8,
+              "link": "https://scholar.google.com/sample11551",
+              "cluster_id": "4227833794020660265",
+              "serpapi_scholar_link": "https://example.com/11608"
+            }
+          }
+        },
+        {
+          "position": 2,
+          "title": "Sample text 11597",
+          "result_id": "sWzmct-yYzgJ",
+          "link": "https://example.com/11609",
+          "snippet": "Sample text 11610",
+          "publication_info": {
+            "summary": "Sample text 11611",
+            "authors": [
+              {
+                "name": "Sample text 11612",
+                "link": "https://scholar.google.com/sample11613",
+                "author_id": "sample011614",
+                "serpapi_scholar_link": "https://example.com/11615"
+              },
+              {
+                "name": "Sample text 11616"
+              },
+              {
+                "name": "Sample text 11617"
+              }
+            ]
+          },
+          "inline_links": {
+            "serpapi_cite_link": "https://example.com/11618",
+            "cited_by": {
+              "total": 575,
+              "link": "https://scholar.google.com/sample11551",
+              "cites_id": "4063287961593474225",
+              "serpapi_scholar_link": "https://example.com/11619"
+            },
+            "related_pages_link": "https://scholar.google.com/sample11551?q=sample0000000000000000000000000000011620",
+            "serpapi_related_pages_link": "https://example.com/11621",
+            "versions": {
+              "total": 9,
+              "link": "https://scholar.google.com/sample11551",
+              "cluster_id": "4063287961593474225",
+              "serpapi_scholar_link": "https://example.com/11622"
+            }
+          }
+        },
+        {
+          "position": 3,
+          "title": "Sample text 11623",
+          "result_id": "fSVlrXX7dIUJ",
+          "link": "https://example.com/11624",
+          "snippet": "Sample text 11625",
+          "publication_info": {
+            "summary": "Sample text 11626",
+            "authors": [
+              {
+                "name": "Sample text 11627"
+              },
+              {
+                "name": "Sample text 11628",
+                "link": "https://scholar.google.com/sample11613",
+                "author_id": "sample011629",
+                "serpapi_scholar_link": "https://example.com/11630"
+              }
+            ]
+          },
+          "resources": [
+            {
+              "title": "",
+              "file_format": "PDF",
+              "link": null
+            },
+            {
+              "title": "Sample text 11631",
+              "file_format": "PDF",
+              "link": "https://example.com/11632"
+            }
+          ],
+          "inline_links": {
+            "serpapi_cite_link": "https://example.com/11633",
+            "cited_by": {
+              "total": 1710,
+              "link": "https://scholar.google.com/sample11551",
+              "cites_id": "9616587587181684093",
+              "serpapi_scholar_link": "https://example.com/11634"
+            },
+            "related_pages_link": "https://scholar.google.com/sample11551?q=sample0000000000000000000000000000011635",
+            "serpapi_related_pages_link": "https://example.com/11636",
+            "versions": {
+              "total": 19,
+              "link": "https://scholar.google.com/sample11551",
+              "cluster_id": "9616587587181684093",
+              "serpapi_scholar_link": "https://example.com/11637"
+            }
+          }
+        }
+      ],
+      "related_searches": [
+        {
+          "query": "Sample text 11638",
+          "link": "https://scholar.google.com/sample11551?q=sample11639"
+        },
+        {
+          "query": "Sample text 11640",
+          "link": "https://scholar.google.com/sample11551?q=sample000000011641"
+        },
+        {
+          "query": "Sample text 11642",
+          "link": "https://scholar.google.com/sample11551?q=sample00011643"
+        }
+      ],
+      "pagination": {
+        "current": 1,
+        "next": "https://scholar.google.com/sample11551?q=sample1570",
+        "other_pages": {
+          "2": "https://scholar.google.com/sample11551?q=sample1570",
+          "3": "https://scholar.google.com/sample11551?q=sample1570",
+          "4": "https://scholar.google.com/sample11551?q=sample1570",
+          "5": "https://scholar.google.com/sample11551?q=sample1570",
+          "6": "https://scholar.google.com/sample11551?q=sample1570",
+          "7": "https://scholar.google.com/sample11551?q=sample1570",
+          "8": "https://scholar.google.com/sample11551?q=sample1570",
+          "9": "https://scholar.google.com/sample11551?q=sample1570",
+          "10": "https://scholar.google.com/sample11551?q=sample1570"
+        }
+      },
+      "serpapi_pagination": {
+        "current": 1,
+        "next_link": "https://example.com/11644",
+        "next": "https://example.com/11644",
+        "other_pages": {
+          "2": "https://example.com/11644",
+          "3": "https://example.com/11585",
+          "4": "https://example.com/11586",
+          "5": "https://example.com/11587",
+          "6": "https://example.com/11588",
+          "7": "https://example.com/11589",
+          "8": "https://example.com/11590",
+          "9": "https://example.com/11591",
+          "10": "https://example.com/11592"
+        }
+      }
+    }
+  }
+}

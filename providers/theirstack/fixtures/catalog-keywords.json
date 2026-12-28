@@ -1,0 +1,80 @@
+{
+  "operation": "GET api.theirstack.com/v0/catalog/keywords",
+  "recorded_at": "2026-11-20T08:00:17.765Z",
+  "input": {
+    "query": {
+      "name_pattern": "react",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.theirstack.com/v0/catalog/keywords?name_pattern=react&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": [
+        {
+          "name": "Sample text 13287",
+          "category": "Programming Languages",
+          "type": "software_product",
+          "slug": "react-js",
+          "category_slug": "programming-languages",
+          "parent_category": "Technology",
+          "parent_category_slug": "technology",
+          "logo": "",
+          "logo_thumbnail": "",
+          "one_liner": "",
+          "url": "",
+          "description": "Sample text 13288",
+          "jobs": 2940461,
+          "companies": 393197,
+          "companies_found_last_week": 8313
+        },
+        {
+          "name": "Sample text 928",
+          "category": "JavaScript MVC Framework",
+          "type": "technology",
+          "slug": "react",
+          "category_slug": "javascript-mvc-framework",
+          "parent_category": "Programming Languages And Frameworks",
+          "parent_category_slug": "programming-languages-and-frameworks",
+          "logo": "https://media.example.com/13289.png",
+          "logo_thumbnail": "https://media.example.com/13290.png",
+          "one_liner": "Sample text 13291",
+          "url": "https://example.com/13292",
+          "description": "Sample text 13293",
+          "jobs": 2038342,
+          "companies": 320368,
+          "companies_found_last_week": 6636
+        },
+        {
+          "name": "Sample text 13294",
+          "category": "Mobile App Dev Platform",
+          "type": "technology",
+          "slug": "react-native",
+          "category_slug": "mobile-app-dev-platform",
+          "parent_category": "Programming Languages And Frameworks",
+          "parent_category_slug": "programming-languages-and-frameworks",
+          "logo": "https://media.example.com/13295.jpeg",
+          "logo_thumbnail": "https://media.example.com/13296.jpeg",
+          "one_liner": "Sample text 13297",
+          "url": "https://example.com/13292",
+          "description": "Sample text 13298",
+          "jobs": 244740,
+          "companies": 71533,
+          "companies_found_last_week": 760
+        }
+      ],
+      "metadata": {
+        "total_results": 99,
+        "page": 0,
+        "limit": 3
+      }
+    }
+  }
+}

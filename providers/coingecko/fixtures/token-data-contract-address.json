@@ -1,0 +1,62 @@
+{
+  "operation": "GET pro-api.coingecko.com/api/v3/onchain/networks/{network}/tokens/{address}",
+  "recorded_at": "2026-11-16T16:32:24.133Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "network": "eth",
+      "address": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/eth/tokens/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "id": "eth_0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "type": "token",
+        "attributes": {
+          "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "name": "Wrapped Ether",
+          "symbol": "WETH",
+          "decimals": 18,
+          "image_url": "https://coin-images.coingecko.com/coins/images/2518/large/weth.png?1696503332",
+          "coingecko_coin_id": "weth",
+          "total_supply": "2071424970457509991849174.0",
+          "normalized_total_supply": "2071424.97045751",
+          "price_usd": "1825.27",
+          "fdv_usd": "3778410360.53393",
+          "total_reserve_in_usd": "749139025.045840412042816704611193074198298376628626942177918454880746064547386460336418196738197808",
+          "volume_usd": {
+            "h24": "360741911.488244"
+          },
+          "market_cap_usd": "3854500899.36949"
+        },
+        "relationships": {
+          "top_pools": {
+            "data": [
+              {
+                "id": "eth_0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+                "type": "pool"
+              },
+              {
+                "id": "eth_0x4ebdf703948ddcea3b11f675b4d1fba9d2414a14",
+                "type": "pool"
+              },
+              {
+                "id": "eth_0x4e68ccd3e89f51c3074ca5072bbac773960dfa36",
+                "type": "pool"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

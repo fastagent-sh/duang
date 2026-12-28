@@ -1,0 +1,118 @@
+{
+  "operation": "GET api.justoneapi.com/api/zhihu/get-user-info/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "userUrlToken": "sample5793"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/zhihu/get-user-info/v1?userUrlToken=sample5793",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "id": "sample00000000000000000000005788",
+        "url_token": "Sample text 5789",
+        "name": "Sample text 5790",
+        "use_default_avatar": false,
+        "avatar_url": "https://media.example.com/5791.jpg",
+        "avatar_url_template": "https://media.example.com/5792.jpg",
+        "is_org": false,
+        "type": "people",
+        "url": "https://www.zhihu.com/api/v4/people/sample5793",
+        "user_type": "people",
+        "headline": "Sample text 5794",
+        "headline_render": "Sample text 5794",
+        "gender": 1,
+        "is_advertiser": false,
+        "ip_info": "Sample text 5795",
+        "vip_info": {
+          "is_vip": false,
+          "vip_type": 0,
+          "rename_days": "0",
+          "entrance_v2": null,
+          "rename_frequency": 0,
+          "rename_await_days": 0
+        },
+        "kvip_info": {
+          "is_vip": false
+        },
+        "badge": [
+          {
+            "type": "identity",
+            "description": "Sample text 5796"
+          }
+        ],
+        "badge_v2": {
+          "title": "Sample text 5796",
+          "merged_badges": [
+            {
+              "type": "identity",
+              "detail_type": "identity_people",
+              "title": "Sample text 5797",
+              "description": "Sample text 5796",
+              "url": "https://zhuanlan.zhihu.com/p/90005798",
+              "sources": [],
+              "icon": "",
+              "night_icon": "",
+              "badge_status": "passed"
+            }
+          ],
+          "detail_badges": [
+            {
+              "type": "identity",
+              "detail_type": "identity_people",
+              "title": "Sample text 5799",
+              "description": "Sample text 5796",
+              "url": "https://zhuanlan.zhihu.com/p/90005798",
+              "sources": [],
+              "icon": "https://media.example.com/5800.png",
+              "night_icon": "https://media.example.com/5800.png",
+              "badge_status": "passed"
+            }
+          ],
+          "icon": "https://media.example.com/5801.png",
+          "night_icon": "https://media.example.com/5801.png"
+        },
+        "allow_message": true,
+        "is_following": false,
+        "is_followed": false,
+        "is_blocking": false,
+        "follower_count": 1228815,
+        "follower_count_text": "122.8 万",
+        "follower_count_num": "122.8",
+        "follower_count_unit": "Sample text 5802",
+        "answer_count": 86,
+        "articles_count": 846,
+        "project_count": 0,
+        "available_medals_count": 0,
+        "employments": [],
+        "org_verify_status": null,
+        "is_realname": true,
+        "has_applying_column": false,
+        "is_new_rename": false,
+        "has_agent_content": false,
+        "ai_assistant_info": null,
+        "extra": null
+      },
+      "message": null,
+      "recordTime": "2026-11-20T19:00:55.445424437",
+      "requestId": "sample00000000000000000000005803",
+      "requestParams": {
+        "query": {
+          "userUrlToken": "Sample text 5789"
+        },
+        "body": null
+      }
+    }
+  }
+}

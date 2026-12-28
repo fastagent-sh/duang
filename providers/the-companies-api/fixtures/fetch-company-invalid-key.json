@@ -1,0 +1,22 @@
+{
+  "operation": "GET api.thecompaniesapi.com/v2/companies/{domain}",
+  "recorded_at": "2026-11-20T06:06:46.792Z",
+  "input": {
+    "path": {
+      "domain": "stripe.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.thecompaniesapi.com/v2/companies/stripe.com"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "message": "Sample text 13162"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "operation": "GET www.tryfundable.ai/api/v1/company/search",
+  "recorded_at": "2026-11-20T06:32:12.889Z",
+  "input": {
+    "query": {
+      "name": "sample811"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.tryfundable.ai/api/v1/company/search?name=sample811"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "companies": [
+          {
+            "id": "sample000000000000000000000000001969",
+            "guru_permalink": "Sample text 1971",
+            "name": "Stripe",
+            "short_description": "Sample text 1972",
+            "relevance_score": 150,
+            "domain": "stripe.com",
+            "website": "https://example.com/2036",
+            "linkedin": "https://www.linkedin.com/company/sample811",
+            "crunchbase": "https://example.com/838"
+          },
+          {
+            "id": "sample000000000000000000000000002037",
+            "guru_permalink": "Sample text 2038",
+            "name": "Soundstripe",
+            "short_description": "Sample text 2039",
+            "relevance_score": 94,
+            "domain": "soundstripe.com",
+            "website": "https://example.com/2040",
+            "linkedin": "https://www.linkedin.com/company/sample02041",
+            "crunchbase": "https://example.com/2042"
+          },
+          {
+            "id": "sample000000000000000000000000002043",
+            "guru_permalink": "Sample text 2044",
+            "name": "Pinstripe",
+            "short_description": "Sample text 2045",
+            "relevance_score": 92,
+            "domain": "pinstripetalent.com",
+            "website": "https://example.com/2046",
+            "linkedin": null,
+            "crunchbase": "https://example.com/2047"
+          }
+        ]
+      },
+      "meta": {
+        "total_count": 10,
+        "page": 0,
+        "page_size": 0.1,
+        "credits_used": 0.1
+      }
+    }
+  }
+}

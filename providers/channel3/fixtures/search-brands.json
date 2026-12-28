@@ -1,0 +1,44 @@
+{
+  "operation": "GET api.trychannel3.com/v1/brands/search",
+  "recorded_at": "2026-11-19T11:23:08.468Z",
+  "input": {
+    "query": {
+      "query": "nike"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.trychannel3.com/v1/brands/search?query=nike"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "brands": [
+        {
+          "id": "MpZS",
+          "name": "Nike",
+          "logo_url": "https://example.com/651",
+          "description": "Sample text 652",
+          "best_commission_rate": 24
+        },
+        {
+          "id": "QcbK",
+          "name": "Nike SB",
+          "logo_url": "https://example.com/653",
+          "description": "Sample text 654",
+          "best_commission_rate": 24
+        },
+        {
+          "id": "BTdx",
+          "name": "Nike Gymnastics",
+          "logo_url": "https://example.com/655",
+          "description": "Sample text 656",
+          "best_commission_rate": 5.6
+        }
+      ]
+    }
+  }
+}

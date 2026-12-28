@@ -1,0 +1,141 @@
+{
+  "operation": "GET api.apify.com/v2/actors/{actorId}",
+  "recorded_at": "2026-11-17T01:56:38.205Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "actorId": "apify~hello-world"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.apify.com/v2/actors/apify~hello-world"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "id": "sample00000000001",
+        "userId": "sample00000000002",
+        "name": "Sample text 3",
+        "username": "sample4",
+        "description": "Sample text 5",
+        "isPublic": true,
+        "createdAt": "2017-09-12T12:13:21.465Z",
+        "modifiedAt": "2026-07-17T10:42:14.842Z",
+        "taggedBuilds": {
+          "latest": {
+            "buildId": "sample00000000006",
+            "finishedAt": "2026-07-17T10:42:14.842Z",
+            "buildNumberInt": 12,
+            "buildNumber": "Sample text 7"
+          },
+          "test": {
+            "buildId": "sample00000000008",
+            "finishedAt": "2026-07-17T10:41:46.052Z",
+            "buildNumberInt": 100001,
+            "buildNumber": "Sample text 9"
+          }
+        },
+        "stats": {
+          "totalBuilds": 19,
+          "totalRuns": 705254,
+          "lastRunStartedAt": "2026-11-17T01:56:18.759Z",
+          "totalUsers": 5113,
+          "totalUsers30Days": 539,
+          "totalUsers7Days": 215,
+          "totalUsers90Days": 1058,
+          "publicActorRunStats30Days": {
+            "ABORTED": 1887,
+            "FAILED": 1,
+            "SUCCEEDED": 67257,
+            "TIMED-OUT": 160,
+            "TOTAL": 69305
+          },
+          "totalMetamorphs": 7093,
+          "actorReviewCount": 6,
+          "actorReviewRating": 4.993804925059193,
+          "bookmarkCount": 28
+        },
+        "versions": [
+          {
+            "versionNumber": "0.0",
+            "envVars": [],
+            "sourceType": "SOURCE_FILES",
+            "buildTag": "Sample text 10",
+            "gitRepoUrl": "https://github.com/sample11/sample0000000000012",
+            "sourceFiles": [
+              {
+                "name": "Sample text 13",
+                "content": "Sample text 14",
+                "format": "TEXT"
+              },
+              {
+                "name": "Sample text 15",
+                "content": "Sample text 16",
+                "format": "TEXT"
+              },
+              {
+                "name": "Sample text 17",
+                "content": "Sample text 18",
+                "format": "TEXT"
+              }
+            ]
+          },
+          {
+            "versionNumber": "0.1",
+            "envVars": [],
+            "sourceType": "SOURCE_FILES",
+            "buildTag": null,
+            "gitRepoUrl": "https://github.com/sample11/sample0000000000012",
+            "applyEnvVarsToBuild": false,
+            "sourceFiles": [
+              {
+                "name": "Sample text 13",
+                "content": "Sample text 14",
+                "format": "TEXT"
+              },
+              {
+                "name": "Sample text 15",
+                "content": "Sample text 16",
+                "format": "TEXT"
+              },
+              {
+                "name": "Sample text 17",
+                "content": "Sample text 18",
+                "format": "TEXT"
+              }
+            ]
+          }
+        ],
+        "defaultRunOptions": {
+          "build": "Sample text 10",
+          "timeoutSecs": 0,
+          "memoryMbytes": 256
+        },
+        "exampleRunInput": {
+          "body": "Sample text 19",
+          "contentType": "application/json"
+        },
+        "categories": ["Sample text 20", "Sample text 21"],
+        "isDeprecated": false,
+        "title": "Sample text 22",
+        "pictureUrl": "https://media.example.com/23.png",
+        "seoTitle": "Sample text 24",
+        "seoDescription": null,
+        "notice": "NONE",
+        "isCritical": true,
+        "isGeneric": false,
+        "hasNoDataset": true,
+        "isSourceCodeHidden": false,
+        "standbyUrl": null,
+        "actorPermissionLevel": "LIMITED_PERMISSIONS",
+        "readmeSummary": "Sample text 25",
+        "deploymentKey": "Sample text 26"
+      }
+    }
+  }
+}

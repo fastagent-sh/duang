@@ -1,0 +1,49 @@
+{
+  "operation": "GET cloudflare-dns.com/dns-query",
+  "recorded_at": "2026-11-11T10:20:33.240Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "name": "example.com",
+      "type": "A"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://cloudflare-dns.com/dns-query?name=example.com&type=A"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/dns-json"
+    },
+    "body": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": true,
+      "CD": false,
+      "Question": [
+        {
+          "name": "example.com",
+          "type": 1
+        }
+      ],
+      "Answer": [
+        {
+          "name": "example.com",
+          "type": 1,
+          "TTL": 186,
+          "data": "172.66.147.243"
+        },
+        {
+          "name": "example.com",
+          "type": 1,
+          "TTL": 186,
+          "data": "104.20.23.154"
+        }
+      ]
+    }
+  }
+}

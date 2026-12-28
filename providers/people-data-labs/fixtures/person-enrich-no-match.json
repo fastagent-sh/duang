@@ -1,0 +1,29 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/person/enrich",
+  "recorded_at": "2026-11-17T02:50:14.212Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "profile": "sample00000000000000000007136"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/person/enrich?profile=sample00000000000000000007136"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json",
+      "x-call-credits-spent": "0",
+      "x-call-credits-type": "enrich"
+    },
+    "body": {
+      "status": 404,
+      "error": {
+        "type": "not_found",
+        "message": "Sample text 7137"
+      }
+    }
+  }
+}

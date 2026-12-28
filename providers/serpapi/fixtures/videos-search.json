@@ -1,0 +1,135 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_videos",
+  "recorded_at": "2026-11-09T01:21:08.099Z",
+  "cut_from": {
+    "video_results": 10
+  },
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_videos&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11e41e1055b715fbce75b",
+        "status": "Success",
+        "json_endpoint": "https://example.com/12634",
+        "markdown_endpoint": "https://example.com/12635",
+        "created_at": "Sample text 12636",
+        "processed_at": "Sample text 12636",
+        "google_videos_url": "https://www.google.com/search?q=sample1570",
+        "raw_html_file": "https://example.com/12637",
+        "total_time_taken": 2.16
+      },
+      "search_parameters": {
+        "engine": "Sample text 12593",
+        "q": "Sample text 1568",
+        "google_domain": "Sample text 1430",
+        "hl": "Sample text 4177",
+        "gl": "Sample text 256",
+        "device": "Sample text 1050"
+      },
+      "search_information": {
+        "video_results_state": "Results for exact spelling",
+        "query_displayed": "Sample text 1568",
+        "total_results": 298000000,
+        "time_taken_displayed": 0.15
+      },
+      "video_results": [
+        {
+          "position": 1,
+          "title": "Sample text 11713",
+          "link": "https://www.youtube.com/watch?v=sample11714",
+          "displayed_link": "Sample text 12596",
+          "thumbnail": "https://media.example.com/12638.jpg",
+          "snippet": "Sample text 12639",
+          "duration": "27:47",
+          "rich_snippet": {
+            "top": {
+              "detected_extensions": {
+                "days_ago": 3
+              },
+              "extensions": [
+                "Sample text 1439",
+                "Sample text 11716",
+                "3 days ago"
+              ]
+            }
+          },
+          "about_this_result": {
+            "source": {
+              "description": "Sample text 12639",
+              "icon": "https://media.example.com/12616.png"
+            }
+          },
+          "about_page_link": "https://www.google.com/search/sample00000011869",
+          "about_page_serpapi_link": "https://example.com/12640"
+        },
+        {
+          "position": 2,
+          "title": "Sample text 12641",
+          "link": "https://www.facebook.com/sample12642/posts/sample00000000000000000000000000000000000000000000000000000000000000000000012643/900000000012644/",
+          "displayed_link": "Sample text 12645",
+          "thumbnail": "https://media.example.com/12646.jpg",
+          "snippet": "Sample text 12647",
+          "duration": "1:19",
+          "rich_snippet": {
+            "top": {
+              "detected_extensions": {
+                "day_ago": 1
+              },
+              "extensions": ["Sample text 11796", "CNN", "1 day ago"]
+            }
+          },
+          "about_this_result": {
+            "source": {
+              "description": "Sample text 12647",
+              "icon": "https://media.example.com/11854.png"
+            }
+          },
+          "about_page_link": "https://www.google.com/search/sample00000011869",
+          "about_page_serpapi_link": "https://example.com/12648"
+        },
+        {
+          "position": 3,
+          "title": "Sample text 12649",
+          "link": "https://www.youtube.com/sample12650/sample12651",
+          "displayed_link": "Sample text 12652",
+          "thumbnail": "https://media.example.com/12653.jpg",
+          "snippet": "Sample text 12654",
+          "duration": "2:10",
+          "rich_snippet": {
+            "top": {
+              "detected_extensions": {
+                "date": "Sample text 12655"
+              },
+              "extensions": [
+                "Sample text 1439",
+                "Sample text 12656",
+                "Sample text 12655"
+              ]
+            }
+          },
+          "about_this_result": {
+            "source": {
+              "description": "Sample text 12654",
+              "icon": "https://media.example.com/12616.png"
+            }
+          },
+          "about_page_link": "https://www.google.com/search/sample00000011869",
+          "about_page_serpapi_link": "https://example.com/12657",
+          "video_link": "https://media.example.com/12658"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "operation": "POST eth-mainnet.g.alchemy.com/v2:eth_blockNumber",
+  "recorded_at": "2026-11-12T11:48:26.301Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_blockNumber",
+      "params": []
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://eth-mainnet.g.alchemy.com/v2",
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_blockNumber",
+      "params": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": "0x192cfc4"
+    }
+  }
+}

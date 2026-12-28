@@ -1,0 +1,31 @@
+{
+  "operation": "POST api.fetch.tinyfish.ai/",
+  "recorded_at": "2026-11-20T04:00:49.248Z",
+  "input": {
+    "body": {
+      "urls": ["https://example.com"],
+      "format": "markdown"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.fetch.tinyfish.ai/",
+    "body": {
+      "urls": ["https://example.com"],
+      "format": "markdown"
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": {
+        "code": "INVALID_API_KEY",
+        "message": "Invalid or expired API key"
+      },
+      "request_id": "5c915f20-455c-464e-81f5-37a9b6aeb1f1"
+    }
+  }
+}

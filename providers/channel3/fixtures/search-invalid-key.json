@@ -1,0 +1,27 @@
+{
+  "operation": "POST api.trychannel3.com/v1/search",
+  "recorded_at": "2026-11-19T11:23:05.941Z",
+  "input": {
+    "body": {
+      "query": "waterproof hiking boots women",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.trychannel3.com/v1/search",
+    "body": {
+      "query": "waterproof hiking boots women",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 403,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "message": "Sample text 665"
+    }
+  }
+}

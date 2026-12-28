@@ -1,0 +1,73 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/youtube/video/transcript",
+  "recorded_at": "2026-11-20T09:18:24.046Z",
+  "input": {
+    "query": {
+      "url": "https://www.youtube.com/watch?v=sample05688"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/youtube/video/transcript?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dsample05688"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=sample05688",
+      "transcript": [
+        {
+          "text": "Sample text 10305",
+          "startMs": "0",
+          "endMs": "6360",
+          "startTimeText": "0:00"
+        },
+        {
+          "text": "Sample text 10306",
+          "startMs": "3800",
+          "endMs": "11360",
+          "startTimeText": "0:03"
+        },
+        {
+          "text": "Sample text 10307",
+          "startMs": "8880",
+          "endMs": "16280",
+          "startTimeText": "0:08"
+        },
+        {
+          "text": "Sample text 10308",
+          "startMs": "14000",
+          "endMs": "20320",
+          "startTimeText": "0:14"
+        },
+        {
+          "text": "Sample text 10309",
+          "startMs": "18320",
+          "endMs": "24920",
+          "startTimeText": "0:18"
+        }
+      ],
+      "transcript_only_text": "Sample text 10310",
+      "language": "English",
+      "videoId": "sample05688",
+      "captionTracks": [
+        {
+          "baseUrl": "https://www.youtube.com/api/sample5746?v=sample05688",
+          "name": {
+            "simpleText": "Sample text 10311"
+          },
+          "vssId": "sample10312",
+          "languageCode": "en",
+          "kind": "asr",
+          "isTranslatable": true,
+          "trackName": ""
+        }
+      ]
+    }
+  }
+}

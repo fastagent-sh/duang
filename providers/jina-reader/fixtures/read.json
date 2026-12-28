@@ -1,0 +1,60 @@
+{
+  "operation": "POST r.jina.ai/",
+  "recorded_at": "2026-12-07T06:22:32.950Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://example.com"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://r.jina.ai/",
+    "body": {
+      "url": "https://example.com"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "code": 200,
+      "status": 20000,
+      "data": {
+        "title": "Sample text 825",
+        "description": "",
+        "url": "https://example.com/823",
+        "finalUrl": "https://example.com/823",
+        "content": "Sample text 824",
+        "publishedTime": "Mon, 07 Dec 2026 02:03:38 GMT",
+        "metadata": {
+          "lang": "en",
+          "viewport": "Sample text 828"
+        },
+        "external": {
+          "icon": {
+            "data:,": {}
+          }
+        },
+        "httpStatus": 200,
+        "httpStatusText": "OK",
+        "usage": {
+          "outputTokens": 341,
+          "measuredTokens": 341,
+          "scaledTokens": 341,
+          "tokens": 341
+        }
+      },
+      "meta": {
+        "usage": {
+          "outputTokens": 341,
+          "measuredTokens": 341,
+          "scaledTokens": 341,
+          "tokens": 341
+        }
+      }
+    }
+  }
+}

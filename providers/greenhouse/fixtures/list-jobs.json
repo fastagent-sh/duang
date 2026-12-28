@@ -1,0 +1,128 @@
+{
+  "operation": "GET boards-api.greenhouse.io/v1/boards/{board}/jobs",
+  "recorded_at": "2026-12-07T10:25:46.507Z",
+  "cut_from": {
+    "jobs": 668
+  },
+  "input": {
+    "path": {
+      "board": "anthropic"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "jobs": [
+        {
+          "absolute_url": "https://example.com/2109",
+          "data_compliance": [
+            {
+              "type": "gdpr",
+              "requires_consent": false,
+              "requires_processing_consent": false,
+              "requires_retention_consent": false,
+              "retention_period": null,
+              "demographic_data_consent_applies": false
+            }
+          ],
+          "internal_job_id": 4563891008,
+          "location": {
+            "name": "Sample text 2110"
+          },
+          "metadata": [
+            {
+              "id": 4036944008,
+              "name": "Sample text 2111",
+              "value": "Sample text 2112",
+              "value_type": "single_select"
+            }
+          ],
+          "id": 5456619008,
+          "updated_at": "2026-12-01T22:56:24-05:00",
+          "requisition_id": "REQ-26-1145-01",
+          "title": "Sample text 2113",
+          "company_name": "Anthropic",
+          "first_published": "2026-10-19T11:17:24-04:00",
+          "language": "en",
+          "application_deadline": null
+        },
+        {
+          "absolute_url": "https://example.com/2114",
+          "data_compliance": [
+            {
+              "type": "gdpr",
+              "requires_consent": false,
+              "requires_processing_consent": false,
+              "requires_retention_consent": false,
+              "retention_period": null,
+              "demographic_data_consent_applies": false
+            }
+          ],
+          "internal_job_id": 4147866008,
+          "location": {
+            "name": "Sample text 2115"
+          },
+          "metadata": [
+            {
+              "id": 4036944008,
+              "name": "Sample text 2111",
+              "value": "Sample text 2112",
+              "value_type": "single_select"
+            }
+          ],
+          "id": 4461450008,
+          "updated_at": "2026-12-01T13:29:50-05:00",
+          "requisition_id": "3356",
+          "title": "Sample text 2116",
+          "company_name": "Anthropic",
+          "first_published": "2024-12-20T13:53:38-05:00",
+          "language": "en",
+          "application_deadline": null
+        },
+        {
+          "absolute_url": "https://example.com/2117",
+          "data_compliance": [
+            {
+              "type": "gdpr",
+              "requires_consent": false,
+              "requires_processing_consent": false,
+              "requires_retention_consent": false,
+              "retention_period": null,
+              "demographic_data_consent_applies": false
+            }
+          ],
+          "internal_job_id": 4584179008,
+          "location": {
+            "name": "Sample text 998"
+          },
+          "metadata": [
+            {
+              "id": 4036944008,
+              "name": "Sample text 2111",
+              "value": "Sample text 2112",
+              "value_type": "single_select"
+            }
+          ],
+          "id": 5499991008,
+          "updated_at": "2026-12-03T04:14:38-05:00",
+          "requisition_id": "REQ-26-0743-01",
+          "title": "Sample text 2118",
+          "company_name": "Anthropic",
+          "first_published": "2026-12-03T04:14:38-05:00",
+          "language": "en",
+          "application_deadline": null
+        }
+      ],
+      "meta": {
+        "total": 668
+      }
+    }
+  }
+}

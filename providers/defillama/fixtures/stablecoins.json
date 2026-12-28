@@ -1,0 +1,556 @@
+{
+  "operation": "GET stablecoins.llama.fi/stablecoins",
+  "recorded_at": "2026-11-11T10:19:29.237Z",
+  "cut_from": {
+    "peggedAssets": 453,
+    "chains": 214
+  },
+  "input": {
+    "query": {
+      "includePrices": true
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://stablecoins.llama.fi/stablecoins?includePrices=true"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "peggedAssets": [
+        {
+          "id": "1",
+          "name": "Tether",
+          "symbol": "USDT",
+          "gecko_id": "tether",
+          "pegType": "peggedUSD",
+          "priceSource": "defillama",
+          "pegMechanism": "fiat-backed",
+          "circulating": {
+            "peggedUSD": 175715014403.1795
+          },
+          "circulatingPrevDay": {
+            "peggedUSD": 176231392303.6303
+          },
+          "circulatingPrevWeek": {
+            "peggedUSD": 178129074505.91083
+          },
+          "circulatingPrevMonth": {
+            "peggedUSD": 183986739861.98743
+          },
+          "chainCirculating": {
+            "Manta": {
+              "current": {
+                "peggedUSD": 1999459.8097239875
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 1999459.8097239875
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 2001184.2878639877
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 2008993.8661966845
+              }
+            },
+            "ThunderCore": {
+              "current": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 0
+              }
+            },
+            "Movement": {
+              "current": {
+                "peggedUSD": 206581.3020390768
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 205214.7860813732
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 216982.97800351042
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 279228.673374574
+              }
+            },
+            "Shiden": {
+              "current": {
+                "peggedUSD": 9847.2422582248
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 9847.2422582248
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 9847.2422582248
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 9847.2422582248
+              }
+            },
+            "Corn": {
+              "current": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 0
+              }
+            },
+            "Starknet": {
+              "current": {
+                "peggedUSD": 2634595.9554002923
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 2644595.1046940656
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 2666339.0580331474
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 3799758.956595316
+              }
+            },
+            "Tron": {
+              "current": {
+                "peggedUSD": 92116553792.56764
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 92192357490.84125
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 92668581809.07045
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 93164795022.79845
+              }
+            },
+            "CORE": {
+              "current": {
+                "peggedUSD": 559562.0071520425
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 559572.1453046429
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 559411.051438536
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 560509.0459141537
+              }
+            },
+            "ApeChain": {
+              "current": {
+                "peggedUSD": 36974.370753034
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 36974.370753034
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 36974.370753034
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 36972.7639644968
+              }
+            },
+            "Zilliqa": {
+              "current": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 0
+              }
+            },
+            "Peaq": {
+              "current": {
+                "peggedUSD": 614721.6941153068
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 621065.9770939888
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 744710.8379494477
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 793823.6493723228
+              }
+            },
+            "Evmos": {
+              "current": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "2",
+          "name": "USD Coin",
+          "symbol": "USDC",
+          "gecko_id": "usd-coin",
+          "pegType": "peggedUSD",
+          "priceSource": "defillama",
+          "pegMechanism": "fiat-backed",
+          "circulating": {
+            "peggedUSD": 70109072090.57579
+          },
+          "circulatingPrevDay": {
+            "peggedUSD": 70372707175.64407
+          },
+          "circulatingPrevWeek": {
+            "peggedUSD": 70925995841.80717
+          },
+          "circulatingPrevMonth": {
+            "peggedUSD": 72925150599.42365
+          },
+          "chainCirculating": {
+            "Manta": {
+              "current": {
+                "peggedUSD": 1252476.3444630788
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 1234820.659837561
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 1234954.8965474002
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 1344075.6860554074
+              }
+            },
+            "Ault": {
+              "current": {
+                "peggedUSD": 12281.90292998627
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 12199.829542084024
+              },
+              "circulatingPrevWeek": {},
+              "circulatingPrevMonth": {}
+            },
+            "RISE": {
+              "current": {
+                "peggedUSD": 25998588.70002402
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 26173994.413374674
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 26290349.731732734
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 25963166.776457697
+              }
+            },
+            "ThunderCore": {
+              "current": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 0
+              }
+            },
+            "Horizen L3": {
+              "current": {
+                "peggedUSD": 1846.4274531948736
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 1846.4274531948736
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 1846.4274531948736
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 3259.738134460938
+              }
+            },
+            "BSquared": {
+              "current": {
+                "peggedUSD": 177821.33332175316
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 177821.33332175316
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 177821.33332175316
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 177821.33332175316
+              }
+            },
+            "Superposition": {
+              "current": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 0
+              }
+            },
+            "Movement": {
+              "current": {
+                "peggedUSD": 186667.26153057054
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 186744.42647275268
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 197296.04052601047
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 254664.10071051706
+              }
+            },
+            "BOB": {
+              "current": {
+                "peggedUSD": 76282.43942411606
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 76282.43942411606
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 76282.43942411606
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 79971.49601044843
+              }
+            },
+            "Corn": {
+              "current": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 0
+              }
+            },
+            "Starknet": {
+              "current": {
+                "peggedUSD": 31881488.649484646
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 31870427.884607688
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 31488635.78923732
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 149381611.7801634
+              }
+            },
+            "Tron": {
+              "current": {
+                "peggedUSD": 27925688.80637737
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 27925688.80637737
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 27925688.80637737
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 27925688.80637737
+              }
+            }
+          }
+        },
+        {
+          "id": "209",
+          "name": "Sky Dollar",
+          "symbol": "USDS",
+          "gecko_id": "usds",
+          "pegType": "peggedUSD",
+          "priceSource": "defillama",
+          "pegMechanism": "crypto-backed",
+          "circulating": {
+            "peggedUSD": 5363603236.249408
+          },
+          "circulatingPrevDay": {
+            "peggedUSD": 5406431324.630056
+          },
+          "circulatingPrevWeek": {
+            "peggedUSD": 6532722773.001072
+          },
+          "circulatingPrevMonth": {
+            "peggedUSD": 6914961073.92489
+          },
+          "chainCirculating": {
+            "OP Mainnet": {
+              "current": {
+                "peggedUSD": 553.7498503420621
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 553.7498503420621
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 553.7298503420622
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 454.5098503420621
+              }
+            },
+            "Anubis": {
+              "current": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 0
+              },
+              "circulatingPrevWeek": {},
+              "circulatingPrevMonth": {}
+            },
+            "Ethereum": {
+              "current": {
+                "peggedUSD": 5354832982.355396
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 5397661069.121397
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 6523974149.850852
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 6806587321.227299
+              }
+            },
+            "Avalanche": {
+              "current": {
+                "peggedUSD": 10.571537
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 10.571537
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 10.571537
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 10.571537
+              }
+            },
+            "Solana": {
+              "current": {
+                "peggedUSD": 4405494.718274
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 4405496.362923
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 4383878.958885
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 5490682.891886
+              }
+            },
+            "Arbitrum": {
+              "current": {
+                "peggedUSD": 440339.8434244331
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 440339.81342443306
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 440339.80342443305
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 99766512.93248533
+              }
+            },
+            "Unichain": {
+              "current": {
+                "peggedUSD": 177.71518139029803
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 177.71518139029803
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 177.71518139029803
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 177.72518139029802
+              }
+            },
+            "Base": {
+              "current": {
+                "peggedUSD": 3923677.2957437164
+              },
+              "circulatingPrevDay": {
+                "peggedUSD": 3923677.2957437164
+              },
+              "circulatingPrevWeek": {
+                "peggedUSD": 3923662.371341205
+              },
+              "circulatingPrevMonth": {
+                "peggedUSD": 3115914.0666503687
+              }
+            }
+          }
+        }
+      ],
+      "chains": [
+        {
+          "totalCirculatingUSD": {
+            "peggedUSD": 5744347.831903165
+          },
+          "name": "Manta"
+        },
+        {
+          "totalCirculatingUSD": {
+            "peggedUSD": 0
+          },
+          "name": "ThunderCore"
+        },
+        {
+          "totalCirculatingUSD": {
+            "peggedUSD": 37089378.52273433
+          },
+          "name": "Movement"
+        }
+      ]
+    }
+  }
+}

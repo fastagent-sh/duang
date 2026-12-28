@@ -1,0 +1,165 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_shopping",
+  "recorded_at": "2026-11-09T01:21:07.534Z",
+  "cut_from": {
+    "shopping_results": 11,
+    "filters": 10
+  },
+  "input": {
+    "query": {
+      "q": "coffee",
+      "min_price": 5,
+      "max_price": 30,
+      "sort_by": "1",
+      "free_shipping": true
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_shopping&q=coffee&min_price=5&max_price=30&sort_by=1&free_shipping=true"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11f871b6c6e0333cfdc28",
+        "status": "Success",
+        "json_endpoint": "https://example.com/12097",
+        "markdown_endpoint": "https://example.com/12098",
+        "created_at": "Sample text 12099",
+        "processed_at": "Sample text 12099",
+        "google_shopping_url": "https://www.google.com/search?q=sample000000000000000000000000000012100",
+        "raw_html_file": "https://example.com/12101",
+        "total_time_taken": 0.44
+      },
+      "search_parameters": {
+        "engine": "Sample text 12102",
+        "q": "Sample text 1568",
+        "google_domain": "Sample text 1430",
+        "hl": "Sample text 4177",
+        "gl": "Sample text 256",
+        "device": "Sample text 1050",
+        "min_price": "5",
+        "max_price": "30",
+        "sort_by": "1",
+        "free_shipping": true
+      },
+      "search_information": {
+        "query_displayed": "Sample text 12103",
+        "shopping_results_state": "Results for exact spelling"
+      },
+      "shopping_results": [
+        {
+          "position": 1,
+          "title": "Sample text 12104",
+          "product_id": "15260545083884244918",
+          "product_link": "https://www.google.com/search?q=sample1570",
+          "immersive_product_page_token": "Sample text 12105",
+          "serpapi_immersive_product_api": "https://example.com/12106",
+          "serpapi_product_api": "https://example.com/12107",
+          "source": "Sample text 12108",
+          "source_icon": "https://media.example.com/12109.png",
+          "price": "$10.99",
+          "extracted_price": 10.99,
+          "thumbnail": "https://media.example.com/12110",
+          "serpapi_thumbnail": "https://example.com/12111",
+          "delivery": "Sample text 12112"
+        },
+        {
+          "position": 2,
+          "title": "Sample text 12113",
+          "product_id": "11539169400187023528",
+          "product_link": "https://www.google.com/search?q=sample1570",
+          "immersive_product_page_token": "Sample text 12114",
+          "serpapi_immersive_product_api": "https://example.com/12115",
+          "serpapi_product_api": "https://example.com/12116",
+          "source": "Sample text 12117",
+          "source_icon": "https://media.example.com/12118.png",
+          "price": "$13.50",
+          "extracted_price": 13.5,
+          "old_price": "$16",
+          "extracted_old_price": 16,
+          "rating": 4.3,
+          "reviews": 3400,
+          "snippet": "Sample text 12119",
+          "thumbnail": "https://media.example.com/12120",
+          "serpapi_thumbnail": "https://example.com/12121",
+          "tag": "Sample text 12122",
+          "extensions": ["Sample text 12122"],
+          "delivery": "Sample text 12123"
+        },
+        {
+          "position": 3,
+          "title": "Sample text 12124",
+          "product_id": "10402121312363141946",
+          "product_link": "https://www.google.com/search?q=sample1570",
+          "immersive_product_page_token": "Sample text 12125",
+          "serpapi_immersive_product_api": "https://example.com/12126",
+          "serpapi_product_api": "https://example.com/12127",
+          "source": "Sample text 12128",
+          "source_icon": "https://media.example.com/12129.png",
+          "price": "$13.69",
+          "extracted_price": 13.69,
+          "rating": 4.5,
+          "reviews": 790,
+          "snippet": "Sample text 12130",
+          "thumbnail": "https://media.example.com/12131",
+          "serpapi_thumbnail": "https://example.com/12132",
+          "delivery": "Sample text 12123"
+        }
+      ],
+      "filters": [
+        {
+          "input_type": "link_with_icon",
+          "options": [
+            {
+              "text": "Sample text 12133",
+              "shoprs": "Sample text 12134",
+              "serpapi_link": "https://example.com/12135"
+            },
+            {
+              "text": "Sample text 12136",
+              "shoprs": "Sample text 12137",
+              "serpapi_link": "https://example.com/12138"
+            }
+          ]
+        },
+        {
+          "type": "Type",
+          "input_type": "checkbox",
+          "options": [
+            {
+              "text": "Sample text 11975",
+              "shoprs": "Sample text 12139",
+              "serpapi_link": "https://example.com/12140"
+            },
+            {
+              "text": "Sample text 12141",
+              "shoprs": "Sample text 12142",
+              "serpapi_link": "https://example.com/12143"
+            },
+            {
+              "text": "Sample text 12144",
+              "shoprs": "Sample text 12145",
+              "serpapi_link": "https://example.com/12146"
+            }
+          ]
+        },
+        {
+          "type": "Product Rating",
+          "input_type": "link",
+          "options": [
+            {
+              "text": "Sample text 12147",
+              "shoprs": "Sample text 12148",
+              "serpapi_link": "https://example.com/12149"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/twitter/web/fetch_tweet_detail",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "tweet_id": "900000000005202"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/twitter/web/fetch_tweet_detail?tweet_id=900000000005202",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015226",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:09",
+      "time_stamp": 1795173609,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15227",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15228",
+      "router": "Sample text 15229",
+      "params": {
+        "tweet_id": "900000000005202"
+      },
+      "data": {
+        "likes": 1,
+        "created_at": "Tue Nov 17 01:46:31 +0000 2026",
+        "status": "active",
+        "text": "Sample text 5210",
+        "display_text": "Sample text 5211",
+        "retweets": 0,
+        "bookmarks": 0,
+        "quotes": 0,
+        "reply_to": null,
+        "replies": 0,
+        "lang": "ja",
+        "in_reply_to_screen_name": null,
+        "in_reply_to_status_id_str": null,
+        "in_reply_to_user_id_str": null,
+        "sensitive": null,
+        "views": "671",
+        "conversation_id": "900000000005202",
+        "entities": {
+          "hashtags": [],
+          "symbols": [],
+          "timestamps": [],
+          "urls": [],
+          "user_mentions": []
+        },
+        "conversation_control": {
+          "policy": null
+        },
+        "initial_tweets": null,
+        "author": {
+          "rest_id": "90000161",
+          "name": "Sample text 5205",
+          "screen_name": "sample00005203",
+          "image": "https://media.example.com/5206.jpg",
+          "blue_verified": true,
+          "verification": null,
+          "sub_count": 1184
+        },
+        "media": null,
+        "id": "900000000005202"
+      }
+    }
+  }
+}

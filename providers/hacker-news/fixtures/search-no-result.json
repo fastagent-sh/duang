@@ -1,0 +1,49 @@
+{
+  "operation": "GET hn.algolia.com/api/v1/search",
+  "recorded_at": "2026-11-09T00:09:02.619Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "query": "zxqvbnmkjhgfdsaqwpoeiru7391846",
+      "tags": "story"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://hn.algolia.com/api/v1/search?query=zxqvbnmkjhgfdsaqwpoeiru7391846&tags=story"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "exhaustive": {
+        "nbHits": false,
+        "typo": false
+      },
+      "exhaustiveNbHits": false,
+      "exhaustiveTypo": false,
+      "hits": [],
+      "hitsPerPage": 20,
+      "nbHits": 0,
+      "nbPages": 0,
+      "page": 0,
+      "params": "Sample text 2144",
+      "processingTimeMS": 7,
+      "processingTimingsMS": {
+        "_request": {
+          "queue": 12,
+          "roundTrip": 25
+        },
+        "fetch": {
+          "query": 6,
+          "total": 6
+        },
+        "total": 7
+      },
+      "query": "Sample text 2145",
+      "serverTimeMS": 19
+    }
+  }
+}

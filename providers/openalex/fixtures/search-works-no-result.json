@@ -1,0 +1,48 @@
+{
+  "operation": "GET api.openalex.org/works",
+  "recorded_at": "2026-11-12T04:18:43.516Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "filter": "doi:10.0000/there-is-no-such-doi"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/works?filter=doi%3A10.0000%2Fthere-is-no-such-doi"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "meta": {
+        "count": 0,
+        "db_response_time_ms": 6,
+        "page": 1,
+        "per_page": 25,
+        "groups_count": null,
+        "x_query": {
+          "oql": "Sample text 6289",
+          "x_new_oql": "Sample text 6289",
+          "oqo": {
+            "get_rows": "Sample text 6232",
+            "filter_rows": [
+              {
+                "column_id": "doi",
+                "value": "Sample text 6290"
+              }
+            ]
+          },
+          "url": "Sample text 6291",
+          "order": "Sample text 6292",
+          "order_default": true
+        },
+        "cost_usd": 0.0001
+      },
+      "results": [],
+      "group_by": []
+    }
+  }
+}

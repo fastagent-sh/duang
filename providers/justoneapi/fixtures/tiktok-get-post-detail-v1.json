@@ -1,0 +1,356 @@
+{
+  "operation": "GET api.justoneapi.com/api/tiktok/get-post-detail/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "postId": "900000000004614"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/tiktok/get-post-detail/v1?postId=900000000004614",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "extra": {
+          "fatal_item_ids": [],
+          "logid": "Sample text 4648",
+          "now": 1795170710000
+        },
+        "itemInfo": {
+          "itemStruct": {
+            "AIGCDescription": "",
+            "CategoryType": 103,
+            "IsHDBitrate": false,
+            "ShowAIGC": false,
+            "author": {
+              "UserStoryStatus": 0,
+              "avatarLarger": "https://media.example.com/4649.jpeg",
+              "avatarMedium": "https://media.example.com/4650.jpeg",
+              "avatarThumb": "https://media.example.com/4651.jpeg",
+              "commentSetting": 0,
+              "downloadSetting": 0,
+              "duetSetting": 0,
+              "ftc": false,
+              "id": "90004652",
+              "isADVirtual": false,
+              "isEmbedBanned": false,
+              "nickname": "Sample text 4653",
+              "openFavorite": false,
+              "privateAccount": false,
+              "relation": 0,
+              "secUid": "MS4wsample000000000000000000000000000000000000000004654",
+              "secret": false,
+              "shortDramaCreator": {},
+              "signature": "Sample text 4655",
+              "stitchSetting": 0,
+              "uniqueId": "sample4618",
+              "verified": true
+            },
+            "authorStats": {
+              "diggCount": 4438,
+              "followerCount": 97000000,
+              "followingCount": 2,
+              "friendCount": 0,
+              "heart": 469400000,
+              "heartCount": 469400000,
+              "videoCount": 1519
+            },
+            "authorStatsV2": {
+              "diggCount": "4438",
+              "followerCount": "97000000",
+              "followingCount": "2",
+              "friendCount": "0",
+              "heart": "469400000",
+              "heartCount": "469400000",
+              "videoCount": "1519"
+            },
+            "backendSourceEventTracking": "",
+            "challenges": [
+              {
+                "coverLarger": "https://media.example.com/4656",
+                "coverMedium": "https://media.example.com/4656",
+                "coverThumb": "https://media.example.com/4656",
+                "desc": "Sample text 4657",
+                "id": "90004658",
+                "profileLarger": "https://media.example.com/4659",
+                "profileMedium": "https://media.example.com/4659",
+                "profileThumb": "https://media.example.com/4659",
+                "title": "Sample text 4660"
+              }
+            ],
+            "collected": false,
+            "contents": [
+              {
+                "desc": "Sample text 4617",
+                "textExtra": [
+                  {
+                    "awemeId": "",
+                    "end": 61,
+                    "hashtagId": "90004658",
+                    "hashtagName": "Sample text 4661",
+                    "isCommerce": false,
+                    "start": 51,
+                    "subType": 0,
+                    "type": 1
+                  },
+                  {
+                    "awemeId": "",
+                    "end": 87,
+                    "hashtagName": "",
+                    "isCommerce": false,
+                    "secUid": "MS4wsample000000000000000000000000000000000000000000000000000000000000004662",
+                    "start": 79,
+                    "subType": 0,
+                    "type": 0,
+                    "userId": "9000000000000000136",
+                    "userUniqueId": "sample000004663"
+                  }
+                ]
+              }
+            ],
+            "createTime": 1654632929,
+            "creatorAIComment": {
+              "eligibleVideo": false,
+              "hasAITopic": false,
+              "notEligibleReason": 101
+            },
+            "desc": "Sample text 4617",
+            "digged": false,
+            "diversificationId": 90004664,
+            "duetDisplay": 0,
+            "duetEnabled": true,
+            "forFriend": false,
+            "id": "900000000004614",
+            "isAd": false,
+            "isProhibited": false,
+            "isReviewing": false,
+            "itemCommentStatus": 0,
+            "item_control": {
+              "can_repost": true
+            },
+            "music": {
+              "authorName": "sample4665",
+              "coverLarge": "https://media.example.com/4649.jpeg",
+              "coverMedium": "https://media.example.com/4650.jpeg",
+              "coverThumb": "https://media.example.com/4651.jpeg",
+              "duration": 24,
+              "id": "900000000004666",
+              "isCopyrighted": false,
+              "is_commerce_music": true,
+              "is_unlimited_music": false,
+              "original": true,
+              "playUrl": "https://media.example.com/4667",
+              "private": false,
+              "shoot_duration": 24,
+              "title": "Sample text 4668",
+              "tt2dsp": {
+                "tt_to_dsp_song_infos": [
+                  {
+                    "meta_song_id": "900000000004669",
+                    "platform": 1,
+                    "song_id": "9000004670"
+                  },
+                  {
+                    "meta_song_id": "900000000004669",
+                    "platform": 3,
+                    "song_id": "sample0000000000004671"
+                  }
+                ]
+              }
+            },
+            "officalItem": false,
+            "originalItem": false,
+            "penaltyContext": {
+              "aweme_type": 0,
+              "conclu_calculated_time": 1795170710187,
+              "conclu_lifecycle_reason": 1101,
+              "conclu_lifecycle_status": 1100,
+              "conclu_refine_reason": 1101,
+              "display_penalty_type": 0,
+              "display_policy": 0,
+              "display_ui_type": 0,
+              "ec_global_verdict": 1,
+              "is_visitor_owner": false,
+              "reviewed": 0,
+              "status": 102,
+              "tns_status": 102,
+              "video_status": 10
+            },
+            "privateItem": false,
+            "secret": false,
+            "shareEnabled": true,
+            "stats": {
+              "collectCount": 59200,
+              "commentCount": 1331,
+              "diggCount": 98900,
+              "playCount": 597300,
+              "shareCount": 361
+            },
+            "statsV2": {
+              "collectCount": "59239",
+              "commentCount": "1331",
+              "diggCount": "98900",
+              "playCount": "597300",
+              "repostCount": "0",
+              "shareCount": "361"
+            },
+            "stitchDisplay": 0,
+            "stitchEnabled": true,
+            "textExtra": [
+              {
+                "awemeId": "",
+                "end": 61,
+                "hashtagId": "90004658",
+                "hashtagName": "Sample text 4661",
+                "isCommerce": false,
+                "start": 51,
+                "subType": 0,
+                "type": 1
+              },
+              {
+                "awemeId": "",
+                "end": 87,
+                "hashtagName": "",
+                "isCommerce": false,
+                "secUid": "MS4wsample000000000000000000000000000000000000000000000000000000000000004662",
+                "start": 79,
+                "subType": 0,
+                "type": 0,
+                "userId": "9000000000000000136",
+                "userUniqueId": "sample000004663"
+              }
+            ],
+            "textLanguage": "Sample text 4177",
+            "textTranslatable": true,
+            "video": {
+              "PlayAddrStruct": {
+                "DataSize": 3288875,
+                "FileCs": "Sample text 4672",
+                "FileHash": "Sample text 4673",
+                "Height": 1024,
+                "Uri": "Sample text 4674",
+                "UrlKey": "Sample text 4675",
+                "UrlList": [
+                  "https://www.tiktok.com/sample4676/v1/sample4677/?item_id=900000000004614",
+                  "https://v16-webapp-prime.us.tiktok.com/video/sample4678/sample4679/sample00000000000000004680/sample00000000000000000000004681/"
+                ],
+                "Width": 576
+              },
+              "VQScore": "66.19",
+              "bitrate": 1071120,
+              "bitrateInfo": [
+                {
+                  "Bitrate": 1094429,
+                  "BitrateFPS": 29,
+                  "CodecType": "h265_hvc1",
+                  "Format": "mp4",
+                  "GearName": "Sample text 3447",
+                  "MVMAF": "",
+                  "PlayAddr": {
+                    "DataSize": 3360445,
+                    "FileCs": "Sample text 4682",
+                    "FileHash": "Sample text 4683",
+                    "Height": 1920,
+                    "Uri": "Sample text 4674",
+                    "UrlKey": "Sample text 4684",
+                    "UrlList": [
+                      "https://www.tiktok.com/sample4676/v1/sample4677/?item_id=900000000004614",
+                      "https://v16-webapp-prime.us.tiktok.com/video/sample4678/sample4679/sample00000000000000004685/sample00000000000000000000004686/"
+                    ],
+                    "Width": 1080
+                  },
+                  "QualityType": 2,
+                  "VideoExtra": "{\"PktOffsetMap\":\"\",\"mvmaf\":\"\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":64007,\"vq_enhance\":\"128\"}"
+                },
+                {
+                  "Bitrate": 1071120,
+                  "BitrateFPS": 29,
+                  "CodecType": "h264",
+                  "Format": "mp4",
+                  "GearName": "Sample text 4687",
+                  "MVMAF": "",
+                  "PlayAddr": {
+                    "DataSize": 3288875,
+                    "FileCs": "Sample text 4672",
+                    "FileHash": "Sample text 4673",
+                    "Height": 1024,
+                    "Uri": "Sample text 4674",
+                    "UrlKey": "Sample text 4675",
+                    "UrlList": [
+                      "https://www.tiktok.com/sample4676/v1/sample4677/?item_id=900000000004614",
+                      "https://v16-webapp-prime.us.tiktok.com/video/sample4678/sample4679/sample00000000000000004680/sample00000000000000000000004681/"
+                    ],
+                    "Width": 576
+                  },
+                  "QualityType": 20,
+                  "VideoExtra": "{\"PktOffsetMap\":\"\",\"mvmaf\":\"\",\"ufq\":\"\",\"volume_info_json\":\"\",\"transcode_feature_id\":\"\",\"dec_info\":\"\",\"gearvqm\":\"\",\"audio_bit_rate\":32020}"
+                }
+              ],
+              "claInfo": {
+                "enableAutoCaption": true,
+                "hasOriginalAudio": true,
+                "noCaptionReason": 3
+              },
+              "codecType": "h264",
+              "cover": "https://media.example.com/4688",
+              "definition": "540p",
+              "downloadAddr": "https://www.tiktok.com/sample4676/v1/sample4677/?item_id=900000000004614",
+              "duration": 24,
+              "dynamicCover": "https://media.example.com/4689",
+              "encodeUserTag": "",
+              "encodedType": "normal",
+              "format": "mp4",
+              "height": 1024,
+              "id": "900000000004614",
+              "originCover": "https://media.example.com/4690",
+              "playAddr": "https://www.tiktok.com/sample4676/v1/sample4677/?item_id=900000000004614",
+              "ratio": "540p",
+              "size": 3288875,
+              "videoID": "sample00000000000000000000004691",
+              "videoQuality": "Sample text 3208",
+              "volumeInfo": {
+                "Loudness": -33.5,
+                "Peak": 0.12162
+              },
+              "width": 576,
+              "zoomCover": {
+                "240": "https://media.example.com/4692.jpeg",
+                "480": "https://media.example.com/4693.jpeg",
+                "720": "https://media.example.com/4694.jpeg",
+                "960": "https://media.example.com/4695.jpeg"
+              }
+            }
+          }
+        },
+        "log_pb": {
+          "impr_id": "sample0000000000000000000000004696"
+        },
+        "shareMeta": {
+          "desc": "Sample text 4617",
+          "title": "Sample text 4697"
+        },
+        "statusCode": 0,
+        "status_code": 0,
+        "status_msg": ""
+      },
+      "message": null,
+      "recordTime": "2026-11-20T18:31:50.790324957",
+      "requestId": "sample00000000000000000000004698",
+      "requestParams": {
+        "query": {
+          "postId": "900000000004614"
+        },
+        "body": null
+      }
+    }
+  }
+}

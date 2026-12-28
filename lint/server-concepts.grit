@@ -1,0 +1,52 @@
+language js
+
+// Concept layering inside packages/server/src: each domain concept depends only on the concepts
+// below it, and only mcp imports @modelcontextprotocol packages.
+
+or {
+  JsModuleSource() as $source,
+  `import($source)`
+} where {
+  or {
+    and {
+      $filename <: r"(?:^|.*[/\\])packages[/\\]server[/\\]src[/\\]teams[/\\].*",
+      $source <: r".*/(?:calls|connections|credentials|providers|discovery|mcp)/.*",
+      register_diagnostic(span=$source, message="A concept depends only on the concepts below it: none.", severity="error")
+    },
+    and {
+      $filename <: r"(?:^|.*[/\\])packages[/\\]server[/\\]src[/\\]calls[/\\].*",
+      $source <: r".*/(?:teams|providers|discovery|mcp)/.*",
+      register_diagnostic(span=$source, message="A concept depends only on the concepts below it: connections, credentials.", severity="error")
+    },
+    and {
+      $filename <: r"(?:^|.*[/\\])packages[/\\]server[/\\]src[/\\]connections[/\\].*",
+      $source <: r".*/(?:teams|calls|credentials|discovery|mcp)/.*",
+      register_diagnostic(span=$source, message="A concept depends only on the concepts below it: providers.", severity="error")
+    },
+    and {
+      $filename <: r"(?:^|.*[/\\])packages[/\\]server[/\\]src[/\\]credentials[/\\].*",
+      $source <: r".*/(?:teams|calls|connections|discovery|mcp)/.*",
+      register_diagnostic(span=$source, message="A concept depends only on the concepts below it: providers.", severity="error")
+    },
+    and {
+      $filename <: r"(?:^|.*[/\\])packages[/\\]server[/\\]src[/\\]providers[/\\].*",
+      $source <: r".*/(?:teams|calls|connections|credentials|discovery|mcp)/.*",
+      register_diagnostic(span=$source, message="A concept depends only on the concepts below it: none.", severity="error")
+    },
+    and {
+      $filename <: r"(?:^|.*[/\\])packages[/\\]server[/\\]src[/\\]discovery[/\\].*",
+      $source <: r".*/(?:teams|calls|credentials|mcp)/.*",
+      register_diagnostic(span=$source, message="A concept depends only on the concepts below it: connections, providers.", severity="error")
+    },
+    and {
+      $filename <: r"(?:^|.*[/\\])packages[/\\]server[/\\]src[/\\]mcp[/\\].*",
+      $source <: r".*/(?:teams|calls|connections|credentials|providers|discovery)/.*",
+      register_diagnostic(span=$source, message="The MCP server depends on no concept: its tools are requests of the API, which it is given a way to make.", severity="error")
+    },
+    and {
+      not $filename <: r"(?:^|.*[/\\])packages[/\\]server[/\\]src[/\\]mcp[/\\].*",
+      $source <: r"^[\"']@modelcontextprotocol(?:/.*)?[\"']$",
+      register_diagnostic(span=$source, message="Only the mcp concept imports @modelcontextprotocol packages.", severity="error")
+    }
+  }
+}

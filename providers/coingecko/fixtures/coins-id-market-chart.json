@@ -1,0 +1,45 @@
+{
+  "operation": "GET pro-api.coingecko.com/api/v3/coins/{id}/market_chart",
+  "recorded_at": "2026-11-16T16:32:23.087Z",
+  "cut_from": {
+    "prices": 289,
+    "market_caps": 289,
+    "total_volumes": 289
+  },
+  "input": {
+    "path": {
+      "id": "bitcoin"
+    },
+    "query": {
+      "vs_currency": "usd",
+      "days": "1"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "prices": [
+        [1794760500000, 64573.933059284434],
+        [1794760800000, 64463.245390598626],
+        [1794761100000, 64697.26820715106]
+      ],
+      "market_caps": [
+        [1794760500000, 1298731476199.0415],
+        [1794760800000, 1296505290607.7537],
+        [1794761100000, 1301217725273.1143]
+      ],
+      "total_volumes": [
+        [1794760500000, 50456263772.42072],
+        [1794760800000, 50292929601.17936],
+        [1794761100000, 50763972967.14457]
+      ]
+    }
+  }
+}

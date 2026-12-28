@@ -1,0 +1,32 @@
+{
+  "operation": "GET api.firecrawl.dev/v2/extract/{id}",
+  "recorded_at": "2026-11-16T16:29:00.604Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "id": "01a1e530-a4aa-736a-9ef4-c5c0f7b99402"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.firecrawl.dev/v2/extract/01a1e530-a4aa-736a-9ef4-c5c0f7b99402"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "title": "Sample text 825"
+      },
+      "status": "completed",
+      "expiresAt": "2026-11-16T22:28:57.000Z",
+      "tokensUsed": 306,
+      "creditsUsed": 21,
+      "warnings": ["Sample text 1893"],
+      "replacement": "Sample text 1894"
+    }
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/weibo/app/fetch_hot_search",
+  "recorded_at": "2026-11-17T03:14:26.866Z",
+  "cut_from": {},
+  "input": {
+    "query": {}
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/weibo/app/fetch_hot_search?"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015243",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-16 19:14:26",
+      "time_stamp": 1794885266,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15244",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15245",
+      "router": "Sample text 15246",
+      "params": {},
+      "data": {
+        "items": [
+          {
+            "text": {
+              "content": "Sample text 15247",
+              "style": {
+                "textColor": "#939393",
+                "textColorKey": "Sample text 15248",
+                "ellipsize": "Sample text 15249",
+                "textSize": 12,
+                "maxLines": 1,
+                "margin": [12, 5.5, 12]
+              }
+            },
+            "category": "cell",
+            "type": "text"
+          },
+          {
+            "items": [
+              {
+                "data": {
+                  "openurl": "",
+                  "desc": "Sample text 15250",
+                  "cleaned": true,
+                  "pic": "https://media.example.com/15251.png",
+                  "card_type": 4,
+                  "icon": "https://media.example.com/5278.png",
+                  "icon_width": 24,
+                  "icon_height": 24,
+                  "itemid": "Sample text 15252",
+                  "actionlog": {
+                    "act_code": 554,
+                    "fid": "Sample text 15253",
+                    "ext": "Sample text 15254",
+                    "lfid": "Sample text 15255",
+                    "luicode": "10000512",
+                    "act_type": 1,
+                    "uicode": "10000011"
+                  },
+                  "scheme": "Sample text 15256"
+                },
+                "category": "card",
+                "itemExt": {
+                  "anchorId": "sample00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000015257"
+                },
+                "style": {
+                  "padding": [13, 0, 11],
+                  "background": {
+                    "colorKey": "Sample text 15258",
+                    "type": "color",
+                    "color": "#ffffff"
+                  },
+                  "margin": [0, 0, 0]
+                }
+              },
+              {
+                "data": {
+                  "desc_extr": "1063863",
+                  "card_type": 4,
+                  "cleaned": true,
+                  "openurl": "",
+                  "desc": "APEC",
+                  "pic": "https://media.example.com/15259.png",
+                  "itemid": "Sample text 15260",
+                  "actionlog": {
+                    "act_code": 554,
+                    "fid": "Sample text 15253",
+                    "ext": "Sample text 15261",
+                    "act_type": 1,
+                    "luicode": "10000512",
+                    "lfid": "Sample text 15255",
+                    "uicode": "10000011"
+                  },
+                  "scheme": "Sample text 15262"
+                },
+                "category": "card",
+                "itemExt": {
+                  "anchorId": "sample0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000015263"
+                },
+                "style": {
+                  "padding": [13, 0, 11],
+                  "background": {
+                    "colorKey": "Sample text 15258",
+                    "type": "color",
+                    "color": "#ffffff"
+                  },
+                  "margin": [0, 0, 0]
+                }
+              },
+              {
+                "data": {
+                  "desc_extr": "1055771",
+                  "card_type": 4,
+                  "cleaned": true,
+                  "openurl": "",
+                  "desc": "Sample text 15264",
+                  "pic": "https://media.example.com/15265.png",
+                  "itemid": "Sample text 15266",
+                  "actionlog": {
+                    "act_code": 554,
+                    "fid": "Sample text 15253",
+                    "ext": "Sample text 15267",
+                    "act_type": 1,
+                    "luicode": "10000512",
+                    "lfid": "Sample text 15255",
+                    "uicode": "10000011"
+                  },
+                  "scheme": "Sample text 15268"
+                },
+                "category": "card",
+                "itemExt": {
+                  "anchorId": "sample000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000015269"
+                },
+                "style": {
+                  "padding": [13, 0, 11],
+                  "background": {
+                    "colorKey": "Sample text 15258",
+                    "type": "color",
+                    "color": "#ffffff"
+                  },
+                  "margin": [0, 0, 0]
+                }
+              }
+            ],
+            "style": {
+              "padding": [0, 0, 0],
+              "margin": [0, 0, 0]
+            },
+            "itemId": "sample15270",
+            "category": "group",
+            "type": "vertical"
+          },
+          {
+            "text": {
+              "content": "Sample text 15271",
+              "style": {
+                "textColor": "#939393",
+                "textColorKey": "Sample text 15248",
+                "ellipsize": "Sample text 15249",
+                "textSize": 12,
+                "maxLines": 1,
+                "margin": [12, 5.5, 12]
+              }
+            },
+            "category": "cell",
+            "type": "text"
+          }
+        ],
+        "refreshInfo": "Sample text 2756",
+        "channelInfo": {
+          "channelConfig": {
+            "selectInfo": {
+              "flowId": "sample0000000000000000000000000000000000000000000015272",
+              "pageDataType": "flow",
+              "tabKey": "Sample text 15273"
+            },
+            "auto_refresh_config": {
+              "106003type=25&t=3&disable_hot=1&filter_type=region": {
+                "tab_and_background_expire_min": 1,
+                "page_resume_expire_sec": 80000
+              },
+              "106003type=25&t=3&disable_hot=1&filter_type=lifenav": {
+                "tab_and_background_expire_min": 1,
+                "page_resume_expire_sec": 80000
+              },
+              "106003type=25&t=3&disable_hot=1&filter_type=sportnav": {
+                "tab_and_background_expire_min": 1,
+                "page_resume_expire_sec": 80000
+              },
+              "nyw7f7uo9f": {
+                "tab_and_background_expire_min": 1,
+                "page_resume_expire_sec": 80000
+              },
+              "106003_-_type:25_-_filter_type:mineband": {
+                "tab_and_background_expire_min": 1,
+                "page_resume_expire_sec": 80000
+              },
+              "106003type=25&t=3&disable_hot=1&filter_type=fun": {
+                "tab_and_background_expire_min": 1,
+                "page_resume_expire_sec": 80000
+              },
+              "106003type=25&t=3&disable_hot=1&filter_type=social": {
+                "tab_and_background_expire_min": 1,
+                "page_resume_expire_sec": 80000
+              },
+              "106003type=25&t=3&disable_hot=1&filter_type=technologynav": {
+                "tab_and_background_expire_min": 1,
+                "page_resume_expire_sec": 80000
+              },
+              "106003type=25&t=3&disable_hot=1&filter_type=realtimehot": {
+                "tab_and_background_expire_min": 1,
+                "page_resume_expire_sec": 80000
+              },
+              "106003type=25&t=3&disable_hot=1&filter_type=gamenav": {
+                "tab_and_background_expire_min": 1,
+                "page_resume_expire_sec": 80000
+              }
+            },
+            "refresh_configs": {
+              "106003type=25&t=3&disable_hot=1&filter_type=region": 1,
+              "106003type=25&t=3&disable_hot=1&filter_type=lifenav": 1,
+              "106003type=25&t=3&disable_hot=1&filter_type=sportnav": 1,
+              "nyw7f7uo9f": 1,
+              "106003_-_type:25_-_filter_type:mineband": 1,
+              "106003type=25&t=3&disable_hot=1&filter_type=fun": 1,
+              "106003type=25&t=3&disable_hot=1&filter_type=social": 1,
+              "106003type=25&t=3&disable_hot=1&filter_type=technologynav": 1,
+              "106003type=25&t=3&disable_hot=1&filter_type=realtimehot": 1,
+              "106003type=25&t=3&disable_hot=1&filter_type=gamenav": 1
+            }
+          },
+          "channels": [
+            {
+              "apiPath": "Sample text 15274",
+              "titleInfo": {
+                "subTitle": "",
+                "icon": "",
+                "iconDark": "",
+                "style": {
+                  "font": "",
+                  "selectFont": "Sample text 15275",
+                  "padding": [0, 10, 2],
+                  "fontSize": 15,
+                  "selectFontSize": 15,
+                  "textDarkColor": "#AAAAAA",
+                  "textColor": "#939393",
+                  "selectTextColor": "#333333",
+                  "selectTextDarkColor": "#D3D3D3",
+                  "backgroundIcon": "",
+                  "backgroundDarkIcon": "",
+                  "selectBackgroundIcon": "",
+                  "selectBackgroundDarkIcon": "",
+                  "sliderColor": ["#FFA300", "#FF6A00"],
+                  "sliderDarkColor": ["#FF6A00", "#FF6A00"],
+                  "iconWidth": 24,
+                  "iconHeight": 24
+                }
+              },
+              "containerid": "Sample text 15276",
+              "params": {
+                "is_container": 1,
+                "transType": "pageinfo"
+              },
+              "style": {
+                "padding": [0, 0, 0],
+                "flowType": "flow"
+              },
+              "flowId": "sample000000000000000000000000000015277",
+              "pageDataType": "flow",
+              "actionlog": {
+                "act_code": 554,
+                "fid": "Sample text 15253",
+                "ext": "Sample text 15278",
+                "act_type": 1,
+                "luicode": "10000512",
+                "lfid": "Sample text 15255",
+                "uicode": "10000011"
+              },
+              "title": "Sample text 15279",
+              "scheme": "Sample text 15280"
+            },
+            {
+              "apiPath": "Sample text 15274",
+              "titleInfo": {
+                "subTitle": "",
+                "icon": "",
+                "iconDark": "",
+                "style": {
+                  "font": "",
+                  "selectFont": "Sample text 15275",
+                  "padding": [2, 10, 2],
+                  "fontSize": 15,
+                  "selectFontSize": 15,
+                  "textDarkColor": "#AAAAAA",
+                  "textColor": "#939393",
+                  "selectTextColor": "#333333",
+                  "selectTextDarkColor": "#D3D3D3",
+                  "backgroundIcon": "",
+                  "backgroundDarkIcon": "",
+                  "selectBackgroundIcon": "",
+                  "selectBackgroundDarkIcon": "",
+                  "sliderColor": ["#FFA300", "#FF6A00"],
+                  "sliderDarkColor": ["#FF6A00", "#FF6A00"],
+                  "iconWidth": 24,
+                  "iconHeight": 24
+                }
+              },
+              "containerid": "Sample text 15253",
+              "params": {
+                "is_container": 1,
+                "transType": "pageinfo"
+              },
+              "style": {
+                "padding": [0, 0, 0],
+                "flowType": "flow"
+              },
+              "flowId": "sample0000000000000000000000000000000000000000000015272",
+              "pageDataType": "flow",
+              "actionlog": {
+                "act_code": 554,
+                "fid": "Sample text 15253",
+                "ext": "Sample text 15281",
+                "act_type": 1,
+                "luicode": "10000512",
+                "lfid": "Sample text 15255",
+                "uicode": "10000011"
+              },
+              "title": "Sample text 15282",
+              "scheme": "Sample text 15283"
+            },
+            {
+              "apiPath": "Sample text 15274",
+              "titleInfo": {
+                "subTitle": "",
+                "icon": "",
+                "iconDark": "",
+                "style": {
+                  "font": "",
+                  "selectFont": "Sample text 15275",
+                  "padding": [2, 10, 2],
+                  "fontSize": 15,
+                  "selectFontSize": 15,
+                  "textDarkColor": "#AAAAAA",
+                  "textColor": "#939393",
+                  "selectTextColor": "#333333",
+                  "selectTextDarkColor": "#D3D3D3",
+                  "backgroundIcon": "",
+                  "backgroundDarkIcon": "",
+                  "selectBackgroundIcon": "",
+                  "selectBackgroundDarkIcon": "",
+                  "sliderColor": ["#FFA300", "#FF6A00"],
+                  "sliderDarkColor": ["#FF6A00", "#FF6A00"],
+                  "iconWidth": 24,
+                  "iconHeight": 24
+                }
+              },
+              "containerid": "Sample text 15284",
+              "params": {
+                "is_container": 1,
+                "transType": "pageinfo"
+              },
+              "style": {
+                "padding": [0, 0, 0],
+                "flowType": "flow"
+              },
+              "flowId": "sample00000000000000000000000000000000000015285",
+              "pageDataType": "flow",
+              "actionlog": {
+                "act_code": 554,
+                "fid": "Sample text 15253",
+                "ext": "Sample text 15286",
+                "act_type": 1,
+                "luicode": "10000512",
+                "lfid": "Sample text 15255",
+                "uicode": "10000011"
+              },
+              "title": "Sample text 15287",
+              "scheme": "Sample text 15288"
+            }
+          ]
+        },
+        "loadedInfo": "Sample text 2756",
+        "pageTabBar": "Sample text 2756",
+        "pageTitle": "Sample text 2756",
+        "pageHeader": "Sample text 2756",
+        "pageRefresh": "Sample text 2756",
+        "pageData": "Sample text 2756",
+        "config": "Sample text 2756"
+      }
+    }
+  }
+}

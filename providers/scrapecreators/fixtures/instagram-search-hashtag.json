@@ -1,0 +1,206 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/instagram/search/hashtag",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "hashtag": "sample1570"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/instagram/search/hashtag?hashtag=sample1570",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "hashtag": "Sample text 1568",
+      "media_type": "all",
+      "posts": [
+        {
+          "id": "900000000008472",
+          "__typename": "XDTGraphVideo",
+          "shortcode": "sample08473",
+          "url": "https://www.instagram.com/reel/sample08473/",
+          "caption": "Sample text 8474",
+          "thumbnail_src": "https://media.example.com/8475.jpg",
+          "display_url": "https://media.example.com/8475.jpg",
+          "video_url": "https://media.example.com/8476.mp4",
+          "has_audio": true,
+          "product_type": "clips",
+          "video_duration": null,
+          "clips_music_attribution_info": {
+            "artist_name": "Sample text 8477",
+            "song_name": "Sample text 8478",
+            "uses_original_audio": false,
+            "should_mute_audio": false,
+            "should_mute_audio_reason": "",
+            "audio_id": "900000000008479"
+          },
+          "is_video": true,
+          "owner": {
+            "id": "90000000234",
+            "username": "sample00008480",
+            "is_verified": false,
+            "profile_pic_url": "https://media.example.com/8481.jpg",
+            "full_name": "Sample text 8482"
+          },
+          "taken_at": "2024-10-12T15:11:31.000Z",
+          "is_ad": false,
+          "like_count": 144,
+          "is_paid_partnership": false,
+          "location": null,
+          "comment_count": 3,
+          "comments": [
+            {
+              "id": "900000000008483",
+              "text": "Sample text 8484",
+              "owner": {
+                "id": "90000000235",
+                "username": "sample00008485",
+                "is_verified": false,
+                "profile_pic_url": "https://media.example.com/8486.jpg",
+                "full_name": ""
+              },
+              "like_count": 0,
+              "created_at": "2024-10-16T10:04:25.000Z"
+            },
+            {
+              "id": "900000000008487",
+              "text": "Sample text 8488",
+              "owner": {
+                "id": "9000000236",
+                "username": "sample00008489",
+                "is_verified": false,
+                "profile_pic_url": "https://media.example.com/8490.jpg",
+                "full_name": ""
+              },
+              "like_count": 0,
+              "created_at": "2024-10-12T20:50:57.000Z"
+            }
+          ]
+        },
+        {
+          "id": "900000000008491",
+          "__typename": "XDTGraphImage",
+          "shortcode": "sample08492",
+          "url": "https://www.instagram.com/p/sample08492/",
+          "caption": "Sample text 8493",
+          "thumbnail_src": "https://media.example.com/8494.heic",
+          "display_url": "https://media.example.com/8494.heic",
+          "video_url": null,
+          "has_audio": false,
+          "product_type": null,
+          "video_duration": null,
+          "clips_music_attribution_info": null,
+          "is_video": false,
+          "owner": {
+            "id": "90000000237",
+            "username": "sample00008495",
+            "is_verified": true,
+            "profile_pic_url": "https://media.example.com/8496.jpg",
+            "full_name": "Sample text 8497"
+          },
+          "taken_at": "2026-10-25T07:29:08.000Z",
+          "is_ad": false,
+          "like_count": 844,
+          "is_paid_partnership": false,
+          "location": null,
+          "comment_count": 12,
+          "comments": [
+            {
+              "id": "900000000008498",
+              "text": "Sample text 8499",
+              "owner": {
+                "id": "90000000238",
+                "username": "sample00008500",
+                "is_verified": false,
+                "profile_pic_url": "https://media.example.com/8501.jpg",
+                "full_name": ""
+              },
+              "like_count": 0,
+              "created_at": "2026-11-08T07:18:30.000Z"
+            },
+            {
+              "id": "900000000008502",
+              "text": "Sample text 8503",
+              "owner": {
+                "id": "9000000239",
+                "username": "sample00008504",
+                "is_verified": false,
+                "profile_pic_url": "https://media.example.com/8505.jpg",
+                "full_name": ""
+              },
+              "like_count": 0,
+              "created_at": "2026-11-02T15:46:40.000Z"
+            }
+          ]
+        },
+        {
+          "id": "900000000008506",
+          "__typename": "XDTGraphVideo",
+          "shortcode": "sample08507",
+          "url": "https://www.instagram.com/reel/sample08507/",
+          "caption": "Sample text 8508",
+          "thumbnail_src": "https://media.example.com/8509.jpg",
+          "display_url": "https://media.example.com/8509.jpg",
+          "video_url": "https://media.example.com/8510.mp4",
+          "has_audio": true,
+          "video_view_count": 84283,
+          "product_type": "clips",
+          "video_duration": 44.608,
+          "clips_music_attribution_info": null,
+          "is_video": true,
+          "owner": {
+            "id": "90008511",
+            "username": "sample00008512",
+            "is_verified": true,
+            "profile_pic_url": "https://media.example.com/8513.jpg",
+            "full_name": "Sample text 8514"
+          },
+          "taken_at": "2023-06-14T15:41:45.000Z",
+          "is_ad": false,
+          "like_count": 4978,
+          "is_paid_partnership": false,
+          "location": null,
+          "comment_count": 48,
+          "comments": [
+            {
+              "id": "900000000008515",
+              "text": "Sample text 8516",
+              "owner": {
+                "id": "90000000241",
+                "username": "sample00008517",
+                "is_verified": false,
+                "profile_pic_url": "https://media.example.com/8518.jpg",
+                "full_name": ""
+              },
+              "like_count": 0,
+              "created_at": "2023-06-17T07:32:22.000Z"
+            },
+            {
+              "id": "900000000008519",
+              "text": "Sample text 8520",
+              "owner": {
+                "id": "9000000242",
+                "username": "sample00008521",
+                "is_verified": false,
+                "profile_pic_url": "https://media.example.com/8522.jpg",
+                "full_name": ""
+              },
+              "like_count": 0,
+              "created_at": "2023-06-17T07:07:27.000Z"
+            }
+          ]
+        }
+      ],
+      "cursor": "2"
+    }
+  }
+}

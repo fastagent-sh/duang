@@ -1,0 +1,212 @@
+{
+  "operation": "GET rdap.nominet.uk/uk/domain/{name}",
+  "recorded_at": "2026-11-12T06:16:21.154Z",
+  "cut_from": {
+    "nameservers": 8
+  },
+  "input": {
+    "path": {
+      "name": "nominet.uk"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.nominet.uk/uk/domain/nominet.uk"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/rdap+json;charset=UTF-8"
+    },
+    "body": {
+      "objectClassName": "Sample text 7897",
+      "rdapConformance": ["Sample text 7874", "Sample text 7839"],
+      "links": [
+        {
+          "value": "https://example.com/8070",
+          "rel": "Sample text 7852",
+          "href": "https://example.com/8070",
+          "type": "application/rdap+json"
+        }
+      ],
+      "notices": [
+        {
+          "title": "Sample text 7831",
+          "description": ["Sample text 8071"],
+          "links": [
+            {
+              "value": "https://example.com/8070",
+              "rel": "Sample text 7829",
+              "href": "https://example.com/8072",
+              "type": "text/html"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7928",
+          "description": ["Sample text 7929"],
+          "links": [
+            {
+              "value": "https://example.com/8070",
+              "rel": "Sample text 7930",
+              "href": "https://example.com/7932",
+              "type": "text/html"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7933",
+          "description": ["Sample text 8073"],
+          "links": [
+            {
+              "value": "https://example.com/8070",
+              "rel": "Sample text 7935",
+              "href": "https://example.com/8074",
+              "type": "text/html"
+            }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventActor": "Sample text 8075",
+          "eventDate": "2014-06-10T06:45:19Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2021-11-30T13:16:31Z"
+        },
+        {
+          "eventAction": "last update of RDAP database",
+          "eventDate": "2026-11-12T06:16:20.666Z"
+        }
+      ],
+      "status": [
+        "server delete prohibited",
+        "server transfer prohibited",
+        "server update prohibited"
+      ],
+      "handle": "sample0008076",
+      "ldhName": "Sample text 8077",
+      "unicodeName": "Sample text 8077",
+      "secureDNS": {
+        "delegationSigned": true,
+        "maxSigLife": 3024000,
+        "dsData": [
+          {
+            "keyTag": 30245,
+            "algorithm": 8,
+            "digest": "Sample text 8078",
+            "digestType": 2
+          }
+        ]
+      },
+      "entities": [
+        {
+          "objectClassName": "Sample text 7844",
+          "links": [
+            {
+              "value": "https://example.com/8079",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/8079",
+              "type": "application/rdap+json"
+            }
+          ],
+          "handle": "sample8080",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              ["Sample text 353", {}, "Sample text 7960"]
+            ]
+          ],
+          "roles": ["Sample text 7907"],
+          "publicIds": [
+            {
+              "type": "Registry Identifier",
+              "identifier": "Sample text 8075"
+            }
+          ],
+          "entities": [
+            {
+              "objectClassName": "Sample text 7844",
+              "vcardArray": [
+                "Sample text 7846",
+                [
+                  ["Sample text 7847", {}, "Sample text 2225"],
+                  ["Sample text 7848", {}, "Sample text 2225"],
+                  [
+                    "Sample text 7905",
+                    {
+                      "type": "voice"
+                    },
+                    "Sample text 7960"
+                  ]
+                ]
+              ],
+              "roles": ["Sample text 7906"]
+            }
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "remarks": [
+            {
+              "title": "Sample text 8081",
+              "type": "object redacted due to authorization",
+              "description": ["Sample text 8082"]
+            },
+            {
+              "title": "Sample text 8083",
+              "type": "object redacted due to authorization",
+              "description": ["Sample text 8084"]
+            },
+            {
+              "title": "Sample text 8085",
+              "description": [
+                "Sample text 8086",
+                "Sample text 8087",
+                "Sample text 8088"
+              ]
+            }
+          ],
+          "events": [
+            {
+              "eventAction": "registration",
+              "eventDate": "2007-07-22T10:00:50Z"
+            },
+            {
+              "eventAction": "last changed",
+              "eventDate": "2026-05-15T09:06:06Z"
+            }
+          ],
+          "status": ["validated"],
+          "handle": "sample008089",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              [
+                "Sample text 7903",
+                {
+                  "cc": "GB"
+                },
+                "Sample text 2225"
+              ]
+            ]
+          ],
+          "roles": ["Sample text 7860"]
+        }
+      ],
+      "publicIds": [
+        {
+          "type": "Registry Identifier",
+          "identifier": "Sample text 8090"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "operation": "GET api.justoneapi.com/api/amazon/get-product-top-reviews/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "asin": "sample2321",
+      "country": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/amazon/get-product-top-reviews/v1?asin=sample2321&country=US",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "asin": "B0BSHF7WHW",
+        "country": "US",
+        "domain": "www.amazon.com",
+        "rating_distribution": {
+          "1": 3,
+          "2": 0,
+          "3": 3,
+          "4": 6,
+          "5": 88
+        },
+        "reviews": [
+          {
+            "asin": "B0BSHF7WHW",
+            "product_title": "Sample text 2314",
+            "review_id": "sample-review",
+            "review_title": "Sample text 2367",
+            "review_comment": "Sample text 2368",
+            "review_star_rating": "5",
+            "review_link": "https://www.amazon.com/gp/sample0000002369/sample0002370",
+            "review_author_id": "sample02371",
+            "review_author": "Sample text 2372",
+            "review_author_url": "https://example.com/2373",
+            "review_author_avatar": "https://media.example.com/2374.jpg",
+            "review_images": [],
+            "review_video": null,
+            "review_date": "Sample text 2375",
+            "review_date_iso": "2023-07-22",
+            "is_verified_purchase": true,
+            "helpful_vote_statement": "Sample text 2376",
+            "helpful_votes": 65,
+            "country": "US",
+            "review_language": "en",
+            "reviewed_product_asin": "Sample text 2333",
+            "reviewed_product_variant": {},
+            "is_different_asin": false,
+            "is_vine": false
+          },
+          {
+            "asin": "B0BSHF7WHW",
+            "product_title": "Sample text 2314",
+            "review_id": "sample-review",
+            "review_title": "Sample text 2377",
+            "review_comment": "Sample text 2378",
+            "review_star_rating": "5",
+            "review_link": "https://www.amazon.com/gp/sample0000002369/sample00002379",
+            "review_author_id": "sample02380",
+            "review_author": "Sample text 2381",
+            "review_author_url": "https://example.com/2382",
+            "review_author_avatar": "https://media.example.com/2383.jpg",
+            "review_images": [],
+            "review_video": null,
+            "review_date": "Sample text 2384",
+            "review_date_iso": "2023-03-14",
+            "is_verified_purchase": true,
+            "helpful_vote_statement": "Sample text 2385",
+            "helpful_votes": 30,
+            "country": "US",
+            "review_language": "en",
+            "reviewed_product_asin": "Sample text 2333",
+            "reviewed_product_variant": {},
+            "is_different_asin": false,
+            "is_vine": false
+          },
+          {
+            "asin": "B0BSHF7WHW",
+            "product_title": "Sample text 2314",
+            "review_id": "sample-review",
+            "review_title": "Sample text 2386",
+            "review_comment": "Sample text 2387",
+            "review_star_rating": "5",
+            "review_link": "https://www.amazon.com/gp/sample0000002369/sample00002388",
+            "review_author_id": "sample02389",
+            "review_author": "Sample text 2390",
+            "review_author_url": "https://example.com/2391",
+            "review_author_avatar": "https://media.example.com/2392.jpg",
+            "review_images": [],
+            "review_video": null,
+            "review_date": "Sample text 2393",
+            "review_date_iso": "2023-01-31",
+            "is_verified_purchase": true,
+            "helpful_vote_statement": "Sample text 2394",
+            "helpful_votes": 97,
+            "country": "US",
+            "review_language": "en",
+            "reviewed_product_asin": "Sample text 2395",
+            "reviewed_product_variant": {},
+            "is_different_asin": true,
+            "is_vine": false
+          }
+        ]
+      },
+      "message": null,
+      "recordTime": "2026-11-20T19:42:13.627193696",
+      "requestId": "sample00000000000000000000002418",
+      "requestParams": {
+        "query": {
+          "asin": "B0BSHF7WHW",
+          "country": "US"
+        },
+        "body": null
+      }
+    }
+  }
+}

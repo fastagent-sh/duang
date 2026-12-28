@@ -1,0 +1,81 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v8/finance/chart/{symbol}",
+  "recorded_at": "2026-11-11T10:34:13.593Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "symbol": "USDCNY=X"
+    },
+    "query": {
+      "range": "5d",
+      "interval": "1d"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/USDCNY%3DX?range=5d&interval=1d"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "chart": {
+        "result": [
+          {
+            "meta": {
+              "currency": "CNY",
+              "symbol": "Sample text 16266",
+              "exchangeName": "CCY",
+              "fullExchangeName": "CCY",
+              "instrumentType": "CURRENCY",
+              "firstTradeDate": 993423600,
+              "regularMarketTime": 1794393156,
+              "hasPrePostMarketData": false,
+              "gmtoffset": 0,
+              "timezone": "GMT",
+              "exchangeTimezoneName": "Sample text 16267",
+              "regularMarketPrice": 6.6582
+            },
+            "timestamp": [
+              1793836800, 1793923200, 1794182400, 1794268800, 1794355200
+            ],
+            "indicators": {
+              "quote": [
+                {
+                  "high": [
+                    6.673099994659424, 6.688000202178955, 6.676000118255615,
+                    6.672699928283691, 6.677000045776367
+                  ],
+                  "close": [
+                    6.673099994659424, 6.688000202178955, 6.676000118255615,
+                    6.672699928283691, 6.658199787139893
+                  ],
+                  "volume": [0, 0, 0, 0, 0],
+                  "open": [
+                    6.673099994659424, 6.688000202178955, 6.676000118255615,
+                    6.672699928283691, 6.668300151824951
+                  ],
+                  "low": [
+                    6.669400215148926, 6.688000202178955, 6.676000118255615,
+                    6.672699928283691, 6.657199859619141
+                  ]
+                }
+              ],
+              "adjclose": [
+                {
+                  "adjclose": [
+                    6.673099994659424, 6.688000202178955, 6.676000118255615,
+                    6.672699928283691, 6.658199787139893
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    }
+  }
+}

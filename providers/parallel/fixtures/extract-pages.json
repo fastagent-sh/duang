@@ -1,0 +1,57 @@
+{
+  "operation": "POST api.parallel.ai/v1/extract",
+  "recorded_at": "2026-11-20T03:18:20.051Z",
+  "input": {
+    "body": {
+      "urls": ["https://example.com"],
+      "advanced_settings": {
+        "full_content": true
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.parallel.ai/v1/extract",
+    "body": {
+      "urls": ["https://example.com"],
+      "advanced_settings": {
+        "full_content": true
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "extract_id": "extract_a9ea13c3954eebdc01ce9d54f814c5b8",
+      "results": [
+        {
+          "url": "https://example.com/88",
+          "title": "Sample text 825",
+          "publish_date": null,
+          "excerpts": ["Sample text 824"],
+          "full_content": "Sample text 824",
+          "acquired_at": "2026-11-20T00:00:00Z"
+        }
+      ],
+      "errors": [],
+      "warnings": [
+        {
+          "type": "warning",
+          "message": "Sample text 6971",
+          "detail": null
+        }
+      ],
+      "usage": [
+        {
+          "name": "sku_extract_excerpts",
+          "count": 1
+        }
+      ],
+      "metadata": null,
+      "session_id": "session_a9ea13c3954eebdc01ce9d54f814c5b8"
+    }
+  }
+}

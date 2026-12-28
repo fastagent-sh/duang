@@ -1,0 +1,58 @@
+{
+  "operation": "POST api.g.alchemy.com/data/v1/assets/tokens/balances/by-address",
+  "recorded_at": "2026-11-16T16:39:32.256Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "addresses": [
+        {
+          "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+          "networks": ["eth-mainnet"]
+        }
+      ]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.g.alchemy.com/data/v1/assets/tokens/balances/by-address",
+    "body": {
+      "addresses": [
+        {
+          "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+          "networks": ["eth-mainnet"]
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": {
+        "tokens": [
+          {
+            "address": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
+            "network": "eth-mainnet",
+            "tokenAddress": null,
+            "tokenBalance": "0x000000000000000000000000000000000000000000000000507a1459b4fdc8fc"
+          },
+          {
+            "address": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
+            "network": "eth-mainnet",
+            "tokenAddress": "0x000000000000e63d2c9c29d3edf6efb99071f92c",
+            "tokenBalance": "0x0000000000000000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "address": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
+            "network": "eth-mainnet",
+            "tokenAddress": "0x00000000002514bf58ae82408e1e217f16a1dfa0",
+            "tokenBalance": "0x000000000000000000000000000000000000000000002a5a058fc295ed000000"
+          }
+        ],
+        "pageKey": "871df5a7-e9f5-4ecb-8811-f860d44ad787"
+      }
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "operation": "POST api.search1api.com/maps",
+  "recorded_at": "2026-11-19T12:32:15.143Z",
+  "input": {
+    "body": {
+      "query": "coffee shops near Shibuya",
+      "max_results": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.search1api.com/maps",
+    "body": {
+      "query": "coffee shops near Shibuya",
+      "max_results": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-search1api-credits": "3"
+    },
+    "body": {
+      "searchParameters": {
+        "query": "Sample text 10359",
+        "country": "us",
+        "language": "en",
+        "page": 1,
+        "max_results": 3
+      },
+      "results": [
+        {
+          "position": 1,
+          "name": "Sample text 10360",
+          "place_id": "ChIJiXocb7WNGGAReVVBhRwWLoQ",
+          "maps_url": "https://www.google.com/maps/search/",
+          "address": "Sample text 10361",
+          "website": "https://example.com/10362",
+          "thumbnail": "https://media.example.com/10363",
+          "category": "Coffee shop",
+          "categories": [
+            "Sample text 10364",
+            "Sample text 10365",
+            "Sample text 10366"
+          ],
+          "rating": 4.6,
+          "review_count": 1747,
+          "coordinates": {
+            "latitude": 35.664094399999996,
+            "longitude": 139.69951749999998
+          },
+          "opening_hours": {
+            "monday": "Sample text 10367",
+            "tuesday": "Sample text 10367",
+            "wednesday": "Sample text 10367",
+            "thursday": "Sample text 10367",
+            "friday": "Sample text 10367",
+            "saturday": "Sample text 10367",
+            "sunday": "Sample text 10367"
+          },
+          "open_state": "Sample text 10368",
+          "description": "Sample text 10369"
+        },
+        {
+          "position": 2,
+          "name": "Sample text 10370",
+          "place_id": "ChIJvbYOsEaLGGARszQEtIIvb54",
+          "maps_url": "https://www.google.com/maps/search/",
+          "address": "Sample text 10371",
+          "phone": "+15550100000",
+          "website": "https://example.com/10372",
+          "thumbnail": "https://media.example.com/10373",
+          "category": "Coffee shop",
+          "categories": ["Sample text 10364"],
+          "rating": 4.4,
+          "review_count": 793,
+          "coordinates": {
+            "latitude": 35.6539429,
+            "longitude": 139.7094
+          },
+          "opening_hours": {
+            "monday": "Sample text 10374",
+            "tuesday": "Sample text 10374",
+            "wednesday": "Sample text 10374",
+            "thursday": "Sample text 10374",
+            "friday": "Sample text 10374",
+            "saturday": "Sample text 10374",
+            "sunday": "Sample text 10374"
+          },
+          "open_state": "Sample text 10375"
+        },
+        {
+          "position": 3,
+          "name": "Sample text 10376",
+          "place_id": "ChIJozhgx6eMGGARPcUi_SpPrAs",
+          "maps_url": "https://www.google.com/maps/search/",
+          "address": "Sample text 10377",
+          "phone": "+15550100000",
+          "website": "https://example.com/10378",
+          "thumbnail": "https://media.example.com/10379",
+          "category": "Coffee shop",
+          "categories": ["Sample text 10364"],
+          "rating": 4.8,
+          "review_count": 318,
+          "coordinates": {
+            "latitude": 35.661986399999996,
+            "longitude": 139.7025759
+          },
+          "opening_hours": {
+            "monday": "Sample text 10380",
+            "tuesday": "Sample text 10380",
+            "wednesday": "Sample text 10380",
+            "thursday": "Sample text 10380",
+            "friday": "Sample text 10380",
+            "saturday": "Sample text 10381",
+            "sunday": "Sample text 10381"
+          },
+          "open_state": "Sample text 10382",
+          "description": "Sample text 10383"
+        }
+      ]
+    }
+  }
+}

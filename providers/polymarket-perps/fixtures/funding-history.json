@@ -1,0 +1,39 @@
+{
+  "operation": "GET api.perpetuals.polymarket.com/v1/info/funding",
+  "recorded_at": "2026-11-12T06:18:53.945Z",
+  "cut_from": {
+    "data": 24
+  },
+  "input": {
+    "query": {
+      "instrument_id": 1
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.perpetuals.polymarket.com/v1/info/funding?instrument_id=1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": [
+        {
+          "funding_rate": "0.00000625",
+          "timestamp": 1794463200017
+        },
+        {
+          "funding_rate": "0.00000433",
+          "timestamp": 1794459600020
+        },
+        {
+          "funding_rate": "0.00000625",
+          "timestamp": 1794456000020
+        }
+      ],
+      "more": false
+    }
+  }
+}

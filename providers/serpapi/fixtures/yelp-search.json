@@ -1,0 +1,128 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=yelp",
+  "recorded_at": "2026-12-08T05:16:58.493Z",
+  "cut_from": {
+    "organic_results": 10
+  },
+  "input": {
+    "query": {
+      "find_desc": "Coffee",
+      "find_loc": "New York, NY"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=yelp&find_desc=Coffee&find_loc=New+York,+NY"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b1789da46ce6743f4cfa77f",
+        "status": "Success"
+      },
+      "search_parameters": {
+        "engine": "Sample text 12694",
+        "find_desc": "Sample text 4950",
+        "find_loc": "Sample text 12695"
+      },
+      "serpapi_pagination": {
+        "current": 1,
+        "next": "https://example.com/12696",
+        "other_pages": {
+          "2": "https://example.com/12696",
+          "3": "https://example.com/12697"
+        },
+        "next_link": "https://example.com/12696",
+        "next_page_token": "Sample text 12698"
+      },
+      "pagination": {
+        "current": 1,
+        "next": "https://www.yelp.com/search",
+        "other_pages": {
+          "2": "https://www.yelp.com/search",
+          "3": "https://www.yelp.com/search"
+        }
+      },
+      "organic_results": [
+        {
+          "position": 1,
+          "place_ids": [
+            "IaXBtbxhwlL0Rk444T6dtQ",
+            "ten-thousand-coffee-new-york"
+          ],
+          "title": "Sample text 12699",
+          "link": "https://www.yelp.com/sample12700/sample0000000000000000012701",
+          "reviews_link": "https://example.com/12702",
+          "categories": [
+            {
+              "title": "Sample text 12703",
+              "link": "https://www.yelp.com/search"
+            }
+          ],
+          "price": "Sample text 12704",
+          "rating": 4.4,
+          "reviews": 459,
+          "address": "Sample text 12705",
+          "neighborhoods": "Sample text 12706",
+          "open_state": "Closed until 7:00 AM tomorrow",
+          "gps_coordinates": {
+            "latitude": 40.75325218,
+            "longitude": -73.98699087
+          },
+          "thumbnail": "https://media.example.com/12707.jpg"
+        },
+        {
+          "position": 2,
+          "place_ids": ["yfiToYDtbNfRIDH3PUUeiA", "caffe-paradiso-new-york-2"],
+          "title": "Sample text 12708",
+          "link": "https://www.yelp.com/sample12700/sample0000000000000012709",
+          "reviews_link": "https://example.com/12710",
+          "categories": [
+            {
+              "title": "Sample text 12703",
+              "link": "https://www.yelp.com/search"
+            }
+          ],
+          "rating": 4.4,
+          "reviews": 270,
+          "address": "Sample text 12711",
+          "neighborhoods": "Sample text 12712",
+          "open_state": "Closed until 8:00 AM tomorrow",
+          "gps_coordinates": {
+            "latitude": 40.72201433,
+            "longitude": -73.99432096
+          },
+          "thumbnail": "https://media.example.com/12713.jpg"
+        },
+        {
+          "position": 3,
+          "place_ids": ["K6fkejf2ZBUdlsVrm5RbrA", "Sample text 12714"],
+          "title": "Sample text 12715",
+          "link": "https://www.yelp.com/sample12700/sample0000000000012716",
+          "reviews_link": "https://example.com/12717",
+          "categories": [
+            {
+              "title": "Sample text 12703",
+              "link": "https://www.yelp.com/search"
+            }
+          ],
+          "price": "Sample text 12704",
+          "rating": 4.6,
+          "reviews": 335,
+          "address": "Sample text 12718",
+          "neighborhoods": "Sample text 12719",
+          "open_state": "Closed until 8:00 AM tomorrow",
+          "gps_coordinates": {
+            "latitude": 40.7161507,
+            "longitude": -73.9970321
+          },
+          "thumbnail": "https://media.example.com/12720.jpg"
+        }
+      ]
+    }
+  }
+}

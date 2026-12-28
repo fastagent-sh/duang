@@ -1,0 +1,48 @@
+{
+  "operation": "POST api.firecrawl.dev/v2/map",
+  "recorded_at": "2026-11-16T16:26:40.726Z",
+  "cut_from": {
+    "links": 10
+  },
+  "input": {
+    "body": {
+      "url": "https://docs.firecrawl.dev",
+      "limit": 10
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/map",
+    "body": {
+      "url": "https://docs.firecrawl.dev",
+      "limit": 10
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "id": "01a1e52e-9e91-739f-b1df-d741e97e3cdf",
+      "links": [
+        {
+          "url": "https://example.com/1884",
+          "title": "Sample text 1883",
+          "description": "Sample text 1885"
+        },
+        {
+          "url": "https://example.com/1891",
+          "title": "Sample text 1889",
+          "description": "Sample text 1888"
+        },
+        {
+          "url": "https://example.com/1896",
+          "title": "Sample text 1897",
+          "description": "Sample text 1898"
+        }
+      ]
+    }
+  }
+}

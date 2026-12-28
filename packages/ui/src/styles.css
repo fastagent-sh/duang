@@ -1,0 +1,223 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans:
+    "Inter Variable", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    sans-serif;
+}
+
+/*
+ * Palette: the raw values, and the only place that names a colour. A change of brand is a change
+ * here. Nothing else uses these directly: the semantic tokens below say what each is for, and
+ * the components use those.
+ */
+:root {
+  /* Neutrals for the light theme: warm stone canvas, crisp white cards, and charcoal ink. */
+  --neutral-0: #ffffff;
+  --neutral-25: #f7f5f0;
+  --neutral-50: #faf9f6;
+  --neutral-100: #f1eee7;
+  --neutral-200: #e6e1d6;
+  --neutral-300: #d8d1c4;
+  --neutral-400: #a89f96;
+  --neutral-500: #78716c;
+  --neutral-600: #57534e;
+  --neutral-700: #44403c;
+  --neutral-800: #1c1917;
+  --neutral-900: #161311;
+  --neutral-950: #0f0d0c;
+
+  /* Neutrals for the dark theme: warm charcoal, like paper in a dim room. */
+  --warm-50: oklch(0.97 0.006 75);
+  --warm-300: oklch(0.83 0.01 70);
+  --warm-400: oklch(0.7 0.012 65);
+  --warm-800: oklch(0.265 0.01 55);
+  --warm-850: oklch(0.235 0.009 55);
+  --warm-900: oklch(0.205 0.009 55);
+  --warm-950: oklch(0.165 0.008 55);
+
+  /* Brand hue (Duang terracotta): primary actions, links, focus, and running status. */
+  --brand-50: #fbe9df;
+  --brand-100: #f6d5c3;
+  --brand-300: #e89b73;
+  --brand-400: #e28252;
+  --brand-500: #bf4e1f;
+  --brand-600: #b44719;
+  --brand-700: #9b3a12;
+
+  /* Tones that mean something has happened; never decoration. */
+  --green-50: #e7f2ea;
+  --green-400: #6fb287;
+  --green-500: #3d7d57;
+  --green-700: #27593d;
+  --amber-50: oklch(0.98 0.04 85);
+  --amber-400: oklch(0.82 0.16 80);
+  --amber-500: oklch(0.77 0.16 75);
+  --amber-700: oklch(0.47 0.1 65);
+  --red-50: oklch(0.975 0.015 20);
+  --red-400: oklch(0.704 0.191 22.216);
+  --red-600: oklch(0.577 0.245 27.325);
+  --red-700: oklch(0.45 0.17 25);
+
+  /* The mark of duang: warm charcoal ink or paper cube with a terracotta core. */
+  --mark-light-top: #fdfbf7;
+  --mark-light-left: #2b2623;
+  --mark-light-right: #f3ede2;
+  --mark-light-stroke: #2b2623;
+  --mark-dark-top: #3c3531;
+  --mark-dark-left: #fdfbf7;
+  --mark-dark-right: #4e4640;
+  --mark-dark-stroke: #fdfbf7;
+  --mark-core-light-from: #df7441;
+  --mark-core-light-to: #d96b38;
+  --mark-core-dark-from: #e88858;
+  --mark-core-dark-to: #d96b38;
+}
+
+/*
+ * Semantic tokens: what a value is for. The names are shadcn's, so its components read them;
+ * brand, success, warning and info say a tone: the colour itself, a pale ground for a badge or an
+ * alert, and the text that is read on that ground.
+ */
+:root {
+  --background: var(--neutral-25);
+  --foreground: var(--neutral-800);
+  --card: var(--neutral-0);
+  --card-foreground: var(--neutral-800);
+  --popover: var(--neutral-0);
+  --popover-foreground: var(--neutral-900);
+  --primary: var(--brand-600);
+  --primary-foreground: var(--neutral-0);
+  --secondary: var(--neutral-100);
+  --secondary-foreground: var(--neutral-800);
+  --muted: var(--neutral-100);
+  --muted-foreground: var(--neutral-600);
+  --accent: var(--neutral-100);
+  --accent-foreground: var(--neutral-800);
+  --destructive: var(--red-600);
+  --border: color-mix(in srgb, var(--neutral-800) 9%, transparent);
+  --input: color-mix(in srgb, var(--neutral-800) 14%, transparent);
+  --ring: var(--brand-600);
+  --chart-1: var(--brand-300);
+  --chart-2: var(--brand-400);
+  --chart-3: var(--brand-500);
+  --chart-4: var(--brand-600);
+  --chart-5: var(--brand-700);
+  --radius: 0.625rem;
+  --sidebar: var(--neutral-100);
+  --sidebar-foreground: var(--neutral-800);
+  --sidebar-primary: var(--brand-600);
+  --sidebar-primary-foreground: var(--neutral-0);
+  --sidebar-accent: var(--neutral-200);
+  --sidebar-accent-foreground: var(--neutral-900);
+  --sidebar-border: var(--neutral-200);
+  --sidebar-ring: var(--neutral-500);
+
+  --brand: var(--brand-600);
+  --brand-subtle: var(--brand-50);
+  --brand-text: var(--brand-700);
+  --success: var(--green-500);
+  --success-subtle: var(--green-50);
+  --success-text: var(--green-700);
+  --warning: var(--amber-500);
+  --warning-subtle: var(--amber-50);
+  --warning-text: var(--amber-700);
+  --destructive-subtle: var(--red-50);
+  --destructive-text: var(--red-700);
+  --info: var(--brand-500);
+  --info-subtle: var(--brand-50);
+  --info-text: var(--brand-700);
+
+  --mark-top: var(--mark-light-top);
+  --mark-left: var(--mark-light-left);
+  --mark-right: var(--mark-light-right);
+  --mark-stroke: var(--mark-light-stroke);
+  --mark-core-from: var(--mark-core-light-from);
+  --mark-core-to: var(--mark-core-light-to);
+}
+
+.dark {
+  --background: var(--warm-900);
+  --foreground: var(--warm-50);
+  --card: var(--warm-850);
+  --card-foreground: var(--warm-50);
+  --popover: var(--warm-850);
+  --popover-foreground: var(--warm-50);
+  --primary: var(--brand-400);
+  --primary-foreground: var(--warm-950);
+  --secondary: var(--warm-800);
+  --secondary-foreground: var(--warm-50);
+  --muted: var(--warm-800);
+  --muted-foreground: var(--warm-400);
+  --accent: var(--warm-800);
+  --accent-foreground: var(--warm-50);
+  --destructive: var(--red-400);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: var(--brand-400);
+  --sidebar: var(--warm-950);
+  --sidebar-foreground: var(--warm-50);
+  --sidebar-primary: var(--brand-500);
+  --sidebar-primary-foreground: var(--warm-50);
+  --sidebar-accent: var(--warm-800);
+  --sidebar-accent-foreground: var(--warm-50);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: var(--brand-400);
+
+  --brand: var(--brand-400);
+  --brand-subtle: color-mix(in srgb, var(--brand-600) 16%, transparent);
+  --brand-text: var(--brand-300);
+  --success: var(--green-400);
+  --success-subtle: color-mix(in srgb, var(--green-400) 16%, transparent);
+  --success-text: var(--green-400);
+  --warning: var(--amber-400);
+  --warning-subtle: oklch(0.82 0.16 80 / 15%);
+  --warning-text: var(--amber-400);
+  --destructive-subtle: oklch(0.704 0.191 22 / 15%);
+  --destructive-text: var(--red-400);
+  --info: var(--brand-400);
+  --info-subtle: color-mix(in srgb, var(--brand-600) 16%, transparent);
+  --info-text: var(--brand-300);
+
+  --mark-top: var(--mark-dark-top);
+  --mark-left: var(--mark-dark-left);
+  --mark-right: var(--mark-dark-right);
+  --mark-stroke: var(--mark-dark-stroke);
+  --mark-core-from: var(--mark-core-dark-from);
+  --mark-core-to: var(--mark-core-dark-to);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  html {
+    @apply font-sans;
+    /* Without this, macOS draws light text on dark and dark on light a weight too heavy. */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-optical-sizing: auto;
+  }
+  body {
+    letter-spacing: -0.006em;
+  }
+  h1,
+  h2,
+  h3 {
+    letter-spacing: -0.02em;
+  }
+  /* A finer line for icons: lucide draws at 2, which looks heavy beside text at this size. */
+  .lucide {
+    stroke-width: 1.75;
+  }
+}

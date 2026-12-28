@@ -1,0 +1,40 @@
+{
+  "operation": "GET api.llama.fi/summary/fees/{protocol}",
+  "recorded_at": "2026-11-12T06:01:22.279Z",
+  "cut_from": {
+    "chains": 4,
+    "linkedProtocols": 8,
+    "childProtocols": 7,
+    "totalDataChart": 1597,
+    "totalDataChartBreakdown": 1597
+  },
+  "input": {
+    "path": {
+      "protocol": "derive"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.llama.fi/summary/fees/derive"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "id": "parent#lyra",
+      "name": "Derive",
+      "url": "https://app.derive.xyz",
+      "referralUrl": "https://app.derive.xyz?ref=defillama",
+      "description": "Trade options & perps. Earn yield with restaking derivatives.",
+      "logo": "https://icons.llamao.fi/icons/protocols/derive",
+      "gecko_id": "derive",
+      "cmcId": "35014",
+      "chains": ["OP Mainnet", "Arbitrum", "Derive Chain"],
+      "twitter": "derivexyz",
+      "governanceID": ["snapshot:lyra.eth"],
+      "github": ["lyra-finance"]
+    }
+  }
+}

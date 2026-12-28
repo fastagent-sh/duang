@@ -1,0 +1,50 @@
+{
+  "operation": "GET data-api.binance.vision/api/v3/trades",
+  "recorded_at": "2026-11-11T10:22:40.249Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "BTCUSDT",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data-api.binance.vision/api/v3/trades?symbol=BTCUSDT&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": [
+      {
+        "id": 6839192899,
+        "price": "73932.00000000",
+        "qty": "0.00014000",
+        "quoteQty": "10.35048000",
+        "time": 1794392562148,
+        "isBuyerMaker": true,
+        "isBestMatch": true
+      },
+      {
+        "id": 6839192900,
+        "price": "73932.00000000",
+        "qty": "0.00008000",
+        "quoteQty": "5.91456000",
+        "time": 1794392562149,
+        "isBuyerMaker": true,
+        "isBestMatch": true
+      },
+      {
+        "id": 6839192901,
+        "price": "73932.00000000",
+        "qty": "0.00006000",
+        "quoteQty": "4.43592000",
+        "time": 1794392562149,
+        "isBuyerMaker": true,
+        "isBestMatch": true
+      }
+    ]
+  }
+}

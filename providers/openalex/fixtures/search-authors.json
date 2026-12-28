@@ -1,0 +1,88 @@
+{
+  "operation": "GET api.openalex.org/authors",
+  "recorded_at": "2026-11-12T04:18:45.094Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "search": "Jane Doe",
+      "per_page": 3,
+      "select": "id,orcid,display_name,works_count,cited_by_count,summary_stats"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/authors?search=Jane+Doe&per_page=3&select=id%2Corcid%2Cdisplay_name%2Cworks_count%2Ccited_by_count%2Csummary_stats"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "meta": {
+        "count": 5,
+        "db_response_time_ms": 31,
+        "page": 1,
+        "per_page": 3,
+        "groups_count": null,
+        "x_query": {
+          "oql": "Sample text 6240",
+          "x_new_oql": "Sample text 6240",
+          "oqo": {
+            "get_rows": "Sample text 6241",
+            "filter_rows": [
+              {
+                "column_id": "text.search",
+                "value": "Sample text 6221",
+                "operator": "Sample text 6242"
+              }
+            ]
+          },
+          "url": "Sample text 6243",
+          "order": "Sample text 6244",
+          "order_default": true
+        },
+        "cost_usd": 0.001
+      },
+      "results": [
+        {
+          "id": "https://openalex.org/A5086198262",
+          "orcid": "https://example.com/6220",
+          "display_name": "Sample text 6221",
+          "works_count": 1485,
+          "cited_by_count": 608999,
+          "summary_stats": {
+            "2yr_mean_citedness": 18.312727272727273,
+            "h_index": 217,
+            "i10_index": 830
+          }
+        },
+        {
+          "id": "https://openalex.org/A5019206666",
+          "orcid": "https://example.com/6245",
+          "display_name": "Sample text 6246",
+          "works_count": 250,
+          "cited_by_count": 145149,
+          "summary_stats": {
+            "2yr_mean_citedness": 10.090909090909092,
+            "h_index": 75,
+            "i10_index": 126
+          }
+        },
+        {
+          "id": "https://openalex.org/A5129842707",
+          "orcid": null,
+          "display_name": "Sample text 6221",
+          "works_count": 5,
+          "cited_by_count": 0,
+          "summary_stats": {
+            "2yr_mean_citedness": 0,
+            "h_index": 0,
+            "i10_index": 0
+          }
+        }
+      ],
+      "group_by": []
+    }
+  }
+}

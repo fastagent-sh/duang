@@ -1,0 +1,35 @@
+{
+  "operation": "POST s.jina.ai/",
+  "recorded_at": "2026-12-07T06:22:34.439Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "q": "jina reader",
+      "num": 2,
+      "respondWith": "no-content"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://s.jina.ai/",
+    "body": {
+      "q": "jina reader",
+      "num": 2,
+      "respondWith": "no-content"
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": null,
+      "code": 401,
+      "name": "AuthenticationFailedError",
+      "status": 40102,
+      "message": "Invalid API key, please get a new one from https://jina.ai",
+      "readableMessage": "AuthenticationFailedError: Invalid API key, please get a new one from https://jina.ai"
+    }
+  }
+}

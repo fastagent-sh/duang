@@ -1,0 +1,29 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/product/gtin-from-asin",
+  "recorded_at": "2026-12-03T11:42:30.000Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "asin": "B073JYC4XM",
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/product/gtin-from-asin?asin=B073JYC4XM&domain=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "data": {
+        "amazonProduct": {
+          "asin": "B073JYC4XM",
+          "gtin": "708557124442"
+        }
+      }
+    }
+  }
+}

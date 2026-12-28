@@ -1,0 +1,71 @@
+{
+  "operation": "GET data.sec.gov/submissions/{file}.json",
+  "recorded_at": "2026-11-12T05:49:24.867Z",
+  "cut_from": {
+    "accessionNumber": 1278,
+    "filingDate": 1278,
+    "reportDate": 1278,
+    "acceptanceDateTime": 1278,
+    "act": 1278,
+    "form": 1278,
+    "fileNumber": 1278,
+    "filmNumber": 1278,
+    "items": 1278,
+    "core_type": 1278,
+    "size": 1278,
+    "isXBRL": 1278,
+    "isInlineXBRL": 1278,
+    "isXBRLNumeric": 1278,
+    "primaryDocument": 1278,
+    "primaryDocDescription": 1278
+  },
+  "input": {
+    "path": {
+      "file": "CIK0000320193-submissions-001"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data.sec.gov/submissions/CIK0000320193-submissions-001.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "accessionNumber": [
+        "Sample text 10456",
+        "Sample text 10457",
+        "Sample text 10458"
+      ],
+      "filingDate": ["2015-10-05", "2015-10-05", "2015-10-05"],
+      "reportDate": ["2015-10-01", "2015-10-01", "2015-10-01"],
+      "acceptanceDateTime": [
+        "2015-10-05T22:36:31.000Z",
+        "2015-10-05T22:35:45.000Z",
+        "2015-10-05T22:35:01.000Z"
+      ],
+      "act": ["", "", ""],
+      "form": ["4", "4", "4"],
+      "fileNumber": ["", "", ""],
+      "filmNumber": ["", "", ""],
+      "items": ["", "", ""],
+      "core_type": ["4", "4", "4"],
+      "size": [17528, 13312, 16641],
+      "isXBRL": [0, 0, 0],
+      "isInlineXBRL": [0, 0, 0],
+      "isXBRLNumeric": [null, null, null],
+      "primaryDocument": [
+        "Sample text 10459",
+        "Sample text 10459",
+        "Sample text 10459"
+      ],
+      "primaryDocDescription": [
+        "Sample text 10460",
+        "Sample text 10460",
+        "Sample text 10460"
+      ]
+    }
+  }
+}

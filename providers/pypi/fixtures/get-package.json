@@ -1,0 +1,46 @@
+{
+  "operation": "GET pypi.org/pypi/{package}/json",
+  "recorded_at": "2026-12-07T10:40:03.532Z",
+  "cut_from": {
+    "releases": 78
+  },
+  "input": {
+    "path": {
+      "package": "httpx"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://pypi.org/pypi/httpx/json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "info": {
+        "name": "Sample text 7509",
+        "version": "Sample text 7510",
+        "summary": "Sample text 7511",
+        "license": null,
+        "license_expression": "Sample text 7512",
+        "home_page": null,
+        "project_urls": {
+          "Changelog": "https://github.com/sample7513/sample7514/sample910/sample6858/sample007515",
+          "Documentation": "https://example.com/7516",
+          "Homepage": "https://github.com/sample7513/sample7514",
+          "Source": "https://github.com/sample7513/sample7514"
+        },
+        "requires_python": "Sample text 7517",
+        "author_email": "Sample text 7518"
+      },
+      "urls": [
+        {
+          "upload_time_iso_8601": "2026-11-26T15:58:35.703131Z",
+          "filename": "Sample text 7519"
+        }
+      ]
+    }
+  }
+}

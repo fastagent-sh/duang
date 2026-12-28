@@ -1,0 +1,479 @@
+{
+  "operation": "GET api.thecompaniesapi.com/v2/companies",
+  "recorded_at": "2026-11-20T06:06:47.687Z",
+  "input": {
+    "query": {
+      "search": "stripe",
+      "size": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.thecompaniesapi.com/v2/companies?search=stripe&size=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "companies": [
+        {
+          "about": {
+            "businessType": "privately-held",
+            "industries": [
+              "banking",
+              "technology-information-and-internet",
+              "it-services-and-it-consulting"
+            ],
+            "industry": "financial-services",
+            "languages": [
+              "Sample text 10653",
+              "Sample text 4177",
+              "Sample text 13111"
+            ],
+            "name": "Stripe",
+            "nameAlts": ["Sample text 1281"],
+            "nameLegal": "Sample text 8373",
+            "totalEmployees": "Sample text 13112",
+            "totalEmployeesExact": 8000,
+            "yearFounded": 2010,
+            "yearFoundedPlace": "Sample text 2007"
+          },
+          "analytics": {
+            "monthlyVisitors": "Sample text 13113"
+          },
+          "assets": {
+            "cover": {
+              "height": 1024,
+              "src": "https://media.example.com/13114.jpg",
+              "width": 2048
+            },
+            "logoSquare": {
+              "height": 200,
+              "src": "https://media.example.com/13115.jpg",
+              "width": 200
+            }
+          },
+          "descriptions": {
+            "primary": "Sample text 13116",
+            "tagline": "Sample text 13117",
+            "website": "Sample text 13118"
+          },
+          "domain": {
+            "domain": "stripe.com",
+            "domainName": "Sample text 1971",
+            "registrar": "SafeNames Ltd.",
+            "state": "operating",
+            "status": 200,
+            "tld": "Sample text 13119"
+          },
+          "finances": {
+            "revenue": "Sample text 13120"
+          },
+          "locations": {
+            "headquarters": {
+              "address": {
+                "raw": "Sample text 13121"
+              },
+              "city": {
+                "address": "Sample text 13121",
+                "code": "Sample text 13122",
+                "name": "Sample text 2007"
+              },
+              "continent": {
+                "code": "na",
+                "name": "Sample text 179"
+              },
+              "country": {
+                "code": "us",
+                "name": "Sample text 180"
+              },
+              "county": {
+                "code": "Sample text 13123",
+                "name": "Sample text 2007"
+              },
+              "state": {
+                "code": "Sample text 13124",
+                "name": "Sample text 810"
+              }
+            }
+          },
+          "meta": {
+            "mysqlId": 2307,
+            "score": 74,
+            "similarity": null,
+            "syncedAt": "2025-10-16T04:41:02.939Z"
+          },
+          "secondaries": {
+            "emailPatterns": [
+              {
+                "pattern": "Sample text 13125",
+                "usagePercentage": 59.1934
+              },
+              {
+                "pattern": "Sample text 13126",
+                "usagePercentage": 28.2325
+              },
+              {
+                "pattern": "Sample text 13127",
+                "usagePercentage": 3.5587
+              }
+            ]
+          },
+          "socials": {
+            "facebook": {
+              "id": "StripeHQ",
+              "url": "https://facebook.com/sample1974"
+            },
+            "github": {
+              "id": "stripe",
+              "url": "https://github.com/sample811"
+            },
+            "instagram": {
+              "id": "stripehq",
+              "url": "https://instagram.com/sample837"
+            },
+            "linkedin": {
+              "id": "stripe",
+              "idNumeric": "2135371",
+              "salesNavigatorUrl": "https://www.linkedin.com/sample13128/company/90004357",
+              "url": "https://linkedin.com/company/sample811"
+            },
+            "twitter": {
+              "id": "stripe",
+              "url": "https://twitter.com/sample811"
+            },
+            "wellfound": {
+              "id": "stripe",
+              "url": "https://example.com/13129"
+            },
+            "youtube": {
+              "id": "stripe",
+              "url": "https://youtube.com/@sample811"
+            }
+          },
+          "technologies": {
+            "active": [
+              "Sample text 13130",
+              "Sample text 13131",
+              "Sample text 13132"
+            ],
+            "categories": [
+              "Sample text 13133",
+              "Sample text 13134",
+              "Sample text 13135"
+            ],
+            "details": [
+              {
+                "categories": [
+                  "Sample text 13136",
+                  "Sample text 13137",
+                  "Sample text 13138"
+                ],
+                "detectedAt": "2025-10-16T03:17:25.446Z",
+                "detectionTypes": ["Sample text 12936"],
+                "slug": "apple-business-manager"
+              },
+              {
+                "categories": [
+                  "Sample text 13139",
+                  "Sample text 13140",
+                  "Sample text 13141"
+                ],
+                "detectedAt": "2025-10-16T03:17:25.446Z",
+                "detectionTypes": ["Sample text 12936"],
+                "slug": "google-workspace"
+              },
+              {
+                "categories": [
+                  "Sample text 13135",
+                  "Sample text 13142",
+                  "Sample text 13143"
+                ],
+                "detectedAt": "2025-10-16T03:17:25.446Z",
+                "detectionTypes": ["Sample text 13144"],
+                "slug": "nginx"
+              }
+            ]
+          },
+          "urls": {
+            "registrar": "http://www.safenames.net/"
+          }
+        },
+        {
+          "about": {
+            "businessType": "privately-held",
+            "industries": ["automotive", "beverages", "consumer-goods"],
+            "industry": "retail",
+            "languages": ["Sample text 13163"],
+            "name": "stripes-convenience-stores",
+            "nameAlts": [
+              "Sample text 13164",
+              "Sample text 13165",
+              "Sample text 13166"
+            ],
+            "nameLegal": "Sample text 13167",
+            "totalEmployees": "Sample text 13112",
+            "totalEmployeesExact": 1730
+          },
+          "analytics": {
+            "monthlyVisitors": "Sample text 13168"
+          },
+          "assets": {
+            "logoSquare": {
+              "height": 200,
+              "src": "https://media.example.com/13169.jpg",
+              "width": 200
+            }
+          },
+          "descriptions": {
+            "primary": "Sample text 13170",
+            "tagline": "Sample text 13171"
+          },
+          "domain": {
+            "domain": "stripesstores.com",
+            "domainName": "Sample text 13172",
+            "registrar": "GoDaddy.com, LLC",
+            "status": 200,
+            "tld": "Sample text 13119"
+          },
+          "finances": {
+            "revenue": "Sample text 13120",
+            "stockSymbol": "SUN"
+          },
+          "locations": {
+            "headquarters": {
+              "address": {
+                "raw": "Sample text 13173"
+              },
+              "city": {
+                "code": "Sample text 13174",
+                "name": "Sample text 13175"
+              },
+              "continent": {
+                "code": "na",
+                "name": "Sample text 179"
+              },
+              "country": {
+                "code": "us",
+                "name": "Sample text 180"
+              },
+              "county": {
+                "code": "Sample text 13176",
+                "name": "Sample text 13177"
+              },
+              "state": {
+                "code": "Sample text 13178",
+                "name": "Sample text 13179"
+              }
+            }
+          },
+          "meta": {
+            "mysqlId": 792738,
+            "score": 64,
+            "similarity": null,
+            "syncedAt": "2024-12-06T20:20:38.978Z"
+          },
+          "secondaries": {
+            "emailPatterns": [
+              {
+                "pattern": "Sample text 13180",
+                "usagePercentage": 96.798
+              },
+              {
+                "pattern": "Sample text 13126",
+                "usagePercentage": 2.2167
+              },
+              {
+                "pattern": "Sample text 13127",
+                "usagePercentage": 0.4926
+              }
+            ]
+          },
+          "socials": {
+            "facebook": {
+              "id": "stripesstores",
+              "url": "https://facebook.com/sample0013181"
+            },
+            "instagram": {
+              "id": "stripesstores",
+              "url": "https://instagram.com/sample0013181"
+            },
+            "linkedin": {
+              "idNumeric": "122463",
+              "url": "https://www.linkedin.com/company/900013182"
+            },
+            "twitter": {
+              "id": "stripesstores",
+              "url": "https://twitter.com/sample0013181"
+            }
+          },
+          "technologies": {
+            "active": [
+              "Sample text 13183",
+              "Sample text 13184",
+              "Sample text 13185"
+            ],
+            "categories": [
+              "Sample text 13186",
+              "Sample text 13187",
+              "Sample text 13133"
+            ],
+            "details": [
+              {
+                "categories": [
+                  "Sample text 13186",
+                  "Sample text 13188",
+                  "Sample text 13189"
+                ],
+                "detectedAt": "2024-11-04T10:13:20.081Z",
+                "detectionTypes": ["Sample text 13190"],
+                "slug": "crazy-egg"
+              },
+              {
+                "categories": ["Sample text 13191", "Sample text 13192"],
+                "detectedAt": "2024-11-04T10:13:20.081Z",
+                "detectionTypes": ["Sample text 13190"],
+                "slug": "ensighten"
+              },
+              {
+                "categories": ["Sample text 13193"],
+                "detectedAt": "2024-11-04T10:13:20.081Z",
+                "detectionTypes": ["Sample text 13190"],
+                "slug": "facebook-social-plugins"
+              }
+            ]
+          },
+          "urls": {
+            "about": "https://example.com/13194",
+            "careers": "https://example.com/13195",
+            "partnership": "https://example.com/13196",
+            "salesNavigator": "https://www.linkedin.com/sample13128/company/900013182",
+            "updates": "https://example.com/13197"
+          }
+        },
+        {
+          "about": {
+            "businessType": "sole-proprietorship",
+            "industries": ["export", "import", "import-and-export"],
+            "industry": "import-and-export",
+            "name": "White Stripe Foods",
+            "nameAlts": [
+              "Sample text 13198",
+              "Sample text 13199",
+              "Sample text 13200"
+            ],
+            "nameLegal": "Sample text 13201",
+            "totalEmployees": "Sample text 13202",
+            "yearFounded": 2006,
+            "yearFoundedPlace": "Sample text 13203"
+          },
+          "analytics": {
+            "monthlyVisitors": "Sample text 13120"
+          },
+          "assets": {
+            "colorPrimary": "#ffffff",
+            "logoSquare": {
+              "height": 200,
+              "src": "https://media.example.com/13204.jpg",
+              "width": 200
+            }
+          },
+          "descriptions": {
+            "tagline": "Sample text 13205"
+          },
+          "domain": {
+            "alias": "Sample text 13206",
+            "domain": "whitestripefoods.com",
+            "domainName": "Sample text 13199",
+            "registrar": "Dreamscape Networks International Pte Ltd",
+            "state": "operating",
+            "status": 200,
+            "tld": "Sample text 13119"
+          },
+          "finances": {
+            "revenue": "Sample text 13120"
+          },
+          "locations": {
+            "headquarters": {
+              "address": {
+                "geopoint": {
+                  "lat": -33.7479954,
+                  "lon": 151.2292718
+                },
+                "raw": "Sample text 13207"
+              },
+              "city": {
+                "code": "Sample text 13208",
+                "geopoint": {
+                  "lat": -33.8845123,
+                  "lon": 151.2100301
+                },
+                "name": "Sample text 13209",
+                "postcode": "2010"
+              },
+              "continent": {
+                "code": "oc",
+                "geopoint": {
+                  "lat": -18.3128,
+                  "lon": 138.5156
+                },
+                "name": "Sample text 13210"
+              },
+              "country": {
+                "code": "au",
+                "geopoint": {
+                  "lat": -24.7761086,
+                  "lon": 134.755
+                },
+                "name": "Sample text 12208"
+              },
+              "state": {
+                "code": "Sample text 13211",
+                "geopoint": {
+                  "lat": -31.8759835,
+                  "lon": 147.2869493
+                },
+                "name": "Sample text 13212"
+              }
+            }
+          },
+          "meta": {
+            "mysqlId": 2022005,
+            "score": 57,
+            "similarity": null,
+            "syncedAt": "2025-10-16T02:37:51.764Z"
+          },
+          "secondaries": {
+            "emailPatterns": [
+              {
+                "pattern": "Sample text 13125",
+                "usagePercentage": 100
+              }
+            ]
+          },
+          "socials": {
+            "linkedin": {
+              "id": "white-stripe-foods-pty-ltd",
+              "url": "https://www.linkedin.com/company/sample00000000000000013213"
+            }
+          },
+          "urls": {
+            "registrar": "http://www.crazydomains.com.au/"
+          }
+        }
+      ],
+      "meta": {
+        "cost": 3,
+        "currentPage": 1,
+        "firstPage": 1,
+        "freeRequest": false,
+        "lastPage": 139,
+        "perPage": 3,
+        "total": 415,
+        "maxScrollResultsReached": false
+      }
+    }
+  }
+}

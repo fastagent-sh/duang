@@ -1,0 +1,184 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/youtube/web_v2/get_video_info",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "video_id": "sample05715"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/youtube/web_v2/get_video_info?video_id=sample05715",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015869",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:06",
+      "time_stamp": 1795173606,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15870",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15871",
+      "router": "Sample text 15872",
+      "params": {
+        "video_id": "sample05715"
+      },
+      "data": {
+        "video_id": "sample05715",
+        "title": "Sample text 5717",
+        "description": "Sample text 5718",
+        "length_seconds": "213",
+        "keywords": [
+          "Sample text 10339",
+          "Sample text 10340",
+          "Sample text 10341"
+        ],
+        "thumbnails": [
+          {
+            "url": "https://media.example.com/15873.jpg",
+            "width": 1280,
+            "height": 720
+          }
+        ],
+        "author": "Sample text 5720",
+        "channel_id": "sample0005719",
+        "channel_handle": "sample0005721",
+        "channel_url": "https://www.youtube.com/channel/sample0005719",
+        "channel_avatar_thumbnails": [
+          {
+            "url": "https://media.example.com/5722",
+            "width": 48,
+            "height": 48
+          },
+          {
+            "url": "https://media.example.com/5723",
+            "width": 88,
+            "height": 88
+          },
+          {
+            "url": "https://media.example.com/15874",
+            "width": 176,
+            "height": 176
+          }
+        ],
+        "subscriber_count_text": "Sample text 15875",
+        "is_verified": true,
+        "badge_tooltip": "Sample text 15876",
+        "view_count": "1839062920",
+        "view_count_text": "Sample text 15877",
+        "short_view_count": "",
+        "like_count": "19512089",
+        "like_count_text": "Sample text 15878",
+        "comment_count": "246万",
+        "publish_date": "2009-10-24T23:57:33-07:00",
+        "upload_date": "2009-10-24T23:57:33-07:00",
+        "date_text": "Sample text 15879",
+        "relative_date_text": "Sample text 15880",
+        "category": "Music",
+        "super_title": "Sample text 15881",
+        "is_live_content": false,
+        "is_private": false,
+        "is_unlisted": false,
+        "is_family_safe": true,
+        "is_shorts_eligible": false,
+        "is_crawlable": true,
+        "allow_ratings": true,
+        "available_countries": ["AD", "AE", "AF"],
+        "captions": [
+          {
+            "language_code": "de-DE",
+            "language_name": "Sample text 15882",
+            "kind": "",
+            "is_translatable": true,
+            "base_url": "https://www.youtube.com/api/sample5746?v=sample05715"
+          },
+          {
+            "language_code": "pt-BR",
+            "language_name": "Sample text 15883",
+            "kind": "",
+            "is_translatable": true,
+            "base_url": "https://www.youtube.com/api/sample5746?v=sample05715"
+          },
+          {
+            "language_code": "ja",
+            "language_name": "Sample text 15884",
+            "kind": "",
+            "is_translatable": true,
+            "base_url": "https://www.youtube.com/api/sample5746?v=sample05715"
+          }
+        ],
+        "chapters": null,
+        "endscreen": [
+          {
+            "style": "Sample text 15885",
+            "title": "Sample text 5720",
+            "image_thumbnails": [
+              {
+                "url": "https://media.example.com/15886",
+                "width": 250,
+                "height": 250
+              },
+              {
+                "url": "https://media.example.com/15887",
+                "width": 400,
+                "height": 400
+              }
+            ],
+            "channel_id": "sample0005719"
+          },
+          {
+            "style": "VIDEO",
+            "title": "Sample text 15888",
+            "image_thumbnails": [
+              {
+                "url": "https://media.example.com/15889.jpg",
+                "width": 168,
+                "height": 94
+              },
+              {
+                "url": "https://media.example.com/15890.jpg",
+                "width": 196,
+                "height": 110
+              }
+            ],
+            "video_id": "sample15891"
+          },
+          {
+            "style": "VIDEO",
+            "title": "Sample text 15892",
+            "image_thumbnails": [
+              {
+                "url": "https://media.example.com/15893.jpg",
+                "width": 168,
+                "height": 94
+              },
+              {
+                "url": "https://media.example.com/15894.jpg",
+                "width": 196,
+                "height": 110
+              }
+            ],
+            "video_id": "sample15895"
+          }
+        ],
+        "merchandise": null,
+        "storyboard_spec": "https://media.example.com/15896.jpg",
+        "embed_url": "https://www.youtube.com/sample10959/sample05715",
+        "video_url": "https://www.youtube.com/watch?v=sample05715",
+        "owner_profile_url": "http://www.youtube.com/@sample010316",
+        "playability_status": "OK"
+      }
+    }
+  }
+}

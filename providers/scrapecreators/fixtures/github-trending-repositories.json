@@ -1,0 +1,110 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/github/trending/repositories",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/github/trending/repositories",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "since": "Sample text 7323",
+      "language": null,
+      "spoken_language_code": null,
+      "repositories": [
+        {
+          "rank": 1,
+          "owner": "Sample text 8332",
+          "repo": "Sample text 8333",
+          "full_name": "Sample text 8334",
+          "url": "https://github.com/sample00008335/sample0000008336",
+          "description": "Sample text 8337",
+          "language": "Python",
+          "language_color": "#3572A5",
+          "stars_count": 13334,
+          "forks_count": 1639,
+          "stars_today": 1349,
+          "stars_today_text": "Sample text 8338",
+          "built_by": [
+            {
+              "username": "sample00004532",
+              "avatar_url": "https://media.example.com/8339.jpg"
+            },
+            {
+              "username": "sample00008340",
+              "avatar_url": "https://media.example.com/8341.jpg"
+            },
+            {
+              "username": "sample00008335",
+              "avatar_url": "https://media.example.com/8342.jpg"
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "owner": "Sample text 8343",
+          "repo": "Sample text 8344",
+          "full_name": "Sample text 8345",
+          "url": "https://github.com/sample00008346/sample08347",
+          "description": "Sample text 8348",
+          "language": "Shell",
+          "language_color": "#89e051",
+          "stars_count": 322478,
+          "forks_count": 28654,
+          "stars_today": 888,
+          "stars_today_text": "Sample text 8349",
+          "built_by": [
+            {
+              "username": "sample00008346",
+              "avatar_url": "https://media.example.com/8350.jpg"
+            },
+            {
+              "username": "sample00008351",
+              "avatar_url": "https://media.example.com/8352.jpg"
+            },
+            {
+              "username": "sample00004532",
+              "avatar_url": "https://media.example.com/8339.jpg"
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "owner": "HKUDS",
+          "repo": "Sample text 8353",
+          "full_name": "Sample text 8354",
+          "url": "https://github.com/sample8355/sample008356",
+          "description": "Sample text 8357",
+          "language": "Python",
+          "language_color": "#3572A5",
+          "stars_count": 60953,
+          "forks_count": 5523,
+          "stars_today": 774,
+          "stars_today_text": "Sample text 8358",
+          "built_by": [
+            {
+              "username": "sample00008359",
+              "avatar_url": "https://media.example.com/8360.jpg"
+            },
+            {
+              "username": "sample00004532",
+              "avatar_url": "https://media.example.com/8339.jpg"
+            },
+            {
+              "username": "sample00008361",
+              "avatar_url": "https://media.example.com/8362.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

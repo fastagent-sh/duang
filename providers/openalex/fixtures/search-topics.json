@@ -1,0 +1,100 @@
+{
+  "operation": "GET api.openalex.org/topics",
+  "recorded_at": "2026-11-12T05:54:11.604Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "search": "diabetes",
+      "per_page": 3,
+      "select": "id,display_name,subfield,field,domain"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/topics?search=diabetes&per_page=3&select=id%2Cdisplay_name%2Csubfield%2Cfield%2Cdomain"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "meta": {
+        "count": 57,
+        "db_response_time_ms": 3,
+        "page": 1,
+        "per_page": 3,
+        "groups_count": null,
+        "x_query": {
+          "oql": "Sample text 6279",
+          "x_new_oql": "Sample text 6279",
+          "oqo": {
+            "get_rows": "Sample text 6280",
+            "filter_rows": [
+              {
+                "column_id": "text.search",
+                "value": "Sample text 6281",
+                "operator": "Sample text 6242"
+              }
+            ]
+          },
+          "url": "Sample text 6282",
+          "order": "Sample text 6244",
+          "order_default": true
+        },
+        "cost_usd": 0.001
+      },
+      "results": [
+        {
+          "id": "https://openalex.org/T10839",
+          "display_name": "Sample text 6283",
+          "subfield": {
+            "id": "https://openalex.org/subfields/2712",
+            "display_name": "Sample text 6284"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Sample text 6285"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Sample text 6286"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10027",
+          "display_name": "Sample text 6287",
+          "subfield": {
+            "id": "https://openalex.org/subfields/2712",
+            "display_name": "Sample text 6284"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Sample text 6285"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Sample text 6286"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10401",
+          "display_name": "Sample text 6288",
+          "subfield": {
+            "id": "https://openalex.org/subfields/2712",
+            "display_name": "Sample text 6284"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/27",
+            "display_name": "Sample text 6285"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/4",
+            "display_name": "Sample text 6286"
+          }
+        }
+      ],
+      "group_by": []
+    }
+  }
+}

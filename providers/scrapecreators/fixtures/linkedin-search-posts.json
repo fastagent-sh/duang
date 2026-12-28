@@ -1,0 +1,142 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/linkedin/search/posts",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "query": "AI agents"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/linkedin/search/posts?query=AI+agents",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "query": "Sample text 8693",
+      "posts": [
+        {
+          "activityUrn": "urn:li:activity:900000000008694",
+          "contentUrn": "urn:li:ugcPost:900000000008695",
+          "url": "https://www.linkedin.com/posts/sample0000000000000000000000000000000000000000000000000008696",
+          "datePublished": "2025-04-08T13:00:23.706Z",
+          "description": "Sample text 8697",
+          "media": "https://media.example.com/8698",
+          "images": [
+            "https://media.example.com/8698",
+            "https://media.example.com/8699"
+          ],
+          "image": "https://media.example.com/8698",
+          "author": {
+            "name": "Sample text 8700",
+            "url": "https://example.com/8701",
+            "image": "https://example.com/8702",
+            "followers": 100437
+          },
+          "comments": [
+            {
+              "author": "Sample text 8703",
+              "text": "Sample text 8704",
+              "linkedinUrl": "https://www.linkedin.com/in/sample8705",
+              "datePublished": "2025-04-08T13:21:18.007Z",
+              "publishedTimeAgo": "Sample text 8706",
+              "urn": "urn:li:comment:sample00000000000000000000000000000000000000000000008707",
+              "id": "900000000008708",
+              "reactionCount": 7
+            },
+            {
+              "author": "Sample text 8709",
+              "text": "Sample text 8710",
+              "linkedinUrl": "https://au.linkedin.com/in/sample8711",
+              "datePublished": "2025-04-08T23:12:10.011Z",
+              "publishedTimeAgo": "Sample text 8706",
+              "urn": "urn:li:comment:sample00000000000000000000000000000000000000000000008712",
+              "id": "900000000008713",
+              "reactionCount": 4
+            }
+          ],
+          "likeCount": 642,
+          "commentCount": 96
+        },
+        {
+          "activityUrn": "urn:li:activity:900000000008714",
+          "contentUrn": "urn:li:share:900000000008715",
+          "url": "https://www.linkedin.com/posts/sample00000000000000000000000000000000000000000000000000000000000000000000000000000000008716",
+          "datePublished": "2025-01-25T05:45:44.061Z",
+          "description": "Sample text 8717",
+          "media": "https://media.example.com/8718",
+          "images": ["https://media.example.com/8718"],
+          "image": "https://media.example.com/8718",
+          "author": {
+            "name": "Sample text 8719",
+            "url": "https://example.com/8720",
+            "image": "https://example.com/8721",
+            "followers": 105455
+          },
+          "comments": [
+            {
+              "author": "Sample text 8722",
+              "text": "Sample text 8723",
+              "linkedinUrl": "https://pk.linkedin.com/in/sample00000000000008724",
+              "datePublished": "2025-01-26T10:52:15.115Z",
+              "publishedTimeAgo": "Sample text 8706",
+              "urn": "urn:li:comment:sample000000000000000000000000000000000000000000000008725",
+              "id": "900000000008726",
+              "reactionCount": 0
+            }
+          ],
+          "likeCount": 1277,
+          "commentCount": 6
+        },
+        {
+          "activityUrn": "urn:li:activity:900000000008727",
+          "contentUrn": "urn:li:share:900000000008728",
+          "url": "https://www.linkedin.com/posts/sample000000000000000000000000000000000000000000000000000000000000000000000000000000000008729",
+          "datePublished": "2026-02-17T01:41:23.928Z",
+          "description": "Sample text 8730",
+          "media": null,
+          "images": [],
+          "image": null,
+          "author": {
+            "name": "Sample text 8731",
+            "url": "https://www.linkedin.com/in/sample8732",
+            "image": "https://media.example.com/8733",
+            "followers": 1771042
+          },
+          "comments": [
+            {
+              "author": "Sample text 8734",
+              "text": "Sample text 8735",
+              "linkedinUrl": "https://uk.linkedin.com/in/sample8736",
+              "datePublished": "2026-02-17T06:52:13.584Z",
+              "publishedTimeAgo": "Sample text 8737",
+              "urn": "urn:li:comment:sample000000000000000000000000000000000000000000000008738",
+              "id": "900000000008739",
+              "reactionCount": 1
+            },
+            {
+              "author": "Sample text 8740",
+              "text": "Sample text 8741",
+              "linkedinUrl": "https://fr.linkedin.com/in/sample0000008742",
+              "datePublished": "2026-02-28T13:22:29.538Z",
+              "publishedTimeAgo": "Sample text 8743",
+              "urn": "urn:li:comment:sample000000000000000000000000000000000000000000000008744",
+              "id": "900000000008745",
+              "reactionCount": 1
+            }
+          ],
+          "likeCount": 5488,
+          "commentCount": 691
+        }
+      ],
+      "cursor": "2"
+    }
+  }
+}

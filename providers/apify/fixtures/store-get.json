@@ -1,0 +1,421 @@
+{
+  "operation": "GET api.apify.com/v2/store",
+  "recorded_at": "2026-11-12T10:47:09.059Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "search": "google maps",
+      "limit": 2
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.apify.com/v2/store?search=google+maps&limit=2"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "total": 4240,
+        "count": 2,
+        "offset": 0,
+        "limit": 2,
+        "desc": false,
+        "items": [
+          {
+            "title": "Sample text 89",
+            "name": "Sample text 90",
+            "username": "sample91",
+            "stats": {
+              "totalBuilds": 4719,
+              "totalRuns": 46838782,
+              "totalUsers": 694272,
+              "lastRunStartedAt": "2026-11-12T10:20:38.127Z",
+              "totalUsers30Days": 48284,
+              "totalUsers7Days": 18269,
+              "totalUsers90Days": 90914,
+              "totalMetamorphs": 152571,
+              "publicActorRunStats30Days": {
+                "ABORTED": 27619,
+                "FAILED": 72705,
+                "SUCCEEDED": 3615660,
+                "TIMED-OUT": 44494,
+                "TOTAL": 3760478
+              },
+              "actorReviewCount": 1823,
+              "actorReviewRating": 4.707777381225119,
+              "bookmarkCount": 5266
+            },
+            "description": "Sample text 92",
+            "categories": ["Sample text 93", "Sample text 94"],
+            "pictureUrl": "https://media.example.com/95.webp",
+            "notice": "NONE",
+            "bookmarkCount": 5267,
+            "actorReviewRating": 4.707776701126384,
+            "actorReviewCount": 1822,
+            "badge": null,
+            "isWhiteListedForAgenticPayments": true,
+            "userFullName": "Sample text 96",
+            "userPictureUrl": "https://media.example.com/97.webp",
+            "currentPricingInfo": {
+              "minimalMaxTotalChargeUsd": 0.5,
+              "pricingModel": "Sample text 60",
+              "isPriceChangeNotificationSuppressed": false,
+              "pricingPerEvent": {
+                "actorChargeEvents": {
+                  "place-scraped": {
+                    "eventTitle": "Sample text 98",
+                    "eventDescription": "Sample text 99",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.004
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.003
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.002
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.0015
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.00126
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.000756
+                      }
+                    },
+                    "isPrimaryEvent": true
+                  },
+                  "filter-applied": {
+                    "eventTitle": "Sample text 100",
+                    "eventDescription": "Sample text 101",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.001
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.001
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.00075
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.000525
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.000315
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.000189
+                      }
+                    }
+                  },
+                  "place-details-scraped": {
+                    "eventTitle": "Sample text 102",
+                    "eventDescription": "Sample text 103",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.002
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.002
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.0015
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.00105
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.00063
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.000378
+                      }
+                    }
+                  },
+                  "contact-details-scraped": {
+                    "eventTitle": "Sample text 104",
+                    "eventDescription": "Sample text 105",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.002
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.002
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.0015
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.00105
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.00063
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.000378
+                      }
+                    }
+                  },
+                  "lead-scraped": {
+                    "eventTitle": "Sample text 106",
+                    "eventDescription": "Sample text 107",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.1
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.005
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.005
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.004
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.003
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.003
+                      }
+                    }
+                  },
+                  "lead-email-verified": {
+                    "eventTitle": "Sample text 108",
+                    "eventDescription": "Sample text 109",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.1
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.004
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.003
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.002
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.0015
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.0012
+                      }
+                    }
+                  },
+                  "social-profile-scraped": {
+                    "eventTitle": "Sample text 110",
+                    "eventDescription": "Sample text 111",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.1
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.008
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.007
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.006
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.004
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.003
+                      }
+                    }
+                  },
+                  "review-scraped": {
+                    "eventTitle": "Sample text 112",
+                    "eventDescription": "Sample text 113",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.0005
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.0005
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.00037
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.00026
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.0001575
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.0000945
+                      }
+                    }
+                  },
+                  "image-scraped": {
+                    "eventTitle": "Sample text 114",
+                    "eventDescription": "Sample text 115",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.0005
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.0005
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.00037
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.00026
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.0001575
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.0000945
+                      }
+                    }
+                  },
+                  "competitor-analyzed": {
+                    "eventTitle": "Sample text 116",
+                    "eventDescription": "Sample text 117",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.025
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.02
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.018
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.016
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.015
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.013
+                      }
+                    }
+                  },
+                  "apify-actor-start": {
+                    "eventTitle": "Sample text 118",
+                    "eventDescription": "Sample text 119",
+                    "isOneTimeEvent": true,
+                    "eventPriceUsd": 0.00005
+                  }
+                }
+              },
+              "createdAt": "2026-06-30T13:23:33.247Z",
+              "startedAt": "2026-06-30T13:23:33.247Z",
+              "apifyMarginPercentage": 0.2
+            },
+            "id": "sample00000000120",
+            "url": "https://example.com/121"
+          },
+          {
+            "title": "Sample text 122",
+            "name": "Sample text 123",
+            "username": "sample91",
+            "stats": {
+              "totalBuilds": 3252,
+              "totalRuns": 188655528,
+              "totalUsers": 69384,
+              "totalUsers7Days": 4695,
+              "totalUsers30Days": 9711,
+              "totalUsers90Days": 15372,
+              "lastRunStartedAt": "2026-11-12T10:20:35.563Z",
+              "publicActorRunStats30Days": {
+                "ABORTED": 9063,
+                "FAILED": 19704,
+                "SUCCEEDED": 11943666,
+                "TIMED-OUT": 8349,
+                "TOTAL": 11980782
+              },
+              "totalMetamorphs": 2,
+              "actorReviewCount": 199,
+              "actorReviewRating": 4.855270774428382,
+              "bookmarkCount": 771
+            },
+            "description": "Sample text 124",
+            "categories": ["Sample text 94"],
+            "pictureUrl": "https://media.example.com/125.webp",
+            "notice": "NONE",
+            "bookmarkCount": 772,
+            "actorReviewRating": 4.855270774428382,
+            "actorReviewCount": 199,
+            "badge": null,
+            "isWhiteListedForAgenticPayments": false,
+            "userFullName": "Sample text 96",
+            "userPictureUrl": "https://media.example.com/97.webp",
+            "currentPricingInfo": {
+              "minimalMaxTotalChargeUsd": null,
+              "pricingModel": "Sample text 60",
+              "isPriceChangeNotificationSuppressed": true,
+              "pricingPerEvent": {
+                "actorChargeEvents": {
+                  "review-scraped": {
+                    "eventTitle": "Sample text 126",
+                    "eventDescription": "Sample text 127",
+                    "isOneTimeEvent": false,
+                    "eventTieredPricingUsd": {
+                      "FREE": {
+                        "tieredEventPriceUsd": 0.0006
+                      },
+                      "BRONZE": {
+                        "tieredEventPriceUsd": 0.00045
+                      },
+                      "SILVER": {
+                        "tieredEventPriceUsd": 0.0004
+                      },
+                      "GOLD": {
+                        "tieredEventPriceUsd": 0.0003
+                      },
+                      "PLATINUM": {
+                        "tieredEventPriceUsd": 0.0002
+                      },
+                      "DIAMOND": {
+                        "tieredEventPriceUsd": 0.00015
+                      }
+                    },
+                    "isPrimaryEvent": true
+                  },
+                  "apify-actor-start": {
+                    "eventTitle": "Sample text 118",
+                    "eventDescription": "Sample text 119",
+                    "isOneTimeEvent": true,
+                    "eventPriceUsd": 0.00005
+                  }
+                }
+              },
+              "createdAt": "2026-03-13T12:57:35.676Z",
+              "startedAt": "2026-03-13T12:57:35.676Z",
+              "apifyMarginPercentage": 0.2
+            },
+            "id": "sample00000000128",
+            "url": "https://example.com/129"
+          }
+        ]
+      }
+    }
+  }
+}

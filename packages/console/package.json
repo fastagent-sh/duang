@@ -1,0 +1,48 @@
+{
+  "name": "@duang-ai/console",
+  "license": "FSL-1.1-ALv2",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./pages": "./src/pages.ts",
+    "./styles.css": "./src/styles.css",
+    "./scoped.css": "./src/scoped.css",
+    "./subject-marks": "./src/sources/subject-marks.tsx",
+    "./subjects": "./src/sources/subjects.ts",
+    "./taxonomy": "./src/sources/sections.ts",
+    "./catalog-zh": "./src/catalog-zh.ts",
+    "./mcp-setup": "./src/overview/agents.ts",
+    "./client-logo": "./src/client-logo.tsx",
+    "./locale": "./src/theme/locale-store.ts",
+    "./locale-contract": "./src/locale-contract.ts",
+    "./i18n/server": "./src/paraglide/server.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "i18n": "bun scripts/compile-i18n.ts",
+    "test": "bun run i18n && vitest run",
+    "typecheck": "bun run i18n && effect-tsgo tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@duang-ai/api": "workspace:*",
+    "@duang-ai/ui": "workspace:*",
+    "@inlang/paraglide-js": "^3.2.2",
+    "@tanstack/react-query": "^5.108.4",
+    "@tanstack/react-router": "^1.170.46",
+    "lucide-react": "^1.73.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "yaml": "^2.9.1",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "happy-dom": "^20.14.6",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.0"
+  }
+}

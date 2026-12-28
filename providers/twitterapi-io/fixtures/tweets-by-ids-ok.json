@@ -1,0 +1,147 @@
+{
+  "operation": "GET api.twitterapi.io/twitter/tweets",
+  "recorded_at": "2026-11-20",
+  "cut_from": "twitterapi-io live probe (trimmed)",
+  "input": {
+    "query": {
+      "tweet_ids": ["900000000005202"]
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.twitterapi.io/twitter/tweets?tweet_ids=900000000005202",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "tweets": [
+        {
+          "type": "tweet",
+          "id": "900000000005202",
+          "url": "https://x.com/sample00005203/status/900000000005202",
+          "twitterUrl": "https://twitter.com/sample00005203/status/900000000005202",
+          "text": "Sample text 5210",
+          "source": "",
+          "retweetCount": 0,
+          "replyCount": 0,
+          "likeCount": 1,
+          "quoteCount": 0,
+          "viewCount": 671,
+          "createdAt": "Tue Nov 17 01:46:31 +0000 2026",
+          "lang": "ja",
+          "bookmarkCount": 0,
+          "isReply": false,
+          "possiblySensitive": false,
+          "inReplyToId": "",
+          "conversationId": "900000000005202",
+          "displayTextRange": [0, 154],
+          "inReplyToUserId": "",
+          "inReplyToUsername": "",
+          "isPinned": false,
+          "author": {
+            "type": "user",
+            "userName": "sample00005203",
+            "url": "https://example.com/16023",
+            "twitterUrl": "https://example.com/16024",
+            "id": "90000161",
+            "name": "Sample text 5205",
+            "isVerified": false,
+            "isBlueVerified": true,
+            "verifiedType": null,
+            "profilePicture": "https://media.example.com/5206.jpg",
+            "coverPicture": "https://example.com/16025",
+            "description": "Sample text 16027",
+            "location": "",
+            "followers": 1184,
+            "following": 2635,
+            "status": "",
+            "canDm": true,
+            "canMediaTag": true,
+            "createdAt": "Sun Nov 08 12:13:50 +0000 2009",
+            "entities": {
+              "description": {},
+              "url": {
+                "urls": [
+                  {
+                    "display_url": "Sample text 10181",
+                    "expanded_url": "https://example.com/16028",
+                    "indices": [0, 23],
+                    "url": "https://example.com/16029"
+                  }
+                ]
+              }
+            },
+            "fastFollowersCount": 0,
+            "favouritesCount": 286992,
+            "hasCustomTimelines": true,
+            "isTranslator": false,
+            "listedCount": 45,
+            "mediaCount": 23810,
+            "statusesCount": 571412,
+            "withheldInCountries": [],
+            "affiliatesHighlightedLabel": {},
+            "possiblySensitive": false,
+            "pinnedTweetIds": ["900000000016026"],
+            "profileInterstitialType": "",
+            "translatorType": "none",
+            "wantRetweets": false,
+            "profile_bio": {
+              "description": "Sample text 16027",
+              "entities": {
+                "description": {},
+                "url": {
+                  "urls": [
+                    {
+                      "display_url": "Sample text 10181",
+                      "expanded_url": "https://example.com/16028",
+                      "indices": [0, 23],
+                      "url": "https://example.com/16029"
+                    }
+                  ]
+                }
+              },
+              "withheld_in_countries": []
+            },
+            "hasGraduatedAccess": true,
+            "profileImageShape": "Sample text 10185",
+            "isAutomated": false,
+            "automatedBy": null
+          },
+          "extendedEntities": {},
+          "card": null,
+          "place": {},
+          "entities": {
+            "hashtags": [],
+            "symbols": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "isRetweet": false,
+          "isQuote": false,
+          "isConversationControlled": false,
+          "quoted_tweet": null,
+          "retweeted_tweet": null,
+          "isLimitedReply": false,
+          "hasBirdwatchNotes": false,
+          "isTranslatable": true,
+          "grokAnalysisButton": true,
+          "editControl": {
+            "edit_tweet_ids": ["900000000005202"],
+            "editable_until_msecs": "1794883591000",
+            "edits_remaining": "5",
+            "is_edit_eligible": true
+          },
+          "unmention_data": {},
+          "communityInfo": null
+        }
+      ],
+      "status": "success",
+      "msg": "success",
+      "code": 0
+    }
+  }
+}

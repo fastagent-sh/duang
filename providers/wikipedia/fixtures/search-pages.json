@@ -1,0 +1,66 @@
+{
+  "operation": "GET en.wikipedia.org/w/rest.php/v1/search/page",
+  "recorded_at": "2026-12-10T04:25:00.846Z",
+  "input": {
+    "query": {
+      "q": "Model Context Protocol",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://en.wikipedia.org/w/rest.php/v1/search/page?q=Model+Context+Protocol&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "pages": [
+        {
+          "id": 79706999,
+          "key": "Sample text 16242",
+          "title": "Sample text 16243",
+          "excerpt": "Sample text 16244",
+          "matched_title": null,
+          "anchor": null,
+          "description": "Sample text 16245",
+          "thumbnail": {
+            "mimetype": "image/svg+xml",
+            "width": 60,
+            "height": 60,
+            "duration": null,
+            "url": "https://media.example.com/16246.png"
+          }
+        },
+        {
+          "id": 83636670,
+          "key": "Sample text 16247",
+          "title": "Sample text 16248",
+          "excerpt": "Sample text 16249",
+          "matched_title": null,
+          "anchor": null,
+          "description": "Sample text 16250",
+          "thumbnail": {
+            "mimetype": "image/png",
+            "width": 60,
+            "height": 31,
+            "duration": null,
+            "url": "https://media.example.com/16251.png"
+          }
+        },
+        {
+          "id": 81833913,
+          "key": "Sample text 16252",
+          "title": "Sample text 16253",
+          "excerpt": "Sample text 16254",
+          "matched_title": null,
+          "anchor": null,
+          "description": "Sample text 16255",
+          "thumbnail": null
+        }
+      ]
+    }
+  }
+}

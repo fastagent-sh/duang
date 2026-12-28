@@ -1,0 +1,114 @@
+{
+  "operation": "POST www.tryfundable.ai/api/v1/deals",
+  "recorded_at": "2026-11-20T06:32:14.611Z",
+  "input": {
+    "body": {
+      "page": 0,
+      "page_size": 2
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://www.tryfundable.ai/api/v1/deals",
+    "body": {
+      "page": 0,
+      "page_size": 2
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "deals": [
+          {
+            "id": "sample000000000000000000000000002048",
+            "round_type": "SERIES_A",
+            "extension": false,
+            "intermediate": "NONE",
+            "pre": true,
+            "date": "2026-11-20T00:51:34.000Z",
+            "created_at": "2026-11-20T04:00:38.427Z",
+            "total_round_raised": 6800000,
+            "deal_descriptions": {
+              "short_description": "Sample text 2049",
+              "long_description": "Sample text 2050"
+            },
+            "company_id": "sample000000000000000000000000002051",
+            "investor_ids": [
+              "sample000000000000000000000000002052",
+              "sample000000000000000000000000002053",
+              "sample000000000000000000000000002054"
+            ],
+            "angel_investor_ids": [],
+            "financings": [
+              {
+                "id": "sample000000000000000000000000002055",
+                "type": "SERIES_A",
+                "size_usd": 6800000,
+                "size_native": 6800000,
+                "currency": "usd"
+              }
+            ],
+            "valuation": null,
+            "articles": [
+              {
+                "link": "https://example.com/2056",
+                "date": "2026-11-20T00:51:34+00:00",
+                "is_primary": true
+              }
+            ]
+          },
+          {
+            "id": "sample000000000000000000000000002057",
+            "round_type": "SEED",
+            "extension": false,
+            "intermediate": "NONE",
+            "pre": true,
+            "date": "2026-11-19T23:11:54.000Z",
+            "created_at": "2026-11-19T23:59:42.861Z",
+            "total_round_raised": 3000000,
+            "deal_descriptions": {
+              "short_description": "Sample text 2058",
+              "long_description": "Sample text 2059"
+            },
+            "company_id": "sample000000000000000000000000002060",
+            "investor_ids": ["sample000000000000000000000000002061"],
+            "angel_investor_ids": [],
+            "financings": [
+              {
+                "id": "sample000000000000000000000000002062",
+                "type": "SEED",
+                "size_usd": 3000000,
+                "size_native": 3000000,
+                "currency": "usd"
+              }
+            ],
+            "valuation": null,
+            "articles": [
+              {
+                "link": "https://www.linkedin.com/posts/sample0000000000000000000000000000000000000000000000000000000000000000000000002063",
+                "date": "2026-11-19T23:11:54+00:00",
+                "is_primary": true
+              },
+              {
+                "link": "https://example.com/2064",
+                "date": "2026-11-19T04:38:40+00:00",
+                "is_primary": false
+              }
+            ]
+          }
+        ]
+      },
+      "meta": {
+        "total_count": 156085,
+        "page": 0,
+        "page_size": 2,
+        "credits_used": 2
+      }
+    }
+  }
+}

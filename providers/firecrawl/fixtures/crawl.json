@@ -1,0 +1,30 @@
+{
+  "operation": "POST api.firecrawl.dev/v2/crawl",
+  "recorded_at": "2026-11-16T16:26:41.341Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://docs.firecrawl.dev",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/crawl",
+    "body": {
+      "url": "https://docs.firecrawl.dev",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "id": "01a1e52e-a23f-749a-819e-5f40df9e613a",
+      "url": "https://example.com/1892"
+    }
+  }
+}

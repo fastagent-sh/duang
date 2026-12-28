@@ -1,0 +1,37 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "0ff50002-7282-48f6-b4be-ba62bbcb24df",
+  "prevIds": ["b528e47e-1076-409e-a081-ac7b5a279a97"],
+  "footprints": [
+    {
+      "statementType": "add_column",
+      "statementTarget": ["column", "teams", "connections", "account_avatar"],
+      "writes": [
+        "s|col|teams.connections.account_avatar",
+        "n|col|teams.connections.account_avatar",
+        "e|col|teams.connections.account_avatar"
+      ],
+      "reads": ["n|tbl|teams.connections", "n|sch|teams"]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "teams",
+        "table": "connections",
+        "name": "account_avatar",
+        "type": "text",
+        "typeSchema": null,
+        "notNull": false,
+        "dimensions": 0,
+        "default": null,
+        "generated": null,
+        "identity": null,
+        "entityType": "columns"
+      }
+    }
+  ]
+}

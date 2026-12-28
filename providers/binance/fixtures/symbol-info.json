@@ -1,0 +1,71 @@
+{
+  "operation": "GET data-api.binance.vision/api/v3/exchangeInfo",
+  "recorded_at": "2026-11-11T10:22:40.790Z",
+  "cut_from": {
+    "rateLimits": 4
+  },
+  "input": {
+    "query": {
+      "symbol": "BTCUSDT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=BTCUSDT"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "timezone": "UTC",
+      "serverTime": 1794392563093,
+      "rateLimits": [
+        {
+          "rateLimitType": "REQUEST_WEIGHT",
+          "interval": "MINUTE",
+          "intervalNum": 1,
+          "limit": 6000
+        },
+        {
+          "rateLimitType": "ORDERS",
+          "interval": "SECOND",
+          "intervalNum": 10,
+          "limit": 100
+        },
+        {
+          "rateLimitType": "ORDERS",
+          "interval": "DAY",
+          "intervalNum": 1,
+          "limit": 200000
+        }
+      ],
+      "exchangeFilters": [],
+      "symbols": [
+        {
+          "symbol": "BTCUSDT",
+          "status": "TRADING",
+          "baseAsset": "BTC",
+          "baseAssetPrecision": 8,
+          "quoteAsset": "USDT",
+          "quotePrecision": 8,
+          "quoteAssetPrecision": 8,
+          "baseCommissionPrecision": 8,
+          "quoteCommissionPrecision": 8,
+          "orderTypes": [
+            "LIMIT",
+            "LIMIT_MAKER",
+            "MARKET",
+            "STOP_LOSS",
+            "STOP_LOSS_LIMIT",
+            "TAKE_PROFIT",
+            "TAKE_PROFIT_LIMIT"
+          ],
+          "icebergAllowed": true,
+          "ocoAllowed": true
+        }
+      ]
+    }
+  }
+}

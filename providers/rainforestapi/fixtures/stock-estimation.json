@@ -1,0 +1,56 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=stock_estimation",
+  "recorded_at": "2026-12-03T06:14:56.827Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "amazon_domain": "amazon.com",
+      "asin": "B073JYC4XM"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=stock_estimation&amazon_domain=amazon.com&asin=B073JYC4XM"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": true,
+        "demo": true
+      },
+      "request_parameters": {
+        "type": "stock_estimation",
+        "amazon_domain": "Sample text 1052",
+        "asin": "B073JYC4XM"
+      },
+      "request_metadata": {
+        "amazon_url": "https://www.amazon.com/dp/sample0205"
+      },
+      "stock_estimation": {
+        "has_stock_estimation": true,
+        "asin": "B073JYC4XM",
+        "offer_id": "Sample text 7824",
+        "min_quantity": 1,
+        "in_stock": true,
+        "stock_level": 383,
+        "message": "Sample text 7825",
+        "price": {
+          "value": 31.5,
+          "currency": "USD",
+          "raw": "$31.50"
+        },
+        "is_prime": true,
+        "availability_message": "Sample text 596",
+        "seller": {
+          "name": "Sample text 198",
+          "id": "A35BKAA6VXTYCT",
+          "link": "https://www.amazon.com/gp/sample7567/sample7568/sample0000007569/sample00000000007570?seller=A35BKAA6VXTYCT"
+        }
+      }
+    }
+  }
+}

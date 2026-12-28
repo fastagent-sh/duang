@@ -1,0 +1,248 @@
+{
+  "operation": "POST api.dataforseo.com/v3/merchant/amazon/products/live/advanced",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "cut_from": 19,
+  "input": {
+    "body": [
+      {
+        "keyword": "wireless earbuds",
+        "location_code": 2840,
+        "language_code": "en_US",
+        "depth": 10
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/merchant/amazon/products/live/advanced",
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "keyword": "wireless earbuds",
+        "location_code": 2840,
+        "language_code": "en_US",
+        "depth": 10
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1080",
+      "cost": 0.0033,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11210448-3113-0644-0000-0a6b38552a77",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1081",
+          "cost": 0.0033,
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1047",
+            "Sample text 1048",
+            "Sample text 1082",
+            "Sample text 1079",
+            "Sample text 1083"
+          ],
+          "data": {
+            "api": "Sample text 1047",
+            "function": "Sample text 1082",
+            "se": "Sample text 1048",
+            "keyword": "Sample text 265",
+            "location_code": 2840,
+            "language_code": "en_US",
+            "depth": 10,
+            "se_type": "products",
+            "device": "Sample text 1050",
+            "os": "Sample text 1051"
+          },
+          "result": [
+            {
+              "keyword": "Sample text 265",
+              "type": "organic",
+              "se_domain": "Sample text 1052",
+              "location_code": 2840,
+              "language_code": "en_US",
+              "check_url": "https://www.amazon.com/s?k=sample0000001084",
+              "datetime": "Sample text 1085",
+              "spell": null,
+              "item_types": ["amazon_serp", "amazon_paid", "related_searches"],
+              "se_results_count": 28821,
+              "categories": null,
+              "items_count": 19,
+              "items": [
+                {
+                  "type": "amazon_serp",
+                  "rank_group": 1,
+                  "rank_absolute": 1,
+                  "xpath": "Sample text 1086",
+                  "domain": "www.amazon.com",
+                  "title": "Sample text 1087",
+                  "url": "https://www.amazon.com/sample000000000000000000000000000000000000000000001088/dp/sample1089/sample0579",
+                  "image_url": "https://media.example.com/1090.jpg",
+                  "bought_past_month": null,
+                  "price_from": 16.14,
+                  "price_to": null,
+                  "currency": "USD",
+                  "special_offers": ["Sample text 1091"],
+                  "data_asin": "B0HQBJBK7H",
+                  "rating": {
+                    "type": "rating_element",
+                    "position": "Sample text 1061",
+                    "rating_type": "Max5",
+                    "value": 4.5,
+                    "votes_count": 3000,
+                    "rating_max": 5
+                  },
+                  "is_amazon_choice": true,
+                  "is_best_seller": false,
+                  "delivery_info": {
+                    "delivery_message": "Sample text 1092",
+                    "delivery_price": null
+                  },
+                  "labels": null
+                },
+                {
+                  "type": "amazon_serp",
+                  "rank_group": 2,
+                  "rank_absolute": 2,
+                  "xpath": "Sample text 1093",
+                  "domain": "www.amazon.com",
+                  "title": "Sample text 581",
+                  "url": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000582/dp/sample0583/sample0580",
+                  "image_url": "https://media.example.com/584.jpg",
+                  "bought_past_month": 10000,
+                  "price_from": 179,
+                  "price_to": null,
+                  "currency": "USD",
+                  "special_offers": null,
+                  "data_asin": "B0FQFB8FMG",
+                  "rating": {
+                    "type": "rating_element",
+                    "position": "Sample text 1061",
+                    "rating_type": "Max5",
+                    "value": 4.4,
+                    "votes_count": 18100,
+                    "rating_max": 5
+                  },
+                  "is_amazon_choice": false,
+                  "is_best_seller": true,
+                  "delivery_info": {
+                    "delivery_message": "Sample text 1094",
+                    "delivery_price": null
+                  },
+                  "labels": null
+                },
+                {
+                  "type": "amazon_serp",
+                  "rank_group": 3,
+                  "rank_absolute": 3,
+                  "xpath": "Sample text 1095",
+                  "domain": "www.amazon.com",
+                  "title": "Sample text 270",
+                  "url": "https://www.amazon.com/sample000000000000000000000000267/dp/sample0268/sample0274",
+                  "image_url": "https://media.example.com/272.jpg",
+                  "bought_past_month": 10000,
+                  "price_from": 29.95,
+                  "price_to": null,
+                  "currency": "USD",
+                  "special_offers": ["Sample text 1096"],
+                  "data_asin": "B0BQPNMXQV",
+                  "rating": {
+                    "type": "rating_element",
+                    "position": "Sample text 1061",
+                    "rating_type": "Max5",
+                    "value": 4.2,
+                    "votes_count": 41700,
+                    "rating_max": 5
+                  },
+                  "is_amazon_choice": false,
+                  "is_best_seller": false,
+                  "delivery_info": {
+                    "delivery_message": "Sample text 1092",
+                    "delivery_price": null
+                  },
+                  "labels": null
+                },
+                {
+                  "type": "amazon_serp",
+                  "rank_group": 4,
+                  "rank_absolute": 5,
+                  "xpath": "Sample text 1097",
+                  "domain": "www.amazon.com",
+                  "title": "Sample text 1098",
+                  "url": "https://www.amazon.com/sample00000000000000000000000000000000000000001099/dp/sample1100/sample1101",
+                  "image_url": "https://media.example.com/1102.jpg",
+                  "bought_past_month": null,
+                  "price_from": 19.99,
+                  "price_to": null,
+                  "currency": "USD",
+                  "special_offers": ["Sample text 1091"],
+                  "data_asin": "B0HP97T616",
+                  "rating": {
+                    "type": "rating_element",
+                    "position": "Sample text 1061",
+                    "rating_type": "Max5",
+                    "value": 5,
+                    "votes_count": 20,
+                    "rating_max": 5
+                  },
+                  "is_amazon_choice": false,
+                  "is_best_seller": false,
+                  "delivery_info": {
+                    "delivery_message": "Sample text 1092",
+                    "delivery_price": null
+                  },
+                  "labels": null
+                },
+                {
+                  "type": "amazon_serp",
+                  "rank_group": 5,
+                  "rank_absolute": 6,
+                  "xpath": "Sample text 1103",
+                  "domain": "www.amazon.com",
+                  "title": "Sample text 1104",
+                  "url": "https://www.amazon.com/sample00000000000000000000000000000000001105/dp/sample1106/sample1107",
+                  "image_url": "https://media.example.com/1108.jpg",
+                  "bought_past_month": 1000,
+                  "price_from": 15.2,
+                  "price_to": null,
+                  "currency": "USD",
+                  "special_offers": null,
+                  "data_asin": "B0CXG87GYK",
+                  "rating": {
+                    "type": "rating_element",
+                    "position": "Sample text 1061",
+                    "rating_type": "Max5",
+                    "value": 4.4,
+                    "votes_count": 34900,
+                    "rating_max": 5
+                  },
+                  "is_amazon_choice": false,
+                  "is_best_seller": false,
+                  "delivery_info": {
+                    "delivery_message": "Sample text 1092",
+                    "delivery_price": null
+                  },
+                  "labels": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

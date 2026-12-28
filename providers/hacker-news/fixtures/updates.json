@@ -1,0 +1,23 @@
+{
+  "operation": "GET hacker-news.firebaseio.com/v0/updates.json",
+  "recorded_at": "2026-11-09T00:09:01.594Z",
+  "cut_from": {
+    "items": 45,
+    "profiles": 16
+  },
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://hacker-news.firebaseio.com/v0/updates.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "items": [50417766, 50417964, 50417172],
+      "profiles": ["Sample text 2192", "Sample text 2193", "Sample text 2194"]
+    }
+  }
+}

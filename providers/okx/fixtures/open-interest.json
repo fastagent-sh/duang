@@ -1,0 +1,35 @@
+{
+  "operation": "GET www.okx.com/api/v5/public/open-interest",
+  "recorded_at": "2026-11-11T10:23:56.995Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "instType": "SWAP",
+      "instId": "BTC-USDT-SWAP"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.okx.com/api/v5/public/open-interest?instType=SWAP&instId=BTC-USDT-SWAP"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "code": "0",
+      "data": [
+        {
+          "instId": "BTC-USDT-SWAP",
+          "instType": "SWAP",
+          "oi": "3573852.4900000157",
+          "oiCcy": "35738.524900000157",
+          "oiUsd": "2639651022.9665015960357",
+          "ts": "1794392639275"
+        }
+      ],
+      "msg": ""
+    }
+  }
+}

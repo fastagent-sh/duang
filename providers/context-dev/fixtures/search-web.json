@@ -1,0 +1,80 @@
+{
+  "operation": "POST api.context.dev/v1/web/search",
+  "recorded_at": "2026-11-20T05:30:13.163Z",
+  "input": {
+    "body": {
+      "query": "EU AI Act 2026",
+      "numResults": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.context.dev/v1/web/search",
+    "body": {
+      "query": "EU AI Act 2026",
+      "numResults": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-used": "1"
+    },
+    "body": {
+      "results": [
+        {
+          "url": "https://example.com/893",
+          "title": "Sample text 894",
+          "description": "Sample text 895",
+          "relevance": "Sample text 896",
+          "markdown": {
+            "markdown": null,
+            "code": "NOT_REQUESTED"
+          },
+          "highlights": {
+            "highlights": null,
+            "code": "NOT_REQUESTED"
+          }
+        },
+        {
+          "url": "https://example.com/897",
+          "title": "Sample text 898",
+          "description": "Sample text 899",
+          "relevance": "Sample text 896",
+          "markdown": {
+            "markdown": null,
+            "code": "NOT_REQUESTED"
+          },
+          "highlights": {
+            "highlights": null,
+            "code": "NOT_REQUESTED"
+          }
+        },
+        {
+          "url": "https://example.com/900",
+          "title": "Sample text 901",
+          "description": "Sample text 902",
+          "relevance": "Sample text 896",
+          "markdown": {
+            "markdown": null,
+            "code": "NOT_REQUESTED"
+          },
+          "highlights": {
+            "highlights": null,
+            "code": "NOT_REQUESTED"
+          }
+        }
+      ],
+      "query": "Sample text 903",
+      "cache_metadata": {
+        "status": "miss",
+        "age_ms": 0
+      },
+      "key_metadata": {
+        "credits_consumed": 1
+      },
+      "request_id": "sample000000000000000000000000000904"
+    }
+  }
+}

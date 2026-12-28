@@ -1,0 +1,24 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/tiktok/profile",
+  "recorded_at": "2026-11-12T10:38:36.925Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "handle": "sample4618"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/tiktok/profile?handle=sample4618"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8"
+    },
+    "body": {
+      "success": false,
+      "message": "Invalid API key"
+    }
+  }
+}

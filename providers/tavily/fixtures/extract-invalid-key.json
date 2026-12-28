@@ -1,0 +1,28 @@
+{
+  "operation": "POST api.tavily.com/extract",
+  "recorded_at": "2026-11-09T02:18:52.092Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "urls": ["https://example.com"]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.tavily.com/extract",
+    "body": {
+      "urls": ["https://example.com"]
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "detail": {
+        "error": "Unauthorized: missing or invalid API key."
+      }
+    }
+  }
+}

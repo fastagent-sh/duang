@@ -1,0 +1,27 @@
+{
+  "operation": "POST api.apify.com/v2/actors/{actorId}/run-sync-get-dataset-items",
+  "recorded_at": "2026-11-17T01:56:50.187Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "actorId": "apify~hello-world"
+    },
+    "body": {}
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.apify.com/v2/actors/apify~hello-world/run-sync-get-dataset-items",
+    "body": {}
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "message": "Sample text 27"
+      }
+    ]
+  }
+}

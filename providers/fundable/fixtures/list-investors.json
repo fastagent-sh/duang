@@ -1,0 +1,192 @@
+{
+  "operation": "POST www.tryfundable.ai/api/v1/investors",
+  "recorded_at": "2026-11-20T06:32:16.146Z",
+  "input": {
+    "body": {
+      "page": 0,
+      "page_size": 2
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://www.tryfundable.ai/api/v1/investors",
+    "body": {
+      "page": 0,
+      "page_size": 2
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "investors": [
+          {
+            "id": "sample000000000000000000000000001996",
+            "name": "Sample text 1997",
+            "total_deal_count": 125,
+            "lead_deal_count": 21,
+            "deal_count_last_12_months": 22,
+            "lead_deal_count_last_12_months": 10,
+            "most_recent_deal_date": "2026-11-19T23:11:54.000Z",
+            "guru_permalink": "Sample text 1998",
+            "domain": "afore.vc",
+            "website": "https://example.com/1999",
+            "linkedin": "https://www.linkedin.com/company/sample002000",
+            "pitchbook": "https://example.com/2001",
+            "crunchbase": "https://example.com/2002",
+            "description": "Sample text 2003",
+            "legal_name": "Sample text 2004",
+            "num_employees": "Sample text 2005",
+            "investment_stage": "Sample text 2006",
+            "contact_email": null,
+            "contact_phone": null,
+            "location": {
+              "region": {
+                "name": "Sample text 179",
+                "permalink": "Sample text 1983"
+              },
+              "country": {
+                "name": "Sample text 180",
+                "permalink": "Sample text 1984"
+              },
+              "state": {
+                "name": "Sample text 810",
+                "permalink": "Sample text 1985"
+              },
+              "city": {
+                "name": "Sample text 2007",
+                "permalink": "Sample text 2008"
+              }
+            },
+            "top_industries": [
+              {
+                "name": "Sample text 2009",
+                "permalink": "Sample text 2010",
+                "count": 45
+              },
+              {
+                "name": "Sample text 2011",
+                "permalink": "Sample text 2012",
+                "count": 28
+              },
+              {
+                "name": "Sample text 2013",
+                "permalink": "Sample text 2014",
+                "count": 17
+              }
+            ],
+            "top_locations": [
+              {
+                "name": "Sample text 2007",
+                "full_name": "Sample text 2015",
+                "permalink": "Sample text 2008",
+                "type": "CITY",
+                "count": 48
+              },
+              {
+                "name": "Sample text 2016",
+                "full_name": "Sample text 2017",
+                "permalink": "Sample text 2018",
+                "type": "CITY",
+                "count": 18
+              },
+              {
+                "name": "Sample text 2019",
+                "full_name": "Sample text 2020",
+                "permalink": "Sample text 2021",
+                "type": "CITY",
+                "count": 5
+              }
+            ],
+            "top_round_types": [
+              {
+                "type": "SEED",
+                "count": 62
+              },
+              {
+                "type": "SERIES_A",
+                "count": 38
+              },
+              {
+                "type": "EQUITY",
+                "count": 12
+              }
+            ],
+            "filtered_deal_count": null,
+            "filtered_lead_count": null
+          },
+          {
+            "id": "sample000000000000000000000000002022",
+            "name": "Sample text 2023",
+            "total_deal_count": 3,
+            "lead_deal_count": 0,
+            "deal_count_last_12_months": 3,
+            "lead_deal_count_last_12_months": 0,
+            "most_recent_deal_date": "2026-11-19T23:11:54.000Z",
+            "guru_permalink": "Sample text 2024",
+            "domain": "ambition.capital",
+            "website": "https://example.com/2025",
+            "linkedin": "https://www.linkedin.com/company/sample000000002026",
+            "pitchbook": "https://example.com/2027",
+            "crunchbase": null,
+            "description": "Sample text 2028",
+            "legal_name": null,
+            "num_employees": null,
+            "investment_stage": null,
+            "contact_email": null,
+            "contact_phone": null,
+            "location": {},
+            "top_industries": [
+              {
+                "name": "Sample text 2011",
+                "permalink": "Sample text 2012",
+                "count": 1
+              },
+              {
+                "name": "Sample text 2029",
+                "permalink": "Sample text 2030",
+                "count": 1
+              },
+              {
+                "name": "Sample text 2031",
+                "permalink": "Sample text 2032",
+                "count": 1
+              }
+            ],
+            "top_locations": [
+              {
+                "name": "Sample text 2033",
+                "full_name": "Sample text 2034",
+                "permalink": "Sample text 2035",
+                "type": "CITY",
+                "count": 1
+              }
+            ],
+            "top_round_types": [
+              {
+                "type": "SEED",
+                "count": 2
+              },
+              {
+                "type": "EQUITY",
+                "count": 1
+              }
+            ],
+            "filtered_deal_count": null,
+            "filtered_lead_count": null
+          }
+        ]
+      },
+      "meta": {
+        "total_count": 67715,
+        "page": 0,
+        "page_size": 2,
+        "credits_used": 2
+      }
+    }
+  }
+}

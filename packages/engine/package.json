@@ -1,0 +1,42 @@
+{
+  "name": "@duang-ai/engine",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    "./definition": "./src/definition/definition.ts",
+    "./compile": "./src/compile/compile.ts",
+    "./ids": "./src/definition/ids.ts",
+    "./money": "./src/definition/money.ts",
+    "./metering": "./src/native/metering.ts",
+    "./credential-need": "./src/request/auth.ts",
+    "./response": "./src/response/response.ts",
+    "./paging": "./src/response/paging.ts",
+    "./cost": "./src/response/cost.ts",
+    "./task": "./src/response/task.ts",
+    "./capability": "./src/capability/capability.ts",
+    "./input": "./src/request/input.ts",
+    "./request": "./src/request/request.ts",
+    "./strict-json": "./src/request/strict-json.ts",
+    "./native": "./src/native/native.ts",
+    "./match": "./src/definition/match.ts",
+    "./openapi": "./src/openapi/openapi.ts",
+    "./parse": "./src/request/parse.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "effect-tsgo tsc --noEmit -p tsconfig.json && effect-tsgo tsc --noEmit -p tsconfig.test.json"
+  },
+  "dependencies": {
+    "@cfworker/json-schema": "^4.1.6",
+    "effect": "^4.1.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261116.1",
+    "@effect/vitest": "^4.1.5",
+    "@types/node": "^26.6.6",
+    "fast-check": "^4.11.0",
+    "vitest": "^5.1.0"
+  }
+}

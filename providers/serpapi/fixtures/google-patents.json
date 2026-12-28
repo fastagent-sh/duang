@@ -1,0 +1,229 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_patents",
+  "recorded_at": "2026-12-07T10:47:49.794Z",
+  "cut_from": {
+    "organic_results": 10
+  },
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_patents&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b168e98fd5991e8fc4c843c",
+        "status": "Success",
+        "json_endpoint": "https://example.com/10839",
+        "markdown_endpoint": "https://example.com/10840",
+        "created_at": "Sample text 10841",
+        "processed_at": "Sample text 10841",
+        "google_patents_url": "https://patents.google.com/sample10842/sample10843",
+        "raw_html_file": "https://example.com/10844",
+        "prettify_html_file": "https://example.com/10845",
+        "total_time_taken": 2.13
+      },
+      "search_parameters": {
+        "engine": "Sample text 10846",
+        "q": "Sample text 1568"
+      },
+      "search_information": {
+        "total_results": 108216,
+        "total_pages": 100,
+        "page_number": 1
+      },
+      "organic_results": [
+        {
+          "position": 1,
+          "rank": 0,
+          "patent_id": "patent/CA3104644C/en",
+          "patent_link": "https://patents.google.com/sample10847/sample10848/en",
+          "serpapi_link": "https://example.com/10849",
+          "title": "Sample text 10850",
+          "snippet": "Sample text 10851",
+          "priority_date": "2018-06-21",
+          "filing_date": "2019-06-20",
+          "grant_date": "2023-08-29",
+          "publication_date": "2023-08-29",
+          "inventor": "Sample text 10852",
+          "assignee": "Sample text 10853",
+          "publication_number": "Sample text 10854",
+          "language": "en",
+          "pdf": "https://media.example.com/10855.pdf",
+          "country_status": {
+            "WO": "Sample text 10856",
+            "EP": "Sample text 10857",
+            "US": "Sample text 10857",
+            "CN": "Sample text 10857",
+            "JP": "Sample text 10857",
+            "KR": "Sample text 10856",
+            "AU": "Sample text 10856",
+            "CA": "Sample text 10857"
+          }
+        },
+        {
+          "position": 2,
+          "rank": 1,
+          "patent_id": "patent/US10405690B2/en",
+          "patent_link": "https://patents.google.com/sample10847/sample010858/en",
+          "serpapi_link": "https://example.com/10859",
+          "title": "Sample text 10860",
+          "snippet": "Sample text 10861",
+          "priority_date": "2014-06-19",
+          "filing_date": "2015-04-21",
+          "grant_date": "2019-09-10",
+          "publication_date": "2019-09-10",
+          "inventor": "Sample text 10862",
+          "assignee": "Sample text 10862",
+          "publication_number": "Sample text 10863",
+          "language": "en",
+          "thumbnail": "https://media.example.com/10864.png",
+          "pdf": "https://media.example.com/10865.pdf",
+          "figures": [
+            {
+              "thumbnail": "https://media.example.com/10866.png",
+              "full": "https://media.example.com/10867.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10868.png",
+              "full": "https://media.example.com/10869.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10870.png",
+              "full": "https://media.example.com/10871.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10872.png",
+              "full": "https://media.example.com/10873.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10874.png",
+              "full": "https://media.example.com/10875.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10876.png",
+              "full": "https://media.example.com/10877.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10878.png",
+              "full": "https://media.example.com/10879.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10880.png",
+              "full": "https://media.example.com/10881.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10882.png",
+              "full": "https://media.example.com/10883.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10884.png",
+              "full": "https://media.example.com/10885.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10886.png",
+              "full": "https://media.example.com/10887.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10888.png",
+              "full": "https://media.example.com/10889.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10890.png",
+              "full": "https://media.example.com/10891.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10892.png",
+              "full": "https://media.example.com/10893.png"
+            }
+          ],
+          "country_status": {
+            "WO": "Sample text 10856",
+            "EP": "Sample text 10857",
+            "US": "Sample text 10857"
+          }
+        },
+        {
+          "position": 3,
+          "rank": 2,
+          "patent_id": "patent/US10517421B2/en",
+          "patent_link": "https://patents.google.com/sample10847/sample010894/en",
+          "serpapi_link": "https://example.com/10895",
+          "title": "Sample text 10896",
+          "snippet": "Sample text 10897",
+          "priority_date": "2016-02-15",
+          "filing_date": "2017-02-15",
+          "grant_date": "2019-12-31",
+          "publication_date": "2019-12-31",
+          "inventor": "Sample text 10898",
+          "assignee": "Sample text 10898",
+          "publication_number": "Sample text 10899",
+          "language": "en",
+          "thumbnail": "https://media.example.com/10900.png",
+          "pdf": "https://media.example.com/10901.pdf",
+          "figures": [
+            {
+              "thumbnail": "https://media.example.com/10902.png",
+              "full": "https://media.example.com/10903.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10904.png",
+              "full": "https://media.example.com/10905.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10906.png",
+              "full": "https://media.example.com/10907.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10908.png",
+              "full": "https://media.example.com/10909.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10910.png",
+              "full": "https://media.example.com/10911.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10912.png",
+              "full": "https://media.example.com/10913.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10914.png",
+              "full": "https://media.example.com/10915.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10916.png",
+              "full": "https://media.example.com/10917.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10918.png",
+              "full": "https://media.example.com/10919.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10920.png",
+              "full": "https://media.example.com/10921.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10922.png",
+              "full": "https://media.example.com/10923.png"
+            },
+            {
+              "thumbnail": "https://media.example.com/10924.png",
+              "full": "https://media.example.com/10925.png"
+            }
+          ],
+          "country_status": {
+            "US": "Sample text 10857"
+          }
+        }
+      ]
+    }
+  }
+}

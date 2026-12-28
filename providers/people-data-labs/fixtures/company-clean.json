@@ -1,0 +1,51 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/company/clean",
+  "recorded_at": "2026-11-17T02:50:15.617Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "name": "google"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/company/clean?name=google"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "status": 200,
+      "name": "google",
+      "size": "Sample text 7045",
+      "id": "sample0000000000000000007046",
+      "founded": 1998,
+      "industry": "computer software",
+      "industry_v2": "Sample text 7047",
+      "location": {
+        "name": "Sample text 7048",
+        "locality": "Sample text 7049",
+        "region": "Sample text 7050",
+        "metro": "Sample text 7051",
+        "country": "united states",
+        "continent": "Sample text 7052",
+        "street_address": "Sample text 7053",
+        "address_line_2": null,
+        "postal_code": "94043",
+        "geo": "Sample text 7054"
+      },
+      "linkedin_url": "Sample text 7055",
+      "linkedin_id": "90007056",
+      "facebook_url": "Sample text 7057",
+      "twitter_url": "Sample text 7058",
+      "website": "Sample text 1430",
+      "ticker": null,
+      "type": "private",
+      "raw": ["Sample text 1224"],
+      "score": 1.248321628573249,
+      "fuzzy_match": true
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "@duang-ai/duang-workspace",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "packageManager": "bun@1.4.4",
+  "engines": {
+    "bun": ">=1.4.4",
+    "node": ">=26.13.1"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "providers",
+    "capabilities"
+  ],
+  "scripts": {
+    "dev": "bun run --cwd apps/host dev",
+    "dev:server": "bun run --cwd apps/host dev:server",
+    "check": "biome check .",
+    "format": "biome check --write .",
+    "test": "bun run --filter '*' test",
+    "typecheck": "bun run --filter '*' typecheck",
+    "providers:check": "bun providers/check.ts",
+    "evals": "bun run --cwd packages/evals evals",
+    "dev:db-up": "docker compose -f apps/host/compose.dev.yaml up -d --wait",
+    "dev:db-down": "docker compose -f apps/host/compose.dev.yaml down",
+    "dev:db-migrate": "DATABASE_URL=${DEV_DATABASE_URL:-postgres://postgres:postgres@127.0.0.1:5432/duang_dev} bun run --cwd packages/server db:migrate"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.8",
+    "@effect/tsgo": "0.73.4",
+    "typescript": "^7.0.2"
+  }
+}

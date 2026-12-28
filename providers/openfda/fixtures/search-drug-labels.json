@@ -1,0 +1,83 @@
+{
+  "operation": "GET api.fda.gov/drug/label.json",
+  "recorded_at": "2026-12-07T10:52:31.914Z",
+  "cut_from": {
+    "results": 3
+  },
+  "input": {
+    "query": {
+      "search": "openfda.brand_name:advil",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:advil&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "meta": {
+        "disclaimer": "Sample text 6387",
+        "terms": "https://example.com/6388",
+        "license": "https://example.com/6389",
+        "last_updated": "2026-12-04",
+        "results": {
+          "skip": 0,
+          "limit": 3,
+          "total": 39
+        }
+      },
+      "results": [
+        {
+          "id": "44e71018-211d-caf8-e063-6394a90a06c9",
+          "effective_time": "20251201",
+          "openfda": {
+            "brand_name": [
+              "Advil Dual Action with Acetaminophen, Travel BASIX",
+              "Advil Dual Action with Acetaminophen"
+            ],
+            "generic_name": ["Sample text 6390"],
+            "manufacturer_name": ["Sample text 6391"],
+            "route": ["ORAL"],
+            "product_type": ["HUMAN OTC DRUG"],
+            "substance_name": ["Sample text 6392", "Sample text 6393"]
+          },
+          "indications_and_usage": ["Sample text 6394"],
+          "warnings": ["Sample text 6395"]
+        },
+        {
+          "id": "60e9724f-3733-45d1-989d-8ee434e91dc0",
+          "effective_time": "20250627",
+          "openfda": {
+            "brand_name": ["JUNIOR STRENGTH ADVIL"],
+            "generic_name": ["Sample text 6392"],
+            "manufacturer_name": ["Sample text 6396"],
+            "route": ["ORAL"],
+            "product_type": ["HUMAN OTC DRUG"],
+            "substance_name": ["Sample text 6392"]
+          },
+          "indications_and_usage": ["Sample text 6397"],
+          "warnings": ["Sample text 6398"]
+        },
+        {
+          "id": "57c53749-0be1-d204-e063-6394a90a2704",
+          "effective_time": "20260729",
+          "openfda": {
+            "brand_name": ["ADVIL COLD AND SINUS"],
+            "generic_name": ["Sample text 6399"],
+            "manufacturer_name": ["Sample text 6396"],
+            "route": ["ORAL"],
+            "product_type": ["HUMAN OTC DRUG"],
+            "substance_name": ["Sample text 6392", "Sample text 6400"]
+          },
+          "indications_and_usage": ["Sample text 6401"],
+          "warnings": ["Sample text 6402"]
+        }
+      ]
+    }
+  }
+}

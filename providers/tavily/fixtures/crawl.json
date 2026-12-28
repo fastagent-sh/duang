@@ -1,0 +1,57 @@
+{
+  "operation": "POST api.tavily.com/crawl",
+  "recorded_at": "2026-11-16T15:42:40.938Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://docs.tavily.com",
+      "limit": 5,
+      "include_usage": true
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.tavily.com/crawl",
+    "body": {
+      "url": "https://docs.tavily.com",
+      "limit": 5,
+      "include_usage": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "base_url": "https://example.com/13038",
+      "results": [
+        {
+          "url": "https://example.com/13039",
+          "raw_content": "Sample text 13040"
+        },
+        {
+          "url": "https://example.com/13041",
+          "raw_content": "Sample text 13042"
+        },
+        {
+          "url": "https://example.com/13043",
+          "raw_content": "Sample text 13044"
+        },
+        {
+          "url": "https://example.com/13045",
+          "raw_content": "Sample text 13046"
+        },
+        {
+          "url": "https://example.com/13047",
+          "raw_content": "Sample text 13048"
+        }
+      ],
+      "response_time": 0.13,
+      "usage": {
+        "credits": 1
+      },
+      "request_id": "904c1fb1-427a-47e4-831a-b678b1533b2b"
+    }
+  }
+}

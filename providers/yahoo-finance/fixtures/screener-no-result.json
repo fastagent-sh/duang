@@ -1,0 +1,30 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v1/finance/screener/predefined/saved",
+  "recorded_at": "2026-11-12T06:02:59.512Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "scrIds": "no_such_screen",
+      "count": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=no_such_screen&count=3"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "finance": {
+        "result": null,
+        "error": {
+          "code": "Not Found",
+          "description": "Sample text 16278"
+        }
+      }
+    }
+  }
+}

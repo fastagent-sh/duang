@@ -1,0 +1,87 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/youtube/channel",
+  "recorded_at": "2026-11-17T02:00:39.421Z",
+  "cut_from": {
+    "keywords": 5,
+    "banner": 6
+  },
+  "input": {
+    "query": {
+      "handle": "sample10246"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/youtube/channel?handle=sample10246"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_remaining": 71,
+      "credits_charged": 1,
+      "channelId": "UCsample0000000000010245",
+      "channel": "http://www.youtube.com/@sample10246",
+      "handle": "sample10247",
+      "isVerified": true,
+      "name": "Sample text 10248",
+      "description": "Sample text 10249",
+      "subscriberCount": 527000000,
+      "subscriberCountText": "527M subscribers",
+      "videoCountText": "1,014 videos",
+      "videoCount": 1014,
+      "viewCountText": "147,145,958,168 views",
+      "viewCount": 147145958168,
+      "joinedDateText": "Sample text 10250",
+      "tags": "Sample text 10251",
+      "email": null,
+      "country": "United States",
+      "follow": "https://instagram.com/sample10252",
+      "twitter": "https://twitter.com/sample10246",
+      "facebook": "https://facebook.com/sample10252",
+      "links": [
+        "https://instagram.com/sample10252",
+        "https://twitter.com/sample10246",
+        "https://facebook.com/sample10252"
+      ],
+      "keywords": [
+        "Sample text 10253",
+        "Sample text 10254",
+        "Sample text 10255"
+      ],
+      "isFamilySafe": true,
+      "avatar": {
+        "image": {
+          "sources": [
+            {
+              "url": "https://media.example.com/10256",
+              "width": 68,
+              "height": 68
+            }
+          ]
+        },
+        "avatarImageSize": "Sample text 10257"
+      },
+      "banner": [
+        {
+          "url": "https://media.example.com/10258",
+          "width": 1060,
+          "height": 175
+        },
+        {
+          "url": "https://media.example.com/10259",
+          "width": 1138,
+          "height": 188
+        },
+        {
+          "url": "https://media.example.com/10260",
+          "width": 1707,
+          "height": 283
+        }
+      ]
+    }
+  }
+}

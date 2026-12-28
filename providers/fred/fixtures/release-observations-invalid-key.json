@@ -1,0 +1,25 @@
+{
+  "operation": "GET api.stlouisfed.org/fred/v2/release/observations",
+  "recorded_at": "2026-11-19T10:25:00.518Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "format": "json",
+      "release_id": 52
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/v2/release/observations?format=json&release_id=52"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "code": 401,
+      "message": "The credentials are not registered."
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "operation": "POST api.dataforseo.com/v3/backlinks/anchors/live",
+  "recorded_at": "2026-11-20",
+  "cut_from": "dataforseo live probe (trimmed)",
+  "input": {
+    "body": [
+      {
+        "target": "dataforseo.com",
+        "limit": 3
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/backlinks/anchors/live",
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "target": "dataforseo.com",
+        "limit": 3
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1262",
+      "cost": 0.024108,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11201141-3113-0272-0000-f9a02b6f8225",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1263",
+          "cost": 0.024108,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1264", "Sample text 1265"],
+          "data": {
+            "api": "Sample text 1264",
+            "function": "Sample text 1265",
+            "target": "Sample text 1266",
+            "limit": 3
+          },
+          "result": [
+            {
+              "target": "Sample text 1266",
+              "total_count": 6479,
+              "items_count": 3,
+              "items": [
+                {
+                  "type": "backlinks_anchor",
+                  "anchor": "Sample text 1267",
+                  "rank": 374,
+                  "backlinks": 3,
+                  "first_seen": "Sample text 1268",
+                  "lost_date": null,
+                  "backlinks_spam_score": 0,
+                  "broken_backlinks": 0,
+                  "broken_pages": 0,
+                  "referring_domains": 1,
+                  "referring_domains_nofollow": 0,
+                  "referring_main_domains": 1,
+                  "referring_main_domains_nofollow": 0,
+                  "referring_ips": 1,
+                  "referring_subnets": 1,
+                  "referring_pages": 3,
+                  "referring_pages_nofollow": 0,
+                  "referring_links_tld": {
+                    "dev": 3
+                  },
+                  "referring_links_types": {
+                    "anchor": 3
+                  },
+                  "referring_links_attributes": {
+                    "noopener": 3,
+                    "noreferrer": 3
+                  },
+                  "referring_links_platform_types": {
+                    "ecommerce": 3,
+                    "organization": 3
+                  },
+                  "referring_links_semantic_locations": {
+                    "section": 3
+                  },
+                  "referring_links_countries": {
+                    "": 3
+                  }
+                },
+                {
+                  "type": "backlinks_anchor",
+                  "anchor": "Sample text 1266",
+                  "rank": 322,
+                  "backlinks": 1089,
+                  "first_seen": "Sample text 1269",
+                  "lost_date": null,
+                  "backlinks_spam_score": 11,
+                  "broken_backlinks": 0,
+                  "broken_pages": 0,
+                  "referring_domains": 289,
+                  "referring_domains_nofollow": 165,
+                  "referring_main_domains": 284,
+                  "referring_main_domains_nofollow": 164,
+                  "referring_ips": 191,
+                  "referring_subnets": 169,
+                  "referring_pages": 807,
+                  "referring_pages_nofollow": 478,
+                  "referring_links_tld": {
+                    "com": 414,
+                    "dev": 175,
+                    "io": 46,
+                    "ai": 24,
+                    "in": 16,
+                    "net": 16,
+                    "co.in": 13,
+                    "pages.dev": 10,
+                    "org": 9,
+                    "de": 7
+                  },
+                  "referring_links_types": {
+                    "anchor": 805,
+                    "image": 2
+                  },
+                  "referring_links_attributes": {
+                    "noopener": 576,
+                    "nofollow": 478,
+                    "noreferrer": 317,
+                    "external": 13,
+                    "ugc": 8,
+                    "sponsored": 6
+                  },
+                  "referring_links_platform_types": {
+                    "organization": 482,
+                    "unknown": 280,
+                    "ecommerce": 52,
+                    "blogs": 34,
+                    "cms": 26,
+                    "message-boards": 2,
+                    "news": 2
+                  },
+                  "referring_links_semantic_locations": {
+                    "section": 305,
+                    "main": 224,
+                    "": 193,
+                    "article": 69,
+                    "header": 7,
+                    "aside": 4,
+                    "details": 2,
+                    "figure": 2,
+                    "figcaption": 1
+                  },
+                  "referring_links_countries": {
+                    "": 529,
+                    "US": 86,
+                    "IO": 47,
+                    "WW": 39,
+                    "IN": 35,
+                    "AI": 24,
+                    "DE": 10,
+                    "CO": 6,
+                    "CC": 6,
+                    "ES": 3
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

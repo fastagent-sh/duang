@@ -1,0 +1,115 @@
+{
+  "operation": "POST api.strale.io/v1/do",
+  "recorded_at": "2026-11-20T07:14:24.814Z",
+  "input": {
+    "body": {
+      "capability_slug": "ssl-check",
+      "inputs": {
+        "domain": "stripe.com"
+      },
+      "max_price_cents": 10
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.strale.io/v1/do",
+    "body": {
+      "capability_slug": "ssl-check",
+      "inputs": {
+        "domain": "stripe.com"
+      },
+      "max_price_cents": 10
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "result": {
+        "transaction_id": "bb82cd4c-cddb-429b-b919-7d7e94f703e1",
+        "status": "completed",
+        "capability_used": "Sample text 12953",
+        "price_cents": 3,
+        "latency_ms": 44,
+        "output": {
+          "domain": "stripe.com",
+          "valid": true,
+          "issuer": "Sample text 12954",
+          "subject": "Sample text 1281",
+          "subject_alt_names": ["Sample text 1281", "Sample text 12955"],
+          "valid_from": "2026-10-23T00:00:00.000Z",
+          "valid_to": "2027-05-09T23:59:59.000Z",
+          "days_until_expiry": 170,
+          "is_expired": false,
+          "is_expiring_soon": false,
+          "serial_number": "Sample text 12956",
+          "fingerprint_sha256": "Sample text 12957",
+          "protocol": "Sample text 12958",
+          "cipher_name": "Sample text 12959",
+          "cipher_version": "Sample text 12958"
+        },
+        "provenance": {
+          "source": "Sample text 12960",
+          "fetched_at": "2026-11-20T07:14:24.686Z",
+          "acquisition_method": "customer_directed_fetch",
+          "data_access_lane": "Sample text 12961",
+          "data_access_checks": "Sample text 4175"
+        }
+      },
+      "meta": {
+        "audit": {
+          "transaction_id": "bb82cd4c-cddb-429b-b919-7d7e94f703e1",
+          "timestamp": "2026-11-20T07:14:24.643Z",
+          "completed_at": "2026-11-20T07:14:24.687Z",
+          "capability": "Sample text 12953",
+          "data_source": "Sample text 12962",
+          "data_source_url": null,
+          "data_classification": "Sample text 12939",
+          "transparency_marker": "Sample text 12940",
+          "ai_description": "Sample text 12941",
+          "data_jurisdiction": "US",
+          "processing_location": "Sample text 12942",
+          "execution_mode": "sync",
+          "latency_ms": 44,
+          "input_hash": "sha256:62137f197f4512fb036f3c16dbeff290e051a0c4f7156f33738d5af707ad7ae2",
+          "request_context": {
+            "referer": null,
+            "origin": null,
+            "userAgent": "Sample text 30",
+            "acceptLanguage": null,
+            "mcpClient": null
+          },
+          "schema_validated": true,
+          "provenance": {
+            "source": "Sample text 12960",
+            "fetched_at": "2026-11-20T07:14:24.686Z",
+            "acquisition_method": "customer_directed_fetch",
+            "data_access_lane": "Sample text 12961",
+            "data_access_checks": "Sample text 4175"
+          },
+          "compliance": {
+            "ai_involvement": "Sample text 12941",
+            "personal_data_processed": false,
+            "personal_data_categories": [],
+            "human_oversight": "Sample text 12943",
+            "human_oversight_description": "Sample text 12944",
+            "data_retention_days": 1095,
+            "deletion_endpoint": "Sample text 12963",
+            "access_endpoint": "Sample text 12964",
+            "shareable_url_expires_at": 1802934864,
+            "regulations_addressed": {
+              "gdpr": {
+                "article_30": "Sample text 12947",
+                "article_15": "Sample text 12965",
+                "article_17": "Sample text 12966"
+              },
+              "notes": "Sample text 12950"
+            }
+          }
+        }
+      }
+    }
+  }
+}

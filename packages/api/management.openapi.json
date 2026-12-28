@@ -1,0 +1,7138 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "duang management",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/v1/teams": {
+      "get": {
+        "tags": ["teams"],
+        "operationId": "teams.list",
+        "parameters": [],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "TeamList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TeamList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": ["teams"],
+        "operationId": "teams.create",
+        "parameters": [],
+        "security": [],
+        "responses": {
+          "201": {
+            "description": "Team",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Team"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NameBody"
+              }
+            }
+          },
+          "required": true
+        }
+      }
+    },
+    "/v1/teams/{team_id}/keys": {
+      "get": {
+        "tags": ["teams"],
+        "operationId": "teams.listKeys",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "KeyList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/KeyList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": ["teams"],
+        "operationId": "teams.createKey",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "201": {
+            "description": "CreatedKey",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreatedKey"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NameBody"
+              }
+            }
+          },
+          "required": true
+        }
+      }
+    },
+    "/v1/teams/{team_id}/keys/{key_id}": {
+      "patch": {
+        "tags": ["teams"],
+        "operationId": "teams.renameKey",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "key_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Key"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NameBody"
+              }
+            }
+          },
+          "required": true
+        }
+      },
+      "delete": {
+        "tags": ["teams"],
+        "operationId": "teams.deleteKey",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "key_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "204": {
+            "description": "<No Content>"
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/grants": {
+      "get": {
+        "tags": ["teams"],
+        "operationId": "teams.listGrants",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "GrantList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GrantList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/grants/{grant_id}": {
+      "delete": {
+        "tags": ["teams"],
+        "operationId": "teams.deleteGrant",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "grant_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "204": {
+            "description": "<No Content>"
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/calls": {
+      "get": {
+        "tags": ["calls"],
+        "operationId": "calls.list",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[+-]?(?:\\d+(?:\\.\\d+)?|\\.\\d+)(?:[Ee][+-]?\\d+)?$"
+            },
+            "required": false
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "required": false
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "CallList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallList"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/calls/{call_id}": {
+      "get": {
+        "tags": ["calls"],
+        "operationId": "calls.get",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "call_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "CallDetail",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallDetail"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/connectable-providers": {
+      "get": {
+        "tags": ["connections"],
+        "operationId": "connections.listConnectableProviders",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "ConnectableProviderList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConnectableProviderList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/connections": {
+      "get": {
+        "tags": ["connections"],
+        "operationId": "connections.list",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "ConnectionList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConnectionList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/connections/{connection_id}": {
+      "patch": {
+        "tags": ["connections"],
+        "operationId": "connections.update",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "connection_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Connection",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Connection"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConnectionChange"
+              }
+            }
+          },
+          "required": true
+        }
+      },
+      "delete": {
+        "tags": ["connections"],
+        "operationId": "connections.delete",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "connection_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "204": {
+            "description": "<No Content>"
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/connection-links": {
+      "post": {
+        "tags": ["connections"],
+        "operationId": "connections.openLink",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OpenedLink",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OpenedLink"
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "OpenedLink",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OpenedLink"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ConnectionLinkBody"
+              }
+            }
+          },
+          "required": true
+        }
+      }
+    },
+    "/v1/connection-links/{token}": {
+      "get": {
+        "tags": ["connections"],
+        "operationId": "connections.getLink",
+        "parameters": [
+          {
+            "name": "token",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "ConnectionLinkPage",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConnectionLinkPage"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "410": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/connection-links/{token}/api-key": {
+      "post": {
+        "tags": ["connections"],
+        "operationId": "connections.pasteApiKey",
+        "parameters": [
+          {
+            "name": "token",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "201": {
+            "description": "Connection",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Connection"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "410": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApiKeyBody"
+              }
+            }
+          },
+          "required": true
+        }
+      }
+    },
+    "/v1/connection-links/{token}/approval": {
+      "post": {
+        "tags": ["connections"],
+        "operationId": "connections.openApproval",
+        "parameters": [
+          {
+            "name": "token",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "201": {
+            "description": "OpenedApproval",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OpenedApproval"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "410": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/connection-approvals": {
+      "post": {
+        "tags": ["connections"],
+        "operationId": "connections.completeApproval",
+        "parameters": [],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "ConnectionApproval",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ConnectionApproval"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "410": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ApprovalAnswer"
+              }
+            }
+          },
+          "required": true
+        }
+      }
+    },
+    "/v1/teams/{team_id}/oauth-apps/{app}": {
+      "get": {
+        "tags": ["connections"],
+        "operationId": "connections.getTeamOAuthApp",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "app",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "TeamOAuthApp",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TeamOAuthApp"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": ["connections"],
+        "operationId": "connections.setTeamOAuthApp",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "app",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "TeamOAuthApp",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TeamOAuthApp"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/TeamOAuthAppBody"
+              }
+            }
+          },
+          "required": true
+        }
+      },
+      "delete": {
+        "tags": ["connections"],
+        "operationId": "connections.deleteTeamOAuthApp",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "app",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "204": {
+            "description": "<No Content>"
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/members": {
+      "get": {
+        "tags": ["members"],
+        "operationId": "members.list",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "MemberList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MemberList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/members/{member_id}": {
+      "patch": {
+        "tags": ["members"],
+        "operationId": "members.updateRole",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "member_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Member",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Member"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RoleBody"
+              }
+            }
+          },
+          "required": true
+        }
+      },
+      "delete": {
+        "tags": ["members"],
+        "operationId": "members.remove",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "member_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "204": {
+            "description": "<No Content>"
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/invitations": {
+      "get": {
+        "tags": ["members"],
+        "operationId": "members.listInvitations",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "InvitationList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/InvitationList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": ["members"],
+        "operationId": "members.invite",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "CreatedInvitation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreatedInvitation"
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "CreatedInvitation",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreatedInvitation"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "MailFailure",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MailFailure"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InviteBody"
+              }
+            }
+          },
+          "required": true
+        }
+      }
+    },
+    "/v1/teams/{team_id}/invitations/{invitation_id}": {
+      "delete": {
+        "tags": ["members"],
+        "operationId": "members.cancelInvitation",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "invitation_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "204": {
+            "description": "<No Content>"
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/invitations": {
+      "get": {
+        "tags": ["members"],
+        "operationId": "members.listMyInvitations",
+        "parameters": [],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "UserInvitationList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UserInvitationList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/invitations/{invitation_id}/preview": {
+      "get": {
+        "tags": ["members"],
+        "operationId": "members.previewInvitation",
+        "parameters": [
+          {
+            "name": "invitation_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "InvitationPreview",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/InvitationPreview"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/invitations/{invitation_id}": {
+      "get": {
+        "tags": ["members"],
+        "operationId": "members.getInvitation",
+        "parameters": [
+          {
+            "name": "invitation_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "InvitationOffer",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/InvitationOffer"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/invitations/{invitation_id}/accept": {
+      "post": {
+        "tags": ["members"],
+        "operationId": "members.acceptInvitation",
+        "parameters": [
+          {
+            "name": "invitation_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Team",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Team"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/invitations/{invitation_id}/reject": {
+      "post": {
+        "tags": ["members"],
+        "operationId": "members.rejectInvitation",
+        "parameters": [
+          {
+            "name": "invitation_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "204": {
+            "description": "<No Content>"
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/providers": {
+      "get": {
+        "tags": ["catalog"],
+        "operationId": "catalog.listProviders",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "custom",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": ["true", "false"]
+            },
+            "required": false
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "ProviderList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProviderList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": ["catalog"],
+        "operationId": "catalog.registerProvider",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "201": {
+            "description": "CustomProvider",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CustomProvider"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CustomProviderBody"
+              }
+            }
+          },
+          "required": true
+        }
+      }
+    },
+    "/v1/teams/{team_id}/providers/{name}": {
+      "get": {
+        "tags": ["catalog"],
+        "operationId": "catalog.getProvider",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "name",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "ProviderDetail",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProviderDetail"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "tags": ["catalog"],
+        "operationId": "catalog.deleteProvider",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "name",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "204": {
+            "description": "<No Content>"
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/providers/{name}/operations": {
+      "put": {
+        "tags": ["catalog"],
+        "operationId": "catalog.importOperations",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "name",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OpenApiImport",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OpenApiImport"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/OpenApiImportBody"
+              }
+            }
+          },
+          "required": true
+        }
+      },
+      "delete": {
+        "tags": ["catalog"],
+        "operationId": "catalog.clearOperations",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "name",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "204": {
+            "description": "<No Content>"
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/providers/{name}/operations/{operation}": {
+      "get": {
+        "tags": ["catalog"],
+        "operationId": "catalog.getOperation",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "name",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "operation",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OperationDetail",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OperationDetail"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/capabilities": {
+      "get": {
+        "tags": ["catalog"],
+        "operationId": "catalog.listCapabilities",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "CapabilityList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CapabilityList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/teams/{team_id}/capabilities/{capability}": {
+      "get": {
+        "tags": ["catalog"],
+        "operationId": "catalog.getCapability",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          },
+          {
+            "name": "capability",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "CapabilityDetail",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CapabilityDetail"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Refusal": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "string",
+            "enum": [
+              "invalid_request",
+              "unauthenticated",
+              "invalid_origin",
+              "not_found",
+              "too_large",
+              "gone",
+              "forbidden",
+              "not_recipient",
+              "email_not_verified",
+              "last_owner",
+              "already_member",
+              "already_invited",
+              "limit_reached",
+              "name_taken",
+              "address_taken",
+              "in_use",
+              "unreachable",
+              "too_many_requests"
+            ]
+          },
+          "field": {
+            "type": "string",
+            "description": "The field of the body that is wrong, when one is."
+          },
+          "problem": {
+            "type": "string",
+            "description": "What is wrong, in words, where the error and the field are not enough."
+          }
+        },
+        "required": ["error"],
+        "additionalProperties": false
+      },
+      "CapabilityDetail": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string"
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "gtm",
+                "seo",
+                "web",
+                "crypto",
+                "prediction-markets",
+                "stocks",
+                "economy",
+                "papers",
+                "social",
+                "cloud",
+                "weather",
+                "ecommerce",
+                "code",
+                "monitoring",
+                "ads",
+                "analytics",
+                "payments",
+                "messaging",
+                "content",
+                "productivity",
+                "support"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "subject": {
+            "type": "string",
+            "enum": [
+              "ai-models",
+              "ai-search",
+              "alibaba-1688",
+              "amazon",
+              "app-store",
+              "bilibili",
+              "bluesky",
+              "companies",
+              "compliance",
+              "creators",
+              "crypto",
+              "domains",
+              "douyin",
+              "ebay",
+              "economy",
+              "facebook",
+              "github",
+              "google-ads",
+              "google-flights",
+              "google-maps",
+              "google-play",
+              "google-search",
+              "google-trends",
+              "government",
+              "hacker-news",
+              "healthcare",
+              "instagram",
+              "jd",
+              "jobs",
+              "kuaishou",
+              "legal",
+              "linkedin",
+              "linkedin-ads",
+              "meta-ads",
+              "packages",
+              "papers",
+              "patents",
+              "people",
+              "pinterest",
+              "podcasts",
+              "prediction-markets",
+              "products",
+              "reddit",
+              "security",
+              "seo",
+              "spotify",
+              "stocks",
+              "taobao",
+              "telegram",
+              "threads",
+              "tiktok",
+              "tiktok-ads",
+              "tiktok-shop",
+              "tripadvisor",
+              "trustpilot",
+              "walmart",
+              "weather",
+              "web",
+              "wechat",
+              "weibo",
+              "wikipedia",
+              "x",
+              "xiaohongshu",
+              "yelp",
+              "youtube",
+              "zhihu"
+            ]
+          },
+          "state": {
+            "$ref": "#/components/schemas/CapabilityState"
+          },
+          "serving": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CapabilityServing"
+            }
+          },
+          "description": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "input": {
+                  "type": "object"
+                }
+              },
+              "required": ["input"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "name",
+          "title",
+          "summary",
+          "topics",
+          "subject",
+          "state",
+          "serving",
+          "description",
+          "input_schema",
+          "output_schema",
+          "examples"
+        ],
+        "additionalProperties": false
+      },
+      "CapabilityServing": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string"
+          },
+          "state": {
+            "$ref": "#/components/schemas/ProviderState"
+          }
+        },
+        "required": ["provider", "operation", "summary", "state"],
+        "additionalProperties": false
+      },
+      "ProviderState": {
+        "type": "string",
+        "enum": ["connected", "stopped", "free", "deployment", "not_connected"],
+        "description": "Whether a call to the provider can be made now, and with whose account. `connected`: the team's own account. `stopped`: the team's account stopped working; a person connects it again. `free`: it needs no account. `deployment`: this deployment's account, which charges the team. `not_connected`: not until the team connects an account; a call answers with a link to connect one."
+      },
+      "CapabilityState": {
+        "type": "string",
+        "enum": ["ready", "needs_attention", "not_set_up"],
+        "description": "Whether a call to the capability can be served now. `ready`: yes. `needs_attention`: the team's account that would serve it first needs a person: it stopped working, or several are connected and none is the default. `not_set_up`: not until the team connects an account to a provider that serves it."
+      },
+      "CapabilityList": {
+        "type": "object",
+        "properties": {
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CapabilitySummary"
+            }
+          }
+        },
+        "required": ["capabilities"],
+        "additionalProperties": false
+      },
+      "CapabilitySummary": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string"
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "gtm",
+                "seo",
+                "web",
+                "crypto",
+                "prediction-markets",
+                "stocks",
+                "economy",
+                "papers",
+                "social",
+                "cloud",
+                "weather",
+                "ecommerce",
+                "code",
+                "monitoring",
+                "ads",
+                "analytics",
+                "payments",
+                "messaging",
+                "content",
+                "productivity",
+                "support"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "subject": {
+            "type": "string",
+            "enum": [
+              "ai-models",
+              "ai-search",
+              "alibaba-1688",
+              "amazon",
+              "app-store",
+              "bilibili",
+              "bluesky",
+              "companies",
+              "compliance",
+              "creators",
+              "crypto",
+              "domains",
+              "douyin",
+              "ebay",
+              "economy",
+              "facebook",
+              "github",
+              "google-ads",
+              "google-flights",
+              "google-maps",
+              "google-play",
+              "google-search",
+              "google-trends",
+              "government",
+              "hacker-news",
+              "healthcare",
+              "instagram",
+              "jd",
+              "jobs",
+              "kuaishou",
+              "legal",
+              "linkedin",
+              "linkedin-ads",
+              "meta-ads",
+              "packages",
+              "papers",
+              "patents",
+              "people",
+              "pinterest",
+              "podcasts",
+              "prediction-markets",
+              "products",
+              "reddit",
+              "security",
+              "seo",
+              "spotify",
+              "stocks",
+              "taobao",
+              "telegram",
+              "threads",
+              "tiktok",
+              "tiktok-ads",
+              "tiktok-shop",
+              "tripadvisor",
+              "trustpilot",
+              "walmart",
+              "weather",
+              "web",
+              "wechat",
+              "weibo",
+              "wikipedia",
+              "x",
+              "xiaohongshu",
+              "yelp",
+              "youtube",
+              "zhihu"
+            ]
+          },
+          "state": {
+            "$ref": "#/components/schemas/CapabilityState"
+          },
+          "serving": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CapabilityServing"
+            }
+          }
+        },
+        "required": [
+          "name",
+          "title",
+          "summary",
+          "topics",
+          "subject",
+          "state",
+          "serving"
+        ],
+        "additionalProperties": false
+      },
+      "OperationDetail": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "group": {
+            "type": "string"
+          },
+          "effect": {
+            "type": "string",
+            "enum": ["read", "write"]
+          },
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "input": {
+                  "$ref": "#/components/schemas/OperationInput"
+                }
+              },
+              "required": ["input"],
+              "additionalProperties": false
+            }
+          },
+          "paginated": {
+            "type": "boolean"
+          },
+          "method": {
+            "type": "string",
+            "enum": ["GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"]
+          }
+        },
+        "required": [
+          "id",
+          "summary",
+          "description",
+          "effect",
+          "input_schema",
+          "examples",
+          "paginated",
+          "method"
+        ],
+        "additionalProperties": false
+      },
+      "OperationInput": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "object"
+          },
+          "query": {
+            "type": "object"
+          },
+          "headers": {
+            "type": "object"
+          },
+          "body": {}
+        },
+        "additionalProperties": false
+      },
+      "OpenApiImport": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "$ref": "#/components/schemas/CustomProvider"
+          },
+          "skipped": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "method": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": "string"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": ["method", "path", "reason"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["provider", "skipped"],
+        "additionalProperties": false
+      },
+      "CustomProvider": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "base_url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "inject": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Injection"
+            }
+          },
+          "created_by": {
+            "$ref": "#/components/schemas/KeyCreator"
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CustomOperation"
+            }
+          },
+          "operations_imported_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "base_url",
+          "fields",
+          "inject",
+          "created_by",
+          "created_at",
+          "operations",
+          "operations_imported_at"
+        ],
+        "additionalProperties": false
+      },
+      "CustomOperation": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string"
+          },
+          "effect": {
+            "type": "string",
+            "enum": ["read", "write"]
+          },
+          "summary": {
+            "type": "string"
+          }
+        },
+        "required": ["name", "method", "path", "effect", "summary"],
+        "additionalProperties": false
+      },
+      "KeyCreator": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": ["id", "name"],
+        "additionalProperties": false
+      },
+      "Injection": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "in": {
+                "type": "string",
+                "enum": ["header", "query", "body"]
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              },
+              "value": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 512
+              }
+            },
+            "required": ["in", "name", "value"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "in": {
+                "type": "string",
+                "enum": ["basic"]
+              },
+              "username": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 512
+              },
+              "password": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 512
+              }
+            },
+            "required": ["in", "username", "password"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "OpenApiImportBody": {
+        "type": "object",
+        "properties": {
+          "openapi": {
+            "type": "object"
+          },
+          "read": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "maxItems": 500
+          }
+        },
+        "required": ["openapi"],
+        "additionalProperties": false
+      },
+      "ProviderDetail": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "$ref": "#/components/schemas/TeamProvider"
+          },
+          "operations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProviderOperation"
+            }
+          },
+          "ask": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "say": {
+                  "type": "string"
+                },
+                "operation": {
+                  "type": "string"
+                },
+                "sample": {
+                  "type": "object",
+                  "properties": {
+                    "recorded_at": {
+                      "type": "string"
+                    },
+                    "input": {
+                      "$ref": "#/components/schemas/OperationInput"
+                    },
+                    "body": {}
+                  },
+                  "required": ["input", "body"],
+                  "additionalProperties": false
+                },
+                "reply": {
+                  "type": "string"
+                }
+              },
+              "required": ["say", "operation"],
+              "additionalProperties": false
+            }
+          },
+          "limits": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": ["provider", "operations"],
+        "additionalProperties": false
+      },
+      "ProviderOperation": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string"
+          },
+          "group": {
+            "type": "string"
+          },
+          "effect": {
+            "type": "string",
+            "enum": ["read", "write"]
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "method": {
+            "type": "string",
+            "enum": ["GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"]
+          }
+        },
+        "required": ["id", "summary", "effect", "name", "method"],
+        "additionalProperties": false
+      },
+      "TeamProvider": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string"
+          },
+          "logo": {
+            "type": "string",
+            "pattern": "^data:image\\/(svg\\+xml|png);base64,[A-Za-z0-9+/]+={0,2}$",
+            "maxLength": 16000
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "gtm",
+                "seo",
+                "web",
+                "crypto",
+                "prediction-markets",
+                "stocks",
+                "economy",
+                "papers",
+                "social",
+                "cloud",
+                "weather",
+                "ecommerce",
+                "code",
+                "monitoring",
+                "ads",
+                "analytics",
+                "payments",
+                "messaging",
+                "content",
+                "productivity",
+                "support"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "asks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "kind": {
+            "$ref": "#/components/schemas/ProviderKind"
+          },
+          "custom": {
+            "type": "boolean"
+          },
+          "connection": {
+            "$ref": "#/components/schemas/ProviderConnection"
+          },
+          "state": {
+            "$ref": "#/components/schemas/ProviderState"
+          },
+          "registration": {
+            "$ref": "#/components/schemas/ProviderRegistration"
+          }
+        },
+        "required": ["name", "title", "kind", "custom", "connection", "state"],
+        "additionalProperties": false
+      },
+      "ProviderRegistration": {
+        "type": "object",
+        "properties": {
+          "base_url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "inject": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Injection"
+            }
+          },
+          "created_by": {
+            "$ref": "#/components/schemas/KeyCreator"
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CustomOperation"
+            }
+          },
+          "operations_imported_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "base_url",
+          "fields",
+          "inject",
+          "created_by",
+          "created_at",
+          "operations",
+          "operations_imported_at"
+        ],
+        "additionalProperties": false
+      },
+      "ProviderConnection": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "state": {
+                "type": "string",
+                "enum": ["none"]
+              }
+            },
+            "required": ["state"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "state": {
+                "type": "string",
+                "enum": ["active", "needs_authorization"]
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": ["state", "id", "name"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "ProviderKind": {
+        "type": "string",
+        "enum": ["data", "app"],
+        "description": "`data`: the world's data, which the team's own key only pays for or opens, so one provider can stand for another; capabilities are served by these. `app`: the team's own thing at an app, such as its repositories or deployments, which only the team's own account reaches and can change."
+      },
+      "CustomProviderBody": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "base_url": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 32
+            },
+            "maxItems": 8
+          },
+          "inject": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Injection"
+            },
+            "minItems": 1,
+            "maxItems": 8
+          }
+        },
+        "required": ["name", "base_url", "inject"],
+        "additionalProperties": false
+      },
+      "ProviderList": {
+        "type": "object",
+        "properties": {
+          "providers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TeamProvider"
+            }
+          }
+        },
+        "required": ["providers"],
+        "additionalProperties": false
+      },
+      "Team": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["id", "name", "role", "created_at"],
+        "additionalProperties": false
+      },
+      "Role": {
+        "type": "string",
+        "enum": ["owner", "member"],
+        "description": "An owner manages the team's members and invitations; a member sees them."
+      },
+      "InvitationOffer": {
+        "type": "object",
+        "properties": {
+          "team": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": ["id", "name"],
+            "additionalProperties": false
+          },
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          },
+          "inviter": {
+            "$ref": "#/components/schemas/InvitationInviter"
+          },
+          "expires_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["team", "role", "inviter", "expires_at"],
+        "additionalProperties": false
+      },
+      "InvitationInviter": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          }
+        },
+        "required": ["id", "name", "email"],
+        "additionalProperties": false
+      },
+      "InvitationPreview": {
+        "type": "object",
+        "properties": {
+          "team": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": ["name"],
+            "additionalProperties": false
+          },
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          },
+          "expires_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["team", "role", "expires_at"],
+        "additionalProperties": false
+      },
+      "UserInvitationList": {
+        "type": "object",
+        "properties": {
+          "invitations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UserInvitation"
+            }
+          }
+        },
+        "required": ["invitations"],
+        "additionalProperties": false
+      },
+      "UserInvitation": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "team": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": ["id", "name"],
+            "additionalProperties": false
+          },
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          },
+          "inviter": {
+            "$ref": "#/components/schemas/InvitationInviter"
+          },
+          "expires_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "team",
+          "role",
+          "inviter",
+          "expires_at",
+          "created_at"
+        ],
+        "additionalProperties": false
+      },
+      "MailFailure": {
+        "type": "object",
+        "properties": {
+          "error": {
+            "type": "string",
+            "enum": ["mail_delivery_failed"]
+          },
+          "invitation": {
+            "$ref": "#/components/schemas/Invitation"
+          }
+        },
+        "required": ["error", "invitation"],
+        "additionalProperties": false
+      },
+      "Invitation": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "email": {
+            "type": "string"
+          },
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          },
+          "status": {
+            "type": "string"
+          },
+          "inviter": {
+            "$ref": "#/components/schemas/InvitationInviter"
+          },
+          "expires_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "email",
+          "role",
+          "status",
+          "inviter",
+          "expires_at",
+          "created_at"
+        ],
+        "additionalProperties": false
+      },
+      "CreatedInvitation": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "email": {
+            "type": "string"
+          },
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          },
+          "status": {
+            "type": "string"
+          },
+          "inviter": {
+            "$ref": "#/components/schemas/InvitationInviter"
+          },
+          "expires_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mail_delivery": {
+            "type": "string",
+            "enum": ["sent", "disabled"]
+          }
+        },
+        "required": [
+          "id",
+          "email",
+          "role",
+          "status",
+          "inviter",
+          "expires_at",
+          "created_at",
+          "mail_delivery"
+        ],
+        "additionalProperties": false
+      },
+      "InviteBody": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "maxLength": 254
+          },
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          },
+          "resend": {
+            "type": "boolean"
+          }
+        },
+        "required": ["email", "role"],
+        "additionalProperties": false
+      },
+      "InvitationList": {
+        "type": "object",
+        "properties": {
+          "invitations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Invitation"
+            }
+          }
+        },
+        "required": ["invitations"],
+        "additionalProperties": false
+      },
+      "Member": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "user": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string"
+              },
+              "email": {
+                "type": "string"
+              },
+              "image": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": ["id", "name", "email", "image"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["id", "role", "created_at", "user"],
+        "additionalProperties": false
+      },
+      "RoleBody": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "$ref": "#/components/schemas/Role"
+          }
+        },
+        "required": ["role"],
+        "additionalProperties": false
+      },
+      "MemberList": {
+        "type": "object",
+        "properties": {
+          "members": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Member"
+            }
+          }
+        },
+        "required": ["members"],
+        "additionalProperties": false
+      },
+      "TeamOAuthApp": {
+        "type": "object",
+        "properties": {
+          "app": {
+            "type": "string",
+            "minLength": 1
+          },
+          "configured": {
+            "type": "boolean"
+          },
+          "client_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "redirect_uri": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["app", "configured", "client_id", "redirect_uri"],
+        "additionalProperties": false
+      },
+      "TeamOAuthAppBody": {
+        "type": "object",
+        "properties": {
+          "client_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256
+          },
+          "client_secret": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "required": ["client_id", "client_secret"],
+        "additionalProperties": false
+      },
+      "ConnectionApproval": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["connected"]
+              },
+              "team": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                },
+                "required": ["id", "name"],
+                "additionalProperties": false
+              },
+              "provider": {
+                "$ref": "#/components/schemas/ConnectableProvider"
+              },
+              "connection": {
+                "$ref": "#/components/schemas/Connection"
+              }
+            },
+            "required": ["kind", "team", "provider", "connection"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["denied"]
+              },
+              "team": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                },
+                "required": ["id", "name"],
+                "additionalProperties": false
+              },
+              "provider": {
+                "$ref": "#/components/schemas/ConnectableProvider"
+              },
+              "link_url": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["kind", "team", "provider", "link_url"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["missing_scopes"]
+              },
+              "team": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                },
+                "required": ["id", "name"],
+                "additionalProperties": false
+              },
+              "provider": {
+                "$ref": "#/components/schemas/ConnectableProvider"
+              },
+              "link_url": {
+                "type": "string",
+                "minLength": 1
+              },
+              "missing": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": ["kind", "team", "provider", "link_url", "missing"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["different_account"]
+              },
+              "team": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                },
+                "required": ["id", "name"],
+                "additionalProperties": false
+              },
+              "provider": {
+                "$ref": "#/components/schemas/ConnectableProvider"
+              },
+              "link_url": {
+                "type": "string",
+                "minLength": 1
+              },
+              "approved": {
+                "type": "string"
+              },
+              "expected": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "kind",
+              "team",
+              "provider",
+              "link_url",
+              "approved",
+              "expected"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["failed"]
+              },
+              "team": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name": {
+                    "type": "string"
+                  }
+                },
+                "required": ["id", "name"],
+                "additionalProperties": false
+              },
+              "provider": {
+                "$ref": "#/components/schemas/ConnectableProvider"
+              },
+              "link_url": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["kind", "team", "provider", "link_url"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "ConnectableProvider": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["api_key", "oauth"]
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AuthField"
+            }
+          },
+          "supports_oauth": {
+            "type": "boolean"
+          },
+          "supports_api_key": {
+            "type": "boolean"
+          },
+          "oauth_app": {
+            "type": "object",
+            "properties": {
+              "app": {
+                "type": "string",
+                "minLength": 1
+              },
+              "ownership": {
+                "type": "string",
+                "enum": ["deployment", "team"]
+              }
+            },
+            "required": ["app", "ownership"],
+            "additionalProperties": false
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "gtm",
+                "seo",
+                "web",
+                "crypto",
+                "prediction-markets",
+                "stocks",
+                "economy",
+                "papers",
+                "social",
+                "cloud",
+                "weather",
+                "ecommerce",
+                "code",
+                "monitoring",
+                "ads",
+                "analytics",
+                "payments",
+                "messaging",
+                "content",
+                "productivity",
+                "support"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "logo": {
+            "type": "string",
+            "pattern": "^data:image\\/(svg\\+xml|png);base64,[A-Za-z0-9+/]+={0,2}$",
+            "maxLength": 16000
+          },
+          "key_source": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "minLength": 1
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": ["url", "steps"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["name", "title", "kind", "fields"],
+        "additionalProperties": false
+      },
+      "AuthField": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "secret": {
+            "type": "boolean"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "placeholder": {
+            "type": "string"
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AuthFieldOption"
+            },
+            "minItems": 1
+          }
+        },
+        "required": ["name", "secret"],
+        "additionalProperties": false
+      },
+      "AuthFieldOption": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["value", "label"],
+        "additionalProperties": false
+      },
+      "Connection": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["api_key", "oauth"]
+          },
+          "account": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "subject": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "avatar": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": ["subject", "label"],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scopes": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": ["active"]
+                  }
+                },
+                "required": ["kind"],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": ["needs_authorization"]
+                  },
+                  "reason": {
+                    "type": "string",
+                    "enum": [
+                      "credential_refused",
+                      "authorization_revoked",
+                      "missing_scopes"
+                    ]
+                  }
+                },
+                "required": ["kind", "reason"],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "is_default": {
+            "type": "boolean"
+          },
+          "expires_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_by": {
+            "type": "string"
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "provider",
+          "name",
+          "kind",
+          "account",
+          "scopes",
+          "state",
+          "is_default",
+          "expires_at",
+          "created_by",
+          "created_at"
+        ],
+        "additionalProperties": false
+      },
+      "ApprovalAnswer": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "state": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              },
+              "code": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              }
+            },
+            "required": ["state", "code"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "state": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              },
+              "error": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256
+              }
+            },
+            "required": ["state", "error"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "OpenedApproval": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["url"],
+        "additionalProperties": false
+      },
+      "ApiKeyBody": {
+        "type": "object",
+        "properties": {
+          "secret": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "maxLength": 8192
+            }
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          }
+        },
+        "required": ["secret"],
+        "additionalProperties": false
+      },
+      "ConnectionLinkPage": {
+        "type": "object",
+        "properties": {
+          "team": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": ["id", "name"],
+            "additionalProperties": false
+          },
+          "provider": {
+            "$ref": "#/components/schemas/ConnectableProvider"
+          },
+          "expires_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "repairs": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "wanted": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "shared_with_team": {
+            "type": "boolean",
+            "enum": [true]
+          },
+          "oauth_app": {
+            "$ref": "#/components/schemas/TeamOAuthApp"
+          }
+        },
+        "required": [
+          "team",
+          "provider",
+          "expires_at",
+          "repairs",
+          "wanted",
+          "shared_with_team"
+        ],
+        "additionalProperties": false
+      },
+      "OpenedLink": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expires_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["url", "provider", "expires_at"],
+        "additionalProperties": false
+      },
+      "ConnectionLinkBody": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "repairs": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          }
+        },
+        "required": ["provider"],
+        "additionalProperties": false
+      },
+      "ConnectionChange": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              }
+            },
+            "required": ["name"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "default": {
+                "type": "boolean",
+                "enum": [true]
+              }
+            },
+            "required": ["default"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "ConnectionList": {
+        "type": "object",
+        "properties": {
+          "connections": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Connection"
+            }
+          }
+        },
+        "required": ["connections"],
+        "additionalProperties": false
+      },
+      "ConnectableProviderList": {
+        "type": "object",
+        "properties": {
+          "providers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ConnectableProvider"
+            }
+          }
+        },
+        "required": ["providers"],
+        "additionalProperties": false
+      },
+      "CallDetail": {
+        "type": "object",
+        "properties": {
+          "result": {
+            "$ref": "#/components/schemas/CallResult"
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "finished_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "caller": {
+            "$ref": "#/components/schemas/CallCaller"
+          }
+        },
+        "required": ["result", "created_at", "caller"],
+        "additionalProperties": false
+      },
+      "CallCaller": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["key"]
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "revoked": {
+                "type": "boolean"
+              }
+            },
+            "required": ["kind", "id", "name", "revoked"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["grant"]
+              },
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "client": {
+                "type": "string"
+              },
+              "person": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "ended": {
+                "type": "boolean"
+              }
+            },
+            "required": ["kind", "id", "client", "person", "ended"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "CallResult": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/Succeeded"
+          },
+          {
+            "$ref": "#/components/schemas/NoResult"
+          },
+          {
+            "$ref": "#/components/schemas/Pending"
+          },
+          {
+            "$ref": "#/components/schemas/NeedsUserAction"
+          },
+          {
+            "$ref": "#/components/schemas/Failed"
+          }
+        ]
+      },
+      "Failed": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["failed"]
+              },
+              "error": {
+                "$ref": "#/components/schemas/CallError"
+              }
+            },
+            "required": ["call_id", "cost", "capability", "state", "error"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["failed"]
+              },
+              "error": {
+                "$ref": "#/components/schemas/CallError"
+              }
+            },
+            "required": ["call_id", "cost", "request", "state", "error"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "CallError": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "invalid_input",
+              "unknown_operation",
+              "unknown_provider",
+              "provider_rejected",
+              "cost_limit_exceeded",
+              "not_priced",
+              "provider_unavailable",
+              "all_providers_failed",
+              "rate_limited",
+              "idempotency_conflict",
+              "internal_error",
+              "not_permitted",
+              "outcome_unknown",
+              "call_expired"
+            ]
+          },
+          "recovery": {
+            "type": "string",
+            "enum": [
+              "fix_input",
+              "retry",
+              "switch_provider",
+              "ask_human",
+              "check_outcome"
+            ]
+          },
+          "scope": {
+            "type": "string",
+            "enum": ["request", "provider", "duang"]
+          },
+          "charged": {
+            "type": "boolean"
+          },
+          "retry_after_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FieldError"
+            }
+          },
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "did_you_mean": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "provider_status": {
+            "type": "integer",
+            "minimum": 200,
+            "maximum": 599
+          },
+          "provider_response": {}
+        },
+        "required": ["code", "recovery", "scope", "charged"],
+        "additionalProperties": false
+      },
+      "FieldError": {
+        "type": "object",
+        "properties": {
+          "at": {
+            "type": "string",
+            "pattern": "^(?:\\/.*)?$"
+          },
+          "problem": {
+            "type": "string",
+            "minLength": 1
+          },
+          "allowed_values": {
+            "type": "array"
+          }
+        },
+        "required": ["at", "problem"],
+        "additionalProperties": false
+      },
+      "RequestEcho": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https:\\/\\/[^/?#@]+(?:\\/[^?#]*)?$",
+            "description": "No query, fragment or user information is ever echoed."
+          }
+        },
+        "required": ["method", "url"],
+        "additionalProperties": false
+      },
+      "Attempt": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "succeeded",
+              "no_result",
+              "failed",
+              "unknown",
+              "expired",
+              "pending"
+            ]
+          },
+          "charged_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "error": {
+            "type": "string",
+            "enum": [
+              "invalid_input",
+              "unknown_operation",
+              "unknown_provider",
+              "provider_rejected",
+              "cost_limit_exceeded",
+              "not_priced",
+              "provider_unavailable",
+              "all_providers_failed",
+              "rate_limited",
+              "idempotency_conflict",
+              "internal_error",
+              "not_permitted",
+              "outcome_unknown",
+              "call_expired"
+            ],
+            "description": "Why the attempt failed, as an error `code`. A call that ends `all_providers_failed` says here why each provider failed."
+          },
+          "provider_charge": {
+            "type": "object",
+            "properties": {
+              "amount": {
+                "$ref": "#/components/schemas/ProviderAmount"
+              },
+              "unit": {
+                "$ref": "#/components/schemas/ProviderUnit"
+              }
+            },
+            "required": ["amount", "unit"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["provider", "state", "charged_usd"],
+        "additionalProperties": false
+      },
+      "ProviderUnit": {
+        "type": "string",
+        "pattern": "^[a-z][a-z_]*$",
+        "description": "What the provider counts its charge in: `usd`, or its own unit, such as `credits`."
+      },
+      "ProviderAmount": {
+        "type": "string",
+        "pattern": "^(?:0|[1-9][0-9]*)(?:\\.[0-9]*[1-9])?$",
+        "description": "A decimal number, as precise as the provider said it."
+      },
+      "Usd": {
+        "type": "string",
+        "pattern": "^[0-9]+(?:\\.[0-9]{1,6})?$",
+        "description": "USD, at most six decimal places; never a floating-point response amount."
+      },
+      "Cost": {
+        "type": "object",
+        "properties": {
+          "charged_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "balance_usd": {
+            "$ref": "#/components/schemas/Usd_1"
+          },
+          "provider_charges": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProviderCharge"
+            }
+          }
+        },
+        "required": ["charged_usd"],
+        "additionalProperties": false
+      },
+      "ProviderCharge": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "amount": {
+            "$ref": "#/components/schemas/ProviderAmount"
+          },
+          "unit": {
+            "$ref": "#/components/schemas/ProviderUnit"
+          }
+        },
+        "required": ["provider", "amount", "unit"],
+        "additionalProperties": false
+      },
+      "Usd_1": {
+        "type": "string",
+        "pattern": "^[0-9]+(?:\\.[0-9]{1,6})?$",
+        "description": "Omitted on deployments without a wallet."
+      },
+      "Metadata": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "maxProperties": 5,
+        "propertyNames": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]{1,32}$"
+        }
+      },
+      "NeedsUserAction": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["needs_user_action"]
+              },
+              "user_action": {
+                "$ref": "#/components/schemas/UserAction"
+              }
+            },
+            "required": [
+              "call_id",
+              "cost",
+              "capability",
+              "state",
+              "user_action"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["needs_user_action"]
+              },
+              "user_action": {
+                "$ref": "#/components/schemas/UserAction"
+              }
+            },
+            "required": ["call_id", "cost", "request", "state", "user_action"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "UserAction": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["top_up"]
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^(?:https:\\/\\/|http:\\/\\/(?:localhost|127\\.0\\.0\\.1|\\[::1\\])(?::\\d+)?(?:\\/|$))"
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["kind", "url", "expires_at"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["connect_account"]
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^(?:https:\\/\\/|http:\\/\\/(?:localhost|127\\.0\\.0\\.1|\\[::1\\])(?::\\d+)?(?:\\/|$))"
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "connection": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reason": {
+                "type": "string",
+                "enum": [
+                  "credential_refused",
+                  "authorization_revoked",
+                  "missing_scopes",
+                  "expired",
+                  "deleted"
+                ],
+                "description": "Why the team's connected account cannot be used: the provider refused its key (`credential_refused`) or revoked its authorization (`authorization_revoked`), the authorization lacks scopes the call needs (`missing_scopes`), it has expired (`expired`), or it was deleted (`deleted`). Absent when the team has connected no account to the provider."
+              }
+            },
+            "required": ["kind", "url", "expires_at", "provider"],
+            "additionalProperties": false
+          }
+        ],
+        "description": "The call has ended and never resumes. Complete the action and start a new call with a new idempotency key."
+      },
+      "Pending": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/PendingCost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["pending"]
+              },
+              "poll_after_s": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "data": {}
+            },
+            "required": [
+              "call_id",
+              "cost",
+              "capability",
+              "state",
+              "poll_after_s",
+              "expires_at"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/PendingCost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["pending"]
+              },
+              "poll_after_s": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "http": {
+                "$ref": "#/components/schemas/ProviderHttp"
+              },
+              "data": {}
+            },
+            "required": [
+              "call_id",
+              "cost",
+              "request",
+              "state",
+              "poll_after_s",
+              "expires_at"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "ProviderHttp": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "minimum": 200,
+            "maximum": 599
+          },
+          "headers": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          }
+        },
+        "required": ["status", "headers"],
+        "additionalProperties": false
+      },
+      "PendingCost": {
+        "type": "object",
+        "properties": {
+          "charged_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "reserved_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "balance_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "provider_charges": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProviderCharge"
+            }
+          }
+        },
+        "required": ["charged_usd", "reserved_usd"],
+        "additionalProperties": false
+      },
+      "NoResult": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["no_result"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": ["call_id", "cost", "capability", "state", "served_by"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["no_result"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": ["call_id", "cost", "request", "state", "served_by"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "ServedBy": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "credential": {
+                "type": "string",
+                "enum": ["connection"]
+              },
+              "connection": {
+                "type": "string",
+                "minLength": 1
+              },
+              "account": {
+                "type": "string"
+              },
+              "ignored_filters": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": ["provider", "credential", "connection"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "credential": {
+                "type": "string",
+                "enum": ["duang", "anonymous"]
+              },
+              "ignored_filters": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": ["provider", "credential"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "Succeeded": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/CapabilitySucceeded"
+          },
+          {
+            "$ref": "#/components/schemas/CapabilityDownloadSucceeded"
+          },
+          {
+            "$ref": "#/components/schemas/NativeSucceeded"
+          },
+          {
+            "$ref": "#/components/schemas/ExpiredSucceeded"
+          }
+        ]
+      },
+      "ExpiredSucceeded": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["succeeded"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              },
+              "result_expired": {
+                "type": "boolean",
+                "enum": [true]
+              }
+            },
+            "required": [
+              "call_id",
+              "cost",
+              "capability",
+              "state",
+              "served_by",
+              "result_expired"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["succeeded"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              },
+              "result_expired": {
+                "type": "boolean",
+                "enum": [true]
+              }
+            },
+            "required": [
+              "call_id",
+              "cost",
+              "request",
+              "state",
+              "served_by",
+              "result_expired"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "NativeSucceeded": {
+        "type": "object",
+        "properties": {
+          "call_id": {
+            "type": "string",
+            "pattern": "^call_.+$"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/Metadata"
+          },
+          "cost": {
+            "$ref": "#/components/schemas/Cost"
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Attempt"
+            }
+          },
+          "next_step": {
+            "type": "object"
+          },
+          "request": {
+            "$ref": "#/components/schemas/RequestEcho"
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "type": "string",
+            "pattern": "^[^\\s/]+\\/\\S*$"
+          },
+          "state": {
+            "type": "string",
+            "enum": ["succeeded"]
+          },
+          "served_by": {
+            "$ref": "#/components/schemas/ServedBy"
+          },
+          "http": {
+            "$ref": "#/components/schemas/ProviderHttp"
+          },
+          "data": {},
+          "next_page": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PageRequest"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "download": {
+            "$ref": "#/components/schemas/Download"
+          },
+          "truncated": {
+            "type": "object",
+            "properties": {
+              "returned": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "download_url": {
+                "type": "string",
+                "pattern": "^https:\\/\\/"
+              }
+            },
+            "required": ["returned", "total", "download_url"],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "call_id",
+          "cost",
+          "request",
+          "state",
+          "served_by",
+          "http"
+        ],
+        "additionalProperties": false
+      },
+      "Download": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https:\\/\\/"
+          },
+          "expires_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["url", "expires_at"],
+        "additionalProperties": false
+      },
+      "PageRequest": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "type": "string",
+            "enum": ["GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"]
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https:\\/\\/"
+          },
+          "headers": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "body": {}
+        },
+        "required": ["method", "url"],
+        "additionalProperties": false,
+        "description": "A request as a caller sends it in `request`, without a credential."
+      },
+      "CapabilityDownloadSucceeded": {
+        "type": "object",
+        "properties": {
+          "call_id": {
+            "type": "string",
+            "pattern": "^call_.+$"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/Metadata"
+          },
+          "cost": {
+            "$ref": "#/components/schemas/Cost"
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Attempt"
+            }
+          },
+          "next_step": {
+            "type": "object"
+          },
+          "capability": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+          },
+          "state": {
+            "type": "string",
+            "enum": ["succeeded"]
+          },
+          "served_by": {
+            "$ref": "#/components/schemas/ServedBy"
+          },
+          "download": {
+            "$ref": "#/components/schemas/Download"
+          },
+          "output": {},
+          "data": {},
+          "truncated": {
+            "type": "object",
+            "properties": {
+              "returned": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "download_url": {
+                "type": "string",
+                "pattern": "^https:\\/\\/"
+              }
+            },
+            "required": ["returned", "total", "download_url"],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "call_id",
+          "cost",
+          "capability",
+          "state",
+          "served_by",
+          "download"
+        ],
+        "additionalProperties": false
+      },
+      "CapabilitySucceeded": {
+        "type": "object",
+        "properties": {
+          "call_id": {
+            "type": "string",
+            "pattern": "^call_.+$"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/Metadata"
+          },
+          "cost": {
+            "$ref": "#/components/schemas/Cost"
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Attempt"
+            }
+          },
+          "next_step": {
+            "type": "object"
+          },
+          "capability": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+          },
+          "state": {
+            "type": "string",
+            "enum": ["succeeded"]
+          },
+          "served_by": {
+            "$ref": "#/components/schemas/ServedBy"
+          },
+          "output": {},
+          "data": {},
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "For a provider that pages: the `cursor` of the call for the page after this one, or `null` on the last page. Absent when the provider that answered does not page, which says nothing of whether there is more."
+          },
+          "download": {
+            "$ref": "#/components/schemas/Download"
+          },
+          "truncated": {
+            "type": "object",
+            "properties": {
+              "returned": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "download_url": {
+                "type": "string",
+                "pattern": "^https:\\/\\/"
+              }
+            },
+            "required": ["returned", "total", "download_url"],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "call_id",
+          "cost",
+          "capability",
+          "state",
+          "served_by",
+          "output"
+        ],
+        "additionalProperties": false
+      },
+      "CallList": {
+        "type": "object",
+        "properties": {
+          "calls": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CallSummary"
+            }
+          },
+          "next": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": ["calls", "next"],
+        "additionalProperties": false
+      },
+      "CallSummary": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/SucceededSummary"
+          },
+          {
+            "$ref": "#/components/schemas/NoResultSummary"
+          },
+          {
+            "$ref": "#/components/schemas/PendingSummary"
+          },
+          {
+            "$ref": "#/components/schemas/NeedsUserActionSummary"
+          },
+          {
+            "$ref": "#/components/schemas/FailedSummary"
+          }
+        ]
+      },
+      "FailedSummary": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "caller": {
+                "$ref": "#/components/schemas/CallCaller"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["failed"]
+              },
+              "error": {
+                "$ref": "#/components/schemas/CallError"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "caller",
+              "capability",
+              "state",
+              "error"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "caller": {
+                "$ref": "#/components/schemas/CallCaller"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["failed"]
+              },
+              "error": {
+                "$ref": "#/components/schemas/CallError"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "caller",
+              "request",
+              "state",
+              "error"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "NeedsUserActionSummary": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "caller": {
+                "$ref": "#/components/schemas/CallCaller"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["needs_user_action"]
+              },
+              "user_action": {
+                "$ref": "#/components/schemas/UserAction"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "caller",
+              "capability",
+              "state",
+              "user_action"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "caller": {
+                "$ref": "#/components/schemas/CallCaller"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["needs_user_action"]
+              },
+              "user_action": {
+                "$ref": "#/components/schemas/UserAction"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "caller",
+              "request",
+              "state",
+              "user_action"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "PendingSummary": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/PendingCost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "caller": {
+                "$ref": "#/components/schemas/CallCaller"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["pending"]
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "caller",
+              "capability",
+              "state",
+              "expires_at"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/PendingCost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "caller": {
+                "$ref": "#/components/schemas/CallCaller"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["pending"]
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "caller",
+              "request",
+              "state",
+              "expires_at"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "NoResultSummary": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "caller": {
+                "$ref": "#/components/schemas/CallCaller"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["no_result"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "caller",
+              "capability",
+              "state",
+              "served_by"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "caller": {
+                "$ref": "#/components/schemas/CallCaller"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["no_result"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "caller",
+              "request",
+              "state",
+              "served_by"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "SucceededSummary": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "caller": {
+                "$ref": "#/components/schemas/CallCaller"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["succeeded"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "caller",
+              "capability",
+              "state",
+              "served_by"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "caller": {
+                "$ref": "#/components/schemas/CallCaller"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["succeeded"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "caller",
+              "request",
+              "state",
+              "served_by"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "GrantList": {
+        "type": "object",
+        "properties": {
+          "grants": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Grant"
+            }
+          }
+        },
+        "required": ["grants"],
+        "additionalProperties": false
+      },
+      "Grant": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "client": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": ["id", "name"],
+            "additionalProperties": false
+          },
+          "person": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": ["id", "name"],
+            "additionalProperties": false
+          },
+          "approved_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["id", "client", "person", "approved_at"],
+        "additionalProperties": false
+      },
+      "Key": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["team", "device"]
+          },
+          "start": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "last_used_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_by": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/KeyCreator"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "start",
+          "created_at",
+          "last_used_at",
+          "created_by"
+        ],
+        "additionalProperties": false
+      },
+      "NameBody": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "One line of text that is not blank, which is trimmed. A team's is at most 100 characters and a key's at most 32."
+          }
+        },
+        "required": ["name"],
+        "additionalProperties": false
+      },
+      "CreatedKey": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["team", "device"]
+          },
+          "start": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_at": {
+            "type": "string",
+            "minLength": 1
+          },
+          "last_used_at": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_by": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/KeyCreator"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "key": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "start",
+          "created_at",
+          "last_used_at",
+          "created_by",
+          "key"
+        ],
+        "additionalProperties": false
+      },
+      "KeyList": {
+        "type": "object",
+        "properties": {
+          "keys": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Key"
+            }
+          }
+        },
+        "required": ["keys"],
+        "additionalProperties": false
+      },
+      "TeamList": {
+        "type": "object",
+        "properties": {
+          "teams": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Team"
+            }
+          }
+        },
+        "required": ["teams"],
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {}
+  },
+  "security": [],
+  "tags": [
+    {
+      "name": "teams"
+    },
+    {
+      "name": "calls"
+    },
+    {
+      "name": "connections"
+    },
+    {
+      "name": "members"
+    },
+    {
+      "name": "catalog"
+    }
+  ]
+}

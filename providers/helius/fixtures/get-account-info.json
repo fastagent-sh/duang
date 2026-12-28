@@ -1,0 +1,57 @@
+{
+  "operation": "POST mainnet.helius-rpc.com/:getAccountInfo",
+  "recorded_at": "2026-11-17T01:52:25.374Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getAccountInfo",
+      "params": [
+        "83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri",
+        {
+          "encoding": "jsonParsed"
+        }
+      ]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://mainnet.helius-rpc.com/",
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getAccountInfo",
+      "params": [
+        "83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri",
+        {
+          "encoding": "jsonParsed"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "result": {
+        "context": {
+          "slot": 470356162,
+          "apiVersion": "4.3.0-alpha.2"
+        },
+        "value": {
+          "lamports": 1000000,
+          "data": ["", "base64"],
+          "owner": "11111111111111111111111111111111",
+          "executable": false,
+          "rentEpoch": 18446744073709552000,
+          "space": 0
+        }
+      },
+      "id": 1
+    }
+  }
+}

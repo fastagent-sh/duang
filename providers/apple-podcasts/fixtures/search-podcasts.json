@@ -1,0 +1,123 @@
+{
+  "operation": "GET itunes.apple.com/search",
+  "recorded_at": "2026-12-07T10:52:31.914Z",
+  "input": {
+    "query": {
+      "media": "podcast",
+      "entity": "podcast",
+      "term": "ai",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://itunes.apple.com/search?media=podcast&entity=podcast&term=ai&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "resultCount": 3,
+      "results": [
+        {
+          "wrapperType": "track",
+          "kind": "podcast",
+          "collectionId": 1722322123,
+          "trackId": 1722322123,
+          "artistName": "Sample text 136",
+          "collectionName": "Sample text 137",
+          "trackName": "Sample text 137",
+          "collectionCensoredName": "Sample text 137",
+          "trackCensoredName": "Sample text 137",
+          "collectionViewUrl": "https://podcasts.apple.com/us/sample138/sample00000000000139/sample000140",
+          "feedUrl": "https://example.com/141",
+          "trackViewUrl": "https://podcasts.apple.com/us/sample138/sample00000000000139/sample000140",
+          "artworkUrl30": "https://media.example.com/142.jpg",
+          "artworkUrl60": "https://media.example.com/143.jpg",
+          "artworkUrl100": "https://media.example.com/144.jpg",
+          "collectionPrice": 0,
+          "trackPrice": 0,
+          "collectionHdPrice": 0,
+          "releaseDate": "2026-12-05T04:00:00Z",
+          "collectionExplicitness": "Sample text 145",
+          "trackExplicitness": "Sample text 146",
+          "trackCount": 750,
+          "trackTimeMillis": 1648,
+          "country": "USA",
+          "currency": "USD",
+          "primaryGenreName": "Sample text 147",
+          "contentAdvisoryRating": "Sample text 148",
+          "artworkUrl600": "https://media.example.com/149.jpg",
+          "genreIds": ["1528", "26", "1489"],
+          "genres": ["Sample text 147", "Sample text 150", "Sample text 151"]
+        },
+        {
+          "wrapperType": "track",
+          "kind": "podcast",
+          "collectionId": 1741574582,
+          "trackId": 1741574582,
+          "artistName": "TED",
+          "collectionName": "Sample text 152",
+          "trackName": "Sample text 152",
+          "collectionCensoredName": "Sample text 152",
+          "trackCensoredName": "Sample text 152",
+          "collectionViewUrl": "https://podcasts.apple.com/us/sample138/sample000000153/sample000154",
+          "feedUrl": "https://example.com/155",
+          "trackViewUrl": "https://podcasts.apple.com/us/sample138/sample000000153/sample000154",
+          "artworkUrl30": "https://media.example.com/156.jpg",
+          "artworkUrl60": "https://media.example.com/157.jpg",
+          "artworkUrl100": "https://media.example.com/158.jpg",
+          "collectionPrice": 0,
+          "trackPrice": 0,
+          "collectionHdPrice": 0,
+          "releaseDate": "2026-11-03T05:00:00Z",
+          "collectionExplicitness": "Sample text 145",
+          "trackExplicitness": "Sample text 146",
+          "trackCount": 39,
+          "trackTimeMillis": 1937,
+          "country": "USA",
+          "currency": "USD",
+          "primaryGenreName": "Sample text 159",
+          "contentAdvisoryRating": "Sample text 148",
+          "artworkUrl600": "https://media.example.com/160.jpg",
+          "genreIds": ["1318", "26"],
+          "genres": ["Sample text 159", "Sample text 150"]
+        },
+        {
+          "wrapperType": "track",
+          "kind": "podcast",
+          "collectionId": 1680633614,
+          "trackId": 1680633614,
+          "artistName": "Sample text 161",
+          "collectionName": "Sample text 162",
+          "trackName": "Sample text 162",
+          "collectionCensoredName": "Sample text 162",
+          "trackCensoredName": "Sample text 162",
+          "collectionViewUrl": "https://podcasts.apple.com/us/sample138/sample00000000000000000000000000000000000000163/sample000164",
+          "feedUrl": "https://example.com/165",
+          "trackViewUrl": "https://podcasts.apple.com/us/sample138/sample00000000000000000000000000000000000000163/sample000164",
+          "artworkUrl30": "https://media.example.com/166.jpg",
+          "artworkUrl60": "https://media.example.com/167.jpg",
+          "artworkUrl100": "https://media.example.com/168.jpg",
+          "collectionPrice": 0,
+          "trackPrice": 0,
+          "collectionHdPrice": 0,
+          "releaseDate": "2026-12-06T14:23:00Z",
+          "collectionExplicitness": "Sample text 145",
+          "trackExplicitness": "Sample text 146",
+          "trackCount": 1159,
+          "trackTimeMillis": 1508,
+          "country": "USA",
+          "currency": "USD",
+          "primaryGenreName": "Sample text 159",
+          "contentAdvisoryRating": "Sample text 148",
+          "artworkUrl600": "https://media.example.com/169.jpg",
+          "genreIds": ["1318", "26"],
+          "genres": ["Sample text 159", "Sample text 150"]
+        }
+      ]
+    }
+  }
+}

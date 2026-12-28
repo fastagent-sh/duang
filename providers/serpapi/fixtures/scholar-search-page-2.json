@@ -1,0 +1,177 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_scholar",
+  "recorded_at": "2026-11-09T01:24:55.094Z",
+  "cut_from": {
+    "organic_results": 10
+  },
+  "input": {
+    "query": {
+      "q": "coffee",
+      "start": 10
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_scholar&q=coffee&start=10"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af120d1b747aac611db1c3d",
+        "status": "Success",
+        "json_endpoint": "https://example.com/11548",
+        "markdown_endpoint": "https://example.com/11549",
+        "created_at": "Sample text 11550",
+        "processed_at": "Sample text 11550",
+        "google_scholar_url": "https://scholar.google.com/sample11551?q=sample1570",
+        "raw_html_file": "https://example.com/11552",
+        "total_time_taken": 0.77
+      },
+      "search_parameters": {
+        "engine": "Sample text 11553",
+        "q": "Sample text 1568",
+        "hl": "Sample text 4177",
+        "start": 10
+      },
+      "search_information": {
+        "organic_results_state": "Results for exact spelling",
+        "total_results": 4610000,
+        "page_number": 2,
+        "time_taken_displayed": 0.11,
+        "query_displayed": "Sample text 1568"
+      },
+      "organic_results": [
+        {
+          "position": 1,
+          "title": "Sample text 11554",
+          "result_id": "Ang0MOfBmAUJ",
+          "type": "Book",
+          "link": "https://books.google.com/sample11555?id=sample011556",
+          "snippet": "Sample text 11557",
+          "publication_info": {
+            "summary": "Sample text 11558",
+            "authors": [
+              {
+                "name": "Sample text 11559"
+              }
+            ]
+          },
+          "inline_links": {
+            "serpapi_cite_link": "https://example.com/11560",
+            "cited_by": {
+              "total": 486,
+              "link": "https://scholar.google.com/sample11551",
+              "cites_id": "403285365340010498",
+              "serpapi_scholar_link": "https://example.com/11561"
+            },
+            "related_pages_link": "https://scholar.google.com/sample11551?q=sample0000000000000000000000000000011562",
+            "serpapi_related_pages_link": "https://example.com/11563",
+            "versions": {
+              "total": 5,
+              "link": "https://scholar.google.com/sample11551",
+              "cluster_id": "403285365340010498",
+              "serpapi_scholar_link": "https://example.com/11564"
+            }
+          }
+        },
+        {
+          "position": 2,
+          "title": "Sample text 11565",
+          "result_id": "ORYR1qBPK_cJ",
+          "link": "https://example.com/11566",
+          "snippet": "Sample text 11567",
+          "publication_info": {
+            "summary": "Sample text 11568",
+            "authors": [
+              {
+                "name": "Sample text 11569"
+              }
+            ]
+          },
+          "inline_links": {
+            "serpapi_cite_link": "https://example.com/11570",
+            "cited_by": {
+              "total": 176,
+              "link": "https://scholar.google.com/sample11551",
+              "cites_id": "17810416703571564089",
+              "serpapi_scholar_link": "https://example.com/11571"
+            },
+            "related_pages_link": "https://scholar.google.com/sample11551?q=sample0000000000000000000000000000011572",
+            "serpapi_related_pages_link": "https://example.com/11573"
+          }
+        },
+        {
+          "position": 3,
+          "title": "Sample text 11574",
+          "result_id": "ga8N6k8SrKIJ",
+          "type": "Book",
+          "link": "https://example.com/11575",
+          "snippet": "Sample text 11576",
+          "publication_info": {
+            "summary": "Sample text 11577",
+            "authors": [
+              {
+                "name": "Sample text 11578"
+              }
+            ]
+          },
+          "inline_links": {
+            "serpapi_cite_link": "https://example.com/11579",
+            "cited_by": {
+              "total": 137,
+              "link": "https://scholar.google.com/sample11551",
+              "cites_id": "11721764064577040257",
+              "serpapi_scholar_link": "https://example.com/11580"
+            },
+            "related_pages_link": "https://scholar.google.com/sample11551?q=sample0000000000000000000000000000011581",
+            "serpapi_related_pages_link": "https://example.com/11582",
+            "versions": {
+              "total": 3,
+              "link": "https://scholar.google.com/sample11551",
+              "cluster_id": "11721764064577040257",
+              "serpapi_scholar_link": "https://example.com/11583"
+            }
+          }
+        }
+      ],
+      "pagination": {
+        "current": 2,
+        "previous": "https://scholar.google.com/sample11551?q=sample1570",
+        "next": "https://scholar.google.com/sample11551?q=sample1570",
+        "other_pages": {
+          "1": "https://scholar.google.com/sample11551?q=sample1570",
+          "3": "https://scholar.google.com/sample11551?q=sample1570",
+          "4": "https://scholar.google.com/sample11551?q=sample1570",
+          "5": "https://scholar.google.com/sample11551?q=sample1570",
+          "6": "https://scholar.google.com/sample11551?q=sample1570",
+          "7": "https://scholar.google.com/sample11551?q=sample1570",
+          "8": "https://scholar.google.com/sample11551?q=sample1570",
+          "9": "https://scholar.google.com/sample11551?q=sample1570",
+          "10": "https://scholar.google.com/sample11551?q=sample1570"
+        }
+      },
+      "serpapi_pagination": {
+        "current": 2,
+        "previous_link": "https://example.com/11584",
+        "previous": "https://example.com/11584",
+        "next_link": "https://example.com/11585",
+        "next": "https://example.com/11585",
+        "other_pages": {
+          "1": "https://example.com/11584",
+          "3": "https://example.com/11585",
+          "4": "https://example.com/11586",
+          "5": "https://example.com/11587",
+          "6": "https://example.com/11588",
+          "7": "https://example.com/11589",
+          "8": "https://example.com/11590",
+          "9": "https://example.com/11591",
+          "10": "https://example.com/11592"
+        }
+      }
+    }
+  }
+}

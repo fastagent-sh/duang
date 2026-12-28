@@ -1,0 +1,27 @@
+{
+  "operation": "POST app.findymail.com/api/verify",
+  "recorded_at": "2026-11-06T10:51:05.154Z",
+  "input": {
+    "body": {
+      "email": "jane.doe@example.com"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://app.findymail.com/api/verify",
+    "body": {
+      "email": "jane.doe@example.com"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "email": "jane.doe@example.com",
+      "verified": true,
+      "provider": "Sample text 196"
+    }
+  }
+}

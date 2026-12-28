@@ -1,0 +1,52 @@
+{
+  "operation": "POST api.firecrawl.dev/v2/search",
+  "recorded_at": "2026-11-16T16:26:31.614Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "open source web scraping tools",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/search",
+    "body": {
+      "query": "open source web scraping tools",
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "web": [
+          {
+            "url": "https://example.com/1938",
+            "title": "Sample text 1939",
+            "description": "Sample text 1940",
+            "position": 1
+          },
+          {
+            "url": "https://www.reddit.com/r/sample1941/comments/sample1942/sample000000000000000000000000000000000000001943/",
+            "title": "Sample text 1944",
+            "description": "Sample text 1945",
+            "position": 2
+          },
+          {
+            "url": "https://example.com/1946",
+            "title": "Sample text 1947",
+            "description": "Sample text 1948",
+            "position": 3
+          }
+        ]
+      },
+      "creditsUsed": 2,
+      "id": "01a1e52e-776e-73c8-9ccb-1ceb9d47b04f"
+    }
+  }
+}

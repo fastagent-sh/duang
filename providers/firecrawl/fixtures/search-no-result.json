@@ -1,0 +1,33 @@
+{
+  "operation": "POST api.firecrawl.dev/v2/search",
+  "recorded_at": "2026-11-16T16:26:39.886Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "\"zxqvbnm kjhgfdsa qwpoeiru 7391846205\"",
+      "includeDomains": ["this-domain-has-no-pages-0000.invalid"]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/search",
+    "body": {
+      "query": "\"zxqvbnm kjhgfdsa qwpoeiru 7391846205\"",
+      "includeDomains": ["this-domain-has-no-pages-0000.invalid"]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "web": []
+      },
+      "creditsUsed": 0,
+      "id": "01a1e52e-9d27-775d-b9ed-795816d42825"
+    }
+  }
+}

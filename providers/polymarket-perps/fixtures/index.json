@@ -1,0 +1,26 @@
+{
+  "operation": "GET api.perpetuals.polymarket.com/v1/info/index",
+  "recorded_at": "2026-11-12T06:18:54.135Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "asset": "SP500"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.perpetuals.polymarket.com/v1/info/index?asset=SP500"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "asset": "Sample text 7371",
+      "index_price": "7587.4",
+      "constituents": [],
+      "ts": 1794464333738
+    }
+  }
+}

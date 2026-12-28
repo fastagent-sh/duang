@@ -1,0 +1,32 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/location/clean",
+  "recorded_at": "2026-11-17T02:50:15.896Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "location": "sf, ca"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/location/clean?location=sf%2C+ca"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "status": 200,
+      "name": "Sample text 7134",
+      "locality": null,
+      "region": "Sample text 7050",
+      "metro": null,
+      "subregion": null,
+      "country": "united states",
+      "continent": "Sample text 7052",
+      "type": "region",
+      "geo": null
+    }
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "operation": "GET api.vaquill.ai/api/v1/us/statutes/resolve",
+  "recorded_at": "2026-11-20T06:32:53.619Z",
+  "input": {
+    "query": {
+      "cite": "42 U.S.C. 1983"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.vaquill.ai/api/v1/us/statutes/resolve?cite=42+U.S.C.+1983"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "resolved": true,
+      "inputCitation": "Sample text 16170",
+      "section": {
+        "actId": "USC_T42_C21_S1983",
+        "citation": "Sample text 16171",
+        "citationShort": "Sample text 16172",
+        "title": "Sample text 16173",
+        "corpusType": "USC",
+        "state": "federal",
+        "source": null,
+        "year": 2026,
+        "relevanceScore": null,
+        "excerpt": "Sample text 16174",
+        "body": null,
+        "titleNumber": "42",
+        "titleName": "Sample text 16175",
+        "chapter": "21",
+        "chapterName": "Sample text 16176",
+        "sectionNumber": "1983",
+        "sectionTitle": "Sample text 16173",
+        "displayPath": "Sample text 16177",
+        "breadcrumb": [
+          {
+            "type": "title",
+            "num": "42",
+            "label": "Sample text 1666",
+            "name": "Sample text 16175"
+          },
+          {
+            "type": "chapter",
+            "num": "21",
+            "label": "Sample text 16178",
+            "name": "Sample text 16176"
+          },
+          {
+            "type": "subchapter",
+            "num": "Sample text 16179",
+            "label": "Sample text 16180",
+            "name": "Sample text 16181"
+          }
+        ],
+        "parent": {
+          "corpusType": "USC",
+          "titleNumber": 42,
+          "chapter": "21"
+        },
+        "subchapter": "Sample text 16179",
+        "subchapterName": "Sample text 16181",
+        "part": null,
+        "partName": null,
+        "subpart": null,
+        "subpartName": null,
+        "popularName": "Sample text 16182",
+        "actStatus": "in_force",
+        "goodLawStatus": "good_law",
+        "goodLawBasis": "Sample text 16183",
+        "currencyNote": null,
+        "issueDate": null,
+        "crossReferencesUsc": ["8:43", "Sample text 16184"],
+        "sourceCredit": "Sample text 16185",
+        "amendmentYears": [1996, 1979],
+        "lastAmendedYear": 1996,
+        "amendmentsCount": 2,
+        "currentThrough": "2026-11-10",
+        "effectiveDate": "1979-12-29",
+        "historyEffectiveDate": null,
+        "history": "Sample text 16186",
+        "publicLaws": ["Sample text 16187", "Sample text 16188"],
+        "htmlUrl": null,
+        "pdfUrl": null,
+        "xmlUrl": null,
+        "textUrl": "https://example.com/16189",
+        "stateHtmlUrl": null,
+        "wordCount": 339,
+        "originalEnactmentDate": "1979-12-29",
+        "originalEnactmentDateRaw": "Sample text 16190",
+        "publisherKey": "420000000198300000000000000000000",
+        "matchSegment": null,
+        "matchNoteYear": null,
+        "displayLabel": "Sample text 16172",
+        "publicLawCites": [
+          {
+            "type": "revised_statutes",
+            "section": "1979",
+            "display": "Sample text 16191"
+          },
+          {
+            "type": "public_law",
+            "congress": 96,
+            "law": 170,
+            "displayId": "Sample text 16188",
+            "date": "1979-12-29",
+            "statVolume": 93,
+            "statPage": 1284,
+            "statAtLarge": "Sample text 16192",
+            "section": "1",
+            "display": "Sample text 16193"
+          },
+          {
+            "type": "public_law",
+            "congress": 104,
+            "law": 317,
+            "displayId": "Sample text 16187",
+            "date": "1996-10-19",
+            "statVolume": 110,
+            "statPage": 3853,
+            "statAtLarge": "Sample text 16194",
+            "titleRoman": "III",
+            "section": "Sample text 16195",
+            "display": "Sample text 16196"
+          }
+        ],
+        "externalUrl": "https://example.com/16197",
+        "sourceUrl": "https://example.com/16197",
+        "sourceUrlNote": null
+      },
+      "subsection": null,
+      "citationOutsideFilters": null,
+      "processingTimeMs": 948.4,
+      "creditsConsumed": 2
+    }
+  }
+}

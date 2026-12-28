@@ -1,0 +1,45 @@
+{
+  "operation": "POST api.jina.ai/v1/rerank",
+  "recorded_at": "2026-12-07T06:22:44.594Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "model": "jina-reranker-v3",
+      "query": "How to reset a password",
+      "documents": ["Reset your password in settings.", "Our pricing plans."],
+      "top_n": 1
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.jina.ai/v1/rerank",
+    "body": {
+      "model": "jina-reranker-v3",
+      "query": "How to reset a password",
+      "documents": ["Reset your password in settings.", "Our pricing plans."],
+      "top_n": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "model": "Sample text 2243",
+      "object": "list",
+      "usage": {
+        "total_tokens": 180
+      },
+      "results": [
+        {
+          "index": 0,
+          "relevance_score": 0.21961697,
+          "document": {
+            "text": "Sample text 2244"
+          }
+        }
+      ]
+    }
+  }
+}

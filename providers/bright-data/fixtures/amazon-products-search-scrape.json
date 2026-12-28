@@ -1,0 +1,174 @@
+{
+  "operation": "POST api.brightdata.com/datasets/v3/scrape",
+  "recorded_at": "2026-12-03T08:53:14.588Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "dataset_id": "gd_lwdb4vjm1ehb499uxs",
+      "format": "json"
+    },
+    "body": {
+      "input": [
+        {
+          "keyword": "wireless earbuds",
+          "url": "https://www.amazon.com/",
+          "pages_to_search": 1
+        }
+      ],
+      "limit_per_input": 5
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.brightdata.com/datasets/v3/scrape?dataset_id=gd_lwdb4vjm1ehb499uxs&format=json",
+    "body": {
+      "input": [
+        {
+          "keyword": "wireless earbuds",
+          "url": "https://www.amazon.com/",
+          "pages_to_search": 1
+        }
+      ],
+      "limit_per_input": 5
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "asin": "B0HQ6189YS",
+        "url": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample0259/sample000000260",
+        "name": "Sample text 261",
+        "sponsored": "true",
+        "initial_price": 0,
+        "final_price": 199.99,
+        "currency": "USD",
+        "sold": 0,
+        "rating": 4.9,
+        "num_ratings": 53,
+        "variations": [
+          {
+            "asin": null,
+            "name": "Sample text 262"
+          }
+        ],
+        "badge": null,
+        "business_type": null,
+        "brand": null,
+        "delivery": ["Sample text 263", "Sample text 264"],
+        "keyword": "Sample text 265",
+        "image": "https://media.example.com/266.jpg",
+        "domain": "https://www.amazon.com/",
+        "bought_past_month": 0,
+        "page_number": 1,
+        "rank_on_page": 1,
+        "is_prime": false,
+        "is_subscribe_and_save": false,
+        "is_coupon": false,
+        "sponsored_video": null,
+        "is_banner_product": false,
+        "is_amazon_fresh": false,
+        "total_results": 20000,
+        "timestamp": "2026-12-03T08:53:21.389Z",
+        "input": {
+          "keyword": "Sample text 265",
+          "url": "https://www.amazon.com/",
+          "pages_to_search": 1
+        }
+      },
+      {
+        "asin": "B0BQPNMXQV",
+        "url": "https://www.amazon.com/sample000000000000000000000000267/dp/sample0268/sample000000269",
+        "name": "Sample text 270",
+        "sponsored": "true",
+        "initial_price": 49.95,
+        "final_price": 29.95,
+        "currency": "USD",
+        "sold": 32,
+        "rating": 4.2,
+        "num_ratings": 42,
+        "variations": [
+          {
+            "asin": null,
+            "name": "Sample text 271"
+          }
+        ],
+        "badge": null,
+        "business_type": null,
+        "brand": null,
+        "delivery": ["Sample text 263", "Sample text 264"],
+        "keyword": "Sample text 265",
+        "image": "https://media.example.com/272.jpg",
+        "domain": "https://www.amazon.com/",
+        "bought_past_month": 32,
+        "page_number": 1,
+        "rank_on_page": 2,
+        "is_prime": false,
+        "is_subscribe_and_save": false,
+        "is_coupon": false,
+        "sponsored_video": null,
+        "is_banner_product": false,
+        "is_amazon_fresh": false,
+        "total_results": 20000,
+        "timestamp": "2026-12-03T08:53:21.389Z",
+        "input": {
+          "keyword": "Sample text 265",
+          "url": "https://www.amazon.com/",
+          "pages_to_search": 1
+        }
+      },
+      {
+        "asin": "B0HJBQVNXQ",
+        "url": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample0273/sample0274",
+        "name": "Sample text 275",
+        "sponsored": "false",
+        "initial_price": 0,
+        "final_price": 0,
+        "currency": "USD",
+        "sold": 0,
+        "rating": 4.5,
+        "num_ratings": 818,
+        "variations": [
+          {
+            "asin": "B0HJBQVNXQ",
+            "name": "Sample text 276"
+          },
+          {
+            "asin": "B0HKWGVZKZ",
+            "name": "Sample text 277"
+          },
+          {
+            "asin": "B0H9S627S5",
+            "name": "Sample text 278"
+          }
+        ],
+        "badge": null,
+        "business_type": null,
+        "brand": null,
+        "delivery": null,
+        "keyword": "Sample text 265",
+        "image": "https://media.example.com/279.jpg",
+        "domain": "https://www.amazon.com/",
+        "bought_past_month": 0,
+        "page_number": 1,
+        "rank_on_page": 3,
+        "is_prime": false,
+        "is_subscribe_and_save": false,
+        "is_coupon": false,
+        "sponsored_video": null,
+        "is_banner_product": false,
+        "is_amazon_fresh": false,
+        "total_results": 20000,
+        "timestamp": "2026-12-03T08:53:21.389Z",
+        "input": {
+          "keyword": "Sample text 265",
+          "url": "https://www.amazon.com/",
+          "pages_to_search": 1
+        }
+      }
+    ]
+  }
+}

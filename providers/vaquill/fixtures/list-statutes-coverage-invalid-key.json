@@ -1,0 +1,24 @@
+{
+  "operation": "GET api.vaquill.ai/api/v1/us/statutes/coverage",
+  "recorded_at": "2026-11-20T06:32:46.194Z",
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.vaquill.ai/api/v1/us/statutes/coverage"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "detail": "Invalid or expired API key",
+      "code": "invalid_api_key",
+      "type": "https://example.com/16158",
+      "title": "Sample text 16159",
+      "status": 401,
+      "requestId": "1a9b149a-a144-4405-aa89-8182a79bd585",
+      "retryable": false
+    }
+  }
+}

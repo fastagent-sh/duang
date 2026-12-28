@@ -1,0 +1,70 @@
+{
+  "operation": "GET api.openalex.org/sources",
+  "recorded_at": "2026-11-12T05:54:11.270Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "search": "nature",
+      "per_page": 3,
+      "select": "id,display_name,type,works_count"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/sources?search=nature&per_page=3&select=id%2Cdisplay_name%2Ctype%2Cworks_count"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "meta": {
+        "count": 282,
+        "db_response_time_ms": 47,
+        "page": 1,
+        "per_page": 3,
+        "groups_count": null,
+        "x_query": {
+          "oql": "Sample text 6272",
+          "x_new_oql": "Sample text 6272",
+          "oqo": {
+            "get_rows": "Sample text 6273",
+            "filter_rows": [
+              {
+                "column_id": "text.search",
+                "value": "Sample text 6274",
+                "operator": "Sample text 6242"
+              }
+            ]
+          },
+          "url": "Sample text 6275",
+          "order": "Sample text 6244",
+          "order_default": true
+        },
+        "cost_usd": 0.001
+      },
+      "results": [
+        {
+          "id": "https://openalex.org/S137773608",
+          "display_name": "Sample text 6276",
+          "type": "journal",
+          "works_count": 448690
+        },
+        {
+          "id": "https://openalex.org/S64187185",
+          "display_name": "Sample text 6277",
+          "type": "journal",
+          "works_count": 94109
+        },
+        {
+          "id": "https://openalex.org/S137905309",
+          "display_name": "Sample text 6278",
+          "type": "journal",
+          "works_count": 11876
+        }
+      ],
+      "group_by": []
+    }
+  }
+}

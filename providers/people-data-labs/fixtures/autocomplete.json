@@ -1,0 +1,43 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/autocomplete",
+  "recorded_at": "2026-11-17T02:50:15.327Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "field": "title",
+      "text": "engineer",
+      "size": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/autocomplete?field=title&text=engineer&size=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": [
+        {
+          "name": "Sample text 7040",
+          "count": 1891306,
+          "meta": null
+        },
+        {
+          "name": "Sample text 7041",
+          "count": 1287221,
+          "meta": null
+        },
+        {
+          "name": "Sample text 7042",
+          "count": 839054,
+          "meta": null
+        }
+      ],
+      "fields": ["Sample text 7043", "Sample text 7044"],
+      "status": 200
+    }
+  }
+}

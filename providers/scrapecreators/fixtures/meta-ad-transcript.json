@@ -1,0 +1,30 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/facebook/adLibrary/ad/transcript",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "input": {
+    "query": {
+      "id": "900000000008746"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/facebook/adLibrary/ad/transcript?id=900000000008746",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "ad_id": "900000000008746",
+      "url": "https://www.facebook.com/sample8247/sample8248?id=900000000008746",
+      "transcript": "Sample text 8747",
+      "transcript_available": true,
+      "duration_seconds": 38.912,
+      "duration_minutes": 0.65
+    }
+  }
+}

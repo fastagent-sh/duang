@@ -1,0 +1,69 @@
+{
+  "operation": "POST s.jina.ai/",
+  "recorded_at": "2026-12-07T06:22:36.474Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "q": "jina reader",
+      "num": 3,
+      "site": "github.com",
+      "respondWith": "no-content"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://s.jina.ai/",
+    "body": {
+      "q": "jina reader",
+      "num": 3,
+      "site": "github.com",
+      "respondWith": "no-content"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "code": 200,
+      "status": 20000,
+      "data": [
+        {
+          "title": "Sample text 2249",
+          "url": "https://github.com/sample2250/sample2251",
+          "description": "Sample text 2252",
+          "content": "",
+          "usage": {
+            "tokens": 3334
+          }
+        },
+        {
+          "title": "Sample text 2253",
+          "url": "https://github.com/sample00000000000002254/sample2251",
+          "description": "Sample text 2255",
+          "date": "Sample text 2256",
+          "content": "",
+          "usage": {
+            "tokens": 3334
+          }
+        },
+        {
+          "title": "Sample text 2257",
+          "url": "https://github.com/sample2258/sample00000002259",
+          "description": "Sample text 2260",
+          "date": "Sample text 2261",
+          "content": "",
+          "usage": {
+            "tokens": 3334
+          }
+        }
+      ],
+      "meta": {
+        "usage": {
+          "tokens": 10000
+        }
+      }
+    }
+  }
+}

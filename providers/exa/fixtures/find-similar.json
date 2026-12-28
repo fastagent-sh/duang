@@ -1,0 +1,51 @@
+{
+  "operation": "POST api.exa.ai/findSimilar",
+  "recorded_at": "2026-11-16T15:46:17.508Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://www.anthropic.com",
+      "numResults": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.exa.ai/findSimilar",
+    "body": {
+      "url": "https://www.anthropic.com",
+      "numResults": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "requestId": "3239941de72f13d6d13888086cddf4b5",
+      "results": [
+        {
+          "id": "https://example.com/1811",
+          "title": "Sample text 1812",
+          "url": "https://example.com/1811",
+          "author": null,
+          "score": 0.9121367931365967
+        },
+        {
+          "id": "https://exa.ai/library/organization/bxsfqjvzd99",
+          "title": "Sample text 1813",
+          "url": "https://example.com/1814",
+          "author": null,
+          "score": 0.9113828539848328
+        }
+      ],
+      "costDollars": {
+        "total": 0.004,
+        "search": {
+          "neural": 0.004
+        }
+      },
+      "searchTime": 62.44447200000286
+    }
+  }
+}

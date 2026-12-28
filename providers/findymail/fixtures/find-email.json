@@ -1,0 +1,41 @@
+{
+  "operation": "POST app.findymail.com/api/search/name",
+  "recorded_at": "2026-11-06T10:30:16.421Z",
+  "input": {
+    "body": {
+      "name": "Jane Doe",
+      "domain": "reddit.com"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://app.findymail.com/api/search/name",
+    "body": {
+      "name": "Jane Doe",
+      "domain": "reddit.com"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "contact": {
+        "id": 9000001860,
+        "name": "Sample text 1861",
+        "email": "jane.doe@example.com",
+        "domain": "reddit.com",
+        "company": "",
+        "linkedin_url": null,
+        "job_title": "",
+        "company_city": "",
+        "company_region": "",
+        "company_country": "",
+        "city": null,
+        "region": null,
+        "country": null
+      }
+    }
+  }
+}

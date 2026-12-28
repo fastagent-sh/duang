@@ -1,0 +1,87 @@
+{
+  "operation": "POST api.cloro.dev/v1/monitor/google",
+  "recorded_at": "2026-11-19T10:52:00.985Z",
+  "input": {
+    "body": {
+      "query": "cloudflare workers",
+      "country": "US"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.cloro.dev/v1/monitor/google",
+    "body": {
+      "query": "cloudflare workers",
+      "country": "US"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-charged": "5"
+    },
+    "body": {
+      "success": true,
+      "result": {
+        "organicResults": [
+          {
+            "position": 1,
+            "title": "Sample text 760",
+            "displayedLink": "Sample text 761",
+            "snippet": "Sample text 762",
+            "page": 1,
+            "redirectLink": "https://www.google.com/sample741"
+          },
+          {
+            "position": 2,
+            "title": "Sample text 763",
+            "link": "https://example.com/764",
+            "displayedLink": "Sample text 765",
+            "snippet": "Sample text 766",
+            "page": 1,
+            "redirectLink": "https://www.google.com/sample741",
+            "date": "Sample text 767"
+          },
+          {
+            "position": 3,
+            "title": "Sample text 768",
+            "displayedLink": "Sample text 769",
+            "snippet": "Sample text 770",
+            "page": 1,
+            "redirectLink": "https://www.google.com/sample741",
+            "date": "14 hours ago"
+          }
+        ],
+        "peopleAlsoAsk": [
+          {
+            "question": "Sample text 771",
+            "type": "AIOVERVIEW"
+          },
+          {
+            "question": "Sample text 772",
+            "type": "AIOVERVIEW"
+          },
+          {
+            "question": "Sample text 773",
+            "type": "AIOVERVIEW"
+          }
+        ],
+        "relatedSearches": [
+          {
+            "query": "Sample text 774",
+            "link": "https://www.google.com/search?q=sample0000000000000000000775"
+          },
+          {
+            "query": "Sample text 776",
+            "link": "https://www.google.com/search?q=sample000000000000000777"
+          },
+          {
+            "query": "Sample text 778",
+            "link": "https://www.google.com/search?q=sample000000000000000000000779"
+          }
+        ]
+      }
+    }
+  }
+}

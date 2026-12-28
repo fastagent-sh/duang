@@ -1,0 +1,191 @@
+{
+  "operation": "GET api.justoneapi.com/api/xiaohongshu/get-user/v3",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "userId": "sample0005407"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/xiaohongshu/get-user/v3?userId=sample0005407",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "share_link": "https://www.xiaohongshu.com/user/profile/sample0005407",
+        "share_info": {
+          "title": "Sample text 5524",
+          "content": "Sample text 5525"
+        },
+        "userid": "sample0005407",
+        "red_official_verified": false,
+        "user_desc_info": {
+          "desc": "Sample text 5525",
+          "desc_at_users": [],
+          "desc_with_placeholder": "Sample text 5525",
+          "desc_keywords_switch": true
+        },
+        "liked": 249858,
+        "collected": 50019,
+        "collected_book_num": 0,
+        "default_collection_tab": "Sample text 5526",
+        "is_login_user_pro_account": false,
+        "avatar_pendant": {
+          "current_user_pendant": false,
+          "current_user_pet": false
+        },
+        "level": {
+          "image_link": "",
+          "number": 0
+        },
+        "result": {
+          "success": true,
+          "code": 0,
+          "message": "success"
+        },
+        "nboards": 0,
+        "tab_public": {
+          "collection": false,
+          "collection_note": true,
+          "collection_board": true,
+          "seed": true
+        },
+        "recommend_info_icon": "",
+        "community_rule_url": "https://www.xiaohongshu.com/user/sample00005527",
+        "show_extra_info_button": false,
+        "collected_tags_num": 0,
+        "tags": [
+          {
+            "icon": "https://media.example.com/5528.png",
+            "name": "Sample text 5529",
+            "tag_type": "mcn",
+            "icon_size": 12
+          }
+        ],
+        "fans": 25309,
+        "gender": 2,
+        "share_info_v2": {
+          "title": "Sample text 5530",
+          "content": "Sample text 5531"
+        },
+        "avatar_like_status": false,
+        "hula_tabs": {
+          "tab_id_selected": "Sample text 5526",
+          "all_show_tab_config": [
+            {
+              "tab_id": "sample5532",
+              "tab_name": "Sample text 5533",
+              "tab_index_weight": 0
+            }
+          ]
+        },
+        "user_widget_switch": false,
+        "images": "https://example.com/5534",
+        "note_num_stat": {
+          "posted": 21,
+          "liked": 249858,
+          "collected": 50019
+        },
+        "desc": "Sample text 5525",
+        "follows": 11,
+        "collected_product_num": 0,
+        "blocked": false,
+        "remark_name": "",
+        "identity_label_migrated": false,
+        "avatar_handle_entry_list": [],
+        "collected_notes_num": 0,
+        "real_name_deep_target": 1,
+        "red_id": "90000000177",
+        "tab_visible": {
+          "seed": true,
+          "note": true,
+          "collect": false,
+          "like": false
+        },
+        "identity_deeplink": "Sample text 5535",
+        "zhong_tong_bar_info": {
+          "conversions": []
+        },
+        "mute_view_to_user": false,
+        "ndiscovery": 21,
+        "collected_brand_num": 0,
+        "red_official_verify_content": "",
+        "ip_location": "Sample text 2805",
+        "red_official_verify_base_info": "",
+        "user_role_type": 6,
+        "block_view_to_user": false,
+        "real_name_info": "",
+        "fstatus": "none",
+        "red_club_info": {
+          "red_club_level": 0,
+          "red_club_url": "https://www.xiaohongshu.com/sample1226/sample5536/sample5537",
+          "redclubscore": 0,
+          "red_club": false
+        },
+        "is_recommend_level_illegal": false,
+        "blocking": false,
+        "block_view_from_user": false,
+        "banner_info": {
+          "image": "https://example.com/5538",
+          "bg_color": "Sample text 5539",
+          "like_status": false
+        },
+        "collected_poi_num": 0,
+        "interactions": [
+          {
+            "type": "follows",
+            "name": "Sample text 5540",
+            "count": 11,
+            "is_private": true,
+            "toast": "Sample text 5541"
+          },
+          {
+            "type": "fans",
+            "name": "Sample text 5542",
+            "count": 25309,
+            "is_private": true,
+            "toast": "Sample text 5543"
+          },
+          {
+            "is_private": false,
+            "toast": "",
+            "type": "interaction",
+            "name": "Sample text 5544",
+            "count": 299877
+          }
+        ],
+        "desc_at_users": [],
+        "seller_info": {
+          "tab_goods_api_version": 1,
+          "tab_code_names": [],
+          "is_tab_goods_first": true
+        },
+        "nickname": "Sample text 5443",
+        "recommend_info": "",
+        "imageb": "https://example.com/5545",
+        "location": "",
+        "location_jump": false,
+        "collected_movie_num": 0,
+        "red_official_verify_type": 0,
+        "sec_account_deeplink": "Sample text 5546"
+      },
+      "message": null,
+      "recordTime": "2026-11-20T19:00:23.33584659",
+      "requestId": "sample00000000000000000000005547",
+      "requestParams": {
+        "query": {
+          "userId": "sample0005407"
+        },
+        "body": null
+      }
+    }
+  }
+}

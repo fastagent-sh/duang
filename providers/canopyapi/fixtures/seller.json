@@ -1,0 +1,77 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/seller",
+  "recorded_at": "2026-12-03T11:25:00.000Z",
+  "cut_from": {
+    "data.amazonSeller.productResults.results": 16
+  },
+  "input": {
+    "query": {
+      "sellerId": "A35BKAA6VXTYCT",
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/seller?sellerId=A35BKAA6VXTYCT&domain=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "data": {
+        "amazonSeller": {
+          "sellerId": "A35BKAA6VXTYCT",
+          "name": "Sample text 198",
+          "logoUrl": "https://media.example.com/585.jpg",
+          "phone": "+15550100000",
+          "rating": 4.8,
+          "about": "Sample text 586",
+          "productResults": {
+            "results": [
+              {
+                "title": "Sample text 587",
+                "url": "https://www.amazon.com/sample000000000000000000000000000000000000588/dp/sample0589/sample0579",
+                "asin": "B01FUSFQUU",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 36.39,
+                  "currency": "USD",
+                  "display": "$36.39"
+                },
+                "mainImageUrl": "https://media.example.com/590.jpg",
+                "rating": 4.6,
+                "ratingsTotal": 5055,
+                "isPrime": false,
+                "sponsored": false
+              },
+              {
+                "title": "Sample text 591",
+                "url": "https://www.amazon.com/sample000000000000000000000000000000000592/dp/sample0593/sample0580",
+                "asin": "B07N7MWX72",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 18.55,
+                  "currency": "USD",
+                  "display": "$18.55"
+                },
+                "mainImageUrl": "https://media.example.com/594.jpg",
+                "rating": 4.4,
+                "ratingsTotal": 38313,
+                "isPrime": false,
+                "sponsored": false
+              }
+            ],
+            "pageInfo": {
+              "currentPage": 1,
+              "totalPages": 11,
+              "hasNextPage": true,
+              "hasPrevPage": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

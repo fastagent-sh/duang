@@ -1,0 +1,30 @@
+{
+  "operation": "GET api.hunter.io/v2/email-finder",
+  "recorded_at": "2026-11-06T10:29:04.899Z",
+  "input": {
+    "query": {
+      "domain": "reddit.com",
+      "full_name": "Jane Doe"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.hunter.io/v2/email-finder?domain=reddit.com&full_name=Jane+Doe"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "errors": [
+        {
+          "id": "sample000000000002215",
+          "code": 401,
+          "details": "Sample text 2216"
+        }
+      ]
+    }
+  },
+  "cut_from": {}
+}

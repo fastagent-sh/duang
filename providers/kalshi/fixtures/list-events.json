@@ -1,0 +1,280 @@
+{
+  "operation": "GET api.elections.kalshi.com/trade-api/v2/events",
+  "recorded_at": "2026-12-08T05:10:00.902Z",
+  "input": {
+    "query": {
+      "status": "open",
+      "with_nested_markets": true,
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.elections.kalshi.com/trade-api/v2/events?status=open&with_nested_markets=true&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "cursor": "Sample text 5969",
+      "events": [
+        {
+          "category": "Science and Technology",
+          "collateral_return_type": "",
+          "event_ticker": "KXELONMARS-99",
+          "exchange_index": 0,
+          "last_updated_ts": "2026-11-30T23:22:10.994921Z",
+          "markets": [
+            {
+              "can_close_early": true,
+              "close_time": "2099-08-01T04:59:00Z",
+              "created_time": "2025-08-28T20:40:16.168768Z",
+              "early_close_condition": "Sample text 5970",
+              "event_ticker": "KXELONMARS-99",
+              "exchange_index": 0,
+              "expected_expiration_time": "2099-08-01T15:00:00Z",
+              "expiration_value": "",
+              "last_price_dollars": "0.1100",
+              "latest_expiration_time": "2099-08-08T15:00:00Z",
+              "market_type": "binary",
+              "no_ask_dollars": "0.8900",
+              "no_bid_dollars": "0.8700",
+              "no_sub_title": "Sample text 5971",
+              "notional_value_dollars": "1.0000",
+              "open_interest_fp": "39916.62",
+              "open_time": "2025-08-28T20:45:00Z",
+              "previous_price_dollars": "0.1200",
+              "previous_yes_ask_dollars": "0.1300",
+              "previous_yes_bid_dollars": "0.1200",
+              "price_level_structure": "Sample text 5972",
+              "price_ranges": [
+                {
+                  "end": "1.0000",
+                  "start": "0.0000",
+                  "step": "0.0100"
+                }
+              ],
+              "result": "",
+              "rules_primary": "Sample text 5973",
+              "rules_secondary": "Sample text 1065",
+              "settlement_bounds_type": "default",
+              "settlement_timer_seconds": 1800,
+              "status": "active",
+              "ticker": "KXELONMARS-99",
+              "title": "Sample text 5974",
+              "updated_time": "2026-11-30T23:22:11.000123Z",
+              "volume_24h_fp": "1.00",
+              "volume_fp": "128512.21",
+              "yes_ask_dollars": "0.1300",
+              "yes_ask_size_fp": "1401.29",
+              "yes_bid_dollars": "0.1100",
+              "yes_bid_size_fp": "30.69",
+              "yes_sub_title": "Sample text 5971"
+            }
+          ],
+          "mutually_exclusive": false,
+          "series_ticker": "KXELONMARS",
+          "settlement_sources": [
+            {
+              "name": "Sample text 5975",
+              "url": "https://example.com/5976"
+            },
+            {
+              "name": "Sample text 5977",
+              "url": "https://example.com/5978"
+            },
+            {
+              "name": "Sample text 5979",
+              "url": "https://example.com/5978"
+            },
+            {
+              "name": "Sample text 5980",
+              "url": "https://example.com/5978"
+            },
+            {
+              "name": "Sample text 5981",
+              "url": "https://example.com/5978"
+            },
+            {
+              "name": "Sample text 1466",
+              "url": "https://example.com/5982"
+            },
+            {
+              "name": "Sample text 5983",
+              "url": "https://example.com/5984"
+            },
+            {
+              "name": "Sample text 5985",
+              "url": "https://example.com/5986"
+            },
+            {
+              "name": "Sample text 5987",
+              "url": "https://example.com/5988"
+            },
+            {
+              "name": "Sample text 5989",
+              "url": "https://example.com/5990"
+            },
+            {
+              "name": "Sample text 5991",
+              "url": "https://example.com/5992"
+            },
+            {
+              "name": "Sample text 5993",
+              "url": "https://example.com/5994"
+            },
+            {
+              "name": "Sample text 5995",
+              "url": "https://example.com/5996"
+            },
+            {
+              "name": "CNN",
+              "url": "https://example.com/5997"
+            },
+            {
+              "name": "Sample text 5998",
+              "url": "https://example.com/5999"
+            },
+            {
+              "name": "MSNBC",
+              "url": "https://example.com/6000"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://example.com/6001"
+            }
+          ],
+          "strike_period": "",
+          "sub_title": "Sample text 6002",
+          "title": "Sample text 6003"
+        },
+        {
+          "category": "Elections",
+          "collateral_return_type": "MECNET",
+          "event_ticker": "KXNEXTNATOSECGEN-99",
+          "exchange_index": 0,
+          "last_updated_ts": "2026-11-30T23:22:12.463231Z",
+          "markets": [
+            {
+              "can_close_early": true,
+              "close_time": "2099-01-08T15:00:00Z",
+              "created_time": "2026-06-29T19:31:47.73165Z",
+              "custom_strike": {
+                "Holder": "Sample text 6004"
+              },
+              "event_ticker": "KXNEXTNATOSECGEN-99",
+              "exchange_index": 0,
+              "expected_expiration_time": "2099-01-08T15:00:00Z",
+              "expiration_value": "",
+              "last_price_dollars": "0.0300",
+              "latest_expiration_time": "2099-01-08T15:00:00Z",
+              "market_type": "binary",
+              "no_ask_dollars": "0.9900",
+              "no_bid_dollars": "0.9700",
+              "no_sub_title": "Sample text 6004",
+              "notional_value_dollars": "1.0000",
+              "occurrence_datetime": "2099-01-01T15:00:00Z",
+              "open_interest_fp": "102.00",
+              "open_time": "2026-06-29T19:47:00Z",
+              "previous_price_dollars": "0.0100",
+              "previous_yes_ask_dollars": "0.0300",
+              "previous_yes_bid_dollars": "0.0100",
+              "price_level_structure": "Sample text 5972",
+              "price_ranges": [
+                {
+                  "end": "1.0000",
+                  "start": "0.0000",
+                  "step": "0.0100"
+                }
+              ],
+              "result": "",
+              "rules_primary": "Sample text 6005",
+              "rules_secondary": "Sample text 6006",
+              "settlement_bounds_type": "default",
+              "settlement_timer_seconds": 1800,
+              "status": "active",
+              "strike_type": "custom",
+              "ticker": "KXNEXTNATOSECGEN-99-KIOH",
+              "title": "Sample text 6007",
+              "updated_time": "2026-11-30T23:22:12.475946Z",
+              "volume_24h_fp": "5.00",
+              "volume_fp": "428.36",
+              "yes_ask_dollars": "0.0300",
+              "yes_ask_size_fp": "36.00",
+              "yes_bid_dollars": "0.0100",
+              "yes_bid_size_fp": "228.00",
+              "yes_sub_title": "Sample text 6004"
+            },
+            {
+              "can_close_early": true,
+              "close_time": "2099-01-08T15:00:00Z",
+              "created_time": "2026-06-29T19:31:47.73165Z",
+              "custom_strike": {
+                "Holder": "Sample text 6008"
+              },
+              "event_ticker": "KXNEXTNATOSECGEN-99",
+              "exchange_index": 0,
+              "expected_expiration_time": "2099-01-08T15:00:00Z",
+              "expiration_value": "",
+              "last_price_dollars": "0.1700",
+              "latest_expiration_time": "2099-01-08T15:00:00Z",
+              "market_type": "binary",
+              "no_ask_dollars": "0.8800",
+              "no_bid_dollars": "0.8300",
+              "no_sub_title": "Sample text 6008",
+              "notional_value_dollars": "1.0000",
+              "occurrence_datetime": "2099-01-01T15:00:00Z",
+              "open_interest_fp": "1182.08",
+              "open_time": "2026-06-29T19:47:00Z",
+              "previous_price_dollars": "0.1200",
+              "previous_yes_ask_dollars": "0.1700",
+              "previous_yes_bid_dollars": "0.1200",
+              "price_level_structure": "Sample text 5972",
+              "price_ranges": [
+                {
+                  "end": "1.0000",
+                  "start": "0.0000",
+                  "step": "0.0100"
+                }
+              ],
+              "result": "",
+              "rules_primary": "Sample text 6009",
+              "rules_secondary": "Sample text 6006",
+              "settlement_bounds_type": "default",
+              "settlement_timer_seconds": 1800,
+              "status": "active",
+              "strike_type": "custom",
+              "ticker": "KXNEXTNATOSECGEN-99-KKAL",
+              "title": "Sample text 6010",
+              "updated_time": "2026-11-30T23:22:12.475946Z",
+              "volume_24h_fp": "5.00",
+              "volume_fp": "1991.96",
+              "yes_ask_dollars": "0.1700",
+              "yes_ask_size_fp": "37.00",
+              "yes_bid_dollars": "0.1200",
+              "yes_bid_size_fp": "198.63",
+              "yes_sub_title": "Sample text 6008"
+            }
+          ],
+          "mutually_exclusive": true,
+          "series_ticker": "KXNEXTNATOSECGEN",
+          "settlement_sources": [
+            {
+              "name": "Sample text 6011",
+              "url": "https://example.com/6012"
+            }
+          ],
+          "strike_period": "",
+          "sub_title": "Sample text 6013",
+          "title": "Sample text 6014"
+        }
+      ],
+      "milestones": []
+    }
+  },
+  "cut_from": {
+    "events": 3
+  }
+}

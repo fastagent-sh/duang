@@ -1,0 +1,425 @@
+{
+  "operation": "GET api.justoneapi.com/api/douyin/get-user-detail/v3",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "secUid": "MS4wsample000000000000000000000000000000000000000002819"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/douyin/get-user-detail/v3?secUid=MS4wsample000000000000000000000000000000000000000002819",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "extra": {
+          "fatal_item_ids": null,
+          "logid": "Sample text 2754",
+          "now": 1795172419000,
+          "search_request_id": null
+        },
+        "log_pb": {
+          "impr_id": "sample0000000000000000000000002755"
+        },
+        "status_code": 0,
+        "status_msg": null,
+        "user": {
+          "account_cert_info": "Sample text 2756",
+          "apple_account": 0,
+          "avatar_168x168": {
+            "height": 720,
+            "uri": "sample002757",
+            "url_list": [
+              "https://media.example.com/2758.jpg",
+              "https://media.example.com/2759.jpg"
+            ],
+            "width": 720
+          },
+          "avatar_300x300": {
+            "height": 720,
+            "uri": "sample002757",
+            "url_list": [
+              "https://media.example.com/2758.jpg",
+              "https://media.example.com/2760.jpg"
+            ],
+            "width": 720
+          },
+          "avatar_is_digged": false,
+          "avatar_larger": {
+            "height": 720,
+            "uri": "sample002757",
+            "url_list": [
+              "https://media.example.com/2761.jpg",
+              "https://media.example.com/2762.jpg"
+            ],
+            "width": 720
+          },
+          "avatar_medium": {
+            "height": 720,
+            "uri": "sample002757",
+            "url_list": [
+              "https://media.example.com/2758.jpg",
+              "https://media.example.com/2763.jpg"
+            ],
+            "width": 720
+          },
+          "avatar_thumb": {
+            "height": 720,
+            "uri": "sample002757",
+            "url_list": [
+              "https://media.example.com/2758.jpg",
+              "https://media.example.com/2764.jpg"
+            ],
+            "width": 720
+          },
+          "aweme_count": 657,
+          "aweme_count_correction_threshold": -1,
+          "birthday": "",
+          "birthday_hide_level": 1,
+          "can_set_item_cover": false,
+          "can_show_group_card": 1,
+          "card_entries": [
+            {
+              "card_data": "{\"AuthorContentFeedUpdateSec\":\"0\",\"IsSubscribeMember\":\"false\",\"UserLatestInteractMsgSec\":\"0\"}",
+              "goto_url": "Sample text 2765",
+              "icon_dark": {
+                "uri": "sample00000000000000000000000000000002766",
+                "url_list": [
+                  "https://example.com/2767",
+                  "https://example.com/2768"
+                ]
+              },
+              "icon_light": {
+                "uri": "sample0000000000000000000000000000000002769",
+                "url_list": [
+                  "https://example.com/2770",
+                  "https://example.com/2771"
+                ]
+              },
+              "sub_title": "Sample text 2772",
+              "title": "Sample text 2773",
+              "type": 38
+            }
+          ],
+          "city": "",
+          "close_friend_type": 0,
+          "commerce_info": {
+            "challenge_list": null,
+            "head_image_list": null,
+            "offline_info_list": null,
+            "smart_phone_list": null,
+            "task_list": null
+          },
+          "commerce_user_info": {
+            "ad_revenue_rits": null,
+            "has_ads_entry": true,
+            "show_star_atlas_cooperation": true,
+            "star_atlas": 1
+          },
+          "commerce_user_level": 0,
+          "country": "",
+          "cover_and_head_image_info": {
+            "cover_list": null,
+            "profile_cover_list": [
+              {
+                "cover_url": {
+                  "uri": "sample0000000000000000000000000000000000000000000002774",
+                  "url_list": [
+                    "https://example.com/2775",
+                    "https://example.com/2776"
+                  ]
+                },
+                "dark_cover_color": "Sample text 2777",
+                "light_cover_color": "Sample text 2777"
+              }
+            ]
+          },
+          "cover_colour": "Sample text 2778",
+          "cover_url": [
+            {
+              "uri": "sample0000000000000000000000000000000000000000000002774",
+              "url_list": [
+                "https://example.com/2775",
+                "https://example.com/2776"
+              ]
+            },
+            {
+              "uri": "sample00000000002779",
+              "url_list": [
+                "https://example.com/2780",
+                "https://example.com/2781"
+              ]
+            }
+          ],
+          "custom_verify": "",
+          "disable_manual_refresh": 0,
+          "district": "",
+          "dongtai_count": 0,
+          "dynamic_cover": {},
+          "elfemoji_status": -1,
+          "enable_ai_double": 0,
+          "enable_wish": false,
+          "enterprise_user_info": "{\"commerce_info\":{\"offline_info_list\":[],\"challenge_list\":null,\"task_list\":null,\"head_image_list\":null,\"smart_phone_list\":null},\"homepage_bottom_toast\":null,\"permissions\":[{\"Id\":5,\"Key\":\"Sample text 2782\",\"Name\":\"Sample text 2783\",\"AppId\":90002784,\"Status\":1,\"Parent\":1,\"CreateTime\":1795172419,\"UpdateTime\":1795172419}],\"tab_ceiling_toast\":null,\"limiters\":null,\"attic_info\":null,\"profile_edit_button\":null,\"elite_center\":null,\"enterprise_card_visibility\":false,\"blue_label_edit_jump_url\":\"Sample text 2785\"}",
+          "enterprise_verify_reason": "",
+          "evaluation_count": 0,
+          "familiar_confidence": 0,
+          "favorite_permission": 0,
+          "favoriting_count": 78,
+          "follow_guide": true,
+          "follow_status": 0,
+          "follower_count": 2606173,
+          "follower_request_status": 0,
+          "follower_status": 0,
+          "followers_detail": [
+            {
+              "app_name": "Sample text 2786",
+              "apple_id": "9000002787",
+              "download_url": "https://example.com/2788",
+              "fans_count": 2606173,
+              "icon": "https://example.com/2789",
+              "name": "Sample text 2790",
+              "open_url": "Sample text 2791",
+              "package_name": "Sample text 2792"
+            },
+            {
+              "app_name": "Sample text 2793",
+              "apple_id": "900002794",
+              "download_url": "https://example.com/2795",
+              "fans_count": 24973,
+              "icon": "https://example.com/2796",
+              "name": "Sample text 2797",
+              "open_url": "Sample text 2798",
+              "package_name": "Sample text 2799"
+            }
+          ],
+          "following_count": 199,
+          "format_data": "{\"format_id\":900000000002800,\"owner_user_id\":90000000013,\"is_show\":false,\"digital_id\":0,\"im_bot_id\":900000000002801,\"destination_type\":null,\"avatar_author\":1,\"main_title\":\"Sample text 2802\",\"sub_title\":\"Sample text 2803\",\"avatar_image_url\":\"https://media.example.com/2804.webp\",\"show_secondary_page_entry\":true}",
+          "forward_count": 0,
+          "gender": 2,
+          "general_permission": {
+            "fans_page_toast": 0,
+            "following_follower_list_toast": 1,
+            "is_hit_active_fans_grayed": false
+          },
+          "has_e_account_role": false,
+          "has_subscription": false,
+          "hide_request_update": 0,
+          "im_primary_role_id": 8,
+          "im_role_ids": [8, 19],
+          "image_send_exempt": false,
+          "ins_id": "",
+          "ip_location": "Sample text 2805",
+          "is_activity_user": false,
+          "is_ban": false,
+          "is_block": false,
+          "is_blocked": false,
+          "is_effect_artist": false,
+          "is_gov_media_vip": false,
+          "is_im_oversea_user": 0,
+          "is_mix_user": false,
+          "is_not_show": false,
+          "is_series_user": false,
+          "is_sharing_profile_user": 1,
+          "is_star": false,
+          "life_story_block": {
+            "life_story_block": false
+          },
+          "live_commerce": false,
+          "live_status": 0,
+          "location": "",
+          "mate_add_permission": 1,
+          "mate_relation": {
+            "mate_apply_forward": 0,
+            "mate_apply_reverse": 0,
+            "mate_status": 0
+          },
+          "max_follower_count": 2715623,
+          "message_chat_entry": true,
+          "mix_count": 0,
+          "mplatform_followers_count": 2631146,
+          "nickname": "Sample text 2806",
+          "official_cooperation": {
+            "schema": "Sample text 2807",
+            "text": "Sample text 2808",
+            "track_type": "official"
+          },
+          "original_musician": {
+            "digg_count": 0,
+            "music_card_data": {
+              "artist_id": "0",
+              "artist_name": "",
+              "music_tab_style": 0,
+              "self_switch": 1
+            },
+            "music_count": 0,
+            "music_used_count": 0
+          },
+          "personal_tag_list": [
+            {
+              "personal_tag_type": 2,
+              "text": "Sample text 2809"
+            }
+          ],
+          "pigeon_daren_status": "",
+          "pigeon_daren_warn_tag": "0",
+          "profile_component_disabled": ["Sample text 2810"],
+          "profile_mob_params": [
+            {
+              "event_key": "Sample text 2811",
+              "mob_params": "{\"landing_reason\":\"Sample text 2812\"}"
+            }
+          ],
+          "profile_record_params": "{\"client_params\":{\"land_to\":1,\"from_uid\":0,\"to_uid\":90000000013,\"is_self\":false},\"business_params\":{\"has_stress_tag\":false,\"need_filter\":false,\"visitor_msg\":\"{\\\"from_uid\\\":0,\\\"to_uid\\\":90000000013,\\\"secret\\\":0,\\\"follow_status\\\":0,\\\"follower_status\\\":0,\\\"fans_threshold\\\":false,\\\"timestamp\\\":1795172419190539300,\\\"ab_status\\\":1,\\\"fans_ab_status\\\":1,\\\"profile_visited\\\":0,\\\"visitor_permission\\\":0,\\\"host_permission\\\":0,\\\"shark_info\\\":\\\"{\\\\\\\"version_code\\\\\\\":290800,\\\\\\\"version_name\\\\\\\":\\\\\\\"\\\\\\\",\\\\\\\"device_platform\\\\\\\":\\\\\\\"iphone\\\\\\\",\\\\\\\"device_type\\\\\\\":\\\\\\\"Sample text 2813\\\\\\\",\\\\\\\"aid\\\\\\\":90002784,\\\\\\\"app_name\\\\\\\":\\\\\\\"Sample text 2786\\\\\\\",\\\\\\\"did\\\\\\\":4474979837667178,\\\\\\\"os_version\\\\\\\":\\\\\\\"14.4\\\\\\\",\\\\\\\"target\\\\\\\":90000000013,\\\\\\\"user_agent\\\\\\\":\\\\\\\"Sample text 2814\\\\\\\",\\\\\\\"uid\\\\\\\":0,\\\\\\\"iid\\\\\\\":0,\\\\\\\"channel\\\\\\\":\\\\\\\"Sample text 2815\\\\\\\",\\\\\\\"ip\\\\\\\":\\\\\\\"Sample text 2816\\\\\\\"}\\\",\\\"to_user_type\\\":1}\"}}",
+          "profile_show": {
+            "identify_auth_infos": null
+          },
+          "profile_tab_info": {
+            "profile_landing_tab": 0,
+            "profile_tab_list": [],
+            "profile_tab_list_v2": [
+              {
+                "id": 0,
+                "name_en": "Sample text 2817",
+                "sub_tabs": null
+              },
+              {
+                "id": 2,
+                "name_en": "Sample text 2818",
+                "sub_tabs": null
+              }
+            ]
+          },
+          "profile_tab_type": 0,
+          "province": "",
+          "public_collects_count": 0,
+          "publish_landing_tab": 3,
+          "r_fans_group_info": {},
+          "recommend_reason_relation": "",
+          "recommend_user_reason_source": 0,
+          "risk_notice_text": "",
+          "room_id": 0,
+          "room_id_str": "0",
+          "sec_uid": "MS4wsample000000000000000000000000000000000000000002819",
+          "secret": 0,
+          "series_count": 0,
+          "share_info": {
+            "bool_persist": 1,
+            "life_share_ext": "{\"life_share_id\":\"sample00000000000000000000002820\"}",
+            "share_desc": "Sample text 2821",
+            "share_image_url": {
+              "url_list": null
+            },
+            "share_qrcode_url": {
+              "uri": "sample00000000002822",
+              "url_list": [
+                "https://example.com/2823",
+                "https://example.com/2824"
+              ]
+            },
+            "share_title": "Sample text 2825",
+            "share_url": "Sample text 2826",
+            "share_weibo_desc": "Sample text 2821"
+          },
+          "short_id": "0",
+          "show_favorite_list": true,
+          "show_subscription": false,
+          "signature": "Sample text 2827",
+          "signature_display_lines": 5,
+          "signature_extra": [
+            {
+              "end": 11,
+              "hashtag_id": "",
+              "hashtag_name": "",
+              "is_commerce": false,
+              "sec_uid": "",
+              "start": 4,
+              "type": 0,
+              "user_id": "9000000000000009"
+            }
+          ],
+          "signature_language": "zh",
+          "social_real_relation_type": 0,
+          "special_follow_status": 0,
+          "store_region": "Sample text 2828",
+          "story_tab_empty": false,
+          "sync_to_toutiao": 1,
+          "tab_settings": {
+            "private_tab": {
+              "private_tab_style": 1,
+              "show_private_tab": false
+            }
+          },
+          "template_count": 0,
+          "total_favorited": 61240642,
+          "total_favorited_correction_threshold": -1,
+          "twitter_id": "",
+          "twitter_name": "",
+          "uid": "90000000013",
+          "unique_id": "sample00002829",
+          "urge_detail": {
+            "ctl_map": "{\"next_urge_type\":\"default\",\"button_text\":\"Sample text 2830\",\"toast\":\"Sample text 2831\",\"button_background_url\":\"https://media.example.com/2832\",\"urge_type\":\"\",\"dispose_to_moment\":\"0\"}",
+            "user_urged": 0
+          },
+          "use_diverse_digg_style": false,
+          "user_age": -1,
+          "user_not_see": 0,
+          "user_not_show": 1,
+          "user_permissions": [
+            {
+              "key": "Sample text 2833",
+              "value": "1"
+            }
+          ],
+          "verification_type": 0,
+          "video_cover": {},
+          "video_icon": {
+            "height": 720,
+            "uri": "",
+            "url_list": [],
+            "width": 720
+          },
+          "watch_status": false,
+          "white_cover_url": [
+            {
+              "uri": "sample0000000000000000000000000000000000000000000002774",
+              "url_list": [
+                "https://example.com/2775",
+                "https://example.com/2776"
+              ]
+            },
+            {
+              "uri": "sample000000000002834",
+              "url_list": [
+                "https://example.com/2835",
+                "https://example.com/2836"
+              ]
+            }
+          ],
+          "with_commerce_enterprise_tab_entry": false,
+          "with_commerce_entry": true,
+          "with_fusion_shop_entry": false,
+          "with_new_goods": false,
+          "youtube_channel_id": "",
+          "youtube_channel_title": ""
+        }
+      },
+      "message": null,
+      "recordTime": "2026-11-20T19:00:19.303094027",
+      "requestId": "sample00000000000000000000002837",
+      "requestParams": {
+        "query": {
+          "secUid": "MS4wsample000000000000000000000000000000000000000002819"
+        },
+        "body": null
+      }
+    }
+  }
+}

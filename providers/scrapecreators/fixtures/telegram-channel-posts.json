@@ -1,0 +1,114 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/telegram/channel/posts",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "handle": "sample9122"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/telegram/channel/posts?handle=sample9122",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "channel": {
+        "handle": "sample9122",
+        "name": "Sample text 9123",
+        "description": "Sample text 9124",
+        "url": "https://t.me/sample9122",
+        "avatar_url": "https://media.example.com/9125.jpg",
+        "is_verified": true,
+        "subscriber_count": 9080000,
+        "subscriber_count_text": "9.08M",
+        "member_count": null,
+        "member_count_text": null,
+        "photo_count": 16,
+        "video_count": 228,
+        "file_count": null,
+        "link_count": 378
+      },
+      "posts": [
+        {
+          "id": "90009126",
+          "channel_handle": "sample9122",
+          "url": "https://t.me/sample9122/90009126",
+          "author_name": "sample0009127",
+          "author_url": "https://t.me/sample9122",
+          "text": "Sample text 9128",
+          "published_at": "2026-05-14T16:08:31+00:00",
+          "view_count": 1720000,
+          "view_count_text": "1.72M",
+          "reactions": [],
+          "reaction_count": 0,
+          "forwarded_from": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://media.example.com/9129.mp4",
+              "thumbnail_url": "https://media.example.com/9130",
+              "duration": "0:06"
+            }
+          ],
+          "link_preview": null
+        },
+        {
+          "id": "90009131",
+          "channel_handle": "sample9122",
+          "url": "https://t.me/sample9122/90009131",
+          "author_name": "sample0009127",
+          "author_url": "https://t.me/sample9122",
+          "text": "Sample text 9132",
+          "published_at": "2026-05-14T16:08:52+00:00",
+          "view_count": 1390000,
+          "view_count_text": "1.39M",
+          "reactions": [],
+          "reaction_count": 0,
+          "forwarded_from": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://media.example.com/9133.mp4",
+              "thumbnail_url": "https://media.example.com/9134",
+              "duration": "0:09"
+            }
+          ],
+          "link_preview": null
+        },
+        {
+          "id": "90009135",
+          "channel_handle": "sample9122",
+          "url": "https://t.me/sample9122/90009135",
+          "author_name": "sample0009127",
+          "author_url": "https://t.me/sample9122",
+          "text": "Sample text 9136",
+          "published_at": "2026-05-14T16:09:19+00:00",
+          "view_count": 1850000,
+          "view_count_text": "1.85M",
+          "reactions": [],
+          "reaction_count": 0,
+          "forwarded_from": null,
+          "media": [
+            {
+              "type": "video",
+              "url": "https://media.example.com/9137.mp4",
+              "thumbnail_url": "https://media.example.com/9138",
+              "duration": "0:16"
+            }
+          ],
+          "link_preview": null
+        }
+      ],
+      "cursor": "441",
+      "has_more": true
+    }
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "operation": "GET rdap.nic.club/domain/{name}",
+  "recorded_at": "2026-11-12T06:16:19.866Z",
+  "cut_from": {
+    "rdapConformance": 4,
+    "events": 4,
+    "nameservers": 6,
+    "redacted": 17
+  },
+  "input": {
+    "path": {
+      "name": "nic.club"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.nic.club/domain/nic.club"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "objectClassName": "Sample text 7897",
+      "rdapConformance": [
+        "Sample text 7839",
+        "Sample text 7898",
+        "Sample text 7899",
+        "Sample text 7874"
+      ],
+      "ldhName": "Sample text 7900",
+      "unicodeName": "Sample text 7900",
+      "status": [
+        "server delete prohibited",
+        "server transfer prohibited",
+        "server update prohibited"
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2013-08-09T23:33:53Z",
+          "eventActor": "Sample text 7901"
+        },
+        {
+          "eventAction": "expiration",
+          "eventDate": "2027-08-08T23:59:59Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-10-21T05:28:16Z"
+        }
+      ],
+      "secureDNS": {
+        "delegationSigned": true,
+        "dsData": [
+          {
+            "keyTag": 34107,
+            "algorithm": 13,
+            "digestType": 2,
+            "digest": "Sample text 7902"
+          }
+        ]
+      },
+      "entities": [
+        {
+          "objectClassName": "Sample text 7844",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              [
+                "Sample text 7903",
+                {
+                  "cc": "US"
+                },
+                "Sample text 2225"
+              ]
+            ]
+          ],
+          "roles": ["Sample text 7860"]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"]
+            ]
+          ],
+          "roles": ["Sample text 7857"]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "90007904",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              [
+                "Sample text 7903",
+                {
+                  "cc": "US"
+                },
+                "Sample text 2225"
+              ]
+            ]
+          ],
+          "entities": [
+            {
+              "objectClassName": "Sample text 7844",
+              "vcardArray": [
+                "Sample text 7846",
+                [
+                  ["Sample text 7847", {}, "Sample text 2225"],
+                  ["Sample text 7848", {}, "Sample text 2225"],
+                  [
+                    "Sample text 7905",
+                    {
+                      "type": "voice"
+                    },
+                    "Sample text 2225"
+                  ]
+                ]
+              ],
+              "roles": ["Sample text 7906"]
+            }
+          ],
+          "roles": ["Sample text 7907"],
+          "publicIds": [
+            {
+              "identifier": "9999",
+              "type": "IANA Registrar ID"
+            }
+          ],
+          "events": [
+            {
+              "eventAction": "registration",
+              "eventDate": "2016-11-04T04:28:45Z",
+              "eventActor": "Sample text 7908"
+            },
+            {
+              "eventAction": "last changed",
+              "eventDate": "2022-10-18T23:25:28Z",
+              "eventActor": "Sample text 7908"
+            }
+          ],
+          "links": [
+            {
+              "title": "Sample text 7909",
+              "rel": "Sample text 7852",
+              "value": "https://example.com/7910",
+              "href": "https://example.com/7910",
+              "type": "application/rdap+json"
+            }
+          ]
+        }
+      ],
+      "nameservers": [
+        {
+          "objectClassName": "Sample text 7911",
+          "handle": "sample7912",
+          "ldhName": "Sample text 7913",
+          "status": ["associated"],
+          "ipAddresses": {
+            "v6": ["Sample text 7914"],
+            "v4": ["Sample text 7915"]
+          },
+          "events": [
+            {
+              "eventAction": "registration",
+              "eventDate": "2013-12-18T21:34:25Z",
+              "eventActor": "Sample text 7901"
+            },
+            {
+              "eventAction": "last changed",
+              "eventDate": "2017-07-14T08:48:42Z",
+              "eventActor": "Sample text 7916"
+            }
+          ],
+          "links": [
+            {
+              "title": "Sample text 7909",
+              "rel": "Sample text 7852",
+              "value": "https://example.com/7917",
+              "href": "https://example.com/7917",
+              "type": "application/rdap+json"
+            }
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7911",
+          "handle": "sample7918",
+          "ldhName": "Sample text 7919",
+          "status": ["associated"],
+          "ipAddresses": {
+            "v6": ["Sample text 7920"],
+            "v4": ["Sample text 7921"]
+          },
+          "events": [
+            {
+              "eventAction": "registration",
+              "eventDate": "2013-12-18T21:34:10Z",
+              "eventActor": "Sample text 7901"
+            },
+            {
+              "eventAction": "last changed",
+              "eventDate": "2017-07-14T08:48:42Z",
+              "eventActor": "Sample text 7916"
+            }
+          ],
+          "links": [
+            {
+              "title": "Sample text 7909",
+              "rel": "Sample text 7852",
+              "value": "https://example.com/7922",
+              "href": "https://example.com/7922",
+              "type": "application/rdap+json"
+            }
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7911",
+          "handle": "sample7923",
+          "ldhName": "Sample text 7924",
+          "status": ["associated"],
+          "ipAddresses": {
+            "v6": ["Sample text 7925"],
+            "v4": ["Sample text 7926"]
+          },
+          "events": [
+            {
+              "eventAction": "registration",
+              "eventDate": "2013-12-18T21:34:43Z",
+              "eventActor": "Sample text 7901"
+            },
+            {
+              "eventAction": "last changed",
+              "eventDate": "2017-07-14T08:48:42Z",
+              "eventActor": "Sample text 7916"
+            }
+          ],
+          "links": [
+            {
+              "title": "Sample text 7909",
+              "rel": "Sample text 7852",
+              "value": "https://example.com/7927",
+              "href": "https://example.com/7927",
+              "type": "application/rdap+json"
+            }
+          ]
+        }
+      ],
+      "notices": [
+        {
+          "title": "Sample text 7928",
+          "description": ["Sample text 7929"],
+          "links": [
+            {
+              "rel": "Sample text 7930",
+              "value": "https://example.com/7931",
+              "href": "https://example.com/7932",
+              "type": "text/html"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7933",
+          "description": ["Sample text 7934"],
+          "links": [
+            {
+              "rel": "Sample text 7935",
+              "value": "https://example.com/7931",
+              "href": "https://example.com/7936",
+              "type": "text/html"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7937",
+          "description": [
+            "Sample text 7938",
+            "Sample text 7939",
+            "Sample text 7940",
+            "Sample text 7941",
+            "Sample text 7942",
+            "Sample text 7943",
+            "Sample text 7944",
+            "Sample text 7945",
+            "Sample text 7946",
+            "Sample text 7947",
+            "Sample text 7948",
+            "Sample text 7949"
+          ],
+          "links": [
+            {
+              "rel": "Sample text 7829",
+              "value": "https://example.com/7931",
+              "href": "https://example.com/7950",
+              "type": "text/html"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "title": "Sample text 7909",
+          "rel": "Sample text 7852",
+          "value": "https://example.com/7931",
+          "href": "https://example.com/7931",
+          "type": "application/rdap+json"
+        }
+      ],
+      "redacted": [
+        {
+          "name": {
+            "type": "Registry Domain ID"
+          },
+          "prePath": "Sample text 7951",
+          "pathLang": "Sample text 7952",
+          "method": "removal",
+          "reason": {
+            "description": "Sample text 7953"
+          }
+        },
+        {
+          "name": {
+            "type": "Registry Registrant ID"
+          },
+          "prePath": "Sample text 7954",
+          "pathLang": "Sample text 7952",
+          "method": "removal",
+          "reason": {
+            "description": "Sample text 7953"
+          }
+        },
+        {
+          "name": {
+            "type": "Registrant Name"
+          },
+          "postPath": "Sample text 7955",
+          "pathLang": "Sample text 7952",
+          "method": "emptyValue",
+          "reason": {
+            "description": "Sample text 7953"
+          }
+        }
+      ]
+    }
+  }
+}

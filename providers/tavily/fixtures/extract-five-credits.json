@@ -1,0 +1,77 @@
+{
+  "operation": "POST api.tavily.com/extract",
+  "recorded_at": "2026-11-16T15:42:35.167Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "urls": [
+        "https://example.com",
+        "https://www.iana.org/help/example-domains",
+        "https://www.iana.org/domains/reserved",
+        "https://en.wikipedia.org/wiki/Example.com",
+        "https://www.rfc-editor.org/rfc/rfc2606"
+      ],
+      "include_usage": true
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.tavily.com/extract",
+    "body": {
+      "urls": [
+        "https://example.com",
+        "https://www.iana.org/help/example-domains",
+        "https://www.iana.org/domains/reserved",
+        "https://en.wikipedia.org/wiki/Example.com",
+        "https://www.rfc-editor.org/rfc/rfc2606"
+      ],
+      "include_usage": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "results": [
+        {
+          "url": "https://example.com/88",
+          "title": "Sample text 825",
+          "raw_content": "Sample text 1863",
+          "images": []
+        },
+        {
+          "url": "https://example.com/2246",
+          "title": "Sample text 2245",
+          "raw_content": "Sample text 13050",
+          "images": []
+        },
+        {
+          "url": "https://example.com/13051",
+          "title": "Sample text 13052",
+          "raw_content": "Sample text 13053",
+          "images": []
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/sample13054",
+          "title": "Sample text 13055",
+          "raw_content": "Sample text 13056",
+          "images": []
+        },
+        {
+          "url": "https://example.com/13057",
+          "title": "Sample text 13058",
+          "raw_content": "Sample text 13059",
+          "images": []
+        }
+      ],
+      "failed_results": [],
+      "response_time": 0.03,
+      "usage": {
+        "credits": 1
+      },
+      "request_id": "b5af1d9f-38e5-4846-8516-3cdeb37a4f82"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "operation": "GET api.openalex.org/{entity}/{id}",
+  "recorded_at": "2026-11-12T05:54:12.784Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "entity": "institutions",
+      "id": "I63966007"
+    },
+    "query": {
+      "select": "id,ror,display_name,country_code,works_count"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/institutions/I63966007?select=id%2Cror%2Cdisplay_name%2Ccountry_code%2Cworks_count"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "id": "https://openalex.org/I63966007",
+      "ror": "https://example.com/6229",
+      "display_name": "Sample text 6230",
+      "country_code": "US",
+      "works_count": 391658
+    }
+  }
+}

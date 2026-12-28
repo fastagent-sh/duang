@@ -1,0 +1,81 @@
+{
+  "operation": "GET api.justoneapi.com/api/twitter/get-post-comments/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "tweetId": "900000000005202"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/twitter/get-post-comments/v1?tweetId=900000000005202",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "status": "ok",
+        "timeline": [
+          {
+            "type": "tweet",
+            "tweet_id": "900000000005202",
+            "screen_name": "sample00005203",
+            "bookmarks": 0,
+            "favorites": 1,
+            "created_at": "Tue Nov 17 01:46:31 +0000 2026",
+            "text": "Sample text 5204",
+            "lang": "ja",
+            "display_text_range": [0, 154],
+            "source": null,
+            "quotes": 0,
+            "sensitive": null,
+            "replies": 0,
+            "conversation_id": "900000000005202",
+            "retweets": 0,
+            "views": "671",
+            "entities": {
+              "hashtags": [],
+              "symbols": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "user_info": {
+              "screen_name": "sample00005203",
+              "name": "Sample text 5205",
+              "created_at": "Sun Nov 08 12:13:50 +0000 2009",
+              "description": null,
+              "rest_id": "90000161",
+              "followers_count": 1184,
+              "favorites_count": 286992,
+              "avatar": "https://media.example.com/5206.jpg",
+              "url": null,
+              "cover_image": null,
+              "verified_type": null,
+              "verified": true,
+              "friends_count": null,
+              "location": ""
+            },
+            "media": []
+          }
+        ],
+        "next_cursor": "Sample text 5207",
+        "prev_cursor": "Sample text 5208"
+      },
+      "message": null,
+      "recordTime": "2026-11-20T18:32:01.552268684",
+      "requestId": "sample00000000000000000000005209",
+      "requestParams": {
+        "query": {
+          "tweetId": "900000000005202"
+        },
+        "body": null
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "operation": "GET coins.llama.fi/percentage/{coins}",
+  "recorded_at": "2026-11-12T06:01:20.290Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "coins": "coingecko:ethereum"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://coins.llama.fi/percentage/coingecko%3Aethereum"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "coins": {
+        "coingecko:ethereum": -1.173423601139955
+      }
+    }
+  }
+}

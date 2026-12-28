@@ -1,0 +1,35 @@
+{
+  "operation": "POST s.jina.ai/",
+  "recorded_at": "2026-12-07T06:22:43.771Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "q": "zzqxjkv9981nosuchquery9981",
+      "site": "example.invalid",
+      "respondWith": "no-content"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://s.jina.ai/",
+    "body": {
+      "q": "zzqxjkv9981nosuchquery9981",
+      "site": "example.invalid",
+      "respondWith": "no-content"
+    }
+  },
+  "response": {
+    "status": 422,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": null,
+      "code": 422,
+      "name": "AssertionFailureError",
+      "status": 42206,
+      "message": "No search results available for query zzqxjkv9981nosuchquery9981 site:example.invalid",
+      "readableMessage": "AssertionFailureError: No search results available for query zzqxjkv9981nosuchquery9981 site:example.invalid"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "operation": "GET stablecoins.llama.fi/stablecoinchains",
+  "recorded_at": "2026-11-12T06:01:20.509Z",
+  "cut_from": {
+    "(body)": 215
+  },
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://stablecoins.llama.fi/stablecoinchains"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "totalCirculatingUSD": {
+          "peggedUSD": 5737215.45445949
+        },
+        "name": "Manta"
+      },
+      {
+        "totalCirculatingUSD": {
+          "peggedUSD": 0
+        },
+        "name": "ThunderCore"
+      },
+      {
+        "totalCirculatingUSD": {
+          "peggedUSD": 37089284.12360196
+        },
+        "name": "Movement"
+      }
+    ]
+  }
+}

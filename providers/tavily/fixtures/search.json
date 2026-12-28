@@ -1,0 +1,59 @@
+{
+  "operation": "POST api.tavily.com/search",
+  "recorded_at": "2026-11-09T02:18:52.672Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "latest AI news",
+      "max_results": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.tavily.com/search",
+    "body": {
+      "query": "latest AI news",
+      "max_results": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "query": "Sample text 13076",
+      "follow_up_questions": null,
+      "answer": null,
+      "images": [],
+      "results": [
+        {
+          "url": "https://example.com/13101",
+          "title": "Sample text 13102",
+          "content": "Sample text 13104",
+          "score": 0.78866494,
+          "raw_content": null,
+          "id": "dd2f67-00"
+        },
+        {
+          "url": "https://example.com/13105",
+          "title": "Sample text 13106",
+          "content": "Sample text 13107",
+          "score": 0.7361925,
+          "raw_content": null,
+          "id": "4fe905-01"
+        },
+        {
+          "url": "https://example.com/13108",
+          "title": "Sample text 13109",
+          "content": "Sample text 13110",
+          "score": 0.7311551,
+          "raw_content": null,
+          "id": "e82c38-02"
+        }
+      ],
+      "response_time": 0,
+      "request_id": "c53f6cc5-872d-4c0e-9dc1-a17d20242ea6"
+    }
+  }
+}

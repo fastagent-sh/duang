@@ -1,0 +1,55 @@
+{
+  "operation": "POST api.exa.ai/answer",
+  "recorded_at": "2026-11-16T15:46:19.779Z",
+  "cut_from": {
+    "citations": 8
+  },
+  "input": {
+    "body": {
+      "query": "What is the boiling point of water on Mount Everest?"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.exa.ai/answer",
+    "body": {
+      "query": "What is the boiling point of water on Mount Everest?"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "requestId": "5066a5fe57b6b105b4b92f6641ca6145",
+      "answer": "Sample text 1791",
+      "citations": [
+        {
+          "id": "https://www.newscientist.com/article/2090612-brewed-at-altitude/",
+          "title": "Sample text 1792",
+          "url": "https://example.com/1793",
+          "publishedDate": "2016-06-01T18:00:00.000Z",
+          "author": "Sample text 1794",
+          "image": "https://media.example.com/1795.png"
+        },
+        {
+          "id": "https://example.com/1796",
+          "title": "Sample text 1797",
+          "url": "https://example.com/1796",
+          "author": "Sample text 1798"
+        },
+        {
+          "id": "https://thescience360.com/simulations/boiling-point-altitude/",
+          "title": "Sample text 1799",
+          "url": "https://example.com/1800",
+          "author": "Sample text 1801",
+          "image": "https://media.example.com/1802.jpg"
+        }
+      ],
+      "costDollars": {
+        "total": 0.005
+      }
+    }
+  }
+}

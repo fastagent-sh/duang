@@ -1,0 +1,457 @@
+{
+  "operation": "POST api.trychannel3.com/v1/search",
+  "recorded_at": "2026-11-19T11:23:07.321Z",
+  "input": {
+    "body": {
+      "query": "waterproof hiking boots women",
+      "limit": 3,
+      "filters": {
+        "price": {
+          "max_price": 150
+        },
+        "availability": ["InStock"]
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.trychannel3.com/v1/search",
+    "body": {
+      "query": "waterproof hiking boots women",
+      "limit": 3,
+      "filters": {
+        "price": {
+          "max_price": 150
+        },
+        "availability": ["InStock"]
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "products": [
+        {
+          "id": "Vz7JM7m",
+          "title": "Sample text 597",
+          "description": "Sample text 598",
+          "brands": [
+            {
+              "id": "9GCP",
+              "name": "Mountain Warehouse"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://example.com/666",
+              "cleaned_url": "https://example.com/667",
+              "is_main_image": true,
+              "shot_type": "hero",
+              "alt_text": "Sample text 601"
+            },
+            {
+              "url": "https://example.com/668",
+              "cleaned_url": "https://example.com/669",
+              "is_main_image": false,
+              "shot_type": "hero",
+              "alt_text": "Sample text 604"
+            },
+            {
+              "url": "https://example.com/670",
+              "cleaned_url": "https://example.com/671",
+              "is_main_image": false,
+              "shot_type": "hero",
+              "alt_text": "Sample text 607"
+            }
+          ],
+          "category": {
+            "slug": "boots",
+            "title": "Sample text 608",
+            "path": [
+              {
+                "slug": "apparel-accessories",
+                "title": "Sample text 609"
+              },
+              {
+                "slug": "shoes",
+                "title": "Sample text 610"
+              },
+              {
+                "slug": "boots",
+                "title": "Sample text 608"
+              }
+            ],
+            "has_children": false
+          },
+          "gender": "female",
+          "age": null,
+          "materials": ["Sample text 611", "Sample text 612"],
+          "key_features": [
+            "Sample text 613",
+            "Sample text 614",
+            "Sample text 615"
+          ],
+          "colors": [
+            {
+              "hex": "#3d3c3d",
+              "percentage": 0.7002
+            },
+            {
+              "hex": "#bcb5b1",
+              "percentage": 0.131
+            },
+            {
+              "hex": "#252423",
+              "percentage": 0.0923
+            }
+          ],
+          "sticker_url": null,
+          "offers": [
+            {
+              "url": "https://example.com/672",
+              "domain": "mountainwarehouse.com",
+              "price": {
+                "price": 29.99,
+                "compare_at_price": 89.99,
+                "currency": "USD"
+              },
+              "availability": "Sample text 617",
+              "condition": "Sample text 618",
+              "max_commission_rate": 0.091,
+              "dimensions": null
+            }
+          ],
+          "variants": {
+            "options": [
+              {
+                "name": "Sample text 619",
+                "values": [
+                  {
+                    "label": "Sample text 620",
+                    "exists": true,
+                    "available": null,
+                    "thumbnail_url": "https://example.com/621",
+                    "product_id": "DPV83cr"
+                  },
+                  {
+                    "label": "Sample text 622",
+                    "exists": true,
+                    "available": null,
+                    "thumbnail_url": "https://example.com/623",
+                    "product_id": "34fiDJK"
+                  },
+                  {
+                    "label": "Sample text 624",
+                    "exists": true,
+                    "available": null,
+                    "thumbnail_url": "https://example.com/625",
+                    "product_id": "OQPonlb"
+                  }
+                ]
+              },
+              {
+                "name": "Sample text 626",
+                "values": [
+                  {
+                    "label": "5",
+                    "exists": true,
+                    "available": null,
+                    "thumbnail_url": null,
+                    "product_id": null
+                  },
+                  {
+                    "label": "6",
+                    "exists": true,
+                    "available": null,
+                    "thumbnail_url": null,
+                    "product_id": null
+                  },
+                  {
+                    "label": "6.5",
+                    "exists": true,
+                    "available": null,
+                    "thumbnail_url": null,
+                    "product_id": null
+                  }
+                ]
+              }
+            ],
+            "selected": [
+              {
+                "name": "Sample text 619",
+                "label": "Sample text 627"
+              }
+            ]
+          },
+          "structured_attributes": {
+            "pattern": ["Sample text 628"],
+            "occasion-style": ["Sample text 629"],
+            "ankle-collar-style": ["Sample text 630"],
+            "heel-height-type": ["Sample text 631"],
+            "footwear-material": ["Sample text 632", "Sample text 611"],
+            "activity": ["Sample text 633"],
+            "boot-style": ["Sample text 633"],
+            "waterproof-level": ["Sample text 634"],
+            "outsole-material": ["Sample text 635"],
+            "footwear-cut": ["Sample text 630"],
+            "outsole-stud-type": ["Sample text 636"],
+            "shoe-features": [
+              "Sample text 637",
+              "Sample text 638",
+              "Sample text 639"
+            ],
+            "shoe-collar-height": ["Sample text 640"],
+            "closure-type": ["Sample text 641"],
+            "upper-material": ["Sample text 632", "Sample text 642"],
+            "lining-material": ["Sample text 643"]
+          },
+          "ratings": {
+            "value": 4.6,
+            "count": 1444,
+            "source_count": 1
+          }
+        },
+        {
+          "id": "22tWiUw",
+          "title": "Sample text 673",
+          "description": "Sample text 674",
+          "brands": [
+            {
+              "id": "9GCP",
+              "name": "Mountain Warehouse"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://example.com/675",
+              "cleaned_url": "https://example.com/676",
+              "is_main_image": true,
+              "shot_type": "hero",
+              "alt_text": "Sample text 677"
+            }
+          ],
+          "category": {
+            "slug": "boots",
+            "title": "Sample text 608",
+            "path": [
+              {
+                "slug": "apparel-accessories",
+                "title": "Sample text 609"
+              },
+              {
+                "slug": "shoes",
+                "title": "Sample text 610"
+              },
+              {
+                "slug": "boots",
+                "title": "Sample text 608"
+              }
+            ],
+            "has_children": false
+          },
+          "gender": "female",
+          "age": "Sample text 678",
+          "materials": ["Sample text 679", "Sample text 635"],
+          "key_features": [
+            "Sample text 613",
+            "Sample text 680",
+            "Sample text 681"
+          ],
+          "colors": [
+            {
+              "hex": "#282a2c",
+              "percentage": 0.4994
+            },
+            {
+              "hex": "#47484c",
+              "percentage": 0.3755
+            },
+            {
+              "hex": "#7a7e7e",
+              "percentage": 0.1251
+            }
+          ],
+          "sticker_url": "https://example.com/682",
+          "offers": [
+            {
+              "url": "https://example.com/683",
+              "domain": "next.us",
+              "price": {
+                "price": 91,
+                "compare_at_price": 198,
+                "currency": "USD"
+              },
+              "availability": "Sample text 617",
+              "condition": "Sample text 618",
+              "max_commission_rate": 0.05,
+              "dimensions": null
+            }
+          ],
+          "variants": {
+            "options": [
+              {
+                "name": "Sample text 684",
+                "values": [
+                  {
+                    "label": "Sample text 685",
+                    "exists": true,
+                    "available": null,
+                    "thumbnail_url": null,
+                    "product_id": null
+                  },
+                  {
+                    "label": "Sample text 686",
+                    "exists": true,
+                    "available": null,
+                    "thumbnail_url": null,
+                    "product_id": null
+                  },
+                  {
+                    "label": "Sample text 687",
+                    "exists": true,
+                    "available": null,
+                    "thumbnail_url": null,
+                    "product_id": null
+                  }
+                ]
+              }
+            ],
+            "selected": []
+          },
+          "structured_attributes": {
+            "pattern": ["Sample text 628"],
+            "occasion-style": ["Sample text 629"],
+            "lining-material": ["Sample text 643", "Sample text 611"],
+            "outsole-material": ["Sample text 635"],
+            "boot-style": ["Sample text 633"],
+            "toe-style": ["Sample text 688"],
+            "footwear-material": [
+              "Sample text 679",
+              "Sample text 689",
+              "Sample text 643"
+            ],
+            "heel-height-type": ["Sample text 631"],
+            "closure-type": ["Sample text 641"],
+            "shoe-features": [
+              "Sample text 690",
+              "Sample text 638",
+              "Sample text 639"
+            ],
+            "activity": ["Sample text 633", "Sample text 691"]
+          },
+          "ratings": {
+            "value": 3.4,
+            "count": 45,
+            "source_count": 1
+          }
+        },
+        {
+          "id": "5PoTf5b",
+          "title": "Sample text 692",
+          "description": "Sample text 693",
+          "brands": [
+            {
+              "id": "wGTO",
+              "name": "Ariat"
+            }
+          ],
+          "images": [
+            {
+              "url": "https://example.com/694",
+              "cleaned_url": "https://example.com/695",
+              "is_main_image": true,
+              "shot_type": "hero",
+              "alt_text": "Sample text 696"
+            }
+          ],
+          "category": {
+            "slug": "boots",
+            "title": "Sample text 608",
+            "path": [
+              {
+                "slug": "apparel-accessories",
+                "title": "Sample text 609"
+              },
+              {
+                "slug": "shoes",
+                "title": "Sample text 610"
+              },
+              {
+                "slug": "boots",
+                "title": "Sample text 608"
+              }
+            ],
+            "has_children": false
+          },
+          "gender": "female",
+          "age": "Sample text 678",
+          "materials": ["Sample text 679", "EVA", "Sample text 697"],
+          "key_features": [
+            "Sample text 698",
+            "Sample text 699",
+            "Sample text 700"
+          ],
+          "colors": [
+            {
+              "hex": "#282529",
+              "percentage": 0.6348
+            },
+            {
+              "hex": "#454042",
+              "percentage": 0.272
+            },
+            {
+              "hex": "#6b615e",
+              "percentage": 0.0932
+            }
+          ],
+          "sticker_url": "https://example.com/701",
+          "offers": [
+            {
+              "url": "https://example.com/702",
+              "domain": "tractorsupply.com",
+              "price": {
+                "price": 139.99,
+                "compare_at_price": null,
+                "currency": "USD"
+              },
+              "availability": "Sample text 617",
+              "condition": "Sample text 618",
+              "max_commission_rate": 0.03,
+              "dimensions": null
+            }
+          ],
+          "variants": null,
+          "structured_attributes": {
+            "occasion-style": ["Sample text 629"],
+            "lining-material": ["Sample text 632"],
+            "upper-material": ["Sample text 679"],
+            "boot-style": ["Sample text 633"],
+            "outsole-material": ["Sample text 632"],
+            "activity": ["Sample text 633"],
+            "footwear-material": ["Sample text 679"],
+            "ankle-collar-style": ["Sample text 703"],
+            "waterproof-level": ["Sample text 634"],
+            "footwear-cut": ["Sample text 703"],
+            "toe-style": ["Sample text 688"],
+            "pattern": ["Sample text 628"],
+            "shoe-features": ["Sample text 613"],
+            "insole-material": ["Sample text 704"],
+            "closure-type": ["Sample text 641"],
+            "heel-height-type": ["Sample text 631"],
+            "shoe-collar-height": ["Sample text 705"]
+          },
+          "ratings": {
+            "value": 4.71,
+            "count": 1522,
+            "source_count": 1
+          }
+        }
+      ],
+      "next_page_token": "Sample text 706"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/telegram/web/fetch_channel_info",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "channel": "sample9122"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/telegram/web/fetch_channel_info?channel=sample9122",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000014527",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:34",
+      "time_stamp": 1795173634,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/14528",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/14529",
+      "router": "Sample text 14530",
+      "params": {
+        "channel": "Sample text 14531"
+      },
+      "data": {
+        "username": "sample9122",
+        "title": "Sample text 9123",
+        "verified": true,
+        "description": "Sample text 9124",
+        "photo": "https://media.example.com/9125.jpg",
+        "subscribers": "9.08M",
+        "counters": {
+          "subscribers": "9.08M",
+          "photos": "16",
+          "videos": "228",
+          "links": "378"
+        }
+      }
+    }
+  }
+}

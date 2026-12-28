@@ -1,0 +1,1 @@
+CREATE INDEX "call_attempts_provider_ended_idx" ON "calls"."call_attempts" ("provider","started_at" DESC NULLS LAST) WHERE "end" is not null;

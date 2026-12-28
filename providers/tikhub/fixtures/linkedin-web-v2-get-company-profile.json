@@ -1,0 +1,213 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/linkedin/web_v2/get_company_profile",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "url": "https://www.linkedin.com/company/sample811/"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/linkedin/web_v2/get_company_profile?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fsample811%2F",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000014405",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:09",
+      "time_stamp": 1795173609,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/14406",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/14407",
+      "router": "Sample text 14408",
+      "params": {
+        "url": "https://www.linkedin.com/company/sample811/"
+      },
+      "data": {
+        "id": "sample811",
+        "name": "Stripe",
+        "country_code": "Sample text 14409",
+        "locations": [
+          "Sample text 14410",
+          "Sample text 14411",
+          "Sample text 14412"
+        ],
+        "followers": 1833086,
+        "employees_in_linkedin": 0,
+        "about": "Sample text 4358",
+        "company_size": "Sample text 4362",
+        "organization_type": "Privately Held",
+        "industries": "Technology, Information and Internet",
+        "website": "https://example.com/14413",
+        "founded": 2010,
+        "company_id": "90004357",
+        "employees": [
+          {
+            "img": "https://media.example.com/8665",
+            "link": "https://www.linkedin.com/in/sample00008664",
+            "title": "Sample text 8663"
+          },
+          {
+            "img": "https://media.example.com/8668",
+            "link": "https://www.linkedin.com/in/sample8667",
+            "title": "Sample text 8666"
+          },
+          {
+            "img": "https://media.example.com/8671",
+            "link": "https://www.linkedin.com/in/sample8670",
+            "title": "Sample text 8669"
+          }
+        ],
+        "headquarters": "Sample text 4363",
+        "image": "https://media.example.com/4365",
+        "logo": "https://media.example.com/4364",
+        "similar": [
+          {
+            "Links": "https://au.linkedin.com/company/sample4376",
+            "subtitle": "Sample text 7392",
+            "title": "Sample text 8660",
+            "location": "Sample text 4377"
+          },
+          {
+            "Links": "https://uk.linkedin.com/company/sample4379",
+            "subtitle": "Sample text 14414",
+            "title": "Sample text 8661",
+            "location": "Sample text 4380"
+          },
+          {
+            "Links": "https://www.linkedin.com/company/sample4382",
+            "subtitle": "Sample text 7392",
+            "title": "Sample text 8662",
+            "location": "Sample text 4383"
+          }
+        ],
+        "url": "https://www.linkedin.com/company/sample811",
+        "updates": [
+          {
+            "likes_count": 225,
+            "text": "Sample text 14415",
+            "time": "Sample text 14416",
+            "title": "Sample text 790",
+            "comments_count": 11,
+            "images": ["https://media.example.com/14417"],
+            "post_url": "https://www.linkedin.com/posts/sample00000000000000000000000000000000000000000000000000000000000000000000000008651",
+            "post_id": "900000000008652",
+            "date": "2026-11-19T19:21:49.342Z",
+            "tagged_companies": null,
+            "tagged_people": null,
+            "repost": {
+              "tagged_companies": null,
+              "tagged_users": null,
+              "images": null,
+              "videos": null,
+              "external_links": null,
+              "repost_hangtags": null
+            },
+            "text_html": "Sample text 14418"
+          },
+          {
+            "likes_count": 244,
+            "text": "Sample text 8656",
+            "time": "Sample text 14419",
+            "title": "Sample text 790",
+            "comments_count": 10,
+            "images": ["https://media.example.com/14420"],
+            "post_url": "https://www.linkedin.com/posts/sample0000000000000000000000000000000000000000000000000000000000000000000000008654",
+            "post_id": "900000000008655",
+            "date": "2026-11-19T16:06:34.304Z",
+            "tagged_companies": null,
+            "tagged_people": null,
+            "repost": {
+              "tagged_companies": null,
+              "tagged_users": null,
+              "images": null,
+              "videos": null,
+              "external_links": null,
+              "repost_hangtags": null
+            },
+            "text_html": "Sample text 14421"
+          },
+          {
+            "likes_count": 716,
+            "text": "Sample text 8659",
+            "time": "Sample text 14422",
+            "title": "Sample text 790",
+            "comments_count": 53,
+            "images": ["https://media.example.com/14423"],
+            "post_url": "https://www.linkedin.com/posts/sample00000000000000000000000000000000000000000000000000000000000000000000008657",
+            "post_id": "900000000008658",
+            "date": "2026-11-11T16:12:43.295Z",
+            "tagged_companies": null,
+            "tagged_people": null,
+            "repost": {
+              "tagged_companies": null,
+              "tagged_users": null,
+              "images": null,
+              "videos": null,
+              "external_links": null,
+              "repost_hangtags": null
+            },
+            "text_html": "Sample text 14424"
+          }
+        ],
+        "slogan": "Sample text 4359",
+        "affiliated": [
+          {
+            "title": "Sample text 14425",
+            "subtitle": "Sample text 14426",
+            "location": "Sample text 4363",
+            "Links": "https://www.linkedin.com/sample4370/sample000000000000004369/"
+          },
+          {
+            "title": "Sample text 14427",
+            "subtitle": "Sample text 4361",
+            "Links": "https://www.linkedin.com/sample4370/sample00004372/"
+          },
+          {
+            "title": "Sample text 14428",
+            "subtitle": "Sample text 4361",
+            "Links": "https://www.linkedin.com/sample4370/sample0000000000000004374/"
+          }
+        ],
+        "formatted_locations": [
+          "Sample text 4366",
+          "Sample text 4367",
+          "Sample text 4368"
+        ],
+        "get_directions_url": [
+          {
+            "directions_url": "https://example.com/14429"
+          },
+          {
+            "directions_url": "https://example.com/14430"
+          },
+          {
+            "directions_url": "https://example.com/14431"
+          }
+        ],
+        "description": "Sample text 14432",
+        "additional_information": "Sample text 14433",
+        "country_codes_array": ["US", "IE", "GB"],
+        "alumni": null,
+        "alumni_information": null,
+        "website_simplified": "Sample text 1281",
+        "unformatted_about": "Sample text 14434",
+        "timestamp": "2026-11-20T11:20:09.374Z",
+        "input": {
+          "url": "https://www.linkedin.com/company/sample811/"
+        }
+      }
+    }
+  }
+}

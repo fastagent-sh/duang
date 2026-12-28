@@ -1,0 +1,38 @@
+{
+  "operation": "GET api.llama.fi/overview/open-interest",
+  "recorded_at": "2026-11-12T06:01:22.169Z",
+  "cut_from": {
+    "allChains": 72,
+    "protocols": 146
+  },
+  "input": {
+    "query": {
+      "excludeTotalDataChart": true,
+      "excludeTotalDataChartBreakdown": true
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.llama.fi/overview/open-interest?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "totalDataChart": [],
+      "totalDataChartBreakdown": [],
+      "breakdown24h": null,
+      "breakdown30d": null,
+      "chain": null,
+      "allChains": ["Hyperliquid L1", "Derive V3", "Arbitrum"],
+      "total24h": 16350737587.08,
+      "total48hto24h": 16340667682,
+      "totalLastFullDay": 16350737587.08,
+      "total7d": 119112530918.08,
+      "total14dto7d": 125818811325,
+      "total30d": 532709772431.08
+    }
+  }
+}

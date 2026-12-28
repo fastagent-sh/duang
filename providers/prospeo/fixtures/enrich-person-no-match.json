@@ -1,0 +1,34 @@
+{
+  "operation": "POST api.prospeo.io/enrich-person",
+  "recorded_at": "2026-12-08T05:22:56.591Z",
+  "input": {
+    "body": {
+      "data": {
+        "first_name": "Jane",
+        "last_name": "Doe",
+        "company_website": "hubspot.com"
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.prospeo.io/enrich-person",
+    "body": {
+      "data": {
+        "first_name": "Jane",
+        "last_name": "Doe",
+        "company_website": "hubspot.com"
+      }
+    }
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": true,
+      "error_code": "NO_MATCH"
+    }
+  }
+}

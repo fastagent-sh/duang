@@ -1,0 +1,40 @@
+{
+  "operation": "GET flood-api.open-meteo.com/v1/flood",
+  "recorded_at": "2026-11-12T06:06:32.367Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "latitude": 52.52,
+      "longitude": 13.41,
+      "daily": "river_discharge",
+      "forecast_days": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://flood-api.open-meteo.com/v1/flood?latitude=52.52&longitude=13.41&daily=river_discharge&forecast_days=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "latitude": 52.525,
+      "longitude": 13.425003,
+      "generationtime_ms": 0.11670589447021484,
+      "utc_offset_seconds": 0,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "elevation": 38,
+      "daily_units": {
+        "time": "iso8601",
+        "river_discharge": "m³/s"
+      },
+      "daily": {
+        "time": ["2026-11-12", "2026-11-13", "2026-11-14"],
+        "river_discharge": [0.43, 0.43, 0.43]
+      }
+    }
+  }
+}

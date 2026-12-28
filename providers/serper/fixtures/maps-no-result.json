@@ -1,0 +1,38 @@
+{
+  "operation": "POST google.serper.dev/maps",
+  "recorded_at": "2026-11-09T10:23:39.602Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "q": "zxqvbnm kjhgfdsa qwpoeiru 7391846205",
+      "ll": "@0,-30,14z"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/maps",
+    "body": {
+      "q": "zxqvbnm kjhgfdsa qwpoeiru 7391846205",
+      "ll": "@0,-30,14z"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 12763",
+        "type": "maps",
+        "num": 10,
+        "page": 1,
+        "ll": "Sample text 12764",
+        "engine": "Sample text 1224"
+      },
+      "ll": "Sample text 12764",
+      "places": [],
+      "credits": 3
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/product/offers",
+  "recorded_at": "2026-12-03T11:25:00.000Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "asin": "B073JYC4XM",
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/product/offers?asin=B073JYC4XM&domain=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "data": {
+        "amazonProduct": {
+          "offersPaginated": {
+            "offers": [
+              {
+                "id": "Sample text 554",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 31.5,
+                  "currency": "USD",
+                  "display": "$31.50"
+                },
+                "minimumOrderQuantity": 1,
+                "maximumOrderQuantity": 30,
+                "conditionIsNew": true,
+                "title": "New",
+                "delivery": {
+                  "fulfilledByAmazon": true,
+                  "shippedFromOutsideCountry": null,
+                  "countdown": null,
+                  "comments": "Sample text 555",
+                  "price": {
+                    "symbol": "Sample text 469",
+                    "value": 0,
+                    "currency": "USD",
+                    "display": "Sample text 556"
+                  },
+                  "upsell": null
+                },
+                "seller": {
+                  "name": "Sample text 198",
+                  "link": "https://www.amazon.com/gp/sample236/sample237?seller=A35BKAA6VXTYCT",
+                  "rating": 5,
+                  "ratingsPercentagePositive": 96,
+                  "ratingsTotal": 68310,
+                  "id": "A35BKAA6VXTYCT",
+                  "imageUrl": null
+                },
+                "isPrime": true,
+                "buyboxWinner": true
+              },
+              {
+                "id": "Sample text 557",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 34.49,
+                  "currency": "USD",
+                  "display": "$34.49"
+                },
+                "minimumOrderQuantity": 1,
+                "maximumOrderQuantity": 3,
+                "conditionIsNew": true,
+                "title": "New",
+                "delivery": {
+                  "fulfilledByAmazon": false,
+                  "shippedFromOutsideCountry": false,
+                  "countdown": "Sample text 558",
+                  "comments": "Sample text 559",
+                  "price": {
+                    "symbol": "Sample text 469",
+                    "value": 0,
+                    "currency": "USD",
+                    "display": "Sample text 560"
+                  },
+                  "upsell": null
+                },
+                "seller": {
+                  "name": "Sample text 239",
+                  "link": "https://www.amazon.com/gp/sample236/sample237?seller=A2NDNAPHQ3UDKH",
+                  "rating": 4.5,
+                  "ratingsPercentagePositive": 94,
+                  "ratingsTotal": 42608,
+                  "id": "A2NDNAPHQ3UDKH",
+                  "imageUrl": null
+                },
+                "isPrime": false,
+                "buyboxWinner": null
+              },
+              {
+                "id": "Sample text 561",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 38.99,
+                  "currency": "USD",
+                  "display": "$38.99"
+                },
+                "minimumOrderQuantity": 1,
+                "maximumOrderQuantity": 30,
+                "conditionIsNew": true,
+                "title": "New",
+                "delivery": {
+                  "fulfilledByAmazon": false,
+                  "shippedFromOutsideCountry": false,
+                  "countdown": "Sample text 562",
+                  "comments": "Sample text 563",
+                  "price": {
+                    "symbol": "Sample text 469",
+                    "value": 0,
+                    "currency": "USD",
+                    "display": "Sample text 564"
+                  },
+                  "upsell": null
+                },
+                "seller": {
+                  "name": "Sample text 198",
+                  "link": "https://www.amazon.com/gp/sample236/sample237?seller=A35BKAA6VXTYCT",
+                  "rating": 5,
+                  "ratingsPercentagePositive": 96,
+                  "ratingsTotal": 68310,
+                  "id": "A35BKAA6VXTYCT",
+                  "imageUrl": null
+                },
+                "isPrime": false,
+                "buyboxWinner": null
+              }
+            ],
+            "pageInfo": {
+              "currentPage": 1,
+              "totalPages": 1,
+              "hasNextPage": false,
+              "hasPrevPage": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

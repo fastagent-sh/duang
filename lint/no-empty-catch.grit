@@ -1,0 +1,7 @@
+language js
+
+// Never swallow exceptions in an empty catch block: handle, rethrow, or convert to a typed failure.
+
+JsCatchClause(body=JsBlockStatement(statements=[])) as $clause where {
+  register_diagnostic(span=$clause, message="Do not swallow errors in an empty catch block.", severity="error")
+}

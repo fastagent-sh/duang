@@ -1,0 +1,44 @@
+{
+  "operation": "POST google.serper.dev/autocomplete",
+  "recorded_at": "2026-11-16T15:20:38.626Z",
+  "cut_from": {
+    "suggestions": 10
+  },
+  "input": {
+    "body": {
+      "q": "how to learn"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/autocomplete",
+    "body": {
+      "q": "how to learn"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 12721",
+        "type": "autocomplete",
+        "engine": "Sample text 1224"
+      },
+      "suggestions": [
+        {
+          "value": "Sample text 12722"
+        },
+        {
+          "value": "Sample text 12723"
+        },
+        {
+          "value": "Sample text 12724"
+        }
+      ],
+      "credits": 1
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "operation": "POST s.jina.ai/",
+  "recorded_at": "2026-12-07T06:22:37.366Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "q": "example domain",
+      "num": 1
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://s.jina.ai/",
+    "body": {
+      "q": "example domain",
+      "num": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "code": 200,
+      "status": 20000,
+      "data": [
+        {
+          "title": "Sample text 2245",
+          "url": "https://example.com/2246",
+          "description": "",
+          "date": "Sample text 2247",
+          "content": "Sample text 2248",
+          "finalUrl": "https://example.com/2246",
+          "publishedTime": "Mon, 07 Dec 2026 05:16:57 GMT",
+          "warning": "",
+          "metadata": {
+            "viewport": "Sample text 828"
+          },
+          "external": {
+            "icon": {
+              "https://www.iana.org/static/img/bookmark_icon.e14a2530b3e9.ico": {
+                "type": "image/ico"
+              }
+            }
+          },
+          "httpStatus": 200,
+          "httpStatusText": "OK",
+          "usage": {
+            "tokens": 10000
+          }
+        }
+      ],
+      "meta": {
+        "usage": {
+          "tokens": 10000
+        }
+      }
+    }
+  }
+}

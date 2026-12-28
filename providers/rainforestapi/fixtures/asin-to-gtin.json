@@ -1,0 +1,43 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=asin_to_gtin",
+  "recorded_at": "2026-12-03T06:14:57.350Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "amazon_domain": "amazon.com",
+      "asin": "B073JYC4XM"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=asin_to_gtin&amazon_domain=amazon.com&asin=B073JYC4XM"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": true,
+        "demo": true
+      },
+      "request_parameters": {
+        "type": "asin_to_gtin",
+        "asin": "B073JYC4XM",
+        "amazon_domain": "Sample text 1052"
+      },
+      "request_metadata": {},
+      "asin_to_gtin_results": [
+        {
+          "value": "708557124442",
+          "format": "EAN-13"
+        },
+        {
+          "value": "619659160395",
+          "format": "UPC-A"
+        }
+      ]
+    }
+  }
+}

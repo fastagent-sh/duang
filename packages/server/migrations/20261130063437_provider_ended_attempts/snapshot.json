@@ -1,0 +1,63 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "73957429-5713-4b69-a5cd-b3daa28b67b8",
+  "prevIds": ["893716f7-bd21-4954-a5fd-17fdf0328eda"],
+  "footprints": [
+    {
+      "statementType": "create_index",
+      "statementTarget": [
+        "index",
+        "calls",
+        "call_attempts",
+        "call_attempts_provider_ended_idx"
+      ],
+      "writes": [
+        "s|idx|calls.call_attempts_provider_ended_idx",
+        "n|idx|calls.call_attempts_provider_ended_idx",
+        "e|idx|calls.call_attempts_provider_ended_idx",
+        "n|rel|calls.call_attempts_provider_ended_idx"
+      ],
+      "reads": [
+        "n|tbl|calls.call_attempts",
+        "n|sch|calls",
+        "n|col|calls.call_attempts.provider",
+        "n|col|calls.call_attempts.started_at"
+      ]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "create",
+      "row": {
+        "schema": "calls",
+        "table": "call_attempts",
+        "name": "call_attempts_provider_ended_idx",
+        "nameExplicit": true,
+        "columns": [
+          {
+            "value": "provider",
+            "isExpression": false,
+            "asc": true,
+            "nullsFirst": false,
+            "opclass": null
+          },
+          {
+            "value": "started_at",
+            "isExpression": false,
+            "asc": false,
+            "nullsFirst": false,
+            "opclass": null
+          }
+        ],
+        "isUnique": false,
+        "where": "\"end\" is not null",
+        "with": "",
+        "method": "btree",
+        "concurrently": false,
+        "entityType": "indexes"
+      }
+    }
+  ]
+}

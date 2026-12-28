@@ -1,0 +1,26 @@
+{
+  "operation": "GET api.open-meteo.com/v1/forecast",
+  "recorded_at": "2026-11-11T10:16:05.069Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "latitude": 52.52,
+      "longitude": 13.41,
+      "current": "no_such_variable"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current=no_such_variable"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "reason": "Invalid value: Cannot initialize SurfacePressureAndHeightVariable<VariableAndPreviousDay, VariableOrSpread<ForecastPressureVariable>, ForecastHeightVariable> from invalid String value no_such_variable",
+      "error": true
+    }
+  }
+}

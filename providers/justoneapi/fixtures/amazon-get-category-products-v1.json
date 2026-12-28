@@ -1,0 +1,107 @@
+{
+  "operation": "GET api.justoneapi.com/api/amazon/get-category-products/v1",
+  "recorded_at": "2026-12-03T11:42:30.000Z",
+  "cut_from": {
+    "data.products": 24
+  },
+  "input": {
+    "query": {
+      "categoryId": "90002313",
+      "country": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/amazon/get-category-products/v1?categoryId=90002313&country=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "total_products": 77607,
+        "country": "US",
+        "domain": "www.amazon.com",
+        "products": [
+          {
+            "asin": "B0FQFB8FMG",
+            "product_title": "Sample text 581",
+            "product_price": "$199.00",
+            "unit_count": null,
+            "product_original_price": "$249.00",
+            "currency": "USD",
+            "product_star_rating": "4.4",
+            "product_num_ratings": 18672,
+            "product_url": "https://www.amazon.com/dp/sample0583",
+            "product_photo": "https://media.example.com/2301.jpg",
+            "product_num_offers": 7,
+            "product_minimum_offer_price": "$177.75",
+            "is_best_seller": false,
+            "is_amazon_choice": false,
+            "is_prime": false,
+            "climate_pledge_friendly": false,
+            "sales_volume": "Sample text 2302",
+            "delivery": "Sample text 2303",
+            "has_variations": false,
+            "product_byline": "Sample text 2304"
+          },
+          {
+            "asin": "B0DZ77D5HL",
+            "product_title": "Sample text 2305",
+            "product_price": "$399.00",
+            "unit_count": null,
+            "product_original_price": "$449.00",
+            "currency": "USD",
+            "product_star_rating": "4.7",
+            "product_num_ratings": 30843,
+            "product_url": "https://www.amazon.com/dp/sample2306",
+            "product_photo": "https://media.example.com/2307.jpg",
+            "product_num_offers": 1,
+            "product_minimum_offer_price": "$399.00",
+            "is_best_seller": false,
+            "is_amazon_choice": false,
+            "is_prime": false,
+            "climate_pledge_friendly": true,
+            "sales_volume": "Sample text 2302",
+            "delivery": "Sample text 2308",
+            "has_variations": true
+          },
+          {
+            "asin": "B0GJTFXNRX",
+            "product_title": "Sample text 2309",
+            "product_price": "$24.99",
+            "unit_count": null,
+            "product_original_price": "$29.00",
+            "currency": "USD",
+            "product_star_rating": "4.6",
+            "product_num_ratings": 13795,
+            "product_url": "https://www.amazon.com/dp/sample0473",
+            "product_photo": "https://media.example.com/2310.jpg",
+            "product_num_offers": 5,
+            "product_minimum_offer_price": "$23.24",
+            "is_best_seller": false,
+            "is_amazon_choice": false,
+            "is_prime": true,
+            "climate_pledge_friendly": false,
+            "sales_volume": "Sample text 2302",
+            "delivery": "Sample text 2311",
+            "has_variations": false
+          }
+        ]
+      },
+      "message": null,
+      "recordTime": "2026-12-03T19:41:53.085581992",
+      "requestId": "sample00000000000000000000002312",
+      "requestParams": {
+        "query": {
+          "categoryId": "90002313",
+          "country": "US"
+        },
+        "body": null
+      }
+    }
+  }
+}

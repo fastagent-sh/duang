@@ -1,0 +1,107 @@
+{
+  "operation": "GET api.justoneapi.com/api/amazon/search-products/v1",
+  "recorded_at": "2026-11-17T03:04:16.776Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "keyword": "laptop"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/amazon/search-products/v1?keyword=laptop"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "total_products": 125027,
+        "country": "US",
+        "domain": "www.amazon.com",
+        "products": [
+          {
+            "asin": "B0H5X2GC1Y",
+            "product_title": "Sample text 2419",
+            "product_price": "$399.99",
+            "unit_count": null,
+            "product_original_price": "$479.46",
+            "currency": "USD",
+            "product_star_rating": "4.3",
+            "product_num_ratings": 41,
+            "product_url": "https://www.amazon.com/dp/sample2420",
+            "product_photo": "https://media.example.com/2421.jpg",
+            "product_num_offers": 13,
+            "product_minimum_offer_price": "$303.56",
+            "is_best_seller": false,
+            "is_amazon_choice": false,
+            "is_prime": true,
+            "climate_pledge_friendly": false,
+            "sales_volume": "Sample text 2422",
+            "delivery": "Sample text 2423",
+            "has_variations": false,
+            "product_badge": "Sample text 2424",
+            "product_byline": "Sample text 2425"
+          },
+          {
+            "asin": "B0HNK4TKN3",
+            "product_title": "Sample text 2426",
+            "product_price": "$229.99",
+            "unit_count": null,
+            "product_original_price": "$399.99",
+            "currency": "USD",
+            "product_star_rating": "4.8",
+            "product_num_ratings": 2003,
+            "product_url": "https://www.amazon.com/dp/sample2427",
+            "product_photo": "https://media.example.com/2428.jpg",
+            "product_num_offers": 1,
+            "product_minimum_offer_price": "$229.99",
+            "is_best_seller": false,
+            "is_amazon_choice": false,
+            "is_prime": true,
+            "climate_pledge_friendly": false,
+            "sales_volume": null,
+            "delivery": "Sample text 2423",
+            "has_variations": true,
+            "product_byline": "Sample text 2429"
+          },
+          {
+            "asin": "B0HGFTXXXM",
+            "product_title": "Sample text 2430",
+            "product_price": "$319.95",
+            "unit_count": null,
+            "product_original_price": "$539.00",
+            "currency": "USD",
+            "product_star_rating": "4.5",
+            "product_num_ratings": 1313,
+            "product_url": "https://www.amazon.com/dp/sample2431",
+            "product_photo": "https://media.example.com/2432.jpg",
+            "product_num_offers": 3,
+            "product_minimum_offer_price": "$229.00",
+            "is_best_seller": false,
+            "is_amazon_choice": false,
+            "is_prime": true,
+            "climate_pledge_friendly": false,
+            "sales_volume": "Sample text 2422",
+            "delivery": "Sample text 2433",
+            "has_variations": false,
+            "product_badge": "Sample text 545",
+            "product_byline": "Sample text 2434"
+          }
+        ]
+      },
+      "message": null,
+      "recordTime": "2026-11-17T11:04:16.707509283",
+      "requestId": "sample00000000000000000000002435",
+      "requestParams": {
+        "query": {
+          "keyword": "Sample text 2436"
+        },
+        "body": null
+      }
+    }
+  }
+}

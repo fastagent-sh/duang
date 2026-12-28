@@ -1,0 +1,2277 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/bilibili/app/fetch_video_comments",
+  "recorded_at": "2026-12-06",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "av_id": "9000002517"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/bilibili/app/fetch_video_comments?av_id=9000002517",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000013363",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-12-06 03:47:58",
+      "time_stamp": 1796557678,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/13364",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "router": "Sample text 13365",
+      "params": {
+        "av_id": "9000002517"
+      },
+      "data": {
+        "code": 0,
+        "message": "OK",
+        "ttl": 1,
+        "data": {
+          "cursor": {
+            "is_begin": true,
+            "prev": 0,
+            "next": 2,
+            "is_end": false,
+            "pagination_reply": {
+              "next_offset": "Sample text 13366"
+            },
+            "session_id": "",
+            "mode": 3,
+            "mode_text": "",
+            "all_count": 2263,
+            "support_mode": [2, 3],
+            "name": "Sample text 13367"
+          },
+          "replies": [
+            {
+              "rpid": 237107365072,
+              "oid": 1556386640,
+              "type": 1,
+              "mid": 9000000313,
+              "root": 0,
+              "parent": 0,
+              "dialog": 0,
+              "count": 47,
+              "rcount": 34,
+              "state": 0,
+              "fansgrade": 0,
+              "attr": 0,
+              "ctime": 1723373621,
+              "mid_str": "9000000313",
+              "oid_str": "1556386640",
+              "rpid_str": "237107365072",
+              "root_str": "0",
+              "parent_str": "0",
+              "dialog_str": "0",
+              "like": 2303,
+              "action": 0,
+              "member": {
+                "mid": "9000000313",
+                "uname": "Sample text 13368",
+                "handle": "",
+                "sex": "Sample text 2494",
+                "sign": "Sample text 13369",
+                "avatar": "https://media.example.com/13370.jpg",
+                "rank": "10000",
+                "face_nft_new": 0,
+                "is_senior_member": 0,
+                "senior": {},
+                "level_info": {
+                  "current_level": 6,
+                  "current_min": 0,
+                  "current_exp": 0,
+                  "next_exp": 0
+                },
+                "pendant": {
+                  "pid": 0,
+                  "name": "",
+                  "image": "",
+                  "expire": 0,
+                  "image_enhance": "",
+                  "image_enhance_frame": "",
+                  "n_pid": 0
+                },
+                "nameplate": {
+                  "nid": 1,
+                  "name": "Sample text 13371",
+                  "image": "https://example.com/13372",
+                  "image_small": "https://example.com/13373",
+                  "level": "Sample text 2591",
+                  "condition": "Sample text 13374"
+                },
+                "official_verify": {
+                  "type": -1,
+                  "desc": ""
+                },
+                "vip": {
+                  "vipType": 1,
+                  "vipDueDate": 1694102400000,
+                  "dueRemark": "",
+                  "accessStatus": 0,
+                  "vipStatus": 0,
+                  "vipStatusWarn": "",
+                  "themeType": 0,
+                  "label": {
+                    "path": "",
+                    "text": "",
+                    "label_theme": "",
+                    "text_color": "",
+                    "bg_style": 0,
+                    "bg_color": "",
+                    "border_color": "",
+                    "use_img_label": true,
+                    "img_label_uri_hans": "",
+                    "img_label_uri_hant": "",
+                    "img_label_uri_hans_static": "https://example.com/2497",
+                    "img_label_uri_hant_static": "https://example.com/2498",
+                    "label_id": 0,
+                    "label_goto": null,
+                    "img_label_uri_i18n": "",
+                    "img_label_uri_i18n_static": "",
+                    "label_type": 0
+                  },
+                  "avatar_subscript": 0,
+                  "nickname_color": ""
+                },
+                "fans_detail": null,
+                "tribee": null,
+                "user_sailing": {
+                  "pendant": null,
+                  "cardbg": null,
+                  "cardbg_with_focus": null
+                },
+                "user_sailing_v2": {},
+                "is_contractor": false,
+                "contract_desc": "",
+                "nft_interaction": null,
+                "avatar_item": {
+                  "container_size": {
+                    "width": 1.8,
+                    "height": 1.8
+                  },
+                  "fallback_layers": {
+                    "layers": [
+                      {
+                        "visible": true,
+                        "general_spec": {
+                          "pos_spec": {
+                            "coordinate_pos": 2,
+                            "axis_x": 0.9,
+                            "axis_y": 0.9
+                          },
+                          "size_spec": {
+                            "width": 1,
+                            "height": 1
+                          },
+                          "render_spec": {
+                            "opacity": 1
+                          }
+                        },
+                        "layer_config": {
+                          "tags": {
+                            "AVATAR_LAYER": {}
+                          },
+                          "is_critical": true,
+                          "layer_mask": {
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 1,
+                                "height": 1
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "mask_src": {
+                              "src_type": 3,
+                              "draw": {
+                                "draw_type": 1,
+                                "fill_mode": 1,
+                                "color_config": {
+                                  "day": {
+                                    "argb": "Sample text 13375"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "resource": {
+                          "res_type": 3,
+                          "res_image": {
+                            "image_src": {
+                              "src_type": 1,
+                              "placeholder": 6,
+                              "remote": {
+                                "url": "https://media.example.com/13370.jpg",
+                                "bfs_style": "Sample text 2485"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "is_critical_group": true
+                  },
+                  "mid": "9000000313"
+                }
+              },
+              "content": {
+                "message": "Sample text 13376",
+                "members": [],
+                "jump_url": {},
+                "max_line": 6
+              },
+              "replies": [
+                {
+                  "rpid": 237108091664,
+                  "oid": 1556386640,
+                  "type": 1,
+                  "mid": 90000314,
+                  "root": 237107365072,
+                  "parent": 237107365072,
+                  "dialog": 237108091664,
+                  "count": 0,
+                  "rcount": 0,
+                  "state": 0,
+                  "fansgrade": 0,
+                  "attr": 0,
+                  "ctime": 1723373879,
+                  "mid_str": "90000314",
+                  "oid_str": "1556386640",
+                  "rpid_str": "237108091664",
+                  "root_str": "237107365072",
+                  "parent_str": "237107365072",
+                  "dialog_str": "237108091664",
+                  "like": 83,
+                  "action": 0,
+                  "member": {
+                    "mid": "90000314",
+                    "uname": "Sample text 13377",
+                    "handle": "",
+                    "sex": "Sample text 2476",
+                    "sign": "",
+                    "avatar": "https://media.example.com/13378.jpg",
+                    "rank": "10000",
+                    "face_nft_new": 0,
+                    "is_senior_member": 0,
+                    "senior": {},
+                    "level_info": {
+                      "current_level": 6,
+                      "current_min": 0,
+                      "current_exp": 0,
+                      "next_exp": 0
+                    },
+                    "pendant": {
+                      "pid": 4036,
+                      "name": "Sample text 13379",
+                      "image": "https://example.com/13380",
+                      "expire": 0,
+                      "image_enhance": "https://example.com/13381",
+                      "image_enhance_frame": "https://example.com/13382",
+                      "n_pid": 4036
+                    },
+                    "nameplate": {
+                      "nid": 0,
+                      "name": "",
+                      "image": "",
+                      "image_small": "",
+                      "level": "",
+                      "condition": ""
+                    },
+                    "official_verify": {
+                      "type": -1,
+                      "desc": ""
+                    },
+                    "vip": {
+                      "vipType": 1,
+                      "vipDueDate": 1795363200000,
+                      "dueRemark": "",
+                      "accessStatus": 0,
+                      "vipStatus": 0,
+                      "vipStatusWarn": "",
+                      "themeType": 0,
+                      "label": {
+                        "path": "",
+                        "text": "",
+                        "label_theme": "",
+                        "text_color": "",
+                        "bg_style": 0,
+                        "bg_color": "",
+                        "border_color": "",
+                        "use_img_label": true,
+                        "img_label_uri_hans": "",
+                        "img_label_uri_hant": "",
+                        "img_label_uri_hans_static": "https://example.com/2497",
+                        "img_label_uri_hant_static": "https://example.com/2498",
+                        "label_id": 0,
+                        "label_goto": null,
+                        "img_label_uri_i18n": "",
+                        "img_label_uri_i18n_static": "",
+                        "label_type": 0
+                      },
+                      "avatar_subscript": 0,
+                      "nickname_color": ""
+                    },
+                    "fans_detail": null,
+                    "tribee": null,
+                    "user_sailing": null,
+                    "is_contractor": false,
+                    "contract_desc": "",
+                    "nft_interaction": null,
+                    "avatar_item": {
+                      "container_size": {
+                        "width": 1.8,
+                        "height": 1.8
+                      },
+                      "fallback_layers": {
+                        "layers": [
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 0.787,
+                                "height": 0.787
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "AVATAR_LAYER": {}
+                              },
+                              "is_critical": true,
+                              "layer_mask": {
+                                "general_spec": {
+                                  "pos_spec": {
+                                    "coordinate_pos": 2,
+                                    "axis_x": 0.9,
+                                    "axis_y": 0.9
+                                  },
+                                  "size_spec": {
+                                    "width": 0.787,
+                                    "height": 0.787
+                                  },
+                                  "render_spec": {
+                                    "opacity": 1
+                                  }
+                                },
+                                "mask_src": {
+                                  "src_type": 3,
+                                  "draw": {
+                                    "draw_type": 1,
+                                    "fill_mode": 1,
+                                    "color_config": {
+                                      "day": {
+                                        "argb": "Sample text 13375"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "resource": {
+                              "res_type": 3,
+                              "res_image": {
+                                "image_src": {
+                                  "src_type": 1,
+                                  "placeholder": 6,
+                                  "remote": {
+                                    "url": "https://media.example.com/13378.jpg",
+                                    "bfs_style": "Sample text 2485"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 1.375,
+                                "height": 1.375
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "PENDENT_LAYER": {}
+                              }
+                            },
+                            "resource": {
+                              "res_type": 4,
+                              "res_animation": {
+                                "webp_src": {
+                                  "src_type": 1,
+                                  "remote": {
+                                    "url": "https://example.com/13381",
+                                    "bfs_style": "Sample text 2485"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "is_critical_group": true
+                      },
+                      "mid": "90000314"
+                    }
+                  },
+                  "content": {
+                    "message": "Sample text 13383",
+                    "members": [],
+                    "jump_url": {},
+                    "max_line": 2
+                  },
+                  "replies": null,
+                  "assist": 0,
+                  "up_action": {
+                    "like": false,
+                    "reply": false
+                  },
+                  "invisible": false,
+                  "reply_control": {
+                    "max_line": 2,
+                    "time_desc": "Sample text 13384",
+                    "translation_switch": 1,
+                    "support_share": true
+                  },
+                  "folder": {
+                    "has_folded": false,
+                    "is_folded": false,
+                    "rule": ""
+                  },
+                  "dynamic_id_str": "0",
+                  "note_cvid_str": "0",
+                  "track_info": ""
+                },
+                {
+                  "rpid": 237109206624,
+                  "oid": 1556386640,
+                  "type": 1,
+                  "mid": 90000315,
+                  "root": 237107365072,
+                  "parent": 237107365072,
+                  "dialog": 237109206624,
+                  "count": 0,
+                  "rcount": 0,
+                  "state": 0,
+                  "fansgrade": 0,
+                  "attr": 0,
+                  "ctime": 1723374229,
+                  "mid_str": "90000315",
+                  "oid_str": "1556386640",
+                  "rpid_str": "237109206624",
+                  "root_str": "237107365072",
+                  "parent_str": "237107365072",
+                  "dialog_str": "237109206624",
+                  "like": 22,
+                  "action": 0,
+                  "member": {
+                    "mid": "90000315",
+                    "uname": "Sample text 13385",
+                    "handle": "",
+                    "sex": "Sample text 2476",
+                    "sign": "Sample text 13386",
+                    "avatar": "https://media.example.com/13387.jpg",
+                    "rank": "10000",
+                    "face_nft_new": 0,
+                    "is_senior_member": 0,
+                    "senior": {},
+                    "level_info": {
+                      "current_level": 6,
+                      "current_min": 0,
+                      "current_exp": 0,
+                      "next_exp": 0
+                    },
+                    "pendant": {
+                      "pid": 0,
+                      "name": "",
+                      "image": "",
+                      "expire": 0,
+                      "image_enhance": "",
+                      "image_enhance_frame": "",
+                      "n_pid": 0
+                    },
+                    "nameplate": {
+                      "nid": 92,
+                      "name": "Sample text 13388",
+                      "image": "https://example.com/13389",
+                      "image_small": "https://example.com/13390",
+                      "level": "Sample text 13391",
+                      "condition": "Sample text 13392"
+                    },
+                    "official_verify": {
+                      "type": -1,
+                      "desc": ""
+                    },
+                    "vip": {
+                      "vipType": 1,
+                      "vipDueDate": 1795363200000,
+                      "dueRemark": "",
+                      "accessStatus": 0,
+                      "vipStatus": 0,
+                      "vipStatusWarn": "",
+                      "themeType": 0,
+                      "label": {
+                        "path": "",
+                        "text": "",
+                        "label_theme": "",
+                        "text_color": "",
+                        "bg_style": 0,
+                        "bg_color": "",
+                        "border_color": "",
+                        "use_img_label": true,
+                        "img_label_uri_hans": "",
+                        "img_label_uri_hant": "",
+                        "img_label_uri_hans_static": "https://example.com/2497",
+                        "img_label_uri_hant_static": "https://example.com/2498",
+                        "label_id": 0,
+                        "label_goto": null,
+                        "img_label_uri_i18n": "",
+                        "img_label_uri_i18n_static": "",
+                        "label_type": 0
+                      },
+                      "avatar_subscript": 0,
+                      "nickname_color": ""
+                    },
+                    "fans_detail": null,
+                    "tribee": null,
+                    "user_sailing": null,
+                    "is_contractor": false,
+                    "contract_desc": "",
+                    "nft_interaction": null,
+                    "avatar_item": {
+                      "container_size": {
+                        "width": 1.8,
+                        "height": 1.8
+                      },
+                      "fallback_layers": {
+                        "layers": [
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 1,
+                                "height": 1
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "AVATAR_LAYER": {}
+                              },
+                              "is_critical": true,
+                              "layer_mask": {
+                                "general_spec": {
+                                  "pos_spec": {
+                                    "coordinate_pos": 2,
+                                    "axis_x": 0.9,
+                                    "axis_y": 0.9
+                                  },
+                                  "size_spec": {
+                                    "width": 1,
+                                    "height": 1
+                                  },
+                                  "render_spec": {
+                                    "opacity": 1
+                                  }
+                                },
+                                "mask_src": {
+                                  "src_type": 3,
+                                  "draw": {
+                                    "draw_type": 1,
+                                    "fill_mode": 1,
+                                    "color_config": {
+                                      "day": {
+                                        "argb": "Sample text 13375"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "resource": {
+                              "res_type": 3,
+                              "res_image": {
+                                "image_src": {
+                                  "src_type": 1,
+                                  "placeholder": 6,
+                                  "remote": {
+                                    "url": "https://media.example.com/13387.jpg",
+                                    "bfs_style": "Sample text 2485"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "is_critical_group": true
+                      },
+                      "mid": "90000315"
+                    }
+                  },
+                  "content": {
+                    "message": "Sample text 13393",
+                    "members": [],
+                    "jump_url": {},
+                    "max_line": 2
+                  },
+                  "replies": null,
+                  "assist": 0,
+                  "up_action": {
+                    "like": false,
+                    "reply": false
+                  },
+                  "invisible": false,
+                  "reply_control": {
+                    "max_line": 2,
+                    "time_desc": "Sample text 13384",
+                    "translation_switch": 1,
+                    "support_share": true
+                  },
+                  "folder": {
+                    "has_folded": false,
+                    "is_folded": false,
+                    "rule": ""
+                  },
+                  "dynamic_id_str": "0",
+                  "note_cvid_str": "0",
+                  "track_info": ""
+                }
+              ],
+              "assist": 0,
+              "up_action": {
+                "like": false,
+                "reply": false
+              },
+              "invisible": false,
+              "reply_control": {
+                "max_line": 6,
+                "sub_reply_entry_text": "Sample text 13394",
+                "sub_reply_title_text": "Sample text 13395",
+                "time_desc": "Sample text 13384",
+                "translation_switch": 1,
+                "support_share": true
+              },
+              "folder": {
+                "has_folded": false,
+                "is_folded": false,
+                "rule": ""
+              },
+              "dynamic_id_str": "0",
+              "note_cvid_str": "0",
+              "track_info": ""
+            },
+            {
+              "rpid": 237193867152,
+              "oid": 1556386640,
+              "type": 1,
+              "mid": 900013396,
+              "root": 0,
+              "parent": 0,
+              "dialog": 0,
+              "count": 22,
+              "rcount": 13,
+              "state": 0,
+              "fansgrade": 0,
+              "attr": 0,
+              "ctime": 1723415855,
+              "mid_str": "4194710",
+              "oid_str": "1556386640",
+              "rpid_str": "237193867152",
+              "root_str": "0",
+              "parent_str": "0",
+              "dialog_str": "0",
+              "like": 776,
+              "action": 0,
+              "member": {
+                "mid": "9000316",
+                "uname": "Sample text 13397",
+                "handle": "",
+                "sex": "Sample text 2476",
+                "sign": "Sample text 13398",
+                "avatar": "https://media.example.com/13399.jpg",
+                "rank": "10000",
+                "face_nft_new": 0,
+                "is_senior_member": 0,
+                "senior": {},
+                "level_info": {
+                  "current_level": 6,
+                  "current_min": 0,
+                  "current_exp": 0,
+                  "next_exp": 0
+                },
+                "pendant": {
+                  "pid": 0,
+                  "name": "",
+                  "image": "",
+                  "expire": 0,
+                  "image_enhance": "",
+                  "image_enhance_frame": "",
+                  "n_pid": 0
+                },
+                "nameplate": {
+                  "nid": 90,
+                  "name": "Sample text 13400",
+                  "image": "https://example.com/13401",
+                  "image_small": "https://example.com/13402",
+                  "level": "Sample text 13391",
+                  "condition": "Sample text 13403"
+                },
+                "official_verify": {
+                  "type": -1,
+                  "desc": ""
+                },
+                "vip": {
+                  "vipType": 1,
+                  "vipDueDate": 1645718400000,
+                  "dueRemark": "",
+                  "accessStatus": 0,
+                  "vipStatus": 0,
+                  "vipStatusWarn": "",
+                  "themeType": 0,
+                  "label": {
+                    "path": "",
+                    "text": "",
+                    "label_theme": "",
+                    "text_color": "",
+                    "bg_style": 0,
+                    "bg_color": "",
+                    "border_color": "",
+                    "use_img_label": true,
+                    "img_label_uri_hans": "",
+                    "img_label_uri_hant": "",
+                    "img_label_uri_hans_static": "https://example.com/2497",
+                    "img_label_uri_hant_static": "https://example.com/2498",
+                    "label_id": 0,
+                    "label_goto": null,
+                    "img_label_uri_i18n": "",
+                    "img_label_uri_i18n_static": "",
+                    "label_type": 0
+                  },
+                  "avatar_subscript": 0,
+                  "nickname_color": ""
+                },
+                "fans_detail": null,
+                "tribee": null,
+                "user_sailing": {
+                  "pendant": null,
+                  "cardbg": null,
+                  "cardbg_with_focus": null
+                },
+                "user_sailing_v2": {},
+                "is_contractor": false,
+                "contract_desc": "",
+                "nft_interaction": null,
+                "avatar_item": {
+                  "container_size": {
+                    "width": 1.8,
+                    "height": 1.8
+                  },
+                  "fallback_layers": {
+                    "layers": [
+                      {
+                        "visible": true,
+                        "general_spec": {
+                          "pos_spec": {
+                            "coordinate_pos": 2,
+                            "axis_x": 0.9,
+                            "axis_y": 0.9
+                          },
+                          "size_spec": {
+                            "width": 1,
+                            "height": 1
+                          },
+                          "render_spec": {
+                            "opacity": 1
+                          }
+                        },
+                        "layer_config": {
+                          "tags": {
+                            "AVATAR_LAYER": {}
+                          },
+                          "is_critical": true,
+                          "layer_mask": {
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 1,
+                                "height": 1
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "mask_src": {
+                              "src_type": 3,
+                              "draw": {
+                                "draw_type": 1,
+                                "fill_mode": 1,
+                                "color_config": {
+                                  "day": {
+                                    "argb": "Sample text 13375"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "resource": {
+                          "res_type": 3,
+                          "res_image": {
+                            "image_src": {
+                              "src_type": 1,
+                              "placeholder": 6,
+                              "remote": {
+                                "url": "https://media.example.com/13399.jpg",
+                                "bfs_style": "Sample text 2485"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "is_critical_group": true
+                  },
+                  "mid": "9000316"
+                }
+              },
+              "content": {
+                "message": "Sample text 13404",
+                "members": [],
+                "jump_url": {},
+                "max_line": 6
+              },
+              "replies": [
+                {
+                  "rpid": 237757270720,
+                  "oid": 1556386640,
+                  "type": 1,
+                  "mid": 90000317,
+                  "root": 237193867152,
+                  "parent": 237193867152,
+                  "dialog": 237757270720,
+                  "count": 0,
+                  "rcount": 0,
+                  "state": 0,
+                  "fansgrade": 0,
+                  "attr": 0,
+                  "ctime": 1723643993,
+                  "mid_str": "90000317",
+                  "oid_str": "1556386640",
+                  "rpid_str": "237757270720",
+                  "root_str": "237193867152",
+                  "parent_str": "237193867152",
+                  "dialog_str": "237757270720",
+                  "like": 26,
+                  "action": 0,
+                  "member": {
+                    "mid": "90000317",
+                    "uname": "Sample text 13405",
+                    "handle": "",
+                    "sex": "Sample text 2476",
+                    "sign": "Sample text 13406",
+                    "avatar": "https://media.example.com/13407.jpg",
+                    "rank": "10000",
+                    "face_nft_new": 0,
+                    "is_senior_member": 0,
+                    "senior": {},
+                    "level_info": {
+                      "current_level": 6,
+                      "current_min": 0,
+                      "current_exp": 0,
+                      "next_exp": 0
+                    },
+                    "pendant": {
+                      "pid": 2155,
+                      "name": "Sample text 13408",
+                      "image": "https://example.com/13409",
+                      "expire": 0,
+                      "image_enhance": "https://example.com/13409",
+                      "image_enhance_frame": "",
+                      "n_pid": 2155
+                    },
+                    "nameplate": {
+                      "nid": 57,
+                      "name": "Sample text 13410",
+                      "image": "https://example.com/13411",
+                      "image_small": "https://example.com/13412",
+                      "level": "Sample text 13391",
+                      "condition": "Sample text 13413"
+                    },
+                    "official_verify": {
+                      "type": -1,
+                      "desc": ""
+                    },
+                    "vip": {
+                      "vipType": 2,
+                      "vipDueDate": 1809619200000,
+                      "dueRemark": "",
+                      "accessStatus": 0,
+                      "vipStatus": 1,
+                      "vipStatusWarn": "",
+                      "themeType": 0,
+                      "label": {
+                        "path": "https://example.com/13414",
+                        "text": "Sample text 2595",
+                        "label_theme": "Sample text 2596",
+                        "text_color": "#FFFFFF",
+                        "bg_style": 1,
+                        "bg_color": "#FB7299",
+                        "border_color": "",
+                        "use_img_label": true,
+                        "img_label_uri_hans": "",
+                        "img_label_uri_hant": "",
+                        "img_label_uri_hans_static": "https://example.com/13415",
+                        "img_label_uri_hant_static": "https://example.com/13416",
+                        "label_id": -22,
+                        "label_goto": {
+                          "mobile": "https://example.com/2483",
+                          "pc_web": "https://example.com/2484"
+                        },
+                        "img_label_uri_i18n": "",
+                        "img_label_uri_i18n_static": "",
+                        "label_type": 1
+                      },
+                      "avatar_subscript": 1,
+                      "nickname_color": "#FB7299"
+                    },
+                    "fans_detail": null,
+                    "tribee": null,
+                    "user_sailing": null,
+                    "is_contractor": false,
+                    "contract_desc": "",
+                    "nft_interaction": null,
+                    "avatar_item": {
+                      "container_size": {
+                        "width": 1.8,
+                        "height": 1.8
+                      },
+                      "fallback_layers": {
+                        "layers": [
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 0.787,
+                                "height": 0.787
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "AVATAR_LAYER": {}
+                              },
+                              "is_critical": true,
+                              "layer_mask": {
+                                "general_spec": {
+                                  "pos_spec": {
+                                    "coordinate_pos": 2,
+                                    "axis_x": 0.9,
+                                    "axis_y": 0.9
+                                  },
+                                  "size_spec": {
+                                    "width": 0.787,
+                                    "height": 0.787
+                                  },
+                                  "render_spec": {
+                                    "opacity": 1
+                                  }
+                                },
+                                "mask_src": {
+                                  "src_type": 3,
+                                  "draw": {
+                                    "draw_type": 1,
+                                    "fill_mode": 1,
+                                    "color_config": {
+                                      "day": {
+                                        "argb": "Sample text 13375"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "resource": {
+                              "res_type": 3,
+                              "res_image": {
+                                "image_src": {
+                                  "src_type": 1,
+                                  "placeholder": 6,
+                                  "remote": {
+                                    "url": "https://media.example.com/13407.jpg",
+                                    "bfs_style": "Sample text 2485"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 1.375,
+                                "height": 1.375
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "PENDENT_LAYER": {}
+                              }
+                            },
+                            "resource": {
+                              "res_type": 3,
+                              "res_image": {
+                                "image_src": {
+                                  "src_type": 1,
+                                  "remote": {
+                                    "url": "https://example.com/13409",
+                                    "bfs_style": "Sample text 2485"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 1,
+                                "axis_x": 0.9768333333333333,
+                                "axis_y": 0.9934999999999999
+                              },
+                              "size_spec": {
+                                "width": 0.39999999999999997,
+                                "height": 0.39999999999999997
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "ICON_LAYER": {}
+                              }
+                            },
+                            "resource": {
+                              "res_type": 5,
+                              "res_native_draw": {
+                                "draw_src": {
+                                  "src_type": 3,
+                                  "draw": {
+                                    "draw_type": 1,
+                                    "fill_mode": 1,
+                                    "color_config": {
+                                      "is_dark_mode_aware": true,
+                                      "day": {
+                                        "argb": "Sample text 13417"
+                                      },
+                                      "night": {
+                                        "argb": "Sample text 13418"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 1,
+                                "axis_x": 1.0101666666666667,
+                                "axis_y": 1.0268333333333333
+                              },
+                              "size_spec": {
+                                "width": 0.3333333333333333,
+                                "height": 0.3333333333333333
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "ICON_LAYER": {}
+                              }
+                            },
+                            "resource": {
+                              "res_type": 3,
+                              "res_image": {
+                                "image_src": {
+                                  "src_type": 2,
+                                  "local": 1
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "is_critical_group": true
+                      },
+                      "mid": "90000317"
+                    }
+                  },
+                  "content": {
+                    "message": "Sample text 13419",
+                    "members": [],
+                    "emote": {
+                      "Sample text 13420": {
+                        "id": 900013421,
+                        "package_id": 101,
+                        "state": 0,
+                        "type": 3,
+                        "attr": 0,
+                        "text": "Sample text 13420",
+                        "url": "https://media.example.com/13422.png",
+                        "meta": {
+                          "size": 2,
+                          "suggest": [""]
+                        },
+                        "mtime": 1628587782,
+                        "jump_url": "https://www.bilibili.com/sample2513/sample2604/sample13423/sample013424?item_id=900013425",
+                        "jump_title": "Sample text 13426"
+                      }
+                    },
+                    "jump_url": {},
+                    "max_line": 2
+                  },
+                  "replies": null,
+                  "assist": 0,
+                  "up_action": {
+                    "like": false,
+                    "reply": false
+                  },
+                  "invisible": false,
+                  "reply_control": {
+                    "max_line": 2,
+                    "time_desc": "Sample text 13427",
+                    "translation_switch": 1,
+                    "support_share": true
+                  },
+                  "folder": {
+                    "has_folded": false,
+                    "is_folded": false,
+                    "rule": ""
+                  },
+                  "dynamic_id_str": "0",
+                  "note_cvid_str": "0",
+                  "track_info": ""
+                },
+                {
+                  "rpid": 238291757616,
+                  "oid": 1556386640,
+                  "type": 1,
+                  "mid": 900013396,
+                  "root": 237193867152,
+                  "parent": 237193867152,
+                  "dialog": 238291757616,
+                  "count": 0,
+                  "rcount": 0,
+                  "state": 0,
+                  "fansgrade": 0,
+                  "attr": 0,
+                  "ctime": 1723865487,
+                  "mid_str": "4194710",
+                  "oid_str": "1556386640",
+                  "rpid_str": "238291757616",
+                  "root_str": "237193867152",
+                  "parent_str": "237193867152",
+                  "dialog_str": "238291757616",
+                  "like": 1,
+                  "action": 0,
+                  "member": {
+                    "mid": "9000316",
+                    "uname": "Sample text 13397",
+                    "handle": "",
+                    "sex": "Sample text 2476",
+                    "sign": "Sample text 13398",
+                    "avatar": "https://media.example.com/13399.jpg",
+                    "rank": "10000",
+                    "face_nft_new": 0,
+                    "is_senior_member": 0,
+                    "senior": {},
+                    "level_info": {
+                      "current_level": 6,
+                      "current_min": 0,
+                      "current_exp": 0,
+                      "next_exp": 0
+                    },
+                    "pendant": {
+                      "pid": 0,
+                      "name": "",
+                      "image": "",
+                      "expire": 0,
+                      "image_enhance": "",
+                      "image_enhance_frame": "",
+                      "n_pid": 0
+                    },
+                    "nameplate": {
+                      "nid": 90,
+                      "name": "Sample text 13400",
+                      "image": "https://example.com/13401",
+                      "image_small": "https://example.com/13402",
+                      "level": "Sample text 13391",
+                      "condition": "Sample text 13403"
+                    },
+                    "official_verify": {
+                      "type": -1,
+                      "desc": ""
+                    },
+                    "vip": {
+                      "vipType": 1,
+                      "vipDueDate": 1645718400000,
+                      "dueRemark": "",
+                      "accessStatus": 0,
+                      "vipStatus": 0,
+                      "vipStatusWarn": "",
+                      "themeType": 0,
+                      "label": {
+                        "path": "",
+                        "text": "",
+                        "label_theme": "",
+                        "text_color": "",
+                        "bg_style": 0,
+                        "bg_color": "",
+                        "border_color": "",
+                        "use_img_label": true,
+                        "img_label_uri_hans": "",
+                        "img_label_uri_hant": "",
+                        "img_label_uri_hans_static": "https://example.com/2497",
+                        "img_label_uri_hant_static": "https://example.com/2498",
+                        "label_id": 0,
+                        "label_goto": null,
+                        "img_label_uri_i18n": "",
+                        "img_label_uri_i18n_static": "",
+                        "label_type": 0
+                      },
+                      "avatar_subscript": 0,
+                      "nickname_color": ""
+                    },
+                    "fans_detail": null,
+                    "tribee": null,
+                    "user_sailing": {
+                      "pendant": null,
+                      "cardbg": null,
+                      "cardbg_with_focus": null
+                    },
+                    "user_sailing_v2": {},
+                    "is_contractor": false,
+                    "contract_desc": "",
+                    "nft_interaction": null,
+                    "avatar_item": {
+                      "container_size": {
+                        "width": 1.8,
+                        "height": 1.8
+                      },
+                      "fallback_layers": {
+                        "layers": [
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 1,
+                                "height": 1
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "AVATAR_LAYER": {}
+                              },
+                              "is_critical": true,
+                              "layer_mask": {
+                                "general_spec": {
+                                  "pos_spec": {
+                                    "coordinate_pos": 2,
+                                    "axis_x": 0.9,
+                                    "axis_y": 0.9
+                                  },
+                                  "size_spec": {
+                                    "width": 1,
+                                    "height": 1
+                                  },
+                                  "render_spec": {
+                                    "opacity": 1
+                                  }
+                                },
+                                "mask_src": {
+                                  "src_type": 3,
+                                  "draw": {
+                                    "draw_type": 1,
+                                    "fill_mode": 1,
+                                    "color_config": {
+                                      "day": {
+                                        "argb": "Sample text 13375"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "resource": {
+                              "res_type": 3,
+                              "res_image": {
+                                "image_src": {
+                                  "src_type": 1,
+                                  "placeholder": 6,
+                                  "remote": {
+                                    "url": "https://media.example.com/13399.jpg",
+                                    "bfs_style": "Sample text 2485"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "is_critical_group": true
+                      },
+                      "mid": "9000316"
+                    }
+                  },
+                  "content": {
+                    "message": "Sample text 13428",
+                    "members": [],
+                    "emote": {
+                      "Sample text 13429": {
+                        "id": 900013430,
+                        "package_id": 1,
+                        "state": 0,
+                        "type": 1,
+                        "attr": 0,
+                        "text": "Sample text 13429",
+                        "url": "https://media.example.com/13431.png",
+                        "meta": {
+                          "size": 1,
+                          "suggest": [""]
+                        },
+                        "mtime": 1668688325,
+                        "jump_title": "Sample text 13432"
+                      }
+                    },
+                    "jump_url": {},
+                    "max_line": 2
+                  },
+                  "replies": null,
+                  "assist": 0,
+                  "up_action": {
+                    "like": false,
+                    "reply": false
+                  },
+                  "invisible": false,
+                  "reply_control": {
+                    "max_line": 2,
+                    "time_desc": "Sample text 13433",
+                    "translation_switch": 1,
+                    "support_share": true
+                  },
+                  "folder": {
+                    "has_folded": false,
+                    "is_folded": false,
+                    "rule": ""
+                  },
+                  "dynamic_id_str": "0",
+                  "note_cvid_str": "0",
+                  "track_info": ""
+                }
+              ],
+              "assist": 0,
+              "up_action": {
+                "like": false,
+                "reply": false
+              },
+              "invisible": false,
+              "reply_control": {
+                "max_line": 6,
+                "sub_reply_entry_text": "Sample text 13434",
+                "sub_reply_title_text": "Sample text 13435",
+                "time_desc": "Sample text 13436",
+                "translation_switch": 1,
+                "support_share": true
+              },
+              "folder": {
+                "has_folded": false,
+                "is_folded": false,
+                "rule": ""
+              },
+              "dynamic_id_str": "0",
+              "note_cvid_str": "0",
+              "track_info": ""
+            },
+            {
+              "rpid": 237106360576,
+              "oid": 1556386640,
+              "type": 1,
+              "mid": 900000318,
+              "root": 0,
+              "parent": 0,
+              "dialog": 0,
+              "count": 32,
+              "rcount": 28,
+              "state": 0,
+              "fansgrade": 0,
+              "attr": 0,
+              "ctime": 1723373329,
+              "mid_str": "900000318",
+              "oid_str": "1556386640",
+              "rpid_str": "237106360576",
+              "root_str": "0",
+              "parent_str": "0",
+              "dialog_str": "0",
+              "like": 819,
+              "action": 0,
+              "member": {
+                "mid": "900000318",
+                "uname": "Sample text 13437",
+                "handle": "",
+                "sex": "Sample text 2494",
+                "sign": "Sample text 13438",
+                "avatar": "https://media.example.com/13439.jpg",
+                "rank": "10000",
+                "face_nft_new": 0,
+                "is_senior_member": 0,
+                "senior": {},
+                "level_info": {
+                  "current_level": 6,
+                  "current_min": 0,
+                  "current_exp": 0,
+                  "next_exp": 0
+                },
+                "pendant": {
+                  "pid": 0,
+                  "name": "",
+                  "image": "",
+                  "expire": 0,
+                  "image_enhance": "",
+                  "image_enhance_frame": "",
+                  "n_pid": 0
+                },
+                "nameplate": {
+                  "nid": 0,
+                  "name": "",
+                  "image": "",
+                  "image_small": "",
+                  "level": "",
+                  "condition": ""
+                },
+                "official_verify": {
+                  "type": -1,
+                  "desc": ""
+                },
+                "vip": {
+                  "vipType": 2,
+                  "vipDueDate": 1800460800000,
+                  "dueRemark": "",
+                  "accessStatus": 0,
+                  "vipStatus": 1,
+                  "vipStatusWarn": "",
+                  "themeType": 0,
+                  "label": {
+                    "path": "https://example.com/13414",
+                    "text": "Sample text 2595",
+                    "label_theme": "Sample text 2596",
+                    "text_color": "#FFFFFF",
+                    "bg_style": 1,
+                    "bg_color": "#FB7299",
+                    "border_color": "",
+                    "use_img_label": true,
+                    "img_label_uri_hans": "",
+                    "img_label_uri_hant": "",
+                    "img_label_uri_hans_static": "https://example.com/13415",
+                    "img_label_uri_hant_static": "https://example.com/13416",
+                    "label_id": -22,
+                    "label_goto": {
+                      "mobile": "https://example.com/2483",
+                      "pc_web": "https://example.com/2484"
+                    },
+                    "img_label_uri_i18n": "",
+                    "img_label_uri_i18n_static": "",
+                    "label_type": 1
+                  },
+                  "avatar_subscript": 1,
+                  "nickname_color": "#FB7299"
+                },
+                "fans_detail": null,
+                "tribee": null,
+                "user_sailing": {
+                  "pendant": null,
+                  "cardbg": null,
+                  "cardbg_with_focus": null
+                },
+                "user_sailing_v2": {},
+                "is_contractor": false,
+                "contract_desc": "",
+                "nft_interaction": null,
+                "avatar_item": {
+                  "container_size": {
+                    "width": 1.8,
+                    "height": 1.8
+                  },
+                  "fallback_layers": {
+                    "layers": [
+                      {
+                        "visible": true,
+                        "general_spec": {
+                          "pos_spec": {
+                            "coordinate_pos": 2,
+                            "axis_x": 0.9,
+                            "axis_y": 0.9
+                          },
+                          "size_spec": {
+                            "width": 1,
+                            "height": 1
+                          },
+                          "render_spec": {
+                            "opacity": 1
+                          }
+                        },
+                        "layer_config": {
+                          "tags": {
+                            "AVATAR_LAYER": {}
+                          },
+                          "is_critical": true,
+                          "layer_mask": {
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 1,
+                                "height": 1
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "mask_src": {
+                              "src_type": 3,
+                              "draw": {
+                                "draw_type": 1,
+                                "fill_mode": 1,
+                                "color_config": {
+                                  "day": {
+                                    "argb": "Sample text 13375"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        },
+                        "resource": {
+                          "res_type": 3,
+                          "res_image": {
+                            "image_src": {
+                              "src_type": 1,
+                              "placeholder": 6,
+                              "remote": {
+                                "url": "https://media.example.com/13439.jpg",
+                                "bfs_style": "Sample text 2485"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "visible": true,
+                        "general_spec": {
+                          "pos_spec": {
+                            "coordinate_pos": 1,
+                            "axis_x": 1.0333333333333332,
+                            "axis_y": 1.0333333333333332
+                          },
+                          "size_spec": {
+                            "width": 0.39999999999999997,
+                            "height": 0.39999999999999997
+                          },
+                          "render_spec": {
+                            "opacity": 1
+                          }
+                        },
+                        "layer_config": {
+                          "tags": {
+                            "ICON_LAYER": {}
+                          }
+                        },
+                        "resource": {
+                          "res_type": 5,
+                          "res_native_draw": {
+                            "draw_src": {
+                              "src_type": 3,
+                              "draw": {
+                                "draw_type": 1,
+                                "fill_mode": 1,
+                                "color_config": {
+                                  "is_dark_mode_aware": true,
+                                  "day": {
+                                    "argb": "Sample text 13417"
+                                  },
+                                  "night": {
+                                    "argb": "Sample text 13418"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      },
+                      {
+                        "visible": true,
+                        "general_spec": {
+                          "pos_spec": {
+                            "coordinate_pos": 1,
+                            "axis_x": 1.0666666666666667,
+                            "axis_y": 1.0666666666666667
+                          },
+                          "size_spec": {
+                            "width": 0.3333333333333333,
+                            "height": 0.3333333333333333
+                          },
+                          "render_spec": {
+                            "opacity": 1
+                          }
+                        },
+                        "layer_config": {
+                          "tags": {
+                            "ICON_LAYER": {}
+                          }
+                        },
+                        "resource": {
+                          "res_type": 3,
+                          "res_image": {
+                            "image_src": {
+                              "src_type": 2,
+                              "local": 1
+                            }
+                          }
+                        }
+                      }
+                    ],
+                    "is_critical_group": true
+                  },
+                  "mid": "900000318"
+                }
+              },
+              "content": {
+                "message": "Sample text 13440",
+                "members": [],
+                "jump_url": {},
+                "max_line": 6
+              },
+              "replies": [
+                {
+                  "rpid": 237112045952,
+                  "oid": 1556386640,
+                  "type": 1,
+                  "mid": 900000319,
+                  "root": 237106360576,
+                  "parent": 237106360576,
+                  "dialog": 237112045952,
+                  "count": 0,
+                  "rcount": 0,
+                  "state": 0,
+                  "fansgrade": 0,
+                  "attr": 0,
+                  "ctime": 1723375173,
+                  "mid_str": "900000319",
+                  "oid_str": "1556386640",
+                  "rpid_str": "237112045952",
+                  "root_str": "237106360576",
+                  "parent_str": "237106360576",
+                  "dialog_str": "237112045952",
+                  "like": 101,
+                  "action": 0,
+                  "member": {
+                    "mid": "900000319",
+                    "uname": "Sample text 13441",
+                    "handle": "",
+                    "sex": "Sample text 2476",
+                    "sign": "",
+                    "avatar": "https://media.example.com/13442.jpg",
+                    "rank": "10000",
+                    "face_nft_new": 0,
+                    "is_senior_member": 0,
+                    "senior": {},
+                    "level_info": {
+                      "current_level": 6,
+                      "current_min": 0,
+                      "current_exp": 0,
+                      "next_exp": 0
+                    },
+                    "pendant": {
+                      "pid": 0,
+                      "name": "",
+                      "image": "",
+                      "expire": 0,
+                      "image_enhance": "",
+                      "image_enhance_frame": "",
+                      "n_pid": 0
+                    },
+                    "nameplate": {
+                      "nid": 10,
+                      "name": "Sample text 13443",
+                      "image": "https://example.com/13444",
+                      "image_small": "https://example.com/13445",
+                      "level": "Sample text 13391",
+                      "condition": "Sample text 13446"
+                    },
+                    "official_verify": {
+                      "type": -1,
+                      "desc": ""
+                    },
+                    "vip": {
+                      "vipType": 2,
+                      "vipDueDate": 1796659200000,
+                      "dueRemark": "",
+                      "accessStatus": 0,
+                      "vipStatus": 1,
+                      "vipStatusWarn": "",
+                      "themeType": 0,
+                      "label": {
+                        "path": "https://example.com/13414",
+                        "text": "Sample text 2595",
+                        "label_theme": "Sample text 2596",
+                        "text_color": "#FFFFFF",
+                        "bg_style": 1,
+                        "bg_color": "#FB7299",
+                        "border_color": "",
+                        "use_img_label": true,
+                        "img_label_uri_hans": "",
+                        "img_label_uri_hant": "",
+                        "img_label_uri_hans_static": "https://example.com/13415",
+                        "img_label_uri_hant_static": "https://example.com/13416",
+                        "label_id": -22,
+                        "label_goto": {
+                          "mobile": "https://example.com/2483",
+                          "pc_web": "https://example.com/2484"
+                        },
+                        "img_label_uri_i18n": "",
+                        "img_label_uri_i18n_static": "",
+                        "label_type": 1
+                      },
+                      "avatar_subscript": 1,
+                      "nickname_color": "#FB7299"
+                    },
+                    "fans_detail": null,
+                    "tribee": null,
+                    "user_sailing": null,
+                    "is_contractor": false,
+                    "contract_desc": "",
+                    "nft_interaction": null,
+                    "avatar_item": {
+                      "container_size": {
+                        "width": 1.8,
+                        "height": 1.8
+                      },
+                      "fallback_layers": {
+                        "layers": [
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 1,
+                                "height": 1
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "AVATAR_LAYER": {}
+                              },
+                              "is_critical": true,
+                              "layer_mask": {
+                                "general_spec": {
+                                  "pos_spec": {
+                                    "coordinate_pos": 2,
+                                    "axis_x": 0.9,
+                                    "axis_y": 0.9
+                                  },
+                                  "size_spec": {
+                                    "width": 1,
+                                    "height": 1
+                                  },
+                                  "render_spec": {
+                                    "opacity": 1
+                                  }
+                                },
+                                "mask_src": {
+                                  "src_type": 3,
+                                  "draw": {
+                                    "draw_type": 1,
+                                    "fill_mode": 1,
+                                    "color_config": {
+                                      "day": {
+                                        "argb": "Sample text 13375"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "resource": {
+                              "res_type": 3,
+                              "res_image": {
+                                "image_src": {
+                                  "src_type": 1,
+                                  "placeholder": 6,
+                                  "remote": {
+                                    "url": "https://media.example.com/13442.jpg",
+                                    "bfs_style": "Sample text 2485"
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 1,
+                                "axis_x": 1.0333333333333332,
+                                "axis_y": 1.0333333333333332
+                              },
+                              "size_spec": {
+                                "width": 0.39999999999999997,
+                                "height": 0.39999999999999997
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "ICON_LAYER": {}
+                              }
+                            },
+                            "resource": {
+                              "res_type": 5,
+                              "res_native_draw": {
+                                "draw_src": {
+                                  "src_type": 3,
+                                  "draw": {
+                                    "draw_type": 1,
+                                    "fill_mode": 1,
+                                    "color_config": {
+                                      "is_dark_mode_aware": true,
+                                      "day": {
+                                        "argb": "Sample text 13417"
+                                      },
+                                      "night": {
+                                        "argb": "Sample text 13418"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 1,
+                                "axis_x": 1.0666666666666667,
+                                "axis_y": 1.0666666666666667
+                              },
+                              "size_spec": {
+                                "width": 0.3333333333333333,
+                                "height": 0.3333333333333333
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "ICON_LAYER": {}
+                              }
+                            },
+                            "resource": {
+                              "res_type": 3,
+                              "res_image": {
+                                "image_src": {
+                                  "src_type": 2,
+                                  "local": 1
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "is_critical_group": true
+                      },
+                      "mid": "900000319"
+                    }
+                  },
+                  "content": {
+                    "message": "Sample text 13447",
+                    "members": [],
+                    "jump_url": {},
+                    "max_line": 2
+                  },
+                  "replies": null,
+                  "assist": 0,
+                  "up_action": {
+                    "like": false,
+                    "reply": false
+                  },
+                  "invisible": false,
+                  "reply_control": {
+                    "max_line": 2,
+                    "time_desc": "Sample text 13384",
+                    "translation_switch": 1,
+                    "support_share": true
+                  },
+                  "folder": {
+                    "has_folded": false,
+                    "is_folded": false,
+                    "rule": ""
+                  },
+                  "dynamic_id_str": "0",
+                  "note_cvid_str": "0",
+                  "track_info": ""
+                },
+                {
+                  "rpid": 237114413888,
+                  "oid": 1556386640,
+                  "type": 1,
+                  "mid": 90000320,
+                  "root": 237106360576,
+                  "parent": 237106360576,
+                  "dialog": 237114413888,
+                  "count": 0,
+                  "rcount": 0,
+                  "state": 0,
+                  "fansgrade": 0,
+                  "attr": 0,
+                  "ctime": 1723375931,
+                  "mid_str": "90000320",
+                  "oid_str": "1556386640",
+                  "rpid_str": "237114413888",
+                  "root_str": "237106360576",
+                  "parent_str": "237106360576",
+                  "dialog_str": "237114413888",
+                  "like": 57,
+                  "action": 0,
+                  "member": {
+                    "mid": "90000320",
+                    "uname": "Sample text 13448",
+                    "handle": "",
+                    "sex": "Sample text 2476",
+                    "sign": "Sample text 13449",
+                    "avatar": "https://media.example.com/13450.jpg",
+                    "rank": "10000",
+                    "face_nft_new": 0,
+                    "is_senior_member": 0,
+                    "senior": {},
+                    "level_info": {
+                      "current_level": 6,
+                      "current_min": 0,
+                      "current_exp": 0,
+                      "next_exp": 0
+                    },
+                    "pendant": {
+                      "pid": 0,
+                      "name": "",
+                      "image": "",
+                      "expire": 0,
+                      "image_enhance": "",
+                      "image_enhance_frame": "",
+                      "n_pid": 0
+                    },
+                    "nameplate": {
+                      "nid": 57,
+                      "name": "Sample text 13410",
+                      "image": "https://example.com/13451",
+                      "image_small": "https://example.com/13412",
+                      "level": "Sample text 13391",
+                      "condition": "Sample text 13413"
+                    },
+                    "official_verify": {
+                      "type": -1,
+                      "desc": ""
+                    },
+                    "vip": {
+                      "vipType": 1,
+                      "vipDueDate": 1795363200000,
+                      "dueRemark": "",
+                      "accessStatus": 0,
+                      "vipStatus": 0,
+                      "vipStatusWarn": "",
+                      "themeType": 0,
+                      "label": {
+                        "path": "",
+                        "text": "",
+                        "label_theme": "",
+                        "text_color": "",
+                        "bg_style": 0,
+                        "bg_color": "",
+                        "border_color": "",
+                        "use_img_label": true,
+                        "img_label_uri_hans": "",
+                        "img_label_uri_hant": "",
+                        "img_label_uri_hans_static": "https://example.com/2497",
+                        "img_label_uri_hant_static": "https://example.com/2498",
+                        "label_id": 0,
+                        "label_goto": null,
+                        "img_label_uri_i18n": "",
+                        "img_label_uri_i18n_static": "",
+                        "label_type": 0
+                      },
+                      "avatar_subscript": 0,
+                      "nickname_color": ""
+                    },
+                    "fans_detail": null,
+                    "tribee": null,
+                    "user_sailing": null,
+                    "is_contractor": false,
+                    "contract_desc": "",
+                    "nft_interaction": null,
+                    "avatar_item": {
+                      "container_size": {
+                        "width": 1.8,
+                        "height": 1.8
+                      },
+                      "fallback_layers": {
+                        "layers": [
+                          {
+                            "visible": true,
+                            "general_spec": {
+                              "pos_spec": {
+                                "coordinate_pos": 2,
+                                "axis_x": 0.9,
+                                "axis_y": 0.9
+                              },
+                              "size_spec": {
+                                "width": 1,
+                                "height": 1
+                              },
+                              "render_spec": {
+                                "opacity": 1
+                              }
+                            },
+                            "layer_config": {
+                              "tags": {
+                                "AVATAR_LAYER": {}
+                              },
+                              "is_critical": true,
+                              "layer_mask": {
+                                "general_spec": {
+                                  "pos_spec": {
+                                    "coordinate_pos": 2,
+                                    "axis_x": 0.9,
+                                    "axis_y": 0.9
+                                  },
+                                  "size_spec": {
+                                    "width": 1,
+                                    "height": 1
+                                  },
+                                  "render_spec": {
+                                    "opacity": 1
+                                  }
+                                },
+                                "mask_src": {
+                                  "src_type": 3,
+                                  "draw": {
+                                    "draw_type": 1,
+                                    "fill_mode": 1,
+                                    "color_config": {
+                                      "day": {
+                                        "argb": "Sample text 13375"
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            },
+                            "resource": {
+                              "res_type": 3,
+                              "res_image": {
+                                "image_src": {
+                                  "src_type": 1,
+                                  "placeholder": 6,
+                                  "remote": {
+                                    "url": "https://media.example.com/13450.jpg",
+                                    "bfs_style": "Sample text 2485"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        ],
+                        "is_critical_group": true
+                      },
+                      "mid": "90000320"
+                    }
+                  },
+                  "content": {
+                    "message": "Sample text 13452",
+                    "members": [],
+                    "jump_url": {},
+                    "max_line": 2
+                  },
+                  "replies": null,
+                  "assist": 0,
+                  "up_action": {
+                    "like": false,
+                    "reply": false
+                  },
+                  "invisible": false,
+                  "reply_control": {
+                    "max_line": 2,
+                    "time_desc": "Sample text 13384",
+                    "translation_switch": 1,
+                    "support_share": true
+                  },
+                  "folder": {
+                    "has_folded": false,
+                    "is_folded": false,
+                    "rule": ""
+                  },
+                  "dynamic_id_str": "0",
+                  "note_cvid_str": "0",
+                  "track_info": ""
+                }
+              ],
+              "assist": 0,
+              "up_action": {
+                "like": false,
+                "reply": false
+              },
+              "invisible": false,
+              "reply_control": {
+                "max_line": 6,
+                "sub_reply_entry_text": "Sample text 13453",
+                "sub_reply_title_text": "Sample text 13454",
+                "time_desc": "Sample text 13384",
+                "translation_switch": 1,
+                "support_share": true
+              },
+              "folder": {
+                "has_folded": false,
+                "is_folded": false,
+                "rule": ""
+              },
+              "dynamic_id_str": "0",
+              "note_cvid_str": "0",
+              "track_info": ""
+            }
+          ],
+          "top": {
+            "admin": null,
+            "upper": null,
+            "vote": null
+          },
+          "top_replies": null,
+          "effects": {
+            "preloading": ""
+          },
+          "assist": 0,
+          "blacklist": 0,
+          "vote": 0,
+          "config": {
+            "showtopic": 1,
+            "show_up_flag": true,
+            "read_only": false
+          },
+          "upper": {
+            "mid": 90000007
+          },
+          "control": {
+            "input_disable": false,
+            "root_input_text": "Sample text 13455",
+            "child_input_text": "Sample text 13455",
+            "giveup_input_text": "Sample text 2510",
+            "screenshot_icon_state": 1,
+            "upload_picture_icon_state": 1,
+            "answer_guide_text": "Sample text 2511",
+            "answer_guide_icon_url": "https://media.example.com/2512.png",
+            "answer_guide_ios_url": "https://www.bilibili.com/sample2513/sample2514/sample2515",
+            "answer_guide_android_url": "https://www.bilibili.com/sample2513/sample2514/sample2515",
+            "bg_text": "",
+            "empty_page": null,
+            "show_type": 1,
+            "show_text": "",
+            "web_selection": false,
+            "disable_jump_emote": false,
+            "enable_charged": true,
+            "enable_cm_biz_helper": false,
+            "preload_resources": null
+          },
+          "note": 1,
+          "callbacks": null
+        }
+      }
+    }
+  }
+}

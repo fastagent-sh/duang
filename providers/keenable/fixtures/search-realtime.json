@@ -1,0 +1,63 @@
+{
+  "operation": "POST api.keenable.ai/v1/search",
+  "recorded_at": "2026-11-19T10:34:59.851Z",
+  "input": {
+    "body": {
+      "query": "TypeScript release notes",
+      "mode": "realtime",
+      "max_results": 3,
+      "snippet_max_length": 300
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.keenable.ai/v1/search",
+    "body": {
+      "query": "TypeScript release notes",
+      "mode": "realtime",
+      "max_results": 3,
+      "snippet_max_length": 300
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "query": "Sample text 6022",
+      "mode": "realtime",
+      "results": [
+        {
+          "title": "Sample text 6023",
+          "url": "https://example.com/6024",
+          "description": "",
+          "snippet": "Sample text 6025",
+          "published_at": "2026-07-08T15:58:29Z",
+          "acquired_at": "2026-11-18T00:18:03Z"
+        },
+        {
+          "title": "Sample text 6026",
+          "url": "https://example.com/6027",
+          "description": "",
+          "snippet": "Sample text 6028",
+          "acquired_at": "2026-11-14T00:51:02Z"
+        },
+        {
+          "title": "Sample text 6029",
+          "url": "https://example.com/6030",
+          "description": "",
+          "snippet": "Sample text 6031",
+          "acquired_at": "2026-11-14T14:47:50Z"
+        }
+      ],
+      "usage": {
+        "sku": "search.realtime",
+        "amount": 1,
+        "credits": 1,
+        "paid": false,
+        "credits_remaining": 99991
+      }
+    }
+  }
+}

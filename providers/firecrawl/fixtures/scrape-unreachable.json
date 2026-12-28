@@ -1,0 +1,28 @@
+{
+  "operation": "POST api.firecrawl.dev/v2/scrape",
+  "recorded_at": "2026-11-16T16:26:29.873Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://this-domain-has-no-pages-0000.invalid/"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "body": {
+      "url": "https://this-domain-has-no-pages-0000.invalid/"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": false,
+      "code": "SCRAPE_DNS_RESOLUTION_ERROR",
+      "error": "DNS resolution failed for hostname \"this-domain-has-no-pages-0000.invalid\". This means the domain name could not be translated to an IP address. Possible causes: (1) The domain name is misspelled (check for typos), (2) The domain does not exist or has expired, (3) The DNS servers are temporarily unavailable, or (4) The domain was recently registered and DNS has not propagated yet. Please verify th…"
+    }
+  }
+}

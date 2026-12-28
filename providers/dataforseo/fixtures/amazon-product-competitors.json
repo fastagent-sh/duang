@@ -1,0 +1,209 @@
+{
+  "operation": "POST api.dataforseo.com/v3/dataforseo_labs/amazon/product_competitors/live",
+  "recorded_at": "2026-12-03T11:42:30.000Z",
+  "cut_from": {},
+  "input": {
+    "body": [
+      {
+        "asin": "B073JYC4XM",
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 3
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/dataforseo_labs/amazon/product_competitors/live",
+    "body": [
+      {
+        "asin": "B073JYC4XM",
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 3
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1075",
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "12031142-3113-0375-0000-ca1f4fc68a63",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1076",
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1077",
+            "Sample text 1048",
+            "Sample text 1078",
+            "Sample text 1079"
+          ],
+          "data": {
+            "api": "Sample text 1077",
+            "function": "Sample text 1078",
+            "se_type": "amazon",
+            "asin": "B073JYC4XM",
+            "location_code": 2840,
+            "language_code": "en",
+            "limit": 3
+          },
+          "result": [
+            {
+              "se_type": "amazon",
+              "asin": "B073JYC4XM",
+              "location_code": 2840,
+              "language_code": "en",
+              "total_count": 513,
+              "items_count": 3,
+              "items": [
+                {
+                  "se_type": "amazon",
+                  "asin": "B073JYC4XM",
+                  "avg_position": 16.903225806451612,
+                  "sum_position": 1048,
+                  "intersections": 62,
+                  "competitor_metrics": {
+                    "amazon_serp": {
+                      "pos_1": 0,
+                      "pos_2_3": 1,
+                      "pos_4_10": 3,
+                      "pos_11_100": 58,
+                      "count": 62,
+                      "search_volume": 668
+                    },
+                    "amazon_paid": {
+                      "pos_1": 0,
+                      "pos_2_3": 0,
+                      "pos_4_10": 0,
+                      "pos_11_100": 0,
+                      "count": 0,
+                      "search_volume": 0
+                    }
+                  },
+                  "full_metrics": {
+                    "amazon_serp": {
+                      "pos_1": 0,
+                      "pos_2_3": 1,
+                      "pos_4_10": 3,
+                      "pos_11_100": 58,
+                      "count": 62,
+                      "search_volume": 668
+                    },
+                    "amazon_paid": {
+                      "pos_1": 0,
+                      "pos_2_3": 0,
+                      "pos_4_10": 0,
+                      "pos_11_100": 0,
+                      "count": 0,
+                      "search_volume": 0
+                    }
+                  }
+                },
+                {
+                  "se_type": "amazon",
+                  "asin": "B0G8L1RNPF",
+                  "avg_position": 6.085714285714285,
+                  "sum_position": 213,
+                  "intersections": 35,
+                  "competitor_metrics": {
+                    "amazon_serp": {
+                      "pos_1": 5,
+                      "pos_2_3": 9,
+                      "pos_4_10": 14,
+                      "pos_11_100": 7,
+                      "count": 35,
+                      "search_volume": 222
+                    },
+                    "amazon_paid": {
+                      "pos_1": 0,
+                      "pos_2_3": 0,
+                      "pos_4_10": 0,
+                      "pos_11_100": 0,
+                      "count": 0,
+                      "search_volume": 0
+                    }
+                  },
+                  "full_metrics": {
+                    "amazon_serp": {
+                      "pos_1": 345,
+                      "pos_2_3": 524,
+                      "pos_4_10": 1397,
+                      "pos_11_100": 576,
+                      "count": 2842,
+                      "search_volume": 449937
+                    },
+                    "amazon_paid": {
+                      "pos_1": 0,
+                      "pos_2_3": 0,
+                      "pos_4_10": 0,
+                      "pos_11_100": 0,
+                      "count": 0,
+                      "search_volume": 0
+                    }
+                  }
+                },
+                {
+                  "se_type": "amazon",
+                  "asin": "B015IYWJWO",
+                  "avg_position": 12.090909090909092,
+                  "sum_position": 266,
+                  "intersections": 22,
+                  "competitor_metrics": {
+                    "amazon_serp": {
+                      "pos_1": 1,
+                      "pos_2_3": 2,
+                      "pos_4_10": 3,
+                      "pos_11_100": 16,
+                      "count": 22,
+                      "search_volume": 261
+                    },
+                    "amazon_paid": {
+                      "pos_1": 0,
+                      "pos_2_3": 0,
+                      "pos_4_10": 0,
+                      "pos_11_100": 0,
+                      "count": 0,
+                      "search_volume": 0
+                    }
+                  },
+                  "full_metrics": {
+                    "amazon_serp": {
+                      "pos_1": 4,
+                      "pos_2_3": 9,
+                      "pos_4_10": 31,
+                      "pos_11_100": 132,
+                      "count": 176,
+                      "search_volume": 3198
+                    },
+                    "amazon_paid": {
+                      "pos_1": 0,
+                      "pos_2_3": 0,
+                      "pos_4_10": 0,
+                      "pos_11_100": 0,
+                      "count": 0,
+                      "search_volume": 0
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "cost": 0.01236
+        }
+      ],
+      "cost": 0.01236
+    }
+  }
+}

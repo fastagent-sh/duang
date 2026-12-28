@@ -1,0 +1,79 @@
+{
+  "operation": "POST google.serper.dev/images",
+  "recorded_at": "2026-11-16T15:20:25.423Z",
+  "cut_from": {
+    "images": 10
+  },
+  "input": {
+    "body": {
+      "q": "golden retriever puppy"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/images",
+    "body": {
+      "q": "golden retriever puppy"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 12725",
+        "type": "images",
+        "engine": "Sample text 1224",
+        "num": 10
+      },
+      "images": [
+        {
+          "title": "Sample text 12726",
+          "imageUrl": "https://media.example.com/12727.jpg",
+          "imageWidth": 2560,
+          "imageHeight": 1707,
+          "thumbnailUrl": "https://media.example.com/12728",
+          "thumbnailWidth": 678,
+          "thumbnailHeight": 452,
+          "source": "Sample text 12729",
+          "domain": "blog.ollie.com",
+          "link": "https://example.com/12730",
+          "googleUrl": "https://www.google.com/sample12731",
+          "position": 1
+        },
+        {
+          "title": "Sample text 12732",
+          "imageUrl": "https://example.com/12733",
+          "imageWidth": 1080,
+          "imageHeight": 1350,
+          "thumbnailUrl": "https://media.example.com/12734",
+          "thumbnailWidth": 494,
+          "thumbnailHeight": 619,
+          "source": "Sample text 11796",
+          "domain": "www.facebook.com",
+          "link": "https://www.facebook.com/sample00000000012735/posts/sample00000000000000000000000000000000000000000000000000000000000000000000012736/900000000012737/",
+          "googleUrl": "https://www.google.com/sample12731",
+          "creator": "Sample text 12738",
+          "position": 2
+        },
+        {
+          "title": "Sample text 12739",
+          "imageUrl": "https://lookaside.instagram.com/sample12740/sample0012741/sample12742/",
+          "imageWidth": 3277,
+          "imageHeight": 4096,
+          "thumbnailUrl": "https://media.example.com/12743",
+          "thumbnailWidth": 201,
+          "thumbnailHeight": 251,
+          "source": "Sample text 317",
+          "domain": "www.instagram.com",
+          "link": "https://www.instagram.com/p/sample12744/",
+          "googleUrl": "https://www.google.com/sample12731",
+          "position": 3
+        }
+      ],
+      "credits": 1
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "operation": "GET rdap.arin.net/registry/autnum/{asn}",
+  "recorded_at": "2026-11-12T06:16:29.722Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "asn": 99999999
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.arin.net/registry/autnum/99999999"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "description": ["Sample text 7826"],
+      "errorCode": 404,
+      "notices": [
+        {
+          "description": ["Sample text 7827"],
+          "links": [
+            {
+              "href": "https://example.com/7828",
+              "rel": "Sample text 7829",
+              "type": "text/html",
+              "value": "https://example.com/7830"
+            }
+          ],
+          "title": "Sample text 7831"
+        },
+        {
+          "description": ["Sample text 7832"],
+          "links": [
+            {
+              "href": "https://example.com/7833",
+              "rel": "Sample text 7834",
+              "type": "text/html",
+              "value": "https://example.com/7830"
+            }
+          ],
+          "title": "Sample text 7835"
+        },
+        {
+          "description": ["Sample text 7836"],
+          "title": "Sample text 7837"
+        }
+      ],
+      "rdapConformance": ["Sample text 7838", "Sample text 7839"],
+      "title": "Sample text 7840"
+    }
+  }
+}

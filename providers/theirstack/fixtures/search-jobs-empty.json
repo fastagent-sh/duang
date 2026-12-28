@@ -1,0 +1,36 @@
+{
+  "operation": "POST api.theirstack.com/v1/jobs/search",
+  "recorded_at": "2026-11-20T08:00:14.628Z",
+  "input": {
+    "body": {
+      "posted_at_max_age_days": 7,
+      "job_title_or": ["zzqxjkv9nonexistentrole999"],
+      "limit": 1
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.theirstack.com/v1/jobs/search",
+    "body": {
+      "posted_at_max_age_days": 7,
+      "job_title_or": ["zzqxjkv9nonexistentrole999"],
+      "limit": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-credits-charged": "0"
+    },
+    "body": {
+      "metadata": {
+        "total_results": null,
+        "truncated_results": 0,
+        "truncated_companies": 0,
+        "total_companies": null
+      },
+      "data": []
+    }
+  }
+}

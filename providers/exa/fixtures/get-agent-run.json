@@ -1,0 +1,51 @@
+{
+  "operation": "GET api.exa.ai/agent/runs/{id}",
+  "recorded_at": "2026-11-16T16:04:49.479Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "id": "agent_run_1f5a884ae02944009025ed2981f4733b"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.exa.ai/agent/runs/agent_run_1f5a884ae02944009025ed2981f4733b"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "id": "agent_run_1f5a884ae02944009025ed2981f4733b",
+      "object": "agent_run",
+      "status": "completed",
+      "stopReason": "Sample text 1815",
+      "createdAt": "2026-11-16T16:04:43.590Z",
+      "completedAt": "2026-11-16T16:04:46.815Z",
+      "request": {
+        "query": "Sample text 1809",
+        "effort": "Sample text 1810"
+      },
+      "error": null,
+      "output": {
+        "text": "Sample text 1816",
+        "structured": null,
+        "grounding": []
+      },
+      "usage": {
+        "agentComputeUnits": 0,
+        "searches": 3,
+        "emails": 0,
+        "phoneNumbers": 0
+      },
+      "costDollars": {
+        "total": 0.012,
+        "agentCompute": 0,
+        "search": 0.012,
+        "emails": 0,
+        "phoneNumbers": 0
+      }
+    }
+  }
+}

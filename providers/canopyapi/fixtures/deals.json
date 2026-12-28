@@ -1,0 +1,160 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/deals",
+  "recorded_at": "2026-12-03T07:18:31.864Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/deals?domain=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "data": {
+        "amazonDeals": {
+          "productResults": {
+            "results": [
+              {
+                "title": "Sample text 541",
+                "url": "https://www.amazon.com/dp/sample0542",
+                "asin": "B0HGHB3V16",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 499,
+                  "currency": "USD",
+                  "display": "$499.00"
+                },
+                "mainImageUrl": "https://media.example.com/543.jpg",
+                "rating": null,
+                "ratingsTotal": null,
+                "isPrime": false,
+                "dealId": "391cd960",
+                "dealUrl": "https://www.amazon.com/sample00000000000000000000000000000000000000544/dp/sample0542",
+                "dealPrice": {
+                  "symbol": "Sample text 469",
+                  "value": 499,
+                  "currency": "USD",
+                  "display": "$499.00"
+                },
+                "dealCurrentPrice": {
+                  "symbol": "Sample text 469",
+                  "value": 499,
+                  "currency": "USD",
+                  "display": "$499.00"
+                },
+                "dealListPrice": {
+                  "symbol": "Sample text 469",
+                  "value": 549.99,
+                  "currency": "USD",
+                  "display": "$549.99"
+                },
+                "dealPercentOff": 9,
+                "dealType": "BEST_DEAL",
+                "dealIsLightningDeal": false,
+                "dealBadge": "Sample text 545",
+                "dealStartTime": null,
+                "dealEndTime": null
+              },
+              {
+                "title": "Sample text 546",
+                "url": "https://www.amazon.com/dp/sample0547",
+                "asin": "B0GRK1N94H",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 299,
+                  "currency": "USD",
+                  "display": "$299.00"
+                },
+                "mainImageUrl": "https://media.example.com/548.jpg",
+                "rating": null,
+                "ratingsTotal": null,
+                "isPrime": false,
+                "dealId": "e114e9d3",
+                "dealUrl": "https://www.amazon.com/sample0000000000000000000000000000549/dp/sample0547",
+                "dealPrice": {
+                  "symbol": "Sample text 469",
+                  "value": 299,
+                  "currency": "USD",
+                  "display": "$299.00"
+                },
+                "dealCurrentPrice": {
+                  "symbol": "Sample text 469",
+                  "value": 299,
+                  "currency": "USD",
+                  "display": "$299.00"
+                },
+                "dealListPrice": {
+                  "symbol": "Sample text 469",
+                  "value": 399,
+                  "currency": "USD",
+                  "display": "$399.00"
+                },
+                "dealPercentOff": 25,
+                "dealType": "BEST_DEAL",
+                "dealIsLightningDeal": false,
+                "dealBadge": "Sample text 545",
+                "dealStartTime": null,
+                "dealEndTime": null
+              },
+              {
+                "title": "Sample text 550",
+                "url": "https://www.amazon.com/dp/sample0551",
+                "asin": "B0DDQLGDY3",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 99.95,
+                  "currency": "USD",
+                  "display": "$99.95"
+                },
+                "mainImageUrl": "https://media.example.com/552.jpg",
+                "rating": null,
+                "ratingsTotal": null,
+                "isPrime": false,
+                "dealId": "d16443d5",
+                "dealUrl": "https://www.amazon.com/sample000000000000000000000000000553/dp/sample0551",
+                "dealPrice": {
+                  "symbol": "Sample text 469",
+                  "value": 99.95,
+                  "currency": "USD",
+                  "display": "$99.95"
+                },
+                "dealCurrentPrice": {
+                  "symbol": "Sample text 469",
+                  "value": 99.95,
+                  "currency": "USD",
+                  "display": "$99.95"
+                },
+                "dealListPrice": {
+                  "symbol": "Sample text 469",
+                  "value": 149.99,
+                  "currency": "USD",
+                  "display": "$149.99"
+                },
+                "dealPercentOff": 33,
+                "dealType": "BEST_DEAL",
+                "dealIsLightningDeal": false,
+                "dealBadge": "Sample text 545",
+                "dealStartTime": null,
+                "dealEndTime": null
+              }
+            ],
+            "pageInfo": {
+              "currentPage": 1,
+              "totalPages": 5,
+              "hasNextPage": true,
+              "hasPrevPage": false,
+              "totalResults": 126
+            }
+          }
+        }
+      }
+    }
+  }
+}

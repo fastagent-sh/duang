@@ -1,0 +1,851 @@
+{
+  "operation": "POST api.dataforseo.com/v3/serp/google/organic/live/advanced",
+  "recorded_at": "2026-11-17T03:11:37.742Z",
+  "cut_from": {
+    "tasks[0].path": 6,
+    "tasks[0].result[0].item_types": 6,
+    "tasks[0].result[0].items": 15,
+    "tasks[0].result[0].items[0].items[1].links": 15,
+    "tasks[0].result[0].items[0].items[1].references": 8,
+    "tasks[0].result[0].items[0].references": 9,
+    "tasks[0].result[0].items[1].items": 8,
+    "tasks[0].result[0].items[2].items": 8,
+    "tasks[0].result[0].items[4].items": 8
+  },
+  "input": {
+    "body": [
+      {
+        "keyword": "coffee maker",
+        "location_code": 2840,
+        "language_code": "en",
+        "depth": 10
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/serp/google/organic/live/advanced",
+    "body": [
+      {
+        "keyword": "coffee maker",
+        "location_code": 2840,
+        "language_code": "en",
+        "depth": 10
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1426",
+      "cost": 0.002,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11170311-3113-0139-0000-8da53f56bed5",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1427",
+          "cost": 0.002,
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1428",
+            "Sample text 1224",
+            "Sample text 1429",
+            "Sample text 1079"
+          ],
+          "data": {
+            "api": "Sample text 1428",
+            "function": "Sample text 1079",
+            "se": "Sample text 1224",
+            "se_type": "organic",
+            "keyword": "Sample text 1345",
+            "location_code": 2840,
+            "language_code": "en",
+            "depth": 10,
+            "device": "Sample text 1050",
+            "os": "Sample text 1051"
+          },
+          "result": [
+            {
+              "keyword": "Sample text 1345",
+              "type": "organic",
+              "se_domain": "Sample text 1430",
+              "location_code": 2840,
+              "language_code": "en",
+              "check_url": "https://www.google.com/search?q=sample001431",
+              "datetime": "Sample text 1432",
+              "spell": null,
+              "refinement_chips": null,
+              "item_types": [
+                "ai_overview",
+                "popular_products",
+                "organic",
+                "images",
+                "perspectives"
+              ],
+              "se_results_count": 68,
+              "pages_count": 1,
+              "items_count": 15,
+              "items": [
+                {
+                  "type": "ai_overview",
+                  "rank_group": 1,
+                  "rank_absolute": 1,
+                  "page": 1,
+                  "position": "Sample text 1061",
+                  "xpath": "Sample text 1433",
+                  "asynchronous_ai_overview": false,
+                  "markdown": "Sample text 1434",
+                  "items": [
+                    {
+                      "type": "ai_overview_element",
+                      "position": "Sample text 1061",
+                      "title": null,
+                      "text": "Sample text 1435",
+                      "markdown": "Sample text 1436",
+                      "links": null,
+                      "images": [
+                        {
+                          "type": "images_element",
+                          "alt": "Sample text 1437",
+                          "url": null,
+                          "image_url": "https://example.com/1438"
+                        }
+                      ],
+                      "references": [
+                        {
+                          "type": "ai_overview_reference",
+                          "position": "Sample text 1061",
+                          "source": "Sample text 1439",
+                          "domain": "www.youtube.com",
+                          "url": "https://www.youtube.com/watch?v=sample01440",
+                          "title": "Sample text 1441",
+                          "text": "Sample text 1442"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "ai_overview_element",
+                      "position": "Sample text 1061",
+                      "title": "Sample text 1443",
+                      "text": "Sample text 1444",
+                      "markdown": "Sample text 1445",
+                      "links": [
+                        {
+                          "type": "link_element",
+                          "title": "Sample text 1446",
+                          "description": null,
+                          "url": "https://www.google.com/search",
+                          "domain": "www.google.com"
+                        },
+                        {
+                          "type": "link_element",
+                          "title": "Sample text 1447",
+                          "description": null,
+                          "url": "https://google.com/sample741",
+                          "domain": "google.com"
+                        },
+                        {
+                          "type": "link_element",
+                          "title": "Sample text 1448",
+                          "description": null,
+                          "url": "https://google.com/sample741",
+                          "domain": "google.com"
+                        },
+                        {
+                          "type": "link_element",
+                          "title": "Sample text 1449",
+                          "description": null,
+                          "url": "https://www.google.com/search?q=sample1450",
+                          "domain": "www.google.com"
+                        },
+                        {
+                          "type": "link_element",
+                          "title": "Sample text 1448",
+                          "description": null,
+                          "url": "https://google.com/sample741",
+                          "domain": "google.com"
+                        }
+                      ],
+                      "images": null,
+                      "references": [
+                        {
+                          "type": "ai_overview_reference",
+                          "position": "Sample text 1061",
+                          "source": "Sample text 196",
+                          "domain": "www.google.com",
+                          "url": "https://www.google.com/search?q=product",
+                          "title": "Sample text 1451",
+                          "text": "Sample text 1452"
+                        },
+                        {
+                          "type": "ai_overview_reference",
+                          "position": "Sample text 1061",
+                          "source": "Sample text 196",
+                          "domain": "www.google.com",
+                          "url": "https://www.google.com/search?q=product",
+                          "title": "Sample text 1453",
+                          "text": "Sample text 1454"
+                        },
+                        {
+                          "type": "ai_overview_reference",
+                          "position": "Sample text 1061",
+                          "source": "Sample text 196",
+                          "domain": "www.google.com",
+                          "url": "https://www.google.com/search?q=product",
+                          "title": "Sample text 1455",
+                          "text": "Sample text 1456"
+                        },
+                        {
+                          "type": "ai_overview_reference",
+                          "position": "Sample text 1061",
+                          "source": "Sample text 196",
+                          "domain": "www.google.com",
+                          "url": "https://www.google.com/search?q=product",
+                          "title": "Sample text 1457",
+                          "text": "Sample text 1458"
+                        },
+                        {
+                          "type": "ai_overview_reference",
+                          "position": "Sample text 1061",
+                          "source": "Sample text 196",
+                          "domain": "www.google.com",
+                          "url": "https://www.google.com/search?q=product",
+                          "title": "Sample text 1459",
+                          "text": "Sample text 1460"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "ai_overview_element",
+                      "position": "Sample text 1061",
+                      "title": null,
+                      "text": "Sample text 1461",
+                      "markdown": "Sample text 1462",
+                      "links": null,
+                      "images": null,
+                      "references": null
+                    }
+                  ],
+                  "references": [
+                    {
+                      "type": "ai_overview_reference",
+                      "position": "Sample text 1054",
+                      "source": "Sample text 1463",
+                      "domain": "google.com",
+                      "url": "https://google.com/sample741",
+                      "title": "Sample text 1464",
+                      "text": "Sample text 1465"
+                    },
+                    {
+                      "type": "ai_overview_reference",
+                      "position": "Sample text 1054",
+                      "source": "Sample text 1466",
+                      "domain": "google.com",
+                      "url": "https://google.com/sample741",
+                      "title": "Sample text 1467",
+                      "text": "Sample text 1468"
+                    },
+                    {
+                      "type": "ai_overview_reference",
+                      "position": "Sample text 1054",
+                      "source": "Sample text 1439",
+                      "domain": "www.youtube.com",
+                      "url": "https://www.youtube.com/watch?v=sample01440",
+                      "title": "Sample text 1441",
+                      "text": "Sample text 1469"
+                    },
+                    {
+                      "type": "ai_overview_reference",
+                      "position": "Sample text 1054",
+                      "source": "Sample text 196",
+                      "domain": "www.google.com",
+                      "url": "https://www.google.com/search?q=product",
+                      "title": "Sample text 1451",
+                      "text": "Sample text 1452"
+                    },
+                    {
+                      "type": "ai_overview_reference",
+                      "position": "Sample text 1054",
+                      "source": "Sample text 196",
+                      "domain": "www.google.com",
+                      "url": "https://www.google.com/search?q=product",
+                      "title": "Sample text 1453",
+                      "text": "Sample text 1454"
+                    }
+                  ],
+                  "rectangle": null
+                },
+                {
+                  "type": "popular_products",
+                  "rank_group": 1,
+                  "rank_absolute": 2,
+                  "page": 1,
+                  "position": "Sample text 1061",
+                  "xpath": "Sample text 1470",
+                  "title": "Sample text 1471",
+                  "items": [
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1455",
+                      "url": "https://www.google.com/search?q=sample001431",
+                      "domain": "www.google.com",
+                      "description": "Sample text 1472",
+                      "more_sellers": true,
+                      "seller": "Sample text 1473",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://example.com/1474",
+                      "price": {
+                        "current": 24.99,
+                        "regular": 60,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1475"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.5,
+                        "votes_count": 2000,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "4215274618157994771",
+                        "data_docid": "11349804891733407302",
+                        "gid": "7238941583161664409"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1476",
+                      "url": "https://www.google.com/search?q=sample001431",
+                      "domain": "www.google.com",
+                      "description": "Sample text 1477",
+                      "more_sellers": true,
+                      "seller": "Sample text 1448",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://example.com/1478",
+                      "price": {
+                        "current": 16.88,
+                        "regular": null,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "$16.88"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.2,
+                        "votes_count": 3000,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "3900744519323462893",
+                        "data_docid": "14237038095454348064",
+                        "gid": "16418087637395758399"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1457",
+                      "url": "https://google.com/sample741",
+                      "domain": "google.com",
+                      "description": "Sample text 1479",
+                      "more_sellers": true,
+                      "seller": "Sample text 1480",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://example.com/1481",
+                      "price": {
+                        "current": 47.99,
+                        "regular": 100,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1482"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.1,
+                        "votes_count": 5400,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "6730917546724962038",
+                        "data_docid": "9817822965528001155",
+                        "gid": "5392070249735827571"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1483",
+                      "url": "https://google.com/sample741",
+                      "domain": "google.com",
+                      "description": "Sample text 1484",
+                      "more_sellers": true,
+                      "seller": "Sample text 1448",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://example.com/1485",
+                      "price": {
+                        "current": 54.96,
+                        "regular": null,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "$54.96"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.1,
+                        "votes_count": 2500,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "5125114039252162037",
+                        "data_docid": "3376365854175209395",
+                        "gid": "6976016703418553018"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1486",
+                      "url": "https://www.google.com/search?q=sample001431",
+                      "domain": "www.google.com",
+                      "description": "Sample text 1487",
+                      "more_sellers": true,
+                      "seller": "Sample text 1488",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://example.com/1489",
+                      "price": {
+                        "current": 19.99,
+                        "regular": 35,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1490"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.3,
+                        "votes_count": 865,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "13516318248129324759",
+                        "data_docid": "7880972602303124970",
+                        "gid": "17856462871724676896"
+                      }
+                    }
+                  ],
+                  "rectangle": null
+                },
+                {
+                  "type": "popular_products",
+                  "rank_group": 2,
+                  "rank_absolute": 3,
+                  "page": 1,
+                  "position": "Sample text 1061",
+                  "xpath": "Sample text 1491",
+                  "title": "Sample text 1492",
+                  "items": [
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1455",
+                      "url": "https://www.google.com/search?q=sample001431",
+                      "domain": "www.google.com",
+                      "description": "Sample text 1472",
+                      "more_sellers": true,
+                      "seller": "Sample text 1473",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://example.com/1493",
+                      "price": {
+                        "current": 24.99,
+                        "regular": 60,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1475"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.5,
+                        "votes_count": 2000,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "4215274618157994771",
+                        "data_docid": "11349804891733407302",
+                        "gid": "7238941583161664409"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1457",
+                      "url": "https://google.com/sample741",
+                      "domain": "google.com",
+                      "description": "Sample text 1479",
+                      "more_sellers": true,
+                      "seller": "Sample text 1480",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://example.com/1494",
+                      "price": {
+                        "current": 47.99,
+                        "regular": 100,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1482"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.1,
+                        "votes_count": 5400,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "6730917546724962038",
+                        "data_docid": "9817822965528001155",
+                        "gid": "5392070249735827571"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1495",
+                      "url": "https://www.google.com/search?q=sample001431",
+                      "domain": "www.google.com",
+                      "description": "Sample text 1496",
+                      "more_sellers": true,
+                      "seller": "Sample text 1488",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://example.com/1497",
+                      "price": {
+                        "current": 39.99,
+                        "regular": 50,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1498"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 3.6,
+                        "votes_count": 182,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "14590890342703930220",
+                        "data_docid": "5159344538815889183",
+                        "gid": "8392537152550274530"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1499",
+                      "url": "https://www.google.com/search?q=sample001431",
+                      "domain": "www.google.com",
+                      "description": "Sample text 1500",
+                      "more_sellers": true,
+                      "seller": "Sample text 1501",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://example.com/1502",
+                      "price": {
+                        "current": 11.99,
+                        "regular": 22,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1503"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.5,
+                        "votes_count": 1000,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "18415587686597503372",
+                        "data_docid": "1955786227188781339",
+                        "gid": "9598047054559875773"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1504",
+                      "url": "https://google.com/sample741",
+                      "domain": "google.com",
+                      "description": "Sample text 1505",
+                      "more_sellers": true,
+                      "seller": "Sample text 1506",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://example.com/1507",
+                      "price": {
+                        "current": 47.99,
+                        "regular": 60,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1508"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.5,
+                        "votes_count": 106,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "4647651216218413361",
+                        "data_docid": "111070362210132256",
+                        "gid": "2848300771101184136"
+                      }
+                    }
+                  ],
+                  "rectangle": null
+                },
+                {
+                  "type": "organic",
+                  "rank_group": 1,
+                  "rank_absolute": 4,
+                  "page": 1,
+                  "position": "Sample text 1061",
+                  "xpath": "Sample text 1509",
+                  "domain": "google.com",
+                  "title": "Sample text 1510",
+                  "url": "https://google.com/sample741",
+                  "cache_url": null,
+                  "related_search_url": null,
+                  "breadcrumb": "Sample text 1511",
+                  "website_name": "Sample text 1512",
+                  "is_image": true,
+                  "is_video": false,
+                  "is_featured_snippet": false,
+                  "is_malicious": false,
+                  "is_web_story": false,
+                  "checks": ["Sample text 1513"],
+                  "description": "Sample text 1514",
+                  "pre_snippet": null,
+                  "extended_snippet": null,
+                  "images": [
+                    {
+                      "type": "images_element",
+                      "alt": null,
+                      "url": null,
+                      "image_url": "https://example.com/1515"
+                    },
+                    {
+                      "type": "images_element",
+                      "alt": null,
+                      "url": null,
+                      "image_url": "https://example.com/1516"
+                    },
+                    {
+                      "type": "images_element",
+                      "alt": null,
+                      "url": null,
+                      "image_url": "https://example.com/1517"
+                    }
+                  ],
+                  "amp_version": false,
+                  "rating": null,
+                  "price": null,
+                  "highlighted": ["Sample text 1518"],
+                  "links": null,
+                  "faq": null,
+                  "extended_people_also_search": null,
+                  "about_this_result": null,
+                  "related_result": null,
+                  "timestamp": null,
+                  "rectangle": null
+                },
+                {
+                  "type": "popular_products",
+                  "rank_group": 3,
+                  "rank_absolute": 5,
+                  "page": 1,
+                  "position": "Sample text 1061",
+                  "xpath": "Sample text 1519",
+                  "title": "Sample text 1471",
+                  "items": [
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1520",
+                      "url": "https://google.com/sample741",
+                      "domain": "google.com",
+                      "description": "Sample text 1521",
+                      "more_sellers": true,
+                      "seller": "Sample text 1448",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://media.example.com/1522",
+                      "price": {
+                        "current": 139,
+                        "regular": null,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "$139.00"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 3,
+                        "votes_count": 804,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "5544330908847970016",
+                        "data_docid": "14248888361671738065",
+                        "gid": "14655271433525081394"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1523",
+                      "url": "https://google.com/sample741",
+                      "domain": "google.com",
+                      "description": "Sample text 1524",
+                      "more_sellers": true,
+                      "seller": "Sample text 1488",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://media.example.com/1525",
+                      "price": {
+                        "current": 19.99,
+                        "regular": 28,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1526"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 3.9,
+                        "votes_count": 1400,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "2583203268761036702",
+                        "data_docid": "5120790537924650407",
+                        "gid": "2786756917538688235"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1527",
+                      "url": "https://google.com/sample741",
+                      "domain": "google.com",
+                      "description": "Sample text 1528",
+                      "more_sellers": true,
+                      "seller": "Sample text 1473",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://media.example.com/1529",
+                      "price": {
+                        "current": 69.99,
+                        "regular": 90,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1530"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.3,
+                        "votes_count": 2600,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "12527538245556526386",
+                        "data_docid": "14099427784706228492",
+                        "gid": "12546539772924490937"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1531",
+                      "url": "https://www.google.com/search?q=sample001431",
+                      "domain": "www.google.com",
+                      "description": "Sample text 1532",
+                      "more_sellers": true,
+                      "seller": "Sample text 1480",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://media.example.com/1533",
+                      "price": {
+                        "current": 109.99,
+                        "regular": 170,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "Sample text 1534"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4.7,
+                        "votes_count": 203,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "2824015097670690241",
+                        "data_docid": "14260279392321719839",
+                        "gid": "353062643383632171"
+                      }
+                    },
+                    {
+                      "type": "popular_products_element",
+                      "title": "Sample text 1535",
+                      "url": "https://google.com/sample741",
+                      "domain": "google.com",
+                      "description": "Sample text 1536",
+                      "more_sellers": true,
+                      "seller": "Sample text 1537",
+                      "group_title": null,
+                      "group_source": null,
+                      "image_url": "https://media.example.com/1538",
+                      "price": {
+                        "current": 132.98,
+                        "regular": null,
+                        "max_value": null,
+                        "currency": "USD",
+                        "is_price_range": false,
+                        "displayed_price": "$132.98"
+                      },
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 3.9,
+                        "votes_count": 1700,
+                        "rating_max": 5
+                      },
+                      "product_identifiers": {
+                        "product_id": "6020761982321896034",
+                        "data_docid": "7058202931082329753",
+                        "gid": "17262055036421054857"
+                      }
+                    }
+                  ],
+                  "rectangle": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

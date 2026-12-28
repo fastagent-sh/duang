@@ -1,0 +1,620 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/person/search",
+  "recorded_at": "2026-11-17T02:50:14.659Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "sql": "SELECT * FROM person WHERE location_country='united states' AND job_title_role='engineering'",
+      "size": 2
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/person/search?sql=SELECT+*+FROM+person+WHERE+location_country%3D%27united+states%27+AND+job_title_role%3D%27engineering%27&size=2"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-call-credits-spent": "2",
+      "x-call-credits-type": "search"
+    },
+    "body": {
+      "status": 200,
+      "data": [
+        {
+          "id": "sample0007138",
+          "full_name": "Sample text 7139",
+          "first_name": "Sample text 7140",
+          "middle_initial": null,
+          "middle_name": null,
+          "last_initial": "Sample text 7141",
+          "last_name": "Sample text 7142",
+          "sex": "Sample text 3763",
+          "birth_year": false,
+          "birth_date": false,
+          "linkedin_url": "https://example.com/7143",
+          "linkedin_username": "sample00007144",
+          "linkedin_id": "90000204",
+          "facebook_url": "https://example.com/7145",
+          "facebook_username": "sample0000007146",
+          "facebook_id": "900000205",
+          "twitter_url": "https://example.com/7147",
+          "twitter_username": "sample00007148",
+          "github_url": null,
+          "github_username": null,
+          "work_email": true,
+          "personal_emails": true,
+          "recommended_personal_email": true,
+          "mobile_phone": true,
+          "industry": "security and investigations",
+          "job_title": "Sample text 7149",
+          "job_title_role": "engineering",
+          "job_title_sub_role": "data_science",
+          "job_title_class": "Sample text 7150",
+          "job_title_levels": ["Sample text 7151"],
+          "job_company_id": "sample0007152",
+          "job_company_name": "Sample text 7153",
+          "job_company_website": "https://example.com/7154",
+          "job_company_size": "Sample text 7113",
+          "job_company_founded": 2018,
+          "job_company_industry": "Sample text 7155",
+          "job_company_industry_v2": "Sample text 7155",
+          "job_company_linkedin_url": "https://example.com/7156",
+          "job_company_linkedin_id": "90000207",
+          "job_company_facebook_url": "https://example.com/7157",
+          "job_company_twitter_url": "https://example.com/7158",
+          "job_company_location_name": "Sample text 7159",
+          "job_company_location_locality": "Sample text 7160",
+          "job_company_location_metro": "Sample text 7161",
+          "job_company_location_region": "Sample text 7162",
+          "job_company_location_geo": "Sample text 7163",
+          "job_company_location_street_address": "Sample text 7163",
+          "job_company_location_address_line_2": null,
+          "job_company_location_postal_code": "Sample Address",
+          "job_company_location_country": "united states",
+          "job_company_location_continent": "Sample text 7052",
+          "job_last_changed": "2024-05-22",
+          "job_last_verified": "2026-09-23",
+          "job_start_date": "2018-01",
+          "location_name": true,
+          "location_locality": true,
+          "location_metro": true,
+          "location_region": true,
+          "location_country": "united states",
+          "location_continent": "Sample text 7052",
+          "location_street_address": true,
+          "location_address_line_2": null,
+          "location_postal_code": true,
+          "location_geo": true,
+          "location_last_updated": "2026-09-23",
+          "phone_numbers": true,
+          "emails": true,
+          "interests": [
+            "Sample text 7164",
+            "Sample text 6356",
+            "Sample text 7165"
+          ],
+          "skills": [
+            "Sample text 7166",
+            "Sample text 7167",
+            "Sample text 7168"
+          ],
+          "location_names": true,
+          "regions": true,
+          "countries": ["Sample text 7097"],
+          "street_addresses": true,
+          "experience": [
+            {
+              "company": {
+                "name": "Sample Person 72",
+                "size": "Sample text 7113",
+                "id": "sample0007152",
+                "founded": 2018,
+                "industry": "security and investigations",
+                "industry_v2": "Sample text 7155",
+                "location": {
+                  "name": "Sample text 7159",
+                  "locality": "Sample text 7160",
+                  "region": "Sample text 7162",
+                  "metro": "Sample text 7161",
+                  "country": "united states",
+                  "continent": "Sample text 7052",
+                  "street_address": "Sample text 7163",
+                  "address_line_2": null,
+                  "postal_code": "Sample Address",
+                  "geo": "Sample text 7163"
+                },
+                "linkedin_url": "https://example.com/7156",
+                "linkedin_id": "90000207",
+                "facebook_url": "https://example.com/7157",
+                "twitter_url": "https://example.com/7158",
+                "website": "https://example.com/7154"
+              },
+              "location_names": ["Sample text 7169", "Sample text 7159"],
+              "end_date": null,
+              "start_date": "2018-01",
+              "title": {
+                "name": "Sample text 7149",
+                "class": "Sample text 7150",
+                "role": "engineering",
+                "sub_role": "data_science",
+                "levels": ["Sample text 7151"]
+              },
+              "is_primary": true
+            },
+            {
+              "company": {
+                "name": "Sample Person 76",
+                "size": "Sample text 2005",
+                "id": "sample0007170",
+                "founded": 2019,
+                "industry": "non-profit organization management",
+                "industry_v2": "Sample text 7171",
+                "location": {
+                  "name": "Sample text 7159",
+                  "locality": "Sample text 7160",
+                  "region": "Sample text 7162",
+                  "metro": "Sample text 7161",
+                  "country": "united states",
+                  "continent": "Sample text 7052",
+                  "street_address": "Sample text 7163",
+                  "address_line_2": null,
+                  "postal_code": null,
+                  "geo": "Sample text 7163"
+                },
+                "linkedin_url": "https://example.com/7172",
+                "linkedin_id": "900000209",
+                "facebook_url": null,
+                "twitter_url": null,
+                "website": "https://example.com/7173"
+              },
+              "location_names": [],
+              "end_date": "2026-01",
+              "start_date": "2021-12",
+              "title": {
+                "name": "Sample text 7174",
+                "class": "Sample text 7175",
+                "role": "operations",
+                "sub_role": "executive",
+                "levels": ["Sample text 7151"]
+              },
+              "is_primary": false
+            },
+            {
+              "company": {
+                "name": "Sample Person 78",
+                "size": "Sample text 7113",
+                "id": "sample0007176",
+                "founded": 2015,
+                "industry": "civic & social organization",
+                "industry_v2": "Sample text 7177",
+                "location": {
+                  "name": "Sample text 7178",
+                  "locality": "Sample text 7179",
+                  "region": "Sample text 7180",
+                  "metro": "Sample text 7181",
+                  "country": "united states",
+                  "continent": "Sample text 7052",
+                  "street_address": "Sample text 7163",
+                  "address_line_2": "Sample text 7182",
+                  "postal_code": "Sample Address",
+                  "geo": "Sample text 7163"
+                },
+                "linkedin_url": "https://example.com/7183",
+                "linkedin_id": "90000211",
+                "facebook_url": "https://example.com/7184",
+                "twitter_url": "https://example.com/7185",
+                "website": "https://example.com/7186"
+              },
+              "location_names": ["Sample text 7169"],
+              "end_date": null,
+              "start_date": "2016-03",
+              "title": {
+                "name": "Sample text 7187",
+                "class": null,
+                "role": null,
+                "sub_role": null,
+                "levels": []
+              },
+              "is_primary": false
+            }
+          ],
+          "education": [
+            {
+              "school": {
+                "name": "Sample text 7188",
+                "type": "post-secondary institution",
+                "id": "sample0007189",
+                "location": {
+                  "name": "Sample text 7190",
+                  "locality": "Sample text 7191",
+                  "region": "Sample text 7192",
+                  "country": "united states",
+                  "continent": "Sample text 7052"
+                },
+                "linkedin_url": "https://example.com/7193",
+                "facebook_url": "https://example.com/7194",
+                "twitter_url": "https://example.com/7195",
+                "linkedin_id": "90007196",
+                "website": "https://example.com/7197",
+                "domain": "https://example.com/profile/104"
+              },
+              "degrees": ["Sample text 7198", "Sample text 7199"],
+              "start_date": "2000-01",
+              "end_date": "2004",
+              "majors": ["Sample text 7200"],
+              "minors": [],
+              "gpa": null
+            },
+            {
+              "school": {
+                "name": "Sample text 7201",
+                "type": "post-secondary institution",
+                "id": "sample0007202",
+                "location": {
+                  "name": "Sample text 7203",
+                  "locality": "Sample text 7204",
+                  "region": "Sample text 7192",
+                  "country": "united states",
+                  "continent": "Sample text 7052"
+                },
+                "linkedin_url": "https://example.com/7205",
+                "facebook_url": "https://example.com/7206",
+                "twitter_url": "https://example.com/7207",
+                "linkedin_id": "90007208",
+                "website": "https://example.com/7209",
+                "domain": "https://example.com/profile/108"
+              },
+              "degrees": [],
+              "start_date": "1998-01",
+              "end_date": "2000",
+              "majors": ["Sample text 7210"],
+              "minors": [],
+              "gpa": null
+            },
+            {
+              "school": {
+                "name": "Sample text 7211",
+                "type": "secondary school",
+                "id": "sample0007212",
+                "location": {
+                  "name": "Sample text 7213",
+                  "locality": "Sample text 7214",
+                  "region": "Sample text 7215",
+                  "country": "united kingdom",
+                  "continent": "Sample text 7216"
+                },
+                "linkedin_url": "https://example.com/7217",
+                "facebook_url": null,
+                "twitter_url": null,
+                "linkedin_id": "9000217",
+                "website": "https://example.com/7218",
+                "domain": "https://example.com/profile/110"
+              },
+              "degrees": [],
+              "start_date": "1994-01",
+              "end_date": "1998-12",
+              "majors": [],
+              "minors": [],
+              "gpa": null
+            }
+          ],
+          "profiles": [
+            {
+              "network": "Sample text 7219",
+              "id": "90000204",
+              "url": "https://example.com/7143",
+              "username": "sample00007144"
+            },
+            {
+              "network": "Sample text 7220",
+              "id": "900000205",
+              "url": "https://example.com/7145",
+              "username": "sample0000007146"
+            },
+            {
+              "network": "Sample text 7221",
+              "id": null,
+              "url": "https://example.com/7147",
+              "username": "sample00007148"
+            }
+          ],
+          "dataset_version": "36.0"
+        },
+        {
+          "id": "sample0007222",
+          "full_name": "Sample text 7223",
+          "first_name": "Sample text 7224",
+          "middle_initial": "Sample text 7225",
+          "middle_name": null,
+          "last_initial": "Sample text 7226",
+          "last_name": "Sample text 7227",
+          "sex": null,
+          "birth_year": true,
+          "birth_date": true,
+          "linkedin_url": "https://example.com/7228",
+          "linkedin_username": "sample00007229",
+          "linkedin_id": "90000219",
+          "facebook_url": "https://example.com/7230",
+          "facebook_username": "sample00007229",
+          "facebook_id": "9000000220",
+          "twitter_url": "https://example.com/7231",
+          "twitter_username": "sample00007232",
+          "github_url": null,
+          "github_username": null,
+          "work_email": true,
+          "personal_emails": true,
+          "recommended_personal_email": true,
+          "mobile_phone": true,
+          "industry": "information technology and services",
+          "job_title": "Sample text 7233",
+          "job_title_role": "engineering",
+          "job_title_sub_role": null,
+          "job_title_class": "Sample text 7150",
+          "job_title_levels": ["Sample text 7234", "Sample text 7151"],
+          "job_company_id": "sample0007235",
+          "job_company_name": "Sample text 7236",
+          "job_company_website": "https://example.com/7237",
+          "job_company_size": "Sample text 7113",
+          "job_company_founded": 1998,
+          "job_company_industry": "Sample text 7238",
+          "job_company_industry_v2": "Sample text 7239",
+          "job_company_linkedin_url": "https://example.com/7240",
+          "job_company_linkedin_id": "90007241",
+          "job_company_facebook_url": null,
+          "job_company_twitter_url": null,
+          "job_company_location_name": "Sample text 7242",
+          "job_company_location_locality": "Sample text 7243",
+          "job_company_location_metro": "Sample text 7244",
+          "job_company_location_region": "Sample text 7192",
+          "job_company_location_geo": "Sample text 7163",
+          "job_company_location_street_address": "Sample text 7163",
+          "job_company_location_address_line_2": null,
+          "job_company_location_postal_code": "Sample Address",
+          "job_company_location_country": "united states",
+          "job_company_location_continent": "Sample text 7052",
+          "job_last_changed": "2025-08-21",
+          "job_last_verified": "2026-09-21",
+          "job_start_date": "1998-06",
+          "location_name": true,
+          "location_locality": true,
+          "location_metro": true,
+          "location_region": true,
+          "location_country": "united states",
+          "location_continent": "Sample text 7052",
+          "location_street_address": true,
+          "location_address_line_2": null,
+          "location_postal_code": true,
+          "location_geo": true,
+          "location_last_updated": "2026-09-21",
+          "phone_numbers": true,
+          "emails": true,
+          "interests": [
+            "Sample text 7245",
+            "Sample text 7246",
+            "Sample text 7247"
+          ],
+          "skills": [
+            "Sample text 7248",
+            "Sample text 7168",
+            "Sample text 7249"
+          ],
+          "location_names": true,
+          "regions": true,
+          "countries": ["Sample text 7097"],
+          "street_addresses": true,
+          "experience": [
+            {
+              "company": {
+                "name": "Sample Person 90",
+                "size": "Sample text 7113",
+                "id": "sample0007235",
+                "founded": 1998,
+                "industry": "information technology and services",
+                "industry_v2": "Sample text 7239",
+                "location": {
+                  "name": "Sample text 7242",
+                  "locality": "Sample text 7243",
+                  "region": "Sample text 7192",
+                  "metro": "Sample text 7244",
+                  "country": "united states",
+                  "continent": "Sample text 7052",
+                  "street_address": "Sample text 7163",
+                  "address_line_2": null,
+                  "postal_code": "Sample Address",
+                  "geo": "Sample text 7163"
+                },
+                "linkedin_url": "https://example.com/7240",
+                "linkedin_id": "90007241",
+                "facebook_url": null,
+                "twitter_url": null,
+                "website": "https://example.com/7237"
+              },
+              "location_names": ["Sample text 7242"],
+              "end_date": null,
+              "start_date": "1998-06",
+              "title": {
+                "name": "Sample text 7233",
+                "class": "Sample text 7150",
+                "role": "engineering",
+                "sub_role": null,
+                "levels": ["Sample text 7234", "Sample text 7151"]
+              },
+              "is_primary": true
+            },
+            {
+              "company": {
+                "name": "Sample Person 93",
+                "size": "Sample text 7113",
+                "id": "sample0007250",
+                "founded": 1997,
+                "industry": "insurance",
+                "industry_v2": "Sample text 7251",
+                "location": {
+                  "name": "Sample text 7252",
+                  "locality": "Sample text 7253",
+                  "region": "Sample text 7254",
+                  "metro": "Sample text 7255",
+                  "country": "united states",
+                  "continent": "Sample text 7052",
+                  "street_address": "Sample text 7163",
+                  "address_line_2": "Sample text 7256",
+                  "postal_code": null,
+                  "geo": "Sample text 7163"
+                },
+                "linkedin_url": "https://example.com/7257",
+                "linkedin_id": "90007258",
+                "facebook_url": "https://example.com/7259",
+                "twitter_url": "https://example.com/7260",
+                "website": "https://example.com/7261"
+              },
+              "location_names": [],
+              "end_date": "1998-06",
+              "start_date": "1996-04",
+              "title": {
+                "name": "Sample text 7262",
+                "class": null,
+                "role": null,
+                "sub_role": null,
+                "levels": ["Sample text 7234"]
+              },
+              "is_primary": false
+            },
+            {
+              "company": {
+                "name": "Sample Person 96",
+                "size": null,
+                "id": null,
+                "founded": null,
+                "industry": null,
+                "industry_v2": null,
+                "location": null,
+                "linkedin_url": null,
+                "linkedin_id": null,
+                "facebook_url": null,
+                "twitter_url": null,
+                "website": null
+              },
+              "location_names": [],
+              "end_date": "1996-04",
+              "start_date": "1992-06",
+              "title": {
+                "name": "Sample text 7263",
+                "class": "Sample text 7175",
+                "role": "human_resources",
+                "sub_role": "recruiting",
+                "levels": []
+              },
+              "is_primary": false
+            }
+          ],
+          "education": [
+            {
+              "school": {
+                "name": "Sample text 7264",
+                "type": "post-secondary institution",
+                "id": "sample0007265",
+                "location": {
+                  "name": "Sample text 7242",
+                  "locality": "Sample text 7243",
+                  "region": "Sample text 7192",
+                  "country": "united states",
+                  "continent": "Sample text 7052"
+                },
+                "linkedin_url": "https://example.com/7266",
+                "facebook_url": "https://example.com/7267",
+                "twitter_url": "https://example.com/7268",
+                "linkedin_id": "90007269",
+                "website": "https://example.com/7270",
+                "domain": "https://example.com/profile/123"
+              },
+              "degrees": [],
+              "start_date": "1990",
+              "end_date": "1993",
+              "majors": ["Sample text 7210"],
+              "minors": [],
+              "gpa": null
+            },
+            {
+              "school": {
+                "name": "Sample text 7271",
+                "type": "secondary school",
+                "id": "sample0007272",
+                "location": {
+                  "name": "Sample text 7273",
+                  "locality": "Sample text 7274",
+                  "region": "Sample text 7050",
+                  "country": "united states",
+                  "continent": "Sample text 7052"
+                },
+                "linkedin_url": "https://example.com/7275",
+                "facebook_url": null,
+                "twitter_url": null,
+                "linkedin_id": "9000228",
+                "website": "https://example.com/7276",
+                "domain": "https://example.com/profile/125"
+              },
+              "degrees": [],
+              "start_date": "1987-01",
+              "end_date": "1990-12",
+              "majors": [],
+              "minors": [],
+              "gpa": null
+            },
+            {
+              "school": {
+                "name": "Sample text 7271",
+                "type": "secondary school",
+                "id": "sample0007272",
+                "location": {
+                  "name": "Sample text 7273",
+                  "locality": "Sample text 7274",
+                  "region": "Sample text 7050",
+                  "country": "united states",
+                  "continent": "Sample text 7052"
+                },
+                "linkedin_url": "https://example.com/7275",
+                "facebook_url": null,
+                "twitter_url": null,
+                "linkedin_id": "9000228",
+                "website": "https://example.com/7276",
+                "domain": "https://example.com/profile/125"
+              },
+              "degrees": [],
+              "start_date": "1987-01",
+              "end_date": "1990-01",
+              "majors": [],
+              "minors": [],
+              "gpa": null
+            }
+          ],
+          "profiles": [
+            {
+              "network": "Sample text 7219",
+              "id": "90000219",
+              "url": "https://example.com/7228",
+              "username": "sample00007229"
+            },
+            {
+              "network": "Sample text 7220",
+              "id": "9000000220",
+              "url": "https://example.com/7230",
+              "username": "sample00007229"
+            },
+            {
+              "network": "Sample text 7221",
+              "id": null,
+              "url": "https://example.com/7231",
+              "username": "sample00007232"
+            }
+          ],
+          "dataset_version": "36.0"
+        }
+      ],
+      "scroll_token": "Sample text 7277",
+      "total": 6843509,
+      "dataset_version": "36.0"
+    }
+  }
+}

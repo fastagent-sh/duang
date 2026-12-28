@@ -1,0 +1,4136 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "duang",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/v1/calls": {
+      "post": {
+        "tags": ["calls"],
+        "operationId": "calls.create",
+        "parameters": [
+          {
+            "name": "idempotency-key",
+            "in": "header",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 255,
+              "description": "Optional HTTP header alternative to body `idempotency_key` (1-255 characters). Must match body `idempotency_key` if both are supplied."
+            },
+            "required": false
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "CallResult",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallResult"
+                }
+              }
+            }
+          },
+          "202": {
+            "description": "Pending",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Pending"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "402": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "504": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CallRequest"
+              }
+            }
+          },
+          "required": true
+        }
+      },
+      "get": {
+        "tags": ["calls"],
+        "operationId": "calls.list",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[+-]?(?:\\d+(?:\\.\\d+)?|\\.\\d+)(?:[Ee][+-]?\\d+)?$"
+            },
+            "required": false
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "The `next` of the page before."
+            },
+            "required": false
+          },
+          {
+            "name": "state",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "succeeded",
+                "no_result",
+                "pending",
+                "needs_user_action",
+                "failed"
+              ],
+              "description": "Only list calls in this state."
+            },
+            "required": false
+          },
+          {
+            "name": "capability",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$",
+              "description": "Only list calls to this capability id."
+            },
+            "required": false
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+              "description": "Only list calls that made at least one attempt against this provider."
+            },
+            "required": false
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "CallList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/calls/dry-run": {
+      "post": {
+        "tags": ["calls"],
+        "operationId": "calls.dryRun",
+        "parameters": [],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Pre-flight validation, routing, credential resolution, and cost estimate without sending any upstream request or recording a call.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DryRunResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CallRequest"
+              }
+            }
+          },
+          "required": true
+        }
+      }
+    },
+    "/v1/calls/{call_id}": {
+      "get": {
+        "tags": ["calls"],
+        "operationId": "calls.get",
+        "parameters": [
+          {
+            "name": "call_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "pattern": "^call_.+$"
+            },
+            "required": true
+          },
+          {
+            "name": "wait_s",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[+-]?(?:\\d+(?:\\.\\d+)?|\\.\\d+)(?:[Ee][+-]?\\d+)?$"
+            },
+            "required": false
+          },
+          {
+            "name": "include",
+            "in": "query",
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "enum": ["next_step"]
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "enum": ["next_step"]
+                  }
+                }
+              ]
+            },
+            "required": false
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "CallResult",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallResult"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string",
+                      "enum": ["not_found"]
+                    },
+                    "did_you_mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "uniqueItems": true,
+                      "description": "The ids closest to the one asked for, of what the team can call, to choose from; never one taken in its place."
+                    }
+                  },
+                  "required": ["error"],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "CallProblem",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CallProblem"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/discover": {
+      "get": {
+        "tags": ["discovery"],
+        "operationId": "discovery.discover",
+        "parameters": [
+          {
+            "name": "topic",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "gtm",
+                "seo",
+                "web",
+                "crypto",
+                "prediction-markets",
+                "stocks",
+                "economy",
+                "papers",
+                "social",
+                "cloud",
+                "weather",
+                "ecommerce",
+                "code",
+                "monitoring",
+                "ads",
+                "analytics",
+                "payments",
+                "messaging",
+                "content",
+                "productivity",
+                "support"
+              ],
+              "description": "The topic whose capabilities and providers to list. Not with `provider`."
+            },
+            "required": false
+          },
+          {
+            "name": "provider",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+              "description": "The provider to describe, with its groups, or its operations when it does not group them."
+            },
+            "required": false
+          },
+          {
+            "name": "group",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80,
+              "description": "The group of the `provider` whose operations to list, which `provider` is needed for."
+            },
+            "required": false
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[+-]?(?:\\d+(?:\\.\\d+)?|\\.\\d+)(?:[Ee][+-]?\\d+)?$"
+            },
+            "required": false
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096,
+              "description": "The `next` of the page before."
+            },
+            "required": false
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "DiscoverResult",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DiscoverResult"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string",
+                      "enum": ["unauthenticated"]
+                    }
+                  },
+                  "required": ["error"],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string",
+                      "enum": ["not_found"]
+                    },
+                    "did_you_mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "uniqueItems": true,
+                      "description": "The ids closest to the one asked for, of what the team can call, to choose from; never one taken in its place."
+                    }
+                  },
+                  "required": ["error"],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/inspect": {
+      "get": {
+        "tags": ["discovery"],
+        "operationId": "discovery.inspect",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^(?:[a-z0-9]+(?:\\.[a-z0-9]+)+|[^\\s/]+\\/\\S*)$",
+              "description": "A capability (`people.email.find`) or an operation by its address (`api.hunter.io/v2/email-finder`, URL-encoded here as any query value), as `discover` gives them. An id with `/` is an operation, and one with a `.` and no `/` a capability."
+            },
+            "required": true
+          },
+          {
+            "name": "method",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "GET",
+                "HEAD",
+                "OPTIONS",
+                "POST",
+                "PUT",
+                "PATCH",
+                "DELETE"
+              ],
+              "description": "Filter an operation to one HTTP method (e.g. GET, POST)."
+            },
+            "required": false
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "InspectResult",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/InspectResult"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string",
+                      "enum": ["unauthenticated"]
+                    }
+                  },
+                  "required": ["error"],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string",
+                      "enum": ["not_found"]
+                    },
+                    "did_you_mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "uniqueItems": true,
+                      "description": "The ids closest to the one asked for, of what the team can call, to choose from; never one taken in its place."
+                    }
+                  },
+                  "required": ["error"],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/accounts": {
+      "get": {
+        "tags": ["accounts"],
+        "operationId": "accounts.list",
+        "parameters": [
+          {
+            "name": "provider",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+              "description": "Only list accounts connected to this provider."
+            },
+            "required": false
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Accounts the team has connected to external providers, oldest first within each provider.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AccountList"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string",
+                      "enum": ["unauthenticated"]
+                    }
+                  },
+                  "required": ["error"],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/accounts/connect": {
+      "post": {
+        "tags": ["accounts"],
+        "operationId": "accounts.connect",
+        "parameters": [],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "AccountConnectResponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AccountConnectResponse"
+                }
+              }
+            }
+          },
+          "201": {
+            "description": "AccountConnectResponse",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AccountConnectResponse"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string",
+                      "enum": ["unauthenticated"]
+                    }
+                  },
+                  "required": ["error"],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string",
+                      "enum": ["not_found"]
+                    },
+                    "did_you_mean": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "uniqueItems": true,
+                      "description": "The ids closest to the one asked for, of what the team can call, to choose from; never one taken in its place."
+                    }
+                  },
+                  "required": ["error"],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AccountConnectRequest"
+              }
+            }
+          },
+          "required": true
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ProblemDetails": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "integer",
+            "minimum": 400,
+            "maximum": 599
+          },
+          "detail": {
+            "type": "string"
+          }
+        },
+        "required": ["type", "title", "status"],
+        "allOf": [
+          {
+            "type": "object",
+            "additionalProperties": {}
+          }
+        ]
+      },
+      "AccountConnectResponse": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^(?:https:\\/\\/|http:\\/\\/(?:localhost|127\\.0\\.0\\.1|\\[::1\\])(?::\\d+)?(?:\\/|$))",
+            "description": "One-time console link where a team member signs in and connects the provider account."
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expires_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["url", "provider", "expires_at"],
+        "additionalProperties": false
+      },
+      "AccountConnectRequest": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$",
+            "description": "Provider to connect a team account for (e.g. github, linear)."
+          },
+          "repairs": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Optional existing connection id to re-authorize instead of adding a new account."
+          }
+        },
+        "required": ["provider"],
+        "additionalProperties": false
+      },
+      "AccountList": {
+        "type": "object",
+        "properties": {
+          "accounts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TeamAccount"
+            }
+          }
+        },
+        "required": ["accounts"],
+        "additionalProperties": false,
+        "description": "Accounts the team has connected to external providers, oldest first within each provider."
+      },
+      "TeamAccount": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "type": "string",
+            "enum": ["active", "needs_authorization"]
+          },
+          "default": {
+            "type": "boolean"
+          }
+        },
+        "required": ["id", "name", "provider", "state", "default"],
+        "additionalProperties": false,
+        "description": "An external account the team connected to a provider. A request call names one by its `id` in `account`."
+      },
+      "InspectResult": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/CapabilityDetail"
+          },
+          {
+            "$ref": "#/components/schemas/OperationDetail"
+          }
+        ]
+      },
+      "OperationDetail": {
+        "type": "object",
+        "properties": {
+          "object": {
+            "type": "string",
+            "enum": ["operation"]
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provider": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["name", "title"],
+            "additionalProperties": false
+          },
+          "methods": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OperationMethod"
+            }
+          },
+          "accounts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TeamAccount"
+            }
+          }
+        },
+        "required": ["object", "id", "provider", "methods", "accounts"],
+        "additionalProperties": false
+      },
+      "OperationMethod": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "type": "string",
+            "enum": ["GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"]
+          },
+          "effect": {
+            "type": "string",
+            "enum": ["read", "write"]
+          },
+          "summary": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "group": {
+            "type": "string"
+          },
+          "capability": {
+            "type": "string"
+          },
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "request": {
+                  "$ref": "#/components/schemas/PageRequest"
+                }
+              },
+              "required": ["request"],
+              "additionalProperties": false
+            }
+          },
+          "paginated": {
+            "type": "boolean"
+          },
+          "execution": {
+            "type": "string",
+            "enum": ["sync", "async"],
+            "description": "Whether calls finish in a single round-trip (`sync`) or submit a background task that may return `pending` for polling with `get_call` (`async`)."
+          },
+          "access": {
+            "$ref": "#/components/schemas/Access"
+          },
+          "price": {
+            "$ref": "#/components/schemas/Price"
+          },
+          "health": {
+            "$ref": "#/components/schemas/Health"
+          }
+        },
+        "required": [
+          "method",
+          "effect",
+          "summary",
+          "description",
+          "input_schema",
+          "examples",
+          "paginated",
+          "price",
+          "health"
+        ],
+        "additionalProperties": false,
+        "description": "One method at an operation's address: an operation of its own."
+      },
+      "Health": {
+        "type": "object",
+        "properties": {
+          "state": {
+            "type": "string",
+            "enum": ["healthy", "degraded", "outage"]
+          }
+        },
+        "required": ["state"],
+        "additionalProperties": false,
+        "description": "How the provider has answered this deployment's calls in the last hour. `healthy` unless it has failed to answer them; `degraded` when it failed a good share of the latest; `outage` when it failed the latest few in a row. Only a provider's own failures count (no answer, an error of its own, its limits on the deployment's account), never a refused input or a team's own account; little or no traffic is `healthy`."
+      },
+      "Price": {
+        "anyOf": [
+          {
+            "type": "null"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "charged_by": {
+                "type": "string",
+                "enum": ["call", "use"]
+              },
+              "examples": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "example": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 9007199254740991
+                    },
+                    "usd": {
+                      "$ref": "#/components/schemas/Usd"
+                    }
+                  },
+                  "required": ["example", "usd"],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": ["examples"],
+            "additionalProperties": false
+          }
+        ],
+        "description": "What a call to it costs the team here. `null`: nothing is charged here; `access` says why. Otherwise, for each of the `examples` given beside it (by its place among them), what a call made with it holds before it is sent: `0` for one that is free. `charged_by` `call`: that is what a call the provider bills is charged. `use`: a call is charged what it used, by the provider's own measure (such as the tokens of what it returned, or the results it found), at most what it held: for a page read by its tokens, held for a very long one, often far less."
+      },
+      "Usd": {
+        "type": "string",
+        "pattern": "^[0-9]+(?:\\.[0-9]{1,6})?$",
+        "description": "USD, at most six decimal places; never a floating-point response amount."
+      },
+      "Access": {
+        "type": "string",
+        "enum": [
+          "free",
+          "deployment_account",
+          "team_account",
+          "choose_account",
+          "connect_first",
+          "reconnect_first"
+        ],
+        "description": "Whose account a call to it is made with, and whether it can be made now. `free`: no account, nothing charged. `deployment_account`: this deployment's own, and `price` is what the team is charged. `team_account`: the team's connected account, which the provider bills; nothing is charged here. `choose_account`: the team has connected several and none is the default: a call names one in `account`. `connect_first`: the team has none; a call answers with a link for a person to connect one. `reconnect_first`: the team's account stopped working; a call answers with a link for a person to connect it again."
+      },
+      "PageRequest": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "type": "string",
+            "enum": ["GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"]
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https:\\/\\/"
+          },
+          "headers": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "body": {}
+        },
+        "required": ["method", "url"],
+        "additionalProperties": false,
+        "description": "A request as a caller sends it in `request`, without a credential."
+      },
+      "CapabilityDetail": {
+        "type": "object",
+        "properties": {
+          "object": {
+            "type": "string",
+            "enum": ["capability"]
+          },
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "gtm",
+                "seo",
+                "web",
+                "crypto",
+                "prediction-markets",
+                "stocks",
+                "economy",
+                "papers",
+                "social",
+                "cloud",
+                "weather",
+                "ecommerce",
+                "code",
+                "monitoring",
+                "ads",
+                "analytics",
+                "payments",
+                "messaging",
+                "content",
+                "productivity",
+                "support"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "input_schema": {
+            "type": "object"
+          },
+          "output_schema": {
+            "type": "object"
+          },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "input": {
+                  "type": "object"
+                }
+              },
+              "required": ["input"],
+              "additionalProperties": false
+            }
+          },
+          "operations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ServingOperation"
+            }
+          }
+        },
+        "required": [
+          "object",
+          "id",
+          "title",
+          "summary",
+          "description",
+          "topics",
+          "input_schema",
+          "output_schema",
+          "examples",
+          "operations"
+        ],
+        "additionalProperties": false
+      },
+      "ServingOperation": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "method": {
+            "type": "string",
+            "enum": ["GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"]
+          },
+          "provider": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["name", "title"],
+            "additionalProperties": false
+          },
+          "paginated": {
+            "type": "boolean",
+            "description": "Whether this provider's operation supports cursor pagination (`next_cursor` / `cursor`)."
+          },
+          "execution": {
+            "type": "string",
+            "enum": ["sync", "async"],
+            "description": "Whether this provider's operation finishes synchronously (`sync`) or submits an asynchronous task (`async`)."
+          },
+          "access": {
+            "$ref": "#/components/schemas/Access"
+          },
+          "price": {
+            "$ref": "#/components/schemas/Price"
+          },
+          "health": {
+            "$ref": "#/components/schemas/Health"
+          }
+        },
+        "required": ["id", "method", "provider", "price", "health"],
+        "additionalProperties": false,
+        "description": "An operation that serves a capability."
+      },
+      "DiscoverResult": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/DiscoverMap"
+          },
+          {
+            "$ref": "#/components/schemas/DiscoverTopic"
+          },
+          {
+            "$ref": "#/components/schemas/DiscoverProvider"
+          },
+          {
+            "$ref": "#/components/schemas/DiscoverGroup"
+          }
+        ]
+      },
+      "DiscoverGroup": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["name", "title"],
+            "additionalProperties": false
+          },
+          "group": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MapOperation"
+            }
+          },
+          "next": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": ["provider", "group", "operations", "next"],
+        "additionalProperties": false,
+        "description": "A group of a provider's operations, a page at a time."
+      },
+      "MapOperation": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "method": {
+            "type": "string",
+            "enum": ["GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"]
+          },
+          "effect": {
+            "type": "string",
+            "enum": ["read", "write"]
+          },
+          "summary": {
+            "type": "string"
+          }
+        },
+        "required": ["id", "method", "effect", "summary"],
+        "additionalProperties": false,
+        "description": "An operation, by its address and method. `inspect` gives what it takes and gives, its price and any connected accounts."
+      },
+      "DiscoverProvider": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "$ref": "#/components/schemas/ProviderDetail"
+          },
+          "groups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MapGroup"
+            }
+          },
+          "operations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MapOperation"
+            }
+          },
+          "next": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": ["provider"],
+        "additionalProperties": false,
+        "description": "A provider, with its groups, or its operations when it does not group them, a page at a time."
+      },
+      "MapGroup": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "operations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MapOperation"
+            }
+          }
+        },
+        "required": ["name"],
+        "additionalProperties": false,
+        "description": "A group of a provider's operations: what part of the provider they act on. It has `operations` or `operation_count`."
+      },
+      "ProviderDetail": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string"
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "gtm",
+                "seo",
+                "web",
+                "crypto",
+                "prediction-markets",
+                "stocks",
+                "economy",
+                "papers",
+                "social",
+                "cloud",
+                "weather",
+                "ecommerce",
+                "code",
+                "monitoring",
+                "ads",
+                "analytics",
+                "payments",
+                "messaging",
+                "content",
+                "productivity",
+                "support"
+              ]
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "kind": {
+            "$ref": "#/components/schemas/ProviderKind"
+          },
+          "state": {
+            "$ref": "#/components/schemas/ProviderState"
+          },
+          "homepage": {
+            "type": "string",
+            "pattern": "^https:\\/\\/"
+          },
+          "documentation": {
+            "type": "string",
+            "pattern": "^https:\\/\\/"
+          },
+          "hosts": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^https:\\/\\/"
+            }
+          },
+          "health": {
+            "$ref": "#/components/schemas/Health"
+          },
+          "accounts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TeamAccount"
+            }
+          },
+          "key_source": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "pattern": "^https:\\/\\/"
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": ["url", "steps"],
+            "additionalProperties": false
+          },
+          "limits": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "name",
+          "title",
+          "kind",
+          "state",
+          "hosts",
+          "health",
+          "accounts"
+        ],
+        "additionalProperties": false,
+        "description": "What a provider is: where its calls go, the team's connected accounts for it, and where a person gets its key."
+      },
+      "ProviderState": {
+        "type": "string",
+        "enum": ["connected", "stopped", "free", "deployment", "not_connected"],
+        "description": "Whether a call to the provider can be made now, and with whose account. `connected`: the team's own account. `stopped`: the team's account stopped working; a person connects it again. `free`: it needs no account. `deployment`: this deployment's account, which charges the team. `not_connected`: not until the team connects an account; a call answers with a link to connect one."
+      },
+      "ProviderKind": {
+        "type": "string",
+        "enum": ["data", "app"],
+        "description": "`data`: the world's data, which the team's own key only pays for or opens, so one provider can stand for another; capabilities are served by these. `app`: the team's own thing at an app, such as its repositories or deployments, which only the team's own account reaches and can change."
+      },
+      "DiscoverTopic": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "enum": [
+              "gtm",
+              "seo",
+              "web",
+              "crypto",
+              "prediction-markets",
+              "stocks",
+              "economy",
+              "papers",
+              "social",
+              "cloud",
+              "weather",
+              "ecommerce",
+              "code",
+              "monitoring",
+              "ads",
+              "analytics",
+              "payments",
+              "messaging",
+              "content",
+              "productivity",
+              "support"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "description": "What the topic is called."
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "description": "What is under it, in a sentence."
+          },
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MapCapability"
+            }
+          },
+          "providers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MapProvider"
+            }
+          }
+        },
+        "required": ["topic", "title", "summary", "capabilities", "providers"],
+        "additionalProperties": false,
+        "description": "What is under a topic: its capabilities and providers."
+      },
+      "MapProvider": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/ProviderKind"
+          },
+          "state": {
+            "$ref": "#/components/schemas/ProviderState"
+          },
+          "account_count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+          },
+          "group_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "groups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MapGroup"
+            }
+          },
+          "operation_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "operations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MapOperation"
+            }
+          }
+        },
+        "required": ["name", "title", "kind", "state"],
+        "additionalProperties": false,
+        "description": "A provider. `account_count` is present when the team has connected one or more accounts to it. It has one of `groups`, `group_count`, `operations` and `operation_count`: `discover` with `provider` lists what it has."
+      },
+      "MapCapability": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary": {
+            "type": "string"
+          },
+          "state": {
+            "$ref": "#/components/schemas/CapabilityState"
+          },
+          "providers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "required": ["id", "title", "summary", "state", "providers"],
+        "additionalProperties": false,
+        "description": "A capability, which a call names with its input: `inspect` gives what it takes and gives."
+      },
+      "CapabilityState": {
+        "type": "string",
+        "enum": ["ready", "needs_attention", "not_set_up"],
+        "description": "Whether a call to the capability can be served now. `ready`: yes. `needs_attention`: the team's account that would serve it first needs a person: it stopped working, or several are connected and none is the default. `not_set_up`: not until the team connects an account to a provider that serves it."
+      },
+      "DiscoverMap": {
+        "type": "object",
+        "properties": {
+          "team": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "name": {
+                "type": "string"
+              },
+              "balance_usd": {
+                "$ref": "#/components/schemas/Usd"
+              }
+            },
+            "required": ["id", "name"],
+            "additionalProperties": false,
+            "description": "The team that asks: which one a person acting for it is acting for, and its balance where the deployment keeps one."
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MapTopic"
+            }
+          },
+          "custom_providers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MapProvider"
+            }
+          }
+        },
+        "required": ["topics"],
+        "additionalProperties": false,
+        "description": "The catalog, by topic: what `discover` gives with nothing asked. `custom_providers` are the team's own, which are under no topic."
+      },
+      "MapTopic": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "enum": [
+              "gtm",
+              "seo",
+              "web",
+              "crypto",
+              "prediction-markets",
+              "stocks",
+              "economy",
+              "papers",
+              "social",
+              "cloud",
+              "weather",
+              "ecommerce",
+              "code",
+              "monitoring",
+              "ads",
+              "analytics",
+              "payments",
+              "messaging",
+              "content",
+              "productivity",
+              "support"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "description": "What the topic is called."
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "description": "What is under it, in a sentence."
+          },
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BriefCapability"
+            }
+          },
+          "providers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BriefProvider"
+            }
+          },
+          "capability_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "provider_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        },
+        "required": ["topic", "title", "summary"],
+        "additionalProperties": false,
+        "description": "A topic, with its `capabilities` and `providers` by name, or, when all of them would not fit one answer, with `capability_count` and `provider_count`: `discover` with `topic` lists them."
+      },
+      "BriefProvider": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "$ref": "#/components/schemas/ProviderKind"
+          },
+          "state": {
+            "$ref": "#/components/schemas/ProviderState"
+          }
+        },
+        "required": ["name", "title", "kind", "state"],
+        "additionalProperties": false,
+        "description": "A provider, by what it is called: `discover` with its topic gives its summary, and with `provider` what it has."
+      },
+      "BriefCapability": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "$ref": "#/components/schemas/CapabilityState"
+          }
+        },
+        "required": ["id", "title", "state"],
+        "additionalProperties": false,
+        "description": "A capability, by what it does: `discover` with its topic gives its summary and providers, and `inspect` what it takes and gives."
+      },
+      "CallProblem": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/FailedProblem"
+          },
+          {
+            "$ref": "#/components/schemas/UserActionProblem"
+          }
+        ]
+      },
+      "UserActionProblem": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "integer",
+            "minimum": 400,
+            "maximum": 599
+          },
+          "detail": {
+            "type": "string"
+          },
+          "call_id": {
+            "type": "string",
+            "pattern": "^call_.+$"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/Metadata"
+          },
+          "cost": {
+            "$ref": "#/components/schemas/Cost"
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Attempt"
+            }
+          },
+          "next_step": {
+            "type": "object"
+          },
+          "capability": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+          },
+          "request": {
+            "$ref": "#/components/schemas/RequestEcho"
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "type": "string",
+            "pattern": "^[^\\s/]+\\/\\S*$"
+          },
+          "state": {
+            "type": "string",
+            "enum": ["needs_user_action"]
+          },
+          "user_action": {
+            "$ref": "#/components/schemas/UserAction"
+          }
+        },
+        "required": [
+          "type",
+          "title",
+          "status",
+          "call_id",
+          "cost",
+          "state",
+          "user_action"
+        ],
+        "additionalProperties": false
+      },
+      "UserAction": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["top_up"]
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^(?:https:\\/\\/|http:\\/\\/(?:localhost|127\\.0\\.0\\.1|\\[::1\\])(?::\\d+)?(?:\\/|$))"
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": ["kind", "url", "expires_at"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "type": "string",
+                "enum": ["connect_account"]
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^(?:https:\\/\\/|http:\\/\\/(?:localhost|127\\.0\\.0\\.1|\\[::1\\])(?::\\d+)?(?:\\/|$))"
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "connection": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reason": {
+                "type": "string",
+                "enum": [
+                  "credential_refused",
+                  "authorization_revoked",
+                  "missing_scopes",
+                  "expired",
+                  "deleted"
+                ],
+                "description": "Why the team's connected account cannot be used: the provider refused its key (`credential_refused`) or revoked its authorization (`authorization_revoked`), the authorization lacks scopes the call needs (`missing_scopes`), it has expired (`expired`), or it was deleted (`deleted`). Absent when the team has connected no account to the provider."
+              }
+            },
+            "required": ["kind", "url", "expires_at", "provider"],
+            "additionalProperties": false
+          }
+        ],
+        "description": "The call has ended and never resumes. Complete the action and start a new call with a new idempotency key."
+      },
+      "RequestEcho": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https:\\/\\/[^/?#@]+(?:\\/[^?#]*)?$",
+            "description": "No query, fragment or user information is ever echoed."
+          }
+        },
+        "required": ["method", "url"],
+        "additionalProperties": false
+      },
+      "Attempt": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "succeeded",
+              "no_result",
+              "failed",
+              "unknown",
+              "expired",
+              "pending"
+            ]
+          },
+          "charged_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "error": {
+            "type": "string",
+            "enum": [
+              "invalid_input",
+              "unknown_operation",
+              "unknown_provider",
+              "provider_rejected",
+              "cost_limit_exceeded",
+              "not_priced",
+              "provider_unavailable",
+              "all_providers_failed",
+              "rate_limited",
+              "idempotency_conflict",
+              "internal_error",
+              "not_permitted",
+              "outcome_unknown",
+              "call_expired"
+            ],
+            "description": "Why the attempt failed, as an error `code`. A call that ends `all_providers_failed` says here why each provider failed."
+          },
+          "provider_charge": {
+            "type": "object",
+            "properties": {
+              "amount": {
+                "$ref": "#/components/schemas/ProviderAmount"
+              },
+              "unit": {
+                "$ref": "#/components/schemas/ProviderUnit"
+              }
+            },
+            "required": ["amount", "unit"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["provider", "state", "charged_usd"],
+        "additionalProperties": false
+      },
+      "ProviderUnit": {
+        "type": "string",
+        "pattern": "^[a-z][a-z_]*$",
+        "description": "What the provider counts its charge in: `usd`, or its own unit, such as `credits`."
+      },
+      "ProviderAmount": {
+        "type": "string",
+        "pattern": "^(?:0|[1-9][0-9]*)(?:\\.[0-9]*[1-9])?$",
+        "description": "A decimal number, as precise as the provider said it."
+      },
+      "Cost": {
+        "type": "object",
+        "properties": {
+          "charged_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "balance_usd": {
+            "$ref": "#/components/schemas/Usd_1"
+          },
+          "provider_charges": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProviderCharge"
+            }
+          }
+        },
+        "required": ["charged_usd"],
+        "additionalProperties": false
+      },
+      "ProviderCharge": {
+        "type": "object",
+        "properties": {
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "amount": {
+            "$ref": "#/components/schemas/ProviderAmount"
+          },
+          "unit": {
+            "$ref": "#/components/schemas/ProviderUnit"
+          }
+        },
+        "required": ["provider", "amount", "unit"],
+        "additionalProperties": false
+      },
+      "Usd_1": {
+        "type": "string",
+        "pattern": "^[0-9]+(?:\\.[0-9]{1,6})?$",
+        "description": "Omitted on deployments without a wallet."
+      },
+      "Metadata": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "maxProperties": 5,
+        "propertyNames": {
+          "type": "string",
+          "pattern": "^[a-z0-9_]{1,32}$"
+        }
+      },
+      "FailedProblem": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "type": "integer",
+            "minimum": 400,
+            "maximum": 599
+          },
+          "detail": {
+            "type": "string"
+          },
+          "call_id": {
+            "type": "string",
+            "pattern": "^call_.+$"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/Metadata"
+          },
+          "cost": {
+            "$ref": "#/components/schemas/Cost"
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Attempt"
+            }
+          },
+          "next_step": {
+            "type": "object"
+          },
+          "capability": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+          },
+          "request": {
+            "$ref": "#/components/schemas/RequestEcho"
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "type": "string",
+            "pattern": "^[^\\s/]+\\/\\S*$"
+          },
+          "state": {
+            "type": "string",
+            "enum": ["failed"]
+          },
+          "error": {
+            "$ref": "#/components/schemas/CallError"
+          }
+        },
+        "required": [
+          "type",
+          "title",
+          "status",
+          "call_id",
+          "cost",
+          "state",
+          "error"
+        ],
+        "additionalProperties": false
+      },
+      "CallError": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "invalid_input",
+              "unknown_operation",
+              "unknown_provider",
+              "provider_rejected",
+              "cost_limit_exceeded",
+              "not_priced",
+              "provider_unavailable",
+              "all_providers_failed",
+              "rate_limited",
+              "idempotency_conflict",
+              "internal_error",
+              "not_permitted",
+              "outcome_unknown",
+              "call_expired"
+            ]
+          },
+          "recovery": {
+            "type": "string",
+            "enum": [
+              "fix_input",
+              "retry",
+              "switch_provider",
+              "ask_human",
+              "check_outcome"
+            ]
+          },
+          "scope": {
+            "type": "string",
+            "enum": ["request", "provider", "duang"]
+          },
+          "charged": {
+            "type": "boolean"
+          },
+          "retry_after_s": {
+            "type": "number",
+            "minimum": 0
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FieldError"
+            }
+          },
+          "alternatives": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "did_you_mean": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "provider_status": {
+            "type": "integer",
+            "minimum": 200,
+            "maximum": 599
+          },
+          "provider_response": {}
+        },
+        "required": ["code", "recovery", "scope", "charged"],
+        "additionalProperties": false
+      },
+      "FieldError": {
+        "type": "object",
+        "properties": {
+          "at": {
+            "type": "string",
+            "pattern": "^(?:\\/.*)?$"
+          },
+          "problem": {
+            "type": "string",
+            "minLength": 1
+          },
+          "allowed_values": {
+            "type": "array"
+          }
+        },
+        "required": ["at", "problem"],
+        "additionalProperties": false
+      },
+      "CallResult": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/Succeeded"
+          },
+          {
+            "$ref": "#/components/schemas/NoResult"
+          },
+          {
+            "$ref": "#/components/schemas/Pending"
+          },
+          {
+            "$ref": "#/components/schemas/NeedsUserAction"
+          },
+          {
+            "$ref": "#/components/schemas/Failed"
+          }
+        ]
+      },
+      "Failed": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["failed"]
+              },
+              "error": {
+                "$ref": "#/components/schemas/CallError"
+              }
+            },
+            "required": ["call_id", "cost", "capability", "state", "error"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["failed"]
+              },
+              "error": {
+                "$ref": "#/components/schemas/CallError"
+              }
+            },
+            "required": ["call_id", "cost", "request", "state", "error"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "NeedsUserAction": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["needs_user_action"]
+              },
+              "user_action": {
+                "$ref": "#/components/schemas/UserAction"
+              }
+            },
+            "required": [
+              "call_id",
+              "cost",
+              "capability",
+              "state",
+              "user_action"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["needs_user_action"]
+              },
+              "user_action": {
+                "$ref": "#/components/schemas/UserAction"
+              }
+            },
+            "required": ["call_id", "cost", "request", "state", "user_action"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "Pending": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/PendingCost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["pending"]
+              },
+              "poll_after_s": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "data": {}
+            },
+            "required": [
+              "call_id",
+              "cost",
+              "capability",
+              "state",
+              "poll_after_s",
+              "expires_at"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/PendingCost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["pending"]
+              },
+              "poll_after_s": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "http": {
+                "$ref": "#/components/schemas/ProviderHttp"
+              },
+              "data": {}
+            },
+            "required": [
+              "call_id",
+              "cost",
+              "request",
+              "state",
+              "poll_after_s",
+              "expires_at"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "ProviderHttp": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "minimum": 200,
+            "maximum": 599
+          },
+          "headers": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          }
+        },
+        "required": ["status", "headers"],
+        "additionalProperties": false
+      },
+      "PendingCost": {
+        "type": "object",
+        "properties": {
+          "charged_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "reserved_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "balance_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "provider_charges": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProviderCharge"
+            }
+          }
+        },
+        "required": ["charged_usd", "reserved_usd"],
+        "additionalProperties": false
+      },
+      "NoResult": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["no_result"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": ["call_id", "cost", "capability", "state", "served_by"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["no_result"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": ["call_id", "cost", "request", "state", "served_by"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "ServedBy": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "credential": {
+                "type": "string",
+                "enum": ["connection"]
+              },
+              "connection": {
+                "type": "string",
+                "minLength": 1
+              },
+              "account": {
+                "type": "string"
+              },
+              "ignored_filters": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": ["provider", "credential", "connection"],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "credential": {
+                "type": "string",
+                "enum": ["duang", "anonymous"]
+              },
+              "ignored_filters": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            },
+            "required": ["provider", "credential"],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "Succeeded": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/CapabilitySucceeded"
+          },
+          {
+            "$ref": "#/components/schemas/CapabilityDownloadSucceeded"
+          },
+          {
+            "$ref": "#/components/schemas/NativeSucceeded"
+          },
+          {
+            "$ref": "#/components/schemas/ExpiredSucceeded"
+          }
+        ]
+      },
+      "ExpiredSucceeded": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["succeeded"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              },
+              "result_expired": {
+                "type": "boolean",
+                "enum": [true]
+              }
+            },
+            "required": [
+              "call_id",
+              "cost",
+              "capability",
+              "state",
+              "served_by",
+              "result_expired"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "next_step": {
+                "type": "object"
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["succeeded"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              },
+              "result_expired": {
+                "type": "boolean",
+                "enum": [true]
+              }
+            },
+            "required": [
+              "call_id",
+              "cost",
+              "request",
+              "state",
+              "served_by",
+              "result_expired"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "NativeSucceeded": {
+        "type": "object",
+        "properties": {
+          "call_id": {
+            "type": "string",
+            "pattern": "^call_.+$"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/Metadata"
+          },
+          "cost": {
+            "$ref": "#/components/schemas/Cost"
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Attempt"
+            }
+          },
+          "next_step": {
+            "type": "object"
+          },
+          "request": {
+            "$ref": "#/components/schemas/RequestEcho"
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "type": "string",
+            "pattern": "^[^\\s/]+\\/\\S*$"
+          },
+          "state": {
+            "type": "string",
+            "enum": ["succeeded"]
+          },
+          "served_by": {
+            "$ref": "#/components/schemas/ServedBy"
+          },
+          "http": {
+            "$ref": "#/components/schemas/ProviderHttp"
+          },
+          "data": {},
+          "next_page": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PageRequest"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "download": {
+            "$ref": "#/components/schemas/Download"
+          },
+          "truncated": {
+            "type": "object",
+            "properties": {
+              "returned": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "download_url": {
+                "type": "string",
+                "pattern": "^https:\\/\\/"
+              }
+            },
+            "required": ["returned", "total", "download_url"],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "call_id",
+          "cost",
+          "request",
+          "state",
+          "served_by",
+          "http"
+        ],
+        "additionalProperties": false
+      },
+      "Download": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "pattern": "^https:\\/\\/"
+          },
+          "expires_at": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["url", "expires_at"],
+        "additionalProperties": false
+      },
+      "CapabilityDownloadSucceeded": {
+        "type": "object",
+        "properties": {
+          "call_id": {
+            "type": "string",
+            "pattern": "^call_.+$"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/Metadata"
+          },
+          "cost": {
+            "$ref": "#/components/schemas/Cost"
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Attempt"
+            }
+          },
+          "next_step": {
+            "type": "object"
+          },
+          "capability": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+          },
+          "state": {
+            "type": "string",
+            "enum": ["succeeded"]
+          },
+          "served_by": {
+            "$ref": "#/components/schemas/ServedBy"
+          },
+          "download": {
+            "$ref": "#/components/schemas/Download"
+          },
+          "output": {},
+          "data": {},
+          "truncated": {
+            "type": "object",
+            "properties": {
+              "returned": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "download_url": {
+                "type": "string",
+                "pattern": "^https:\\/\\/"
+              }
+            },
+            "required": ["returned", "total", "download_url"],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "call_id",
+          "cost",
+          "capability",
+          "state",
+          "served_by",
+          "download"
+        ],
+        "additionalProperties": false
+      },
+      "CapabilitySucceeded": {
+        "type": "object",
+        "properties": {
+          "call_id": {
+            "type": "string",
+            "pattern": "^call_.+$"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/Metadata"
+          },
+          "cost": {
+            "$ref": "#/components/schemas/Cost"
+          },
+          "attempts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Attempt"
+            }
+          },
+          "next_step": {
+            "type": "object"
+          },
+          "capability": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+          },
+          "state": {
+            "type": "string",
+            "enum": ["succeeded"]
+          },
+          "served_by": {
+            "$ref": "#/components/schemas/ServedBy"
+          },
+          "output": {},
+          "data": {},
+          "next_cursor": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "For a provider that pages: the `cursor` of the call for the page after this one, or `null` on the last page. Absent when the provider that answered does not page, which says nothing of whether there is more."
+          },
+          "download": {
+            "$ref": "#/components/schemas/Download"
+          },
+          "truncated": {
+            "type": "object",
+            "properties": {
+              "returned": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "total": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "download_url": {
+                "type": "string",
+                "pattern": "^https:\\/\\/"
+              }
+            },
+            "required": ["returned", "total", "download_url"],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "call_id",
+          "cost",
+          "capability",
+          "state",
+          "served_by",
+          "output"
+        ],
+        "additionalProperties": false
+      },
+      "CallList": {
+        "type": "object",
+        "properties": {
+          "calls": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CallSummary"
+            }
+          },
+          "next": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": ["calls", "next"],
+        "additionalProperties": false
+      },
+      "CallSummary": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/SucceededSummary"
+          },
+          {
+            "$ref": "#/components/schemas/NoResultSummary"
+          },
+          {
+            "$ref": "#/components/schemas/PendingSummary"
+          },
+          {
+            "$ref": "#/components/schemas/NeedsUserActionSummary"
+          },
+          {
+            "$ref": "#/components/schemas/FailedSummary"
+          }
+        ]
+      },
+      "FailedSummary": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["failed"]
+              },
+              "error": {
+                "$ref": "#/components/schemas/CallError"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "capability",
+              "state",
+              "error"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["failed"]
+              },
+              "error": {
+                "$ref": "#/components/schemas/CallError"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "request",
+              "state",
+              "error"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "NeedsUserActionSummary": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["needs_user_action"]
+              },
+              "user_action": {
+                "$ref": "#/components/schemas/UserAction"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "capability",
+              "state",
+              "user_action"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["needs_user_action"]
+              },
+              "user_action": {
+                "$ref": "#/components/schemas/UserAction"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "request",
+              "state",
+              "user_action"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "PendingSummary": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/PendingCost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["pending"]
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "capability",
+              "state",
+              "expires_at"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/PendingCost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["pending"]
+              },
+              "expires_at": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "request",
+              "state",
+              "expires_at"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "NoResultSummary": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["no_result"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "capability",
+              "state",
+              "served_by"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["no_result"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "request",
+              "state",
+              "served_by"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "SucceededSummary": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "capability": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["succeeded"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "capability",
+              "state",
+              "served_by"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "call_id": {
+                "type": "string",
+                "pattern": "^call_.+$"
+              },
+              "created_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "finished_at": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metadata": {
+                "$ref": "#/components/schemas/Metadata"
+              },
+              "cost": {
+                "$ref": "#/components/schemas/Cost"
+              },
+              "attempts": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Attempt"
+                }
+              },
+              "request": {
+                "$ref": "#/components/schemas/RequestEcho"
+              },
+              "provider": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "type": "string",
+                "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "state": {
+                "type": "string",
+                "enum": ["succeeded"]
+              },
+              "served_by": {
+                "$ref": "#/components/schemas/ServedBy"
+              }
+            },
+            "required": [
+              "call_id",
+              "created_at",
+              "cost",
+              "request",
+              "state",
+              "served_by"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "DryRunResult": {
+        "type": "object",
+        "properties": {
+          "ok": {
+            "type": "boolean",
+            "enum": [true]
+          },
+          "kind": {
+            "type": "string",
+            "enum": ["capability", "request"]
+          },
+          "capability": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "operation": {
+            "type": "string",
+            "pattern": "^[^\\s/]+\\/\\S*$"
+          },
+          "method": {
+            "type": "string",
+            "enum": ["GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"]
+          },
+          "effect": {
+            "type": "string",
+            "enum": ["read", "write"]
+          },
+          "access": {
+            "type": "string",
+            "enum": [
+              "free",
+              "team_account",
+              "deployment_account",
+              "connect_first",
+              "reconnect_first"
+            ]
+          },
+          "account": {
+            "type": "string",
+            "minLength": 1
+          },
+          "estimated_max_cost_usd": {
+            "$ref": "#/components/schemas/Usd"
+          },
+          "fallback_providers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "ignored_filters": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "needs_user_action": {
+            "$ref": "#/components/schemas/DryRunUserAction"
+          }
+        },
+        "required": [
+          "ok",
+          "kind",
+          "provider",
+          "effect",
+          "access",
+          "estimated_max_cost_usd"
+        ],
+        "additionalProperties": false,
+        "description": "Pre-flight validation, routing, credential resolution, and cost estimate without sending any upstream request or recording a call."
+      },
+      "DryRunUserAction": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": ["connect_account"]
+          },
+          "provider": {
+            "type": "string",
+            "minLength": 1
+          },
+          "connection": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "expired",
+              "authorization_revoked",
+              "credential_refused",
+              "missing_scopes",
+              "no_connection"
+            ]
+          }
+        },
+        "required": ["kind", "provider"],
+        "additionalProperties": false
+      },
+      "CallRequest": {
+        "anyOf": [
+          {
+            "$ref": "#/components/schemas/CapabilityCall"
+          },
+          {
+            "$ref": "#/components/schemas/NativeCall"
+          }
+        ]
+      },
+      "NativeCall": {
+        "type": "object",
+        "properties": {
+          "max_cost_usd": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Usd"
+              },
+              {
+                "type": "number",
+                "minimum": 0
+              }
+            ],
+            "description": "Per-page limit across all attempts. Defaults to the team's limit (initially USD 1)."
+          },
+          "idempotency_key": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Team-scoped for 24 hours. Repeats return the recorded call, including input failures and ended user actions; different input is rejected. After user action, start a new call with a new key. Required for a call that writes: an operation whose `effect` is `write`, or a native request that writes."
+          },
+          "include": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": ["data", "next_step"]
+            },
+            "uniqueItems": true
+          },
+          "wait_s": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 45,
+            "description": "Maximum seconds POST /v1/calls waits inline for an asynchronous task before returning 202 pending (0-45, default 25). Pass 0 to return immediately once accepted."
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/Metadata"
+          },
+          "request": {
+            "$ref": "#/components/schemas/NativeRequest"
+          },
+          "account": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The team account id to use for this provider. Omit when the team has one account or a manually chosen default."
+          }
+        },
+        "required": ["request"],
+        "additionalProperties": false
+      },
+      "NativeRequest": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "type": "string",
+            "enum": ["GET", "HEAD", "OPTIONS", "POST", "PUT", "PATCH", "DELETE"]
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https:\\/\\/"
+          },
+          "query": {
+            "type": "object",
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "boolean"
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "headers": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "body": {},
+          "body_base64": {
+            "type": "string"
+          }
+        },
+        "required": ["method", "url"],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "not": {
+              "required": ["body", "body_base64"]
+            },
+            "description": "No supplier credentials or routing headers. A request writes unless its address matches an operation that reads, or its method is GET, HEAD or OPTIONS; a write needs an `idempotency_key`."
+          }
+        ]
+      },
+      "CapabilityCall": {
+        "type": "object",
+        "properties": {
+          "max_cost_usd": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Usd"
+              },
+              {
+                "type": "number",
+                "minimum": 0
+              }
+            ],
+            "description": "Per-page limit across all attempts. Defaults to the team's limit (initially USD 1)."
+          },
+          "idempotency_key": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Team-scoped for 24 hours. Repeats return the recorded call, including input failures and ended user actions; different input is rejected. After user action, start a new call with a new key. Required for a call that writes: an operation whose `effect` is `write`, or a native request that writes."
+          },
+          "include": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": ["data", "next_step"]
+            },
+            "uniqueItems": true
+          },
+          "wait_s": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 45,
+            "description": "Maximum seconds POST /v1/calls waits inline for an asynchronous task before returning 202 pending (0-45, default 25). Pass 0 to return immediately once accepted."
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/Metadata"
+          },
+          "capability": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:\\.[a-z0-9]+)+$"
+          },
+          "input": {
+            "type": "object"
+          },
+          "routing": {
+            "$ref": "#/components/schemas/Routing"
+          },
+          "cursor": {
+            "type": "string",
+            "minLength": 1,
+            "description": "The `next_cursor` of a result: the page after it, of the provider that gave it, for the same `capability` and `input`."
+          }
+        },
+        "required": ["capability", "input"],
+        "additionalProperties": false
+      },
+      "Routing": {
+        "type": "object",
+        "properties": {
+          "providers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "fallback": {
+            "type": "boolean"
+          },
+          "allow_ignored_filters": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Team API key (`duang_...`) or OAuth access token."
+      }
+    }
+  },
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "tags": [
+    {
+      "name": "calls"
+    },
+    {
+      "name": "discovery"
+    },
+    {
+      "name": "accounts"
+    }
+  ],
+  "servers": [
+    {
+      "url": "https://api.duang.ai"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "operation": "POST api.exa.ai/search",
+  "recorded_at": "2026-11-16T15:46:12.374Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "startups building open source search engines",
+      "numResults": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.exa.ai/search",
+    "body": {
+      "query": "startups building open source search engines",
+      "numResults": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "requestId": "5dc8ad878186560694837291d16e8f88",
+      "resolvedSearchType": "",
+      "results": [
+        {
+          "id": "https://exa.ai/library/organization/pz7mmj64g41",
+          "title": "Sample text 1819",
+          "url": "https://linkedin.com/company/sample1820"
+        },
+        {
+          "id": "https://typesense.org/",
+          "title": "Sample text 1840",
+          "url": "https://example.com/1841"
+        },
+        {
+          "id": "https://example.com/1842",
+          "title": "Sample text 1843",
+          "url": "https://example.com/1842",
+          "publishedDate": "2024-09-25T11:33:06.000Z"
+        }
+      ],
+      "searchTime": 1793.7,
+      "costDollars": {
+        "total": 0.007,
+        "search": {
+          "neural": 0.007
+        }
+      }
+    }
+  }
+}

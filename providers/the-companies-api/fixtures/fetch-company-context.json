@@ -1,0 +1,187 @@
+{
+  "operation": "GET api.thecompaniesapi.com/v2/companies/{domain}/context",
+  "recorded_at": "2026-11-20T06:06:52.225Z",
+  "input": {
+    "path": {
+      "domain": "linear.app"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.thecompaniesapi.com/v2/companies/linear.app/context"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "context": {
+        "company": {
+          "about": {
+            "industries": ["computer-software"],
+            "industry": "computer-software",
+            "languages": ["Sample text 13147"],
+            "name": "Linear",
+            "nameAlts": ["Sample text 13148"],
+            "totalEmployees": "Sample text 2005",
+            "yearFounded": 2019
+          },
+          "analytics": {
+            "lighthouse": {
+              "accessibility": 89,
+              "bestPractices": 96,
+              "cumulativeLayoutShift": {
+                "count": 0,
+                "score": 100
+              },
+              "largestContentfulPaint": {
+                "ms": 3242,
+                "score": 71
+              },
+              "maxServerLatency": 160,
+              "numFonts": 1,
+              "numRequests": 87,
+              "numScripts": 30,
+              "numStylesheets": 29,
+              "numTasks": 3008,
+              "performance": 67,
+              "seo": 92,
+              "timeToInteractive": {
+                "ms": 10598,
+                "score": 23
+              },
+              "totalBlockingTime": {
+                "ms": 853,
+                "score": 34
+              }
+            },
+            "monthlyVisitors": "Sample text 13149"
+          },
+          "assets": {
+            "colorPrimary": "#08090a",
+            "cover": {
+              "height": 1848,
+              "src": "https://media.example.com/13150.jpg",
+              "width": 3520
+            },
+            "logoSquare": {
+              "height": 200,
+              "src": "https://media.example.com/13151.jpg",
+              "width": 200
+            }
+          },
+          "descriptions": {
+            "primary": "Sample text 13152",
+            "tagline": "Sample text 13153",
+            "website": "Sample text 13154"
+          },
+          "domain": {
+            "domain": "linear.app",
+            "domainName": "Sample text 13148",
+            "registrantCountry": "US",
+            "registrar": "Squarespace Domains II LLC.",
+            "status": 200,
+            "tld": "Sample text 6091"
+          },
+          "locations": {
+            "headquarters": {
+              "city": {
+                "code": "Sample text 13122",
+                "name": "Sample text 2007"
+              },
+              "continent": {
+                "code": "na",
+                "name": "Sample text 179"
+              },
+              "country": {
+                "code": "us",
+                "name": "Sample text 180"
+              },
+              "county": {
+                "code": "Sample text 13123",
+                "name": "Sample text 2007"
+              },
+              "state": {
+                "code": "Sample text 13124",
+                "name": "Sample text 810"
+              }
+            }
+          },
+          "meta": {
+            "score": 48,
+            "ideated": true,
+            "listIds": [6421, 7114, 7423],
+            "mysqlId": 84131,
+            "sources": 0,
+            "syncedAt": "2025-07-10T19:07:09.047Z"
+          },
+          "socials": {
+            "github": {
+              "id": "linear",
+              "url": "https://github.com/sample13155"
+            },
+            "linkedin": {
+              "id": "linearapp",
+              "salesNavigatorUrl": "https://www.linkedin.com/sample13128/company/900013156",
+              "url": "https://www.linkedin.com/company/sample13157"
+            },
+            "twitter": {
+              "id": "linear",
+              "url": "https://x.com/sample13155"
+            },
+            "youtube": {
+              "id": "LinearApp",
+              "url": "https://youtube.com/@sample13158"
+            }
+          },
+          "technologies": {
+            "active": [
+              "Sample text 13130",
+              "Sample text 13159",
+              "Sample text 13160"
+            ],
+            "categories": [
+              "Sample text 13133",
+              "Sample text 13134",
+              "Sample text 13161"
+            ],
+            "details": [
+              {
+                "detectedAt": "2024-07-17T18:52:43.485Z",
+                "detectionTypes": ["Sample text 12936"],
+                "slug": "apple-business-manager"
+              },
+              {
+                "detectedAt": "2024-07-17T18:52:43.485Z",
+                "detectionTypes": ["Sample text 13144"],
+                "slug": "cloudflare-cdn"
+              },
+              {
+                "detectedAt": "2024-07-17T18:52:43.485Z",
+                "detectionTypes": ["Sample text 13144"],
+                "slug": "envoy-proxy"
+              }
+            ]
+          },
+          "vectors": {
+            "global": [
+              0.04972006753087044, 0.10391253978013992, -0.3639371693134308
+            ]
+          }
+        },
+        "domain": "linear.app",
+        "ideated": {
+          "domain": "linear.app",
+          "updatedAt": "2025-07-10T19:05:23.551Z"
+        },
+        "sources": []
+      },
+      "meta": {
+        "cost": 5,
+        "tokens": 0
+      },
+      "refreshing": true
+    }
+  }
+}

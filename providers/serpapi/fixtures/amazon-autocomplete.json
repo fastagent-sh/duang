@@ -1,0 +1,93 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=amazon_autocomplete",
+  "recorded_at": "2026-12-03T11:25:00.000Z",
+  "cut_from": {
+    "suggestions": 11
+  },
+  "input": {
+    "query": {
+      "k": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=amazon_autocomplete&k=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b1150edb779dc27e8b92548",
+        "status": "Success",
+        "json_endpoint": "https://example.com/10481",
+        "markdown_endpoint": "https://example.com/10482",
+        "created_at": "Sample text 10483",
+        "processed_at": "Sample text 10483",
+        "amazon_autocomplete_url": "https://www.amazon.com/s?k=sample1570",
+        "raw_html_file": "https://example.com/10484",
+        "prettify_html_file": "https://example.com/10485",
+        "total_time_taken": 0.32
+      },
+      "search_parameters": {
+        "engine": "Sample text 10486",
+        "k": "Sample text 1568",
+        "amazon_domain": "Sample text 1052"
+      },
+      "search_information": {
+        "query_displayed": "Sample text 1568",
+        "autocomplete_results_state": "Showing completion results."
+      },
+      "suggestions": [
+        {
+          "value": "Sample text 10487",
+          "type": "WIDGET",
+          "items": [
+            {
+              "value": "Sample text 10488",
+              "amazon_link": "https://www.amazon.com/s?k=sample010489"
+            },
+            {
+              "value": "Sample text 10490",
+              "amazon_link": "https://www.amazon.com/s?k=sample010489"
+            },
+            {
+              "value": "Sample text 10491",
+              "amazon_link": "https://www.amazon.com/s?k=sample010489"
+            },
+            {
+              "value": "Sample text 10492",
+              "amazon_link": "https://www.amazon.com/s?k=sample010489"
+            }
+          ]
+        },
+        {
+          "value": "Sample text 5167",
+          "type": "KEYWORD",
+          "thumbnail": "https://media.example.com/10493.jpg",
+          "serpapi_link": "https://example.com/10494",
+          "serpapi_amazon_link": "https://example.com/10495",
+          "amazon_link": "https://www.amazon.com/s?k=sample010489"
+        },
+        {
+          "value": "Sample text 1568",
+          "type": "KEYWORD",
+          "thumbnail": "https://media.example.com/10496.jpg",
+          "serpapi_link": "https://example.com/10497",
+          "serpapi_amazon_link": "https://example.com/10498",
+          "amazon_link": "https://www.amazon.com/s?k=sample1570"
+        },
+        {
+          "value": "Sample text 10499",
+          "type": "KEYWORD",
+          "thumbnail": "https://media.example.com/10500.jpg",
+          "serpapi_link": "https://example.com/10501",
+          "serpapi_amazon_link": "https://example.com/10502",
+          "amazon_link": "https://www.amazon.com/s?k=sample10503"
+        }
+      ]
+    }
+  }
+}

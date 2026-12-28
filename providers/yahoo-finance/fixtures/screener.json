@@ -1,0 +1,123 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v1/finance/screener/predefined/saved",
+  "recorded_at": "2026-11-12T06:02:59.434Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "scrIds": "day_gainers",
+      "count": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "finance": {
+        "result": [
+          {
+            "id": "ec5bebb9-b7b2-4474-9e5c-3e258b61cbe6",
+            "title": "Sample text 16279",
+            "description": "Sample text 16280",
+            "canonicalName": "Sample text 16281",
+            "criteriaMeta": {
+              "size": 3,
+              "offset": 0,
+              "sortField": "Sample text 16282",
+              "sortType": "DESC",
+              "quoteType": "EQUITY",
+              "includeFields": [
+                "Sample text 16283",
+                "Sample text 16284",
+                "Sample text 16285"
+              ],
+              "criteria": [
+                {
+                  "field": "Sample text 16282",
+                  "subField": null,
+                  "operators": ["GT"],
+                  "values": [3],
+                  "labelsSelected": [],
+                  "dependentValues": []
+                },
+                {
+                  "field": "Sample text 16286",
+                  "subField": null,
+                  "operators": ["EQ"],
+                  "values": [],
+                  "labelsSelected": [53],
+                  "dependentValues": []
+                },
+                {
+                  "field": "Sample text 16287",
+                  "subField": null,
+                  "operators": ["EQ"],
+                  "values": [],
+                  "labelsSelected": [1, 2, 3],
+                  "dependentValues": []
+                }
+              ],
+              "topOperator": "AND"
+            },
+            "rawCriteria": "{\"offset\":0,\"size\":3,\"sortField\":\"Sample text 16282\",\"sortType\":\"DESC\",\"quoteType\":\"EQUITY\",\"query\":{\"operator\":\"AND\",\"operands\":[{\"operator\":\"GT\",\"operands\":[\"Sample text 16282\",3]},{\"operator\":\"Sample text 6435\",\"operands\":[\"Sample text 16286\",\"Sample text 256\"]},{\"operator\":\"Sample text 16288\",\"operands\":[{\"operator\":\"BTWN\",\"operands\":[\"Sample text 16287\",2000000000,10000000000]},{\"operator\":\"BTWN\",\"operands\":[\"Sample text 16287\",10000000000,100000000000]},{\"operator\":\"GT\",\"operands\":[\"Sample text 16287\",100000000000]}]},{\"operator\":\"Sample text 16289\",\"operands\":[\"Sample text 16290\",5]},{\"operator\":\"Sample text 16291\",\"operands\":[\"Sample text 16292\",15000]},{\"operator\":\"Sample text 16293\",\"operands\":[{\"operator\":\"Sample text 6435\",\"operands\":[\"Sample text 16294\",\"PNK\"]},{\"operator\":\"Sample text 6435\",\"operands\":[\"Sample text 16294\",\"OQB\"]},{\"operator\":\"Sample text 6435\",\"operands\":[\"Sample text 16294\",\"OQX\"]},{\"operator\":\"Sample text 6435\",\"operands\":[\"Sample text 16294\",\"OEM\"]},{\"operator\":\"Sample text 6435\",\"operands\":[\"Sample text 16294\",\"OGM\"]},{\"operator\":\"Sample text 6435\",\"operands\":[\"Sample text 16294\",\"XXX\"]},{\"operator\":\"Sample text 6435\",\"operands\":[\"Sample text 16294\",\"OBB\"]}]}]}}",
+            "start": 0,
+            "count": 3,
+            "total": 296,
+            "quotes": [
+              {
+                "language": "en-US",
+                "region": "US",
+                "quoteType": "EQUITY",
+                "typeDisp": "Sample text 16295",
+                "quoteSourceName": "Sample text 16296",
+                "triggerable": true,
+                "customPriceAlertConfidence": "HIGH",
+                "lastCloseTevEbitLtm": -1893.139638,
+                "lastClosePriceToNNWCPerShare": 2.1972611041241485,
+                "fulldayChangePercent": 15.329369,
+                "currency": "USD",
+                "ask": 64.9
+              },
+              {
+                "language": "en-US",
+                "region": "US",
+                "quoteType": "EQUITY",
+                "typeDisp": "Sample text 16295",
+                "quoteSourceName": "Sample text 16296",
+                "triggerable": true,
+                "customPriceAlertConfidence": "HIGH",
+                "lastCloseTevEbitLtm": -64.616882,
+                "lastClosePriceToNNWCPerShare": -0.1908507825998522,
+                "fulldayChangePercent": 23.443682,
+                "currency": "USD",
+                "ask": 56.32
+              },
+              {
+                "language": "en-US",
+                "region": "US",
+                "quoteType": "EQUITY",
+                "typeDisp": "Sample text 16295",
+                "quoteSourceName": "Sample text 16296",
+                "triggerable": true,
+                "customPriceAlertConfidence": "HIGH",
+                "lastCloseTevEbitLtm": 63.574138,
+                "lastClosePriceToNNWCPerShare": 5.332343623572303,
+                "fulldayChangePercent": 12.465015,
+                "currency": "USD",
+                "ask": 54
+              }
+            ],
+            "useRecords": false,
+            "predefinedScr": true
+          }
+        ],
+        "error": null
+      }
+    }
+  }
+}

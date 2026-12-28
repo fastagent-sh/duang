@@ -1,0 +1,200 @@
+{
+  "operation": "POST api.dataforseo.com/v3/merchant/amazon/sellers/live/advanced",
+  "recorded_at": "2026-12-03T11:25:00.000Z",
+  "cut_from": {},
+  "input": {
+    "body": [
+      {
+        "asin": "B073JYC4XM",
+        "location_code": 2840,
+        "language_code": "en_US"
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/merchant/amazon/sellers/live/advanced",
+    "body": [
+      {
+        "asin": "B073JYC4XM",
+        "location_code": 2840,
+        "language_code": "en_US"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1158",
+      "cost": 0.0033,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "12031124-3113-0646-0000-34e82c3981bf",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1159",
+          "cost": 0.0033,
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1047",
+            "Sample text 1048",
+            "Sample text 1160",
+            "Sample text 1079",
+            "Sample text 1083"
+          ],
+          "data": {
+            "api": "Sample text 1047",
+            "function": "Sample text 1160",
+            "se": "Sample text 1048",
+            "asin": "B073JYC4XM",
+            "location_code": 2840,
+            "language_code": "en_US",
+            "se_type": "sellers",
+            "device": "Sample text 1050",
+            "os": "Sample text 1051"
+          },
+          "result": [
+            {
+              "asin": "B073JYC4XM",
+              "type": "sellers",
+              "se_domain": "Sample text 1052",
+              "location_code": 2840,
+              "language_code": "en_US",
+              "check_url": "https://www.amazon.com/dp/sample0205/sample00000000000001161",
+              "datetime": "Sample text 1162",
+              "title": "Sample text 197",
+              "image": "https://media.example.com/1163.jpg",
+              "item_types": ["amazon_seller_main_item", "amazon_seller_item"],
+              "items_count": 3,
+              "items": [
+                {
+                  "type": "amazon_seller_main_item",
+                  "rank_group": 1,
+                  "rank_absolute": 1,
+                  "position": "Sample text 1061",
+                  "xpath": "Sample text 1164",
+                  "seller_name": "Sample text 198",
+                  "seller_url": "http://amazon.com/gp/sample236/sample237?seller=A35BKAA6VXTYCT",
+                  "ships_from": "Amazon.com",
+                  "price": {
+                    "current": 31.5,
+                    "regular": null,
+                    "max_value": null,
+                    "currency": "USD",
+                    "is_price_range": false,
+                    "displayed_price": "$31.50"
+                  },
+                  "percentage_discount": null,
+                  "applicable_vouchers": null,
+                  "rating": {
+                    "type": "rating_element",
+                    "position": "Sample text 1061",
+                    "rating_type": "Max5",
+                    "value": 4.7,
+                    "votes_count": 865047,
+                    "rating_max": 5
+                  },
+                  "condition": "New",
+                  "condition_description": null,
+                  "delivery_info": {
+                    "delivery_date_from": "2026-12-10T00:00:00+00:00",
+                    "delivery_date_to": null,
+                    "fastest_delivery_date_from": null,
+                    "fastest_delivery_date_to": null,
+                    "delivery_message": "Sample text 1165",
+                    "delivery_price": null
+                  }
+                },
+                {
+                  "type": "amazon_seller_item",
+                  "rank_group": 1,
+                  "rank_absolute": 2,
+                  "position": "Sample text 1061",
+                  "xpath": "Sample text 1166",
+                  "seller_name": "Sample text 239",
+                  "seller_url": "http://amazon.com/gp/sample236/sample237?seller=A2NDNAPHQ3UDKH",
+                  "ships_from": "Sample text 239",
+                  "price": {
+                    "current": 34.49,
+                    "regular": null,
+                    "max_value": null,
+                    "currency": "USD",
+                    "is_price_range": false,
+                    "displayed_price": "$34.49"
+                  },
+                  "percentage_discount": null,
+                  "applicable_vouchers": null,
+                  "rating": {
+                    "type": "rating_element",
+                    "position": "Sample text 1061",
+                    "rating_type": "Max5",
+                    "value": 4.5,
+                    "votes_count": 42608,
+                    "rating_max": 5
+                  },
+                  "condition": "New",
+                  "condition_description": null,
+                  "delivery_info": {
+                    "delivery_date_from": "2026-12-07T00:00:00+00:00",
+                    "delivery_date_to": "2026-12-09T00:00:00+00:00",
+                    "fastest_delivery_date_from": "2026-12-05T00:00:00+00:00",
+                    "fastest_delivery_date_to": null,
+                    "delivery_message": "Sample text 1167",
+                    "delivery_price": null
+                  }
+                },
+                {
+                  "type": "amazon_seller_item",
+                  "rank_group": 2,
+                  "rank_absolute": 3,
+                  "position": "Sample text 1061",
+                  "xpath": "Sample text 1168",
+                  "seller_name": "Sample text 198",
+                  "seller_url": "http://amazon.com/gp/sample236/sample237?seller=A35BKAA6VXTYCT",
+                  "ships_from": "Sample text 198",
+                  "price": {
+                    "current": 38.99,
+                    "regular": null,
+                    "max_value": null,
+                    "currency": "USD",
+                    "is_price_range": false,
+                    "displayed_price": "$38.99"
+                  },
+                  "percentage_discount": null,
+                  "applicable_vouchers": null,
+                  "rating": {
+                    "type": "rating_element",
+                    "position": "Sample text 1061",
+                    "rating_type": "Max5",
+                    "value": 5,
+                    "votes_count": 68310,
+                    "rating_max": 5
+                  },
+                  "condition": "New",
+                  "condition_description": null,
+                  "delivery_info": {
+                    "delivery_date_from": "2026-12-15T00:00:00+00:00",
+                    "delivery_date_to": null,
+                    "fastest_delivery_date_from": "2026-12-08T00:00:00+00:00",
+                    "fastest_delivery_date_to": "2026-12-10T00:00:00+00:00",
+                    "delivery_message": "Sample text 1169",
+                    "delivery_price": null
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

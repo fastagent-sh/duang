@@ -1,0 +1,45 @@
+{
+  "operation": "POST api.apollo.io/api/v1/people/match",
+  "recorded_at": "2026-11-09T03:15:03.020Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "name": "Jane Doe",
+      "domain": "apollo.io"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.apollo.io/api/v1/people/match?name=Jane+Doe&domain=apollo.io"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "error": "Invalid API key. See https://docs.apollo.io/reference/authentication for how to authenticate.",
+      "error_details": {
+        "code": "AUTH.AUTHENTICATION.API_KEY_INVALID",
+        "message": "This API key is not valid.",
+        "suggestions": [
+          {
+            "label": "Sample text 130",
+            "header": "Sample text 131"
+          },
+          {
+            "label": "Sample text 132",
+            "url": "https://example.com/133"
+          }
+        ],
+        "context": {}
+      },
+      "deprecation": {
+        "fields": ["error"],
+        "sunset": "2027-02-16T00:00:00Z",
+        "replacement": "Sample text 134",
+        "changelog": "https://example.com/135"
+      }
+    }
+  }
+}

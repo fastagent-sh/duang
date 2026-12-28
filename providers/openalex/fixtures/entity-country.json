@@ -1,0 +1,29 @@
+{
+  "operation": "GET api.openalex.org/{entity}/{id}",
+  "recorded_at": "2026-11-12T05:54:13.118Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "entity": "countries",
+      "id": "US"
+    },
+    "query": {
+      "select": "id,display_name,country_code"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/countries/US?select=id%2Cdisplay_name%2Ccountry_code"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "id": "https://openalex.org/countries/US",
+      "display_name": "Sample text 180",
+      "country_code": "US"
+    }
+  }
+}

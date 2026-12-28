@@ -1,0 +1,143 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v1/finance/lookup",
+  "recorded_at": "2026-11-12T06:03:00.889Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "query": "apple",
+      "type": "equity",
+      "count": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v1/finance/lookup?query=apple&type=equity&count=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "finance": {
+        "result": [
+          {
+            "start": 0,
+            "count": 3,
+            "total": 3,
+            "documents": [
+              {
+                "industryName": "Sample text 159",
+                "symbol": "AAPL",
+                "fulldayChangePercent": {
+                  "raw": 2.1663618087768555,
+                  "fmt": "2.17%"
+                },
+                "regularMarketChange": {
+                  "raw": 7.119999885559082,
+                  "fmt": "7.12"
+                },
+                "regularMarketPercentChange": {
+                  "raw": 2.0429799556732178,
+                  "fmt": "2.04%"
+                },
+                "fulldayChange": {
+                  "raw": 7.54998779296875,
+                  "fmt": "7.55"
+                },
+                "fulldayPrice": {
+                  "raw": 355.6300048828125,
+                  "fmt": "355.63"
+                },
+                "quoteType": "equity",
+                "regularMarketPrice": {
+                  "raw": 355.6300048828125,
+                  "fmt": "355.63"
+                },
+                "industryLink": "https://example.com/16270",
+                "rank": 476903,
+                "exchange": "NMS"
+              },
+              {
+                "industryName": "Sample text 16271",
+                "symbol": "APLE",
+                "fulldayChangePercent": {
+                  "raw": -1.7857173681259155,
+                  "fmt": "-1.79%"
+                },
+                "regularMarketChange": {
+                  "raw": -0.36000099778175354,
+                  "fmt": "-0.36"
+                },
+                "regularMarketPercentChange": {
+                  "raw": -1.7857199907302856,
+                  "fmt": "-1.79%"
+                },
+                "fulldayChange": {
+                  "raw": -0.3600006103515625,
+                  "fmt": "-0.36"
+                },
+                "fulldayPrice": {
+                  "raw": 19.799999237060547,
+                  "fmt": "19.80"
+                },
+                "quoteType": "equity",
+                "regularMarketPrice": {
+                  "raw": 19.799999237060547,
+                  "fmt": "19.80"
+                },
+                "industryLink": "https://example.com/16272",
+                "rank": 22123,
+                "exchange": "NYQ"
+              },
+              {
+                "industryName": "Sample text 159",
+                "symbol": "AAPL.TO",
+                "fulldayChangePercent": {
+                  "raw": 2.067126989364624,
+                  "fmt": "2.07%"
+                },
+                "regularMarketChange": {
+                  "raw": 1.0099983215332031,
+                  "fmt": "1.01"
+                },
+                "regularMarketPercentChange": {
+                  "raw": 2.067126989364624,
+                  "fmt": "2.07%"
+                },
+                "fulldayChange": {
+                  "raw": 1.0099983215332031,
+                  "fmt": "1.01"
+                },
+                "fulldayPrice": {
+                  "raw": 49.869998931884766,
+                  "fmt": "49.87"
+                },
+                "quoteType": "equity",
+                "regularMarketPrice": {
+                  "raw": 49.869998931884766,
+                  "fmt": "49.87"
+                },
+                "industryLink": "https://example.com/16270",
+                "rank": 20208,
+                "exchange": "TOR"
+              }
+            ],
+            "lookupTotals": {
+              "all": 136,
+              "equity": 56,
+              "mutualfund": 10,
+              "etf": 38,
+              "index": 13,
+              "currency": 0,
+              "future": 8,
+              "cryptocurrency": 11,
+              "privateCompany": 0
+            }
+          }
+        ],
+        "error": null
+      }
+    }
+  }
+}

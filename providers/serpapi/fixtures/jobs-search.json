@@ -1,0 +1,358 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_jobs",
+  "recorded_at": "2026-11-09T01:24:55.220Z",
+  "cut_from": {
+    "filters": 6,
+    "jobs_results": 10
+  },
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_jobs&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11e3e4a99b7fb0793aefd",
+        "status": "Success",
+        "json_endpoint": "https://example.com/11114",
+        "markdown_endpoint": "https://example.com/11115",
+        "created_at": "Sample text 11116",
+        "processed_at": "Sample text 11116",
+        "google_jobs_url": "https://www.google.com/search?q=sample1570",
+        "raw_html_file": "https://example.com/11117",
+        "total_time_taken": 0.47
+      },
+      "search_parameters": {
+        "q": "Sample text 1568",
+        "engine": "Sample text 11118",
+        "google_domain": "Sample text 1430"
+      },
+      "filters": [
+        {
+          "name": "Sample text 11119",
+          "parameters": {
+            "uds": "Sample text 11120",
+            "q": "Sample text 11121"
+          },
+          "link": "https://www.google.com/search?q=sample0000011122",
+          "serpapi_link": "https://example.com/11123"
+        },
+        {
+          "name": "Sample text 11124",
+          "parameters": {
+            "uds": "Sample text 11125",
+            "q": "Sample text 11126"
+          },
+          "link": "https://www.google.com/search?q=sample0011127",
+          "serpapi_link": "https://example.com/11128"
+        },
+        {
+          "name": "Sample text 11129",
+          "options": [
+            {
+              "name": "Sample text 11130",
+              "parameters": {
+                "uds": "Sample text 11131",
+                "q": "Sample text 11132"
+              },
+              "link": "https://www.google.com/search?q=sample0000011133",
+              "serpapi_link": "https://example.com/11134"
+            },
+            {
+              "name": "Sample text 11135",
+              "parameters": {
+                "uds": "Sample text 11136",
+                "q": "Sample text 11137"
+              },
+              "link": "https://www.google.com/search?q=sample0000011138",
+              "serpapi_link": "https://example.com/11139"
+            },
+            {
+              "name": "Sample text 11140",
+              "parameters": {
+                "uds": "Sample text 11141",
+                "q": "Sample text 11142"
+              },
+              "link": "https://www.google.com/search?q=sample000011143",
+              "serpapi_link": "https://example.com/11144"
+            },
+            {
+              "name": "Sample text 11145",
+              "parameters": {
+                "uds": "Sample text 11146",
+                "q": "Sample text 11147"
+              },
+              "link": "https://www.google.com/search?q=sample00000011148",
+              "serpapi_link": "https://example.com/11149"
+            }
+          ]
+        }
+      ],
+      "jobs_results": [
+        {
+          "title": "Sample text 11150",
+          "company_name": "Scooter's Coffee",
+          "location": "Sample text 11151",
+          "via": "Sample text 11152",
+          "job_highlights": [
+            {
+              "title": "Sample text 11153",
+              "items": ["Sample text 11154", "Sample text 11155"]
+            },
+            {
+              "title": "Sample text 11156",
+              "items": [
+                "Sample text 11157",
+                "Sample text 11158",
+                "Sample text 11159",
+                "Sample text 11160",
+                "Sample text 11161",
+                "Sample text 11162",
+                "Sample text 11163",
+                "Sample text 11164"
+              ]
+            },
+            {
+              "title": "Sample text 11165",
+              "items": [
+                "Sample text 11166",
+                "Sample text 11167",
+                "Sample text 11168",
+                "Sample text 11169",
+                "Sample text 11170",
+                "Sample text 11171"
+              ]
+            }
+          ],
+          "share_link": "https://www.google.com/search?q=sample1570",
+          "thumbnail": "https://media.example.com/11172.jpg",
+          "extensions": [
+            "17 days ago",
+            "Sample text 11173",
+            "Sample text 11174",
+            "Sample text 11175"
+          ],
+          "detected_extensions": {
+            "qualifications": "Sample text 11175"
+          },
+          "source_link": "https://example.com/11176",
+          "job_title": "Sample text 11150",
+          "description": "Sample text 11177",
+          "apply_options": [
+            {
+              "title": "Sample text 11152",
+              "link": "https://example.com/11178"
+            },
+            {
+              "title": "Sample text 11179",
+              "link": "https://example.com/11180"
+            },
+            {
+              "title": "Sample text 11181",
+              "link": "https://example.com/11182"
+            },
+            {
+              "title": "Sample text 11183",
+              "link": "https://example.com/11184"
+            },
+            {
+              "title": "Sample text 11185",
+              "link": "https://example.com/11186"
+            },
+            {
+              "title": "Sample text 11187",
+              "link": "https://example.com/11188"
+            },
+            {
+              "title": "Sample text 11189",
+              "link": "https://example.com/11190"
+            }
+          ],
+          "job_id": "Sample text 11191"
+        },
+        {
+          "title": "Sample text 11192",
+          "company_name": "Scooters Coffee (Brew Crew LLC)",
+          "location": "Sample text 11193",
+          "via": "Sample text 11194",
+          "job_highlights": [
+            {
+              "title": "Sample text 11153",
+              "items": [
+                "Sample text 11195",
+                "Sample text 11196",
+                "Sample text 11197",
+                "Sample text 11198",
+                "Sample text 11199",
+                "Sample text 11200"
+              ]
+            },
+            {
+              "title": "Sample text 11156",
+              "items": [
+                "Sample text 11201",
+                "Sample text 11202",
+                "Sample text 11203",
+                "Sample text 11204",
+                "Sample text 11205",
+                "Sample text 11206",
+                "Sample text 11207",
+                "Sample text 11208",
+                "Sample text 11209"
+              ]
+            },
+            {
+              "title": "Sample text 11165",
+              "items": [
+                "Sample text 11210",
+                "Sample text 11211",
+                "Sample text 11212",
+                "Sample text 11213",
+                "Sample text 11214",
+                "Sample text 11215",
+                "Sample text 11216",
+                "Sample text 11217",
+                "Sample text 11218",
+                "Sample text 11219",
+                "Sample text 11220",
+                "Sample text 11221",
+                "Sample text 11222",
+                "Sample text 11223",
+                "Sample text 11224",
+                "Sample text 11225",
+                "Sample text 11226",
+                "Sample text 11227",
+                "Sample text 11228",
+                "Sample text 11229",
+                "Sample text 11230",
+                "Sample text 11231",
+                "Sample text 11232",
+                "Sample text 11233",
+                "Sample text 11234"
+              ]
+            }
+          ],
+          "share_link": "https://www.google.com/search?q=sample1570",
+          "extensions": [
+            "Sample text 11235",
+            "Sample text 11236",
+            "Sample text 11175"
+          ],
+          "detected_extensions": {
+            "qualifications": "Sample text 11175"
+          },
+          "source_link": "https://example.com/11237",
+          "job_title": "Sample text 11192",
+          "description": "Sample text 11238",
+          "apply_options": [
+            {
+              "title": "Sample text 11194",
+              "link": "https://example.com/11239"
+            }
+          ],
+          "job_id": "Sample text 11240"
+        },
+        {
+          "title": "Sample text 11241",
+          "company_name": "Freedom Enterprises LLC",
+          "location": "Sample text 11151",
+          "via": "Sample text 11152",
+          "job_highlights": [
+            {
+              "title": "Sample text 11153",
+              "items": [
+                "Sample text 11154",
+                "Sample text 11155",
+                "Sample text 11242"
+              ]
+            },
+            {
+              "title": "Sample text 11156",
+              "items": [
+                "Sample text 11243",
+                "Sample text 11244",
+                "Sample text 11245",
+                "Sample text 11157",
+                "Sample text 11158",
+                "Sample text 11159",
+                "Sample text 11160",
+                "Sample text 11161",
+                "Sample text 11162",
+                "Sample text 11163",
+                "Sample text 11164"
+              ]
+            },
+            {
+              "title": "Sample text 11165",
+              "items": [
+                "Sample text 11166",
+                "Sample text 11167",
+                "Sample text 11168",
+                "Sample text 11169",
+                "Sample text 11170",
+                "Sample text 11171"
+              ]
+            }
+          ],
+          "share_link": "https://www.google.com/search?q=sample1570",
+          "thumbnail": "https://media.example.com/11246.jpg",
+          "extensions": [
+            "Sample text 11173",
+            "Sample text 6045",
+            "Sample text 11175"
+          ],
+          "detected_extensions": {
+            "qualifications": "Sample text 11175"
+          },
+          "source_link": "https://example.com/11247",
+          "job_title": "Sample text 11241",
+          "description": "Sample text 11248",
+          "apply_options": [
+            {
+              "title": "Sample text 11152",
+              "link": "https://example.com/11249"
+            },
+            {
+              "title": "Sample text 11183",
+              "link": "https://example.com/11250"
+            },
+            {
+              "title": "Sample text 11251",
+              "link": "https://example.com/11252"
+            },
+            {
+              "title": "Sample text 11189",
+              "link": "https://example.com/11253"
+            },
+            {
+              "title": "Sample text 11254",
+              "link": "https://example.com/11255"
+            },
+            {
+              "title": "Sample text 11187",
+              "link": "https://example.com/11256"
+            },
+            {
+              "title": "Sample text 11257",
+              "link": "https://example.com/11258"
+            }
+          ],
+          "job_id": "Sample text 11259"
+        }
+      ],
+      "serpapi_pagination": {
+        "next_page_token": "Sample text 11260",
+        "next": "https://example.com/11261"
+      }
+    }
+  }
+}

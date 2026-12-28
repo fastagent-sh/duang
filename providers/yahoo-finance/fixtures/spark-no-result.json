@@ -1,0 +1,31 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v8/finance/spark",
+  "recorded_at": "2026-11-12T06:02:59.251Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbols": "ZZZNOPE",
+      "range": "5d",
+      "interval": "1d"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v8/finance/spark?symbols=ZZZNOPE&range=5d&interval=1d"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "spark": {
+        "result": null,
+        "error": {
+          "code": "Not Found",
+          "description": "Sample text 16305"
+        }
+      }
+    }
+  }
+}

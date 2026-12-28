@@ -1,0 +1,62 @@
+{
+  "operation": "GET api.perpetuals.polymarket.com/v1/info/tickers",
+  "recorded_at": "2026-11-12T06:18:53.267Z",
+  "cut_from": {
+    "(body)": 90
+  },
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.perpetuals.polymarket.com/v1/info/tickers"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "instrument_id": 1,
+        "symbol": "SP500-USD",
+        "index_price": "7587",
+        "mark_price": "7584.1",
+        "last_price": "7584.2",
+        "mid_price": "7584.6",
+        "open_interest": "4596.46255",
+        "long_count": 391,
+        "short_count": 200,
+        "funding_rate": "0.00000625",
+        "next_funding": 1794466800000,
+        "timestamp": 1794464331497
+      },
+      {
+        "instrument_id": 2,
+        "symbol": "GOLD-USD",
+        "index_price": "3978.2",
+        "mark_price": "3981.2",
+        "last_price": "3982.7",
+        "mid_price": "3981.6",
+        "open_interest": "1901.90159",
+        "long_count": 307,
+        "short_count": 140,
+        "funding_rate": "0.00001362",
+        "next_funding": 1794466800000,
+        "timestamp": 1794464331497
+      },
+      {
+        "instrument_id": 3,
+        "symbol": "WTIOIL-USD",
+        "index_price": "85.39",
+        "mark_price": "85.308",
+        "last_price": "85.354",
+        "mid_price": "85.308",
+        "open_interest": "27227.012",
+        "long_count": 151,
+        "short_count": 110,
+        "funding_rate": "-0.00001331",
+        "next_funding": 1794466800000,
+        "timestamp": 1794464331497
+      }
+    ]
+  }
+}

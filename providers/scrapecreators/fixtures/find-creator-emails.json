@@ -1,0 +1,87 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/find-creator-emails",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "input": {
+    "query": {
+      "platform": "youtube",
+      "handle": "sample5655"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/find-creator-emails?platform=youtube&handle=sample5655",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 10,
+      "source": {
+        "platform": "youtube",
+        "handle": "sample5655",
+        "url": "https://www.youtube.com/@sample5655"
+      },
+      "emails": [
+        {
+          "email": "jane.doe@example.com",
+          "sources": [
+            {
+              "url": "https://www.youtube.com/@sample5655",
+              "type": "social_profile"
+            },
+            {
+              "url": "https://www.youtube.com/channel/UCsample0000000000005652",
+              "type": "social_profile"
+            }
+          ]
+        }
+      ],
+      "scanned_profile_urls": [
+        "https://www.youtube.com/@sample5655",
+        "https://x.com/sample8324",
+        "https://www.instagram.com/sample8324",
+        "https://www.youtube.com/sample2524/sample8325",
+        "https://www.youtube.com/channel/UCsample0000000000005652",
+        "https://www.youtube.com/channel/UCsample0000000000008326",
+        "https://www.youtube.com/sample8327",
+        "https://www.youtube.com/sample8328"
+      ],
+      "failed_email_scan_urls": [
+        "https://www.instagram.com/sample8324",
+        "https://example.com/8329"
+      ],
+      "email_scan_limited": false,
+      "link_in_bio_urls": [],
+      "expanded_website_urls": [
+        "https://reddit.com/r/sample8324",
+        "https://example.com/8329",
+        "https://example.com/8330"
+      ],
+      "partial": true,
+      "failed_link_in_bio_urls": [],
+      "failed_website_urls": ["https://example.com/8329"],
+      "source_linked_profile_urls": [
+        "https://x.com/sample8324",
+        "https://www.instagram.com/sample8324"
+      ],
+      "failed_source_linked_profile_urls": [],
+      "same_handle_candidate_urls": [
+        "https://www.tiktok.com/@sample5655",
+        "https://www.facebook.com/sample5655"
+      ],
+      "same_handle_search_partial": false,
+      "google_search_used": true,
+      "google_search_failed": false,
+      "google_candidate_urls": ["https://www.facebook.com/sample000008331"],
+      "google_candidate_link_in_bio_urls": [],
+      "failed_google_candidate_link_in_bio_urls": [],
+      "verified_google_candidate_urls": [],
+      "failed_google_candidate_urls": [],
+      "google_verification_partial": false
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "operation": "GET hn.algolia.com/api/v1/items/{id}",
+  "recorded_at": "2026-11-09T00:09:03.918Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "id": 999999999999
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://hn.algolia.com/api/v1/items/999999999999"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": "Not Found",
+      "status": 404
+    }
+  }
+}

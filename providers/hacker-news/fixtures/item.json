@@ -1,0 +1,33 @@
+{
+  "operation": "GET hacker-news.firebaseio.com/v0/item/{id}.json",
+  "recorded_at": "2026-11-09T00:08:59.820Z",
+  "cut_from": {
+    "kids": 33
+  },
+  "input": {
+    "path": {
+      "id": 8863
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://hacker-news.firebaseio.com/v0/item/8863.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "by": "Sample text 2119",
+      "descendants": 71,
+      "id": 90002120,
+      "kids": [9224, 8917, 8884],
+      "score": 104,
+      "time": 1175714200,
+      "title": "Sample text 2121",
+      "type": "story",
+      "url": "https://example.com/2122"
+    }
+  }
+}

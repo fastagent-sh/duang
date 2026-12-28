@@ -1,0 +1,3 @@
+// Google's own icon for Google Docs, 64 pixels, from gstatic.com/images/branding/product.
+export const logo =
+  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAY1BMVEUAAABAgOpAhPZEg/M6fexChvVChfQ3feoZZ9FChfQ0eugZZ9JAh/EyeudBhPNDhvQzeuhBhPQ3fus1e+kzeucyeuc1fOi50vv////Q4PxgmPZxpPdmnPZDhPNAhfNChPRAivT+WW3ZAAAAIXRSTlMADDhANZP/22+f9v8k/1Nf9OLV6Pn97f///////1cssxiGWUEpAAAArElEQVR4AezSRQLDMBAEQTNzmPP/T4aPknvDtH132ZbG+bBczzcXyB4PI1txIgHSyFqWC4QislfmAqHqB1ioAUABARIYAIEBEBgAgQEQGAABABAAaHISAIhzEgBou8GwvDQadwEAmP8FgAITS2Jgaul1wMwSApDuQHegO5gDgNe4eAHQv4PlFYDuQAEFVnLAMwJrOeA6xjaRsNAxtxUKqevYWq9qrCr2YxhcAABS41MFfVOACgAAAABJRU5ErkJggg==";

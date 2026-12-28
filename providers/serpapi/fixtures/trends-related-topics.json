@@ -1,0 +1,246 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_trends&data_type=RELATED_TOPICS",
+  "recorded_at": "2026-11-09T01:24:55.581Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_trends&data_type=RELATED_TOPICS&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af120a7dea4005cd42c1274",
+        "status": "Success",
+        "json_endpoint": "https://example.com/12503",
+        "markdown_endpoint": "https://example.com/12504",
+        "created_at": "Sample text 12505",
+        "processed_at": "Sample text 12505",
+        "google_trends_url": "https://trends.google.com/sample1569/sample10959/explore/sample00012506",
+        "raw_html_file": "https://example.com/12507",
+        "prettify_html_file": "https://example.com/12508",
+        "total_time_taken": 2.63
+      },
+      "search_parameters": {
+        "engine": "Sample text 1566",
+        "q": "Sample text 1568",
+        "hl": "Sample text 4177",
+        "date": "Sample text 12206",
+        "tz": "420",
+        "data_type": "RELATED_TOPICS"
+      },
+      "related_topics": {
+        "rising": [
+          {
+            "topic": {
+              "value": "Sample text 12509",
+              "title": "Sample text 12510",
+              "type": "City in Oregon"
+            },
+            "value": "+950%",
+            "extracted_value": 950,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12511",
+            "serpapi_link": "https://example.com/12512"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12513",
+              "title": "Sample text 12514",
+              "type": "US state"
+            },
+            "value": "+950%",
+            "extracted_value": 950,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12515",
+            "serpapi_link": "https://example.com/12516"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12517",
+              "title": "Sample text 12518",
+              "type": "Topic"
+            },
+            "value": "+250%",
+            "extracted_value": 250,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12519",
+            "serpapi_link": "https://example.com/12520"
+          }
+        ],
+        "top": [
+          {
+            "topic": {
+              "value": "Sample text 11681",
+              "title": "Sample text 4950",
+              "type": "Beverage"
+            },
+            "value": "100",
+            "extracted_value": 100,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12521",
+            "serpapi_link": "https://example.com/12522"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12523",
+              "title": "Sample text 10365",
+              "type": "Topic"
+            },
+            "value": "12",
+            "extracted_value": 12,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12524",
+            "serpapi_link": "https://example.com/12525"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12526",
+              "title": "Sample text 12527",
+              "type": "Topic"
+            },
+            "value": "9",
+            "extracted_value": 9,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12528",
+            "serpapi_link": "https://example.com/12529"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12530",
+              "title": "Sample text 12531",
+              "type": "Topic"
+            },
+            "value": "4",
+            "extracted_value": 4,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12532",
+            "serpapi_link": "https://example.com/12533"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12534",
+              "title": "Sample text 12535",
+              "type": "Furniture"
+            },
+            "value": "4",
+            "extracted_value": 4,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12536",
+            "serpapi_link": "https://example.com/12537"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12538",
+              "title": "Sample text 11040",
+              "type": "Topic"
+            },
+            "value": "4",
+            "extracted_value": 4,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12539",
+            "serpapi_link": "https://example.com/12540"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12541",
+              "title": "Sample text 12542",
+              "type": "Topic"
+            },
+            "value": "4",
+            "extracted_value": 4,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12543",
+            "serpapi_link": "https://example.com/12544"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12545",
+              "title": "Sample text 12546",
+              "type": "Type of dish"
+            },
+            "value": "3",
+            "extracted_value": 3,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12547",
+            "serpapi_link": "https://example.com/12548"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12549",
+              "title": "Sample text 12550",
+              "type": "Coffee"
+            },
+            "value": "3",
+            "extracted_value": 3,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12551",
+            "serpapi_link": "https://example.com/12552"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12553",
+              "title": "Sample text 12554",
+              "type": "Topic"
+            },
+            "value": "2",
+            "extracted_value": 2,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12555",
+            "serpapi_link": "https://example.com/12556"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12513",
+              "title": "Sample text 12514",
+              "type": "US state"
+            },
+            "value": "2",
+            "extracted_value": 2,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12515",
+            "serpapi_link": "https://example.com/12516"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12557",
+              "title": "Sample text 12558",
+              "type": "Drug"
+            },
+            "value": "2",
+            "extracted_value": 2,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12559",
+            "serpapi_link": "https://example.com/12560"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12509",
+              "title": "Sample text 12510",
+              "type": "City in Oregon"
+            },
+            "value": "2",
+            "extracted_value": 2,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12511",
+            "serpapi_link": "https://example.com/12512"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12561",
+              "title": "Sample text 12562",
+              "type": "Legume"
+            },
+            "value": "2",
+            "extracted_value": 2,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12563",
+            "serpapi_link": "https://example.com/12564"
+          },
+          {
+            "topic": {
+              "value": "Sample text 12517",
+              "title": "Sample text 12518",
+              "type": "Topic"
+            },
+            "value": "1",
+            "extracted_value": 1,
+            "link": "https://trends.google.com/sample1569/explore?q=sample12519",
+            "serpapi_link": "https://example.com/12520"
+          }
+        ]
+      }
+    }
+  }
+}

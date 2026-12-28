@@ -1,0 +1,25 @@
+{
+  "operation": "GET coins.llama.fi/block/{chain}/{timestamp}",
+  "recorded_at": "2026-11-12T06:01:20.206Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "chain": "ethereum",
+      "timestamp": 1603964988
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://coins.llama.fi/block/ethereum/1603964988"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "height": 11150916,
+      "timestamp": 1603964988
+    }
+  }
+}

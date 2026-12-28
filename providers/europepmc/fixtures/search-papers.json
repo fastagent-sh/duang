@@ -1,0 +1,583 @@
+{
+  "operation": "GET www.ebi.ac.uk/europepmc/webservices/rest/search",
+  "recorded_at": "2026-12-07T12:41:59.195Z",
+  "input": {
+    "query": {
+      "query": "crispr",
+      "format": "json",
+      "pageSize": 3,
+      "resultType": "core"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=crispr&format=json&pageSize=3&resultType=core"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "version": "6.9",
+      "hitCount": 245253,
+      "nextCursorMark": "Sample text 1680",
+      "nextPageUrl": "https://example.com/1681",
+      "request": {
+        "queryString": "Sample text 1682",
+        "resultType": "core",
+        "cursorMark": "Sample text 1683",
+        "pageSize": 3,
+        "sort": "",
+        "synonym": false
+      },
+      "resultList": {
+        "result": [
+          {
+            "id": "42888301",
+            "source": "MED",
+            "pmid": "42888301",
+            "doi": "Sample text 1684",
+            "title": "Sample text 1685",
+            "authorString": "Sample text 1686",
+            "authorList": {
+              "author": [
+                {
+                  "fullName": "Sample text 1687",
+                  "lastName": "Sample text 1688",
+                  "firstName": "Sample text 1689",
+                  "initials": "Sample text 1690",
+                  "authorAffiliationDetailsList": {
+                    "authorAffiliation": [
+                      {
+                        "affiliation": "Sample text 1691"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "fullName": "Sample text 1692",
+                  "lastName": "Sample text 1693",
+                  "firstName": "Sample text 1694",
+                  "initials": "Sample text 1695",
+                  "authorAffiliationDetailsList": {
+                    "authorAffiliation": [
+                      {
+                        "affiliation": "Sample text 1691"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "fullName": "Sample text 1696",
+                  "lastName": "Sample text 1693",
+                  "firstName": "Sample text 1697",
+                  "initials": "Sample text 1651",
+                  "authorAffiliationDetailsList": {
+                    "authorAffiliation": [
+                      {
+                        "affiliation": "Sample text 1691"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "fullName": "Sample text 1698",
+                  "lastName": "Sample text 1699",
+                  "firstName": "Sample text 1700",
+                  "initials": "GY",
+                  "authorAffiliationDetailsList": {
+                    "authorAffiliation": [
+                      {
+                        "affiliation": "Sample text 1701"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "journalInfo": {
+              "journalIssueId": 4294563,
+              "dateOfPublication": "Sample text 1702",
+              "monthOfPublication": 8,
+              "yearOfPublication": 2027,
+              "journal": {
+                "medlineAbbreviation": "Sample text 1703",
+                "title": "Sample text 1704",
+                "essn": "Sample text 1705",
+                "issn": "Sample text 1706",
+                "isoabbreviation": "Sample text 1703",
+                "nlmid": "8307733"
+              },
+              "printPublicationDate": "2027-08-01"
+            },
+            "pubYear": "2027",
+            "abstractText": "Sample text 1707",
+            "affiliation": "Sample text 1691",
+            "publicationStatus": "aheadofprint",
+            "language": "eng",
+            "pubModel": "Sample text 1708",
+            "pubTypeList": {
+              "pubType": ["Journal Article"]
+            },
+            "keywordList": {
+              "keyword": [
+                "Sample text 1709",
+                "Sample text 1710",
+                "Sample text 1711",
+                "Sample text 1712",
+                "Sample text 1713",
+                "Sample text 1714",
+                "Sample text 1715"
+              ]
+            },
+            "subsetList": {
+              "subset": [
+                {
+                  "code": "IM",
+                  "name": "Sample text 1716"
+                }
+              ]
+            },
+            "fullTextUrlList": {
+              "fullTextUrl": [
+                {
+                  "availability": "Sample text 1717",
+                  "availabilityCode": "S",
+                  "documentStyle": "Sample text 1012",
+                  "site": "DOI",
+                  "url": "https://doi.org/sample1718/sample01719"
+                }
+              ]
+            },
+            "isOpenAccess": "Sample text 1720",
+            "inEPMC": "Sample text 1720",
+            "inPMC": "Sample text 1720",
+            "citedByCount": 0,
+            "hasReferences": "Sample text 1720",
+            "hasTextMinedTerms": "Sample text 1721",
+            "hasDbCrossReferences": "Sample text 1720",
+            "hasPDF": "Sample text 1720",
+            "hasBook": "Sample text 1720",
+            "hasSuppl": "Sample text 1720",
+            "hasLabsLinks": "Sample text 1720",
+            "hasData": "Sample text 1720",
+            "authMan": "Sample text 1720",
+            "epmcAuthMan": "Sample text 1720",
+            "nihAuthMan": "Sample text 1720",
+            "hasTMAccessionNumbers": "Sample text 1720",
+            "dateOfCreation": "2026-10-16",
+            "dateOfRevision": "2026-10-16",
+            "electronicPublicationDate": "2027-08-02",
+            "firstPublicationDate": "2027-08-02",
+            "firstIndexDate": "2026-10-19",
+            "hasEvaluations": "Sample text 1720"
+          },
+          {
+            "id": "42771304",
+            "source": "MED",
+            "pmid": "42771304",
+            "doi": "Sample text 1722",
+            "title": "Sample text 1723",
+            "authorString": "Sample text 1724",
+            "authorList": {
+              "author": [
+                {
+                  "fullName": "Sample text 1725",
+                  "lastName": "Sample text 1726",
+                  "firstName": "Sample text 1727",
+                  "initials": "Sample text 1650",
+                  "authorAffiliationDetailsList": {
+                    "authorAffiliation": [
+                      {
+                        "affiliation": "Sample text 1728"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "fullName": "Sample text 1729",
+                  "lastName": "Sample text 1730",
+                  "firstName": "Sample text 1731",
+                  "initials": "Sample text 1732",
+                  "authorId": {
+                    "type": "ORCID",
+                    "value": "Sample text 1733"
+                  },
+                  "authorAffiliationDetailsList": {
+                    "authorAffiliation": [
+                      {
+                        "affiliation": "Sample text 1734"
+                      },
+                      {
+                        "affiliation": "Sample text 1735"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "authorIdList": {
+              "authorId": [
+                {
+                  "type": "ORCID",
+                  "value": "Sample text 1733"
+                }
+              ]
+            },
+            "journalInfo": {
+              "volume": "3075",
+              "journalIssueId": 4269687,
+              "dateOfPublication": "Sample text 1736",
+              "monthOfPublication": 0,
+              "yearOfPublication": 2027,
+              "journal": {
+                "medlineAbbreviation": "Sample text 1737",
+                "title": "Sample text 1738",
+                "essn": "Sample text 1739",
+                "issn": "Sample text 1740",
+                "isoabbreviation": "Sample text 1737",
+                "nlmid": "9214969"
+              },
+              "printPublicationDate": "2027-01-01"
+            },
+            "pubYear": "2027",
+            "pageInfo": "Sample text 1741",
+            "abstractText": "Sample text 1742",
+            "affiliation": "Sample text 1728",
+            "publicationStatus": "ppublish",
+            "language": "eng",
+            "pubModel": "Sample text 1743",
+            "pubTypeList": {
+              "pubType": ["Review", "Journal Article"]
+            },
+            "meshHeadingList": {
+              "meshHeading": [
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1744"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1745"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1746",
+                  "meshQualifierList": {
+                    "meshQualifier": [
+                      {
+                        "majorTopic_YN": "Sample text 1720",
+                        "abbreviation": "MT",
+                        "qualifierName": "Sample text 1747"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "majorTopic_YN": "Sample text 1721",
+                  "descriptorName": "Sample text 1748",
+                  "meshQualifierList": {
+                    "meshQualifier": [
+                      {
+                        "majorTopic_YN": "Sample text 1720",
+                        "abbreviation": "GE",
+                        "qualifierName": "Sample text 1749"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1750"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1721",
+                  "descriptorName": "Sample text 1751",
+                  "meshQualifierList": {
+                    "meshQualifier": [
+                      {
+                        "majorTopic_YN": "Sample text 1720",
+                        "abbreviation": "MT",
+                        "qualifierName": "Sample text 1747"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1752"
+                }
+              ]
+            },
+            "keywordList": {
+              "keyword": [
+                "Sample text 1753",
+                "Sample text 1754",
+                "Sample text 1755",
+                "Sample text 1756"
+              ]
+            },
+            "subsetList": {
+              "subset": [
+                {
+                  "code": "IM",
+                  "name": "Sample text 1716"
+                }
+              ]
+            },
+            "fullTextUrlList": {
+              "fullTextUrl": [
+                {
+                  "availability": "Sample text 1717",
+                  "availabilityCode": "S",
+                  "documentStyle": "Sample text 1012",
+                  "site": "DOI",
+                  "url": "https://doi.org/sample1718/sample0000000001757"
+                }
+              ]
+            },
+            "isOpenAccess": "Sample text 1720",
+            "inEPMC": "Sample text 1720",
+            "inPMC": "Sample text 1720",
+            "citedByCount": 0,
+            "hasReferences": "Sample text 1721",
+            "hasTextMinedTerms": "Sample text 1721",
+            "hasDbCrossReferences": "Sample text 1720",
+            "hasPDF": "Sample text 1720",
+            "hasBook": "Sample text 1720",
+            "hasSuppl": "Sample text 1720",
+            "hasLabsLinks": "Sample text 1720",
+            "hasData": "Sample text 1720",
+            "license": "Sample text 1758",
+            "authMan": "Sample text 1720",
+            "epmcAuthMan": "Sample text 1720",
+            "nihAuthMan": "Sample text 1720",
+            "hasTMAccessionNumbers": "Sample text 1720",
+            "dateOfCompletion": "2026-09-22",
+            "dateOfCreation": "2026-09-22",
+            "dateOfRevision": "2026-11-13",
+            "firstPublicationDate": "2027-01-01",
+            "firstIndexDate": "2026-09-23",
+            "hasEvaluations": "Sample text 1720"
+          },
+          {
+            "id": "42879020",
+            "source": "MED",
+            "pmid": "42879020",
+            "doi": "Sample text 1759",
+            "title": "Sample text 1760",
+            "authorString": "Sample text 1761",
+            "authorList": {
+              "author": [
+                {
+                  "fullName": "Sample text 1762",
+                  "lastName": "Sample text 1763",
+                  "firstName": "Sample text 1764",
+                  "initials": "MML",
+                  "authorAffiliationDetailsList": {
+                    "authorAffiliation": [
+                      {
+                        "affiliation": "Sample text 1765"
+                      },
+                      {
+                        "affiliation": "Sample text 1766"
+                      },
+                      {
+                        "affiliation": "Sample text 1767"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "fullName": "Sample text 1768",
+                  "lastName": "Sample text 1769",
+                  "firstName": "Sample text 1770",
+                  "initials": "Sample text 1690",
+                  "authorAffiliationDetailsList": {
+                    "authorAffiliation": [
+                      {
+                        "affiliation": "Sample text 1771"
+                      },
+                      {
+                        "affiliation": "Sample text 1772"
+                      },
+                      {
+                        "affiliation": "Sample text 1773"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "journalInfo": {
+              "volume": "3084",
+              "journalIssueId": 4293056,
+              "dateOfPublication": "Sample text 1736",
+              "monthOfPublication": 0,
+              "yearOfPublication": 2027,
+              "journal": {
+                "medlineAbbreviation": "Sample text 1737",
+                "title": "Sample text 1738",
+                "essn": "Sample text 1739",
+                "issn": "Sample text 1740",
+                "isoabbreviation": "Sample text 1737",
+                "nlmid": "9214969"
+              },
+              "printPublicationDate": "2027-01-01"
+            },
+            "pubYear": "2027",
+            "pageInfo": "Sample text 1774",
+            "abstractText": "Sample text 1775",
+            "affiliation": "Sample text 1765",
+            "publicationStatus": "ppublish",
+            "language": "eng",
+            "pubModel": "Sample text 1743",
+            "pubTypeList": {
+              "pubType": ["Journal Article"]
+            },
+            "meshHeadingList": {
+              "meshHeading": [
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1776"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1745"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1721",
+                  "descriptorName": "Sample text 1777"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1778"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1779"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1721",
+                  "descriptorName": "Sample text 1780",
+                  "meshQualifierList": {
+                    "meshQualifier": [
+                      {
+                        "majorTopic_YN": "Sample text 1720",
+                        "abbreviation": "GE",
+                        "qualifierName": "Sample text 1749"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1781"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1721",
+                  "descriptorName": "Sample text 1748"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1721",
+                  "descriptorName": "Sample text 1750"
+                },
+                {
+                  "majorTopic_YN": "Sample text 1721",
+                  "descriptorName": "Sample text 1751",
+                  "meshQualifierList": {
+                    "meshQualifier": [
+                      {
+                        "majorTopic_YN": "Sample text 1720",
+                        "abbreviation": "MT",
+                        "qualifierName": "Sample text 1747"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1782",
+                  "meshQualifierList": {
+                    "meshQualifier": [
+                      {
+                        "majorTopic_YN": "Sample text 1720",
+                        "abbreviation": "GE",
+                        "qualifierName": "Sample text 1749"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "majorTopic_YN": "Sample text 1720",
+                  "descriptorName": "Sample text 1752"
+                }
+              ]
+            },
+            "keywordList": {
+              "keyword": [
+                "Sample text 1783",
+                "Sample text 1784",
+                "Sample text 1785",
+                "Sample text 1786",
+                "Sample text 1787",
+                "Sample text 1788",
+                "Sample text 1789"
+              ]
+            },
+            "chemicalList": {
+              "chemical": [
+                {
+                  "name": "Sample text 1782",
+                  "registryNumber": "0"
+                }
+              ]
+            },
+            "subsetList": {
+              "subset": [
+                {
+                  "code": "IM",
+                  "name": "Sample text 1716"
+                }
+              ]
+            },
+            "fullTextUrlList": {
+              "fullTextUrl": [
+                {
+                  "availability": "Sample text 1717",
+                  "availabilityCode": "S",
+                  "documentStyle": "Sample text 1012",
+                  "site": "DOI",
+                  "url": "https://doi.org/sample1718/sample00000000001790"
+                }
+              ]
+            },
+            "isOpenAccess": "Sample text 1720",
+            "inEPMC": "Sample text 1720",
+            "inPMC": "Sample text 1720",
+            "citedByCount": 0,
+            "hasReferences": "Sample text 1721",
+            "hasTextMinedTerms": "Sample text 1721",
+            "hasDbCrossReferences": "Sample text 1720",
+            "hasPDF": "Sample text 1720",
+            "hasBook": "Sample text 1720",
+            "hasSuppl": "Sample text 1720",
+            "hasLabsLinks": "Sample text 1720",
+            "hasData": "Sample text 1720",
+            "authMan": "Sample text 1720",
+            "epmcAuthMan": "Sample text 1720",
+            "nihAuthMan": "Sample text 1720",
+            "hasTMAccessionNumbers": "Sample text 1720",
+            "dateOfCompletion": "2026-10-15",
+            "dateOfCreation": "2026-10-15",
+            "dateOfRevision": "2026-10-15",
+            "firstPublicationDate": "2027-01-01",
+            "firstIndexDate": "2026-10-19",
+            "hasEvaluations": "Sample text 1720"
+          }
+        ]
+      }
+    }
+  }
+}

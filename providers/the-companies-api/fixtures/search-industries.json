@@ -1,0 +1,48 @@
+{
+  "operation": "GET api.thecompaniesapi.com/v2/industries",
+  "recorded_at": "2026-11-20T06:06:53.008Z",
+  "input": {
+    "query": {
+      "search": "software",
+      "size": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.thecompaniesapi.com/v2/industries?search=software&size=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "industries": [
+        {
+          "companiesCount": 313464,
+          "name": "Sample text 13214",
+          "slug": "computer-software"
+        },
+        {
+          "companiesCount": 196473,
+          "name": "Sample text 13215",
+          "slug": "enterprise-software"
+        },
+        {
+          "companiesCount": 93389,
+          "name": "Sample text 2010",
+          "slug": "software"
+        }
+      ],
+      "meta": {
+        "cost": 0,
+        "currentPage": 1,
+        "firstPage": 1,
+        "freeRequest": false,
+        "lastPage": 24,
+        "perPage": 10,
+        "total": 232
+      }
+    }
+  }
+}

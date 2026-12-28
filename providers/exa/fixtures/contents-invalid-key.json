@@ -1,0 +1,30 @@
+{
+  "operation": "POST api.exa.ai/contents",
+  "recorded_at": "2026-11-09T02:13:43.626Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "urls": ["https://example.com"],
+      "text": true
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.exa.ai/contents",
+    "body": {
+      "urls": ["https://example.com"],
+      "text": true
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "requestId": "680b790aabe745503e4e39fbaa93727e",
+      "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys",
+      "tag": "Sample text 1803"
+    }
+  }
+}

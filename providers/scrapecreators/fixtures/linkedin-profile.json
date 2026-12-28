@@ -1,0 +1,142 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/linkedin/profile",
+  "recorded_at": "2026-11-17T02:00:57.895Z",
+  "cut_from": {
+    "recentPosts": 5,
+    "articles": 10,
+    "education": 4
+  },
+  "input": {
+    "query": {
+      "url": "https://www.linkedin.com/in/sample004386"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/linkedin/profile?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fsample004386"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_remaining": 64,
+      "credits_charged": 1,
+      "name": "Sample text 4387",
+      "image": "https://media.example.com/4438",
+      "location": "Sample text 4388",
+      "followers": 12317910,
+      "connections": "",
+      "about": "Sample text 4390",
+      "recentPosts": [
+        {
+          "link": "https://www.linkedin.com/posts/sample00000000000000000000000000000000000000000000000000000000000000000000000000008673",
+          "id": "900000000008674",
+          "title": "Sample text 8675",
+          "datePublished": "2026-10-28T22:56:51.348Z",
+          "activityType": "Post"
+        },
+        {
+          "link": "https://www.linkedin.com/posts/sample000000000000000000000000000000000000000000000000000000000000000000000000000008676",
+          "id": "900000000008677",
+          "title": "Sample text 8678",
+          "datePublished": "2026-10-28T17:09:15.772Z",
+          "activityType": "Post"
+        },
+        {
+          "link": "https://www.linkedin.com/posts/sample00000000000000000000000000000000000000000000000000000000000000000000000000000000008679",
+          "id": "900000000008680",
+          "title": "Sample text 8681",
+          "datePublished": "2026-10-23T16:29:08.068Z",
+          "activityType": "Post"
+        }
+      ],
+      "experience": [
+        {
+          "@type": "Sample text 8682",
+          "name": "Sample text 4439",
+          "url": "https://www.linkedin.com/company/sample4407",
+          "location": "Sample text 4409",
+          "member": {
+            "@type": "Sample text 8683",
+            "startDate": "2014-02"
+          }
+        },
+        {
+          "@type": "Sample text 8682",
+          "name": "Sample text 8684",
+          "url": "https://www.linkedin.com/school/sample4413/",
+          "member": {
+            "@type": "Sample text 8683",
+            "startDate": 2018
+          }
+        }
+      ],
+      "articles": [
+        {
+          "headline": "Sample text 4391",
+          "author": "Sample text 4387",
+          "datePublished": "2026-10-21T20:41:14.000+00:00",
+          "url": "https://www.linkedin.com/sample4393/sample0000000000000000000000000000000000000000000000000000004394",
+          "image": "https://media.example.com/8685",
+          "articleBody": ""
+        },
+        {
+          "headline": "Sample text 4397",
+          "author": "Sample text 4387",
+          "datePublished": "2026-10-08T15:14:03.000+00:00",
+          "url": "https://www.linkedin.com/sample4393/sample00000000000000000000000000000004399",
+          "image": "https://media.example.com/8686",
+          "articleBody": ""
+        },
+        {
+          "headline": "Sample text 4402",
+          "author": "Sample text 4387",
+          "datePublished": "2026-06-02T19:41:31.000+00:00",
+          "url": "https://www.linkedin.com/sample4393/sample0000000000000000000000000000000000000000000000000000000004404",
+          "image": "https://media.example.com/8687",
+          "articleBody": ""
+        }
+      ],
+      "activity": [],
+      "education": [
+        {
+          "@type": "Sample text 8682",
+          "name": "Sample text 8688",
+          "url": "https://www.linkedin.com/company/sample4415",
+          "member": {
+            "@type": "Sample text 8683",
+            "startDate": 2017,
+            "endDate": 2024
+          }
+        },
+        {
+          "@type": "Sample text 8682",
+          "name": "Sample text 8689",
+          "url": "https://www.linkedin.com/company/sample00000000000008690",
+          "member": {
+            "@type": "Sample text 8683",
+            "startDate": 2021,
+            "endDate": 2023
+          }
+        },
+        {
+          "@type": "Sample text 8682",
+          "name": "Sample text 8691",
+          "url": "https://www.linkedin.com/company/sample8692",
+          "member": {
+            "@type": "Sample text 8683",
+            "startDate": 2016,
+            "endDate": 2022
+          }
+        }
+      ],
+      "publications": [],
+      "projects": [],
+      "recommendations": [],
+      "similarProfiles": []
+    }
+  }
+}

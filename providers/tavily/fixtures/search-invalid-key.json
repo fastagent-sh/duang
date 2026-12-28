@@ -1,0 +1,30 @@
+{
+  "operation": "POST api.tavily.com/search",
+  "recorded_at": "2026-11-09T02:18:51.821Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "latest AI news",
+      "max_results": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.tavily.com/search",
+    "body": {
+      "query": "latest AI news",
+      "max_results": 3
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "detail": {
+        "error": "Unauthorized: missing or invalid API key."
+      }
+    }
+  }
+}

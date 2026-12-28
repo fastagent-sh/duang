@@ -1,0 +1,38 @@
+{
+  "operation": "POST api.search1api.com/crawl",
+  "recorded_at": "2026-11-19T12:32:13.392Z",
+  "input": {
+    "body": {
+      "url": "https://example.com"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.search1api.com/crawl",
+    "body": {
+      "url": "https://example.com"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-search1api-credits": "1"
+    },
+    "body": {
+      "crawlParameters": {
+        "url": "https://example.com/88"
+      },
+      "results": {
+        "title": "Sample text 825",
+        "link": "https://example.com/88",
+        "content": "Sample text 6017",
+        "metadata": {
+          "sourceUrl": "https://example.com/823",
+          "availability": "Sample text 10357",
+          "unavailableFields": ["Sample text 3266", "Sample text 10358"]
+        }
+      }
+    }
+  }
+}

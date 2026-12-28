@@ -1,0 +1,32 @@
+{
+  "operation": "POST google.serper.dev/search",
+  "recorded_at": "2026-11-09T10:23:37.006Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "q": "\"zxqvbnm kjhgfdsa qwpoeiru 7391846205\""
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/search",
+    "body": {
+      "q": "\"zxqvbnm kjhgfdsa qwpoeiru 7391846205\""
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 12890",
+        "type": "search",
+        "engine": "Sample text 1224"
+      },
+      "organic": [],
+      "credits": 1
+    }
+  }
+}

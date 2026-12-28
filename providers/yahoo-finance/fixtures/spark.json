@@ -1,0 +1,54 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v8/finance/spark",
+  "recorded_at": "2026-11-12T06:02:59.102Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbols": "AAPL,MSFT",
+      "range": "5d",
+      "interval": "1d"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v8/finance/spark?symbols=AAPL%2CMSFT&range=5d&interval=1d"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "MSFT": {
+        "timestamp": [
+          1793889000, 1793975400, 1794234600, 1794321000, 1794407400
+        ],
+        "symbol": "MSFT",
+        "end": null,
+        "fulldayChange": -11.92,
+        "fulldayChangePercent": -2.236,
+        "fulldayPrice": 521.24,
+        "previousClose": null,
+        "chartPreviousClose": 555.8,
+        "close": [535.93, 530.61, 545.18, 533.16, 521.13],
+        "start": null,
+        "dataGranularity": 300
+      },
+      "AAPL": {
+        "timestamp": [
+          1793889000, 1793975400, 1794234600, 1794321000, 1794407400
+        ],
+        "symbol": "AAPL",
+        "end": null,
+        "fulldayChange": 7.55,
+        "fulldayChangePercent": 2.166,
+        "fulldayPrice": 356.06,
+        "previousClose": null,
+        "chartPreviousClose": 349.51,
+        "close": [344.17, 342.37, 350.69, 348.51, 355.63],
+        "start": null,
+        "dataGranularity": 300
+      }
+    }
+  }
+}

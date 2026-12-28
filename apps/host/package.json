@@ -1,0 +1,26 @@
+{
+  "name": "@duang-ai/host",
+  "private": true,
+  "type": "module",
+  "license": "FSL-1.1-ALv2",
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "dev": "node scripts/dev.ts",
+    "dev:server": "node scripts/dev.ts --server",
+    "start": "node dist/host.mjs",
+    "test": "vitest run",
+    "typecheck": "effect-tsgo tsc --noEmit -p tsconfig.json && effect-tsgo tsc --noEmit -p tsconfig.test.json"
+  },
+  "dependencies": {
+    "@duang-ai/server": "workspace:*",
+    "@hono/node-server": "^2.1.11",
+    "hono": "^4.13.21",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "@types/pg": "^8.23.1",
+    "esbuild": "0.28.2",
+    "vitest": "^5.1.0"
+  }
+}

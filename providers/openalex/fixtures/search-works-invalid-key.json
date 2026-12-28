@@ -1,0 +1,25 @@
+{
+  "operation": "GET api.openalex.org/works",
+  "recorded_at": "2026-11-12T04:18:44.037Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "search": "attention is all you need",
+      "per_page": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.openalex.org/works?search=attention+is+all+you+need&per_page=3"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": "Invalid or missing API key",
+      "message": "API key not found. Get a free key at https://openalex.org/settings/api-key. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "operation": "POST api.parallel.ai/v1/search",
+  "recorded_at": "2026-11-20T03:18:14.648Z",
+  "input": {
+    "body": {
+      "objective": "Latest developments in solid-state batteries",
+      "search_queries": ["solid state batteries 2026"],
+      "mode": "fast"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.parallel.ai/v1/search",
+    "body": {
+      "objective": "Latest developments in solid-state batteries",
+      "search_queries": ["solid state batteries 2026"],
+      "mode": "fast"
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "code": 16,
+      "message": "Invalid API key (C.1)"
+    }
+  }
+}

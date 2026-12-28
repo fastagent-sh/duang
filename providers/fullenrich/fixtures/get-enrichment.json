@@ -1,0 +1,92 @@
+{
+  "operation": "GET app.fullenrich.com/api/v1/contact/enrich/bulk/{enrichment_id}",
+  "recorded_at": "2026-12-08T05:21:57.936Z",
+  "input": {
+    "path": {
+      "enrichment_id": "sample000000000000000000000000001949"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://app.fullenrich.com/api/v1/contact/enrich/bulk/sample000000000000000000000000001949"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "id": "sample000000000000000000000000001949",
+      "name": "Sample text 1950",
+      "status": "FINISHED",
+      "datas": [
+        {
+          "contact": {
+            "firstname": "Sample text 1951",
+            "lastname": "Sample text 1952",
+            "domain": "hubspot.com",
+            "profile": {
+              "linkedin_id": 90001953,
+              "linkedin_url": "https://www.linkedin.com/in/sample1954",
+              "linkedin_handle": "sample1954",
+              "firstname": "Sample text 1951",
+              "lastname": "Sample text 1952",
+              "sales_navigator_id": "",
+              "premium_account": false,
+              "location": "Sample text 1955",
+              "summary": "Sample text 1956",
+              "headline": "Sample text 1957",
+              "position": {
+                "title": "Sample text 1958",
+                "description": "Sample text 1959",
+                "start_at": {
+                  "month": 6,
+                  "year": 2006
+                },
+                "company": {
+                  "linkedin_id": 90001960,
+                  "linkedin_url": "https://www.linkedin.com/company/sample1961",
+                  "linkedin_handle": "sample1961",
+                  "name": "HubSpot",
+                  "description": "Sample text 1962",
+                  "website": "https://example.com/1963",
+                  "domain": "hubspot.com",
+                  "industry": "Software Development",
+                  "year_founded": 2006,
+                  "headcount": 12255,
+                  "headcount_range": "Sample text 1964",
+                  "headquarters": {
+                    "region": "Sample text 1965",
+                    "city": "Sample text 1966",
+                    "country": "United States",
+                    "country_code": "US",
+                    "postal_code": "",
+                    "address_line_1": "",
+                    "address_line_2": ""
+                  }
+                }
+              }
+            },
+            "most_probable_email": "jane.doe@example.com",
+            "most_probable_email_status": "HIGH_PROBABILITY",
+            "most_probable_personal_email": "",
+            "most_probable_personal_email_status": "",
+            "most_probable_phone": "",
+            "emails": [
+              {
+                "email": "jane.doe@example.com",
+                "status": "HIGH_PROBABILITY"
+              }
+            ],
+            "personal_emails": [],
+            "phones": [],
+            "social_medias": []
+          }
+        }
+      ],
+      "cost": {
+        "credits": 1
+      }
+    }
+  }
+}

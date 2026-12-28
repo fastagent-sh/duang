@@ -1,0 +1,259 @@
+{
+  "operation": "GET data.sec.gov/api/xbrl/companyfacts/{company}.json",
+  "recorded_at": "2026-11-12T05:49:25.559Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "company": "CIK0000320193"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "cik": 320193,
+      "entityName": "Sample text 10401",
+      "facts": {
+        "dei": {
+          "EntityCommonStockSharesOutstanding": {
+            "label": "Sample text 10409",
+            "description": "Sample text 10410",
+            "units": {
+              "shares": [
+                {
+                  "end": "2009-06-27",
+                  "val": 895816758,
+                  "accn": "Sample text 10402",
+                  "fy": 2009,
+                  "fp": "Sample text 10403",
+                  "form": "Sample text 10404",
+                  "filed": "2009-07-22",
+                  "frame": "Sample text 10411"
+                },
+                {
+                  "end": "2009-10-16",
+                  "val": 900678473,
+                  "accn": "Sample text 10405",
+                  "fy": 2009,
+                  "fp": "FY",
+                  "form": "Sample text 10406",
+                  "filed": "2009-10-27"
+                },
+                {
+                  "end": "2009-10-16",
+                  "val": 900678473,
+                  "accn": "Sample text 10407",
+                  "fy": 2009,
+                  "fp": "FY",
+                  "form": "Sample text 10408",
+                  "filed": "2010-01-25",
+                  "frame": "Sample text 10412"
+                }
+              ]
+            }
+          },
+          "EntityPublicFloat": {
+            "label": "Sample text 10413",
+            "description": "Sample text 10414",
+            "units": {
+              "USD": [
+                {
+                  "end": "2009-03-28",
+                  "val": 94593000000,
+                  "accn": "Sample text 10402",
+                  "fy": 2009,
+                  "fp": "Sample text 10403",
+                  "form": "Sample text 10404",
+                  "filed": "2009-07-22"
+                },
+                {
+                  "end": "2009-03-28",
+                  "val": 94593000000,
+                  "accn": "Sample text 10405",
+                  "fy": 2009,
+                  "fp": "FY",
+                  "form": "Sample text 10406",
+                  "filed": "2009-10-27"
+                },
+                {
+                  "end": "2009-03-28",
+                  "val": 94593000000,
+                  "accn": "Sample text 10407",
+                  "fy": 2009,
+                  "fp": "FY",
+                  "form": "Sample text 10408",
+                  "filed": "2010-01-25",
+                  "frame": "Sample text 10415"
+                }
+              ]
+            }
+          }
+        },
+        "us-gaap": {
+          "AccountsPayable": {
+            "label": "Sample text 10416",
+            "description": "Sample text 10417",
+            "units": {
+              "USD": [
+                {
+                  "end": "2008-09-27",
+                  "val": 5520000000,
+                  "accn": "Sample text 10402",
+                  "fy": 2009,
+                  "fp": "Sample text 10403",
+                  "form": "Sample text 10404",
+                  "filed": "2009-07-22",
+                  "frame": "Sample text 10418"
+                },
+                {
+                  "end": "2009-06-27",
+                  "val": 4854000000,
+                  "accn": "Sample text 10402",
+                  "fy": 2009,
+                  "fp": "Sample text 10403",
+                  "form": "Sample text 10404",
+                  "filed": "2009-07-22",
+                  "frame": "Sample text 10411"
+                }
+              ]
+            }
+          },
+          "AccountsPayableCurrent": {
+            "label": "Sample text 10419",
+            "description": "Sample text 10420",
+            "units": {
+              "USD": [
+                {
+                  "end": "2008-09-27",
+                  "val": 5520000000,
+                  "accn": "Sample text 10405",
+                  "fy": 2009,
+                  "fp": "FY",
+                  "form": "Sample text 10406",
+                  "filed": "2009-10-27"
+                },
+                {
+                  "end": "2008-09-27",
+                  "val": 5520000000,
+                  "accn": "Sample text 10407",
+                  "fy": 2009,
+                  "fp": "FY",
+                  "form": "Sample text 10408",
+                  "filed": "2010-01-25",
+                  "frame": "Sample text 10418"
+                },
+                {
+                  "end": "2009-09-26",
+                  "val": 5601000000,
+                  "accn": "Sample text 10405",
+                  "fy": 2009,
+                  "fp": "FY",
+                  "form": "Sample text 10406",
+                  "filed": "2009-10-27"
+                }
+              ]
+            }
+          },
+          "AccountsReceivableNetCurrent": {
+            "label": "Sample text 10421",
+            "description": "Sample text 10422",
+            "units": {
+              "USD": [
+                {
+                  "end": "2008-09-27",
+                  "val": 2422000000,
+                  "accn": "Sample text 10402",
+                  "fy": 2009,
+                  "fp": "Sample text 10403",
+                  "form": "Sample text 10404",
+                  "filed": "2009-07-22"
+                },
+                {
+                  "end": "2008-09-27",
+                  "val": 2422000000,
+                  "accn": "Sample text 10405",
+                  "fy": 2009,
+                  "fp": "FY",
+                  "form": "Sample text 10406",
+                  "filed": "2009-10-27"
+                },
+                {
+                  "end": "2008-09-27",
+                  "val": 2422000000,
+                  "accn": "Sample text 10407",
+                  "fy": 2009,
+                  "fp": "FY",
+                  "form": "Sample text 10408",
+                  "filed": "2010-01-25",
+                  "frame": "Sample text 10418"
+                }
+              ]
+            }
+          }
+        },
+        "ffd": {
+          "NetFeeAmt": {
+            "label": "",
+            "description": "",
+            "units": {
+              "USD": [
+                {
+                  "end": "2026-11-06",
+                  "val": 651645.01,
+                  "accn": "Sample text 10423",
+                  "fy": null,
+                  "fp": null,
+                  "form": "Sample text 10424",
+                  "filed": "2026-11-06",
+                  "frame": "Sample text 10425"
+                }
+              ]
+            }
+          },
+          "NrrtvMaxAggtOfferingPric": {
+            "label": "",
+            "description": "",
+            "units": {
+              "USD": [
+                {
+                  "end": "2026-11-06",
+                  "val": 7490172500,
+                  "accn": "Sample text 10423",
+                  "fy": null,
+                  "fp": null,
+                  "form": "Sample text 10424",
+                  "filed": "2026-11-06",
+                  "frame": "Sample text 10425"
+                }
+              ]
+            }
+          },
+          "TtlFeeAmt": {
+            "label": "",
+            "description": "",
+            "units": {
+              "USD": [
+                {
+                  "end": "2026-11-06",
+                  "val": 651645.01,
+                  "accn": "Sample text 10423",
+                  "fy": null,
+                  "fp": null,
+                  "form": "Sample text 10424",
+                  "filed": "2026-11-06",
+                  "frame": "Sample text 10425"
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

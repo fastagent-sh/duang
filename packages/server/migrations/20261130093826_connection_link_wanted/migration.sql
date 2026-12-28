@@ -1,0 +1,1 @@
+ALTER TABLE "teams"."connection_links" ADD COLUMN "wanted" text;

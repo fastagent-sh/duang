@@ -1,0 +1,26 @@
+{
+  "operation": "POST app.findymail.com/api/search/phone",
+  "recorded_at": "2026-11-09T08:33:49.917Z",
+  "input": {
+    "body": {
+      "linkedin_url": "sample000000000001862"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://app.findymail.com/api/search/phone",
+    "body": {
+      "linkedin_url": "sample000000000001862"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "phone": null,
+      "line_type": null
+    }
+  }
+}

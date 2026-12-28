@@ -1,0 +1,52 @@
+{
+  "operation": "GET api.airvisual.com/v2/city",
+  "recorded_at": "2026-11-20T07:14:26.304Z",
+  "input": {
+    "query": {
+      "city": "Los Angeles",
+      "state": "California",
+      "country": "USA"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.airvisual.com/v2/city?city=Los+Angeles&state=California&country=USA"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "status": "success",
+      "data": {
+        "city": "Los Angeles",
+        "state": "California",
+        "country": "USA",
+        "location": {
+          "type": "Point",
+          "coordinates": [-118.4108248, 34.0193936]
+        },
+        "current": {
+          "pollution": {
+            "ts": "2026-11-20T06:00:00.000Z",
+            "aqius": 20,
+            "mainus": "p2",
+            "aqicn": 13,
+            "maincn": "p1"
+          },
+          "weather": {
+            "ts": "2026-11-20T07:00:00.000Z",
+            "ic": "01n",
+            "hu": 59,
+            "pr": 1009,
+            "tp": 15,
+            "wd": 307,
+            "ws": 2.5,
+            "heatIndex": 15
+          }
+        }
+      }
+    }
+  }
+}

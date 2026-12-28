@@ -1,0 +1,30 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/product",
+  "recorded_at": "2026-12-03T07:18:30.266Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "asin": "B0ZZZZZZZZ",
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/product?asin=B0ZZZZZZZZ&domain=US"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": false,
+      "errors": [
+        {
+          "code": 7002,
+          "message": "No Amazon product was found for ASIN \"B0ZZZZZZZZ\" on US. Verify the identifier is correct, that the product is available on the requested Amazon domain, and that the listing has not been removed."
+        }
+      ]
+    }
+  }
+}

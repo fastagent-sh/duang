@@ -1,0 +1,63 @@
+{
+  "operation": "POST api.parallel.ai/v1/images/search",
+  "recorded_at": "2026-11-20T03:18:21.194Z",
+  "input": {
+    "body": {
+      "search_queries": ["Mount Fuji sunrise"],
+      "mode": "fast",
+      "advanced_settings": {
+        "max_results": 3
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.parallel.ai/v1/images/search",
+    "body": {
+      "search_queries": ["Mount Fuji sunrise"],
+      "mode": "fast",
+      "advanced_settings": {
+        "max_results": 3
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_id": "search_9ca1fde240f1887203f7ea80225d1913",
+      "session_id": "session_9ca1fde240f1887203f7ea80225d1913",
+      "results": [
+        {
+          "title": "Sample text 6990",
+          "image_url": "https://media.example.com/6991.jpg",
+          "source_page_url": "https://example.com/6992",
+          "width": 992,
+          "height": 662
+        },
+        {
+          "title": "Sample text 6993",
+          "image_url": "https://media.example.com/6994.jpg",
+          "source_page_url": "https://media.example.com/6995.jpg",
+          "width": 1280,
+          "height": 852
+        },
+        {
+          "title": "Sample text 6996",
+          "image_url": "https://media.example.com/6997.jpg",
+          "source_page_url": "https://example.com/6998",
+          "width": 1080,
+          "height": 531
+        }
+      ],
+      "usage": [
+        {
+          "name": "sku_search",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

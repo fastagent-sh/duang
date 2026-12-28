@@ -1,0 +1,72 @@
+{
+  "operation": "POST google.serper.dev/scholar",
+  "recorded_at": "2026-11-16T15:20:34.472Z",
+  "cut_from": {
+    "organic": 10
+  },
+  "input": {
+    "body": {
+      "q": "attention is all you need"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/scholar",
+    "body": {
+      "q": "attention is all you need"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 6294",
+        "type": "scholar",
+        "num": 10,
+        "page": 1,
+        "engine": "Sample text 1224"
+      },
+      "organic": [
+        {
+          "title": "Sample text 12876",
+          "link": "https://example.com/12877",
+          "publicationInfo": "Sample text 12878",
+          "snippet": "Sample text 12879",
+          "year": 2017,
+          "citedBy": 282662,
+          "versions": 26,
+          "pdfUrl": "https://media.example.com/12880.pdf",
+          "id": "5Gohgn6QFikJ",
+          "clusterId": "2960712678066186980"
+        },
+        {
+          "title": "Sample text 12881",
+          "link": "https://example.com/12882",
+          "publicationInfo": "Sample text 12883",
+          "snippet": "Sample text 12884",
+          "year": 2025,
+          "citedBy": 14,
+          "versions": 3,
+          "id": "QEhbjTxy5DIJ",
+          "clusterId": "3667181600981600320"
+        },
+        {
+          "title": "Sample text 12885",
+          "link": "https://example.com/12886",
+          "publicationInfo": "Sample text 12887",
+          "snippet": "Sample text 12888",
+          "year": 2026,
+          "citedBy": 63,
+          "versions": 8,
+          "pdfUrl": "https://media.example.com/12889.pdf",
+          "id": "aqnvuPb5wZEJ",
+          "clusterId": "10502950644064692586"
+        }
+      ],
+      "credits": 1
+    }
+  }
+}

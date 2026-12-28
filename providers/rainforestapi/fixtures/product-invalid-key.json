@@ -1,0 +1,27 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=product",
+  "recorded_at": "2026-12-03T06:14:50.836Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "amazon_domain": "amazon.com",
+      "asin": "B073JYC4XM"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=product&amazon_domain=amazon.com&asin=B073JYC4XM"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": false,
+        "message": "Supplied api_key is not valid"
+      }
+    }
+  }
+}

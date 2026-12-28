@@ -1,0 +1,29 @@
+{
+  "operation": "GET coins.llama.fi/prices/first/{coins}",
+  "recorded_at": "2026-11-12T06:01:20.413Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "coins": "coingecko:ethereum"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://coins.llama.fi/prices/first/coingecko%3Aethereum"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "coins": {
+        "coingecko:ethereum": {
+          "symbol": "ETH",
+          "price": 2.83162,
+          "timestamp": 1438905600
+        }
+      }
+    }
+  }
+}

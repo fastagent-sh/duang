@@ -1,0 +1,134 @@
+{
+  "operation": "GET pro-api.coingecko.com/api/v3/search",
+  "recorded_at": "2026-11-16T16:32:23.278Z",
+  "cut_from": {
+    "coins": 25,
+    "rwas": 16,
+    "categories": 4,
+    "nfts": 32
+  },
+  "input": {
+    "query": {
+      "query": "bitcoin"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/search?query=bitcoin"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "coins": [
+        {
+          "id": "bitcoin",
+          "name": "Bitcoin",
+          "api_symbol": "bitcoin",
+          "symbol": "BTC",
+          "market_cap_rank": 1,
+          "thumb": "https://coin-images.coingecko.com/coins/images/1/thumb/bitcoin.png",
+          "large": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png"
+        },
+        {
+          "id": "bitcoin-cash",
+          "name": "Bitcoin Cash",
+          "api_symbol": "bitcoin-cash",
+          "symbol": "BCH",
+          "market_cap_rank": 23,
+          "thumb": "https://coin-images.coingecko.com/coins/images/780/thumb/bitcoin-cash-circle.png",
+          "large": "https://coin-images.coingecko.com/coins/images/780/large/bitcoin-cash-circle.png"
+        },
+        {
+          "id": "bitcoin-cash-sv",
+          "name": "Bitcoin SV",
+          "api_symbol": "bitcoin-cash-sv",
+          "symbol": "BSV",
+          "market_cap_rank": 124,
+          "thumb": "https://coin-images.coingecko.com/coins/images/6799/thumb/BSV.png",
+          "large": "https://coin-images.coingecko.com/coins/images/6799/large/BSV.png"
+        }
+      ],
+      "rwas": [
+        {
+          "id": "ishares-bitcoin-trust",
+          "name": "iShares Bitcoin Trust",
+          "symbol": "IBIT",
+          "asset_type": "etf"
+        },
+        {
+          "id": "fidelity-wise-origin-bitcoin-fund",
+          "name": "Fidelity Wise Origin Bitcoin Fund",
+          "symbol": "FBTC",
+          "asset_type": "etf"
+        },
+        {
+          "id": "grayscale-bitcoin-trust-etf",
+          "name": "Grayscale Bitcoin Trust ETF",
+          "symbol": "GBTC",
+          "asset_type": "etf"
+        }
+      ],
+      "exchanges": [
+        {
+          "id": "brasil-bitcoin",
+          "name": "Brasil Bitcoin",
+          "market_type": "spot",
+          "thumb": "https://coin-images.coingecko.com/markets/images/22402/thumb/unnamed.webp",
+          "large": "https://coin-images.coingecko.com/markets/images/22402/large/unnamed.webp"
+        },
+        {
+          "id": "bitcoin-me",
+          "name": "Bitcoin me",
+          "market_type": "spot",
+          "thumb": "https://coin-images.coingecko.com/markets/images/22338/thumb/data.",
+          "large": "https://coin-images.coingecko.com/markets/images/22338/large/data."
+        },
+        {
+          "id": "mercado_bitcoin",
+          "name": "Mercado Bitcoin",
+          "market_type": "spot",
+          "thumb": "https://coin-images.coingecko.com/markets/images/34/thumb/logo_MB_hexagono.png",
+          "large": "https://coin-images.coingecko.com/markets/images/34/large/logo_MB_hexagono.png"
+        }
+      ],
+      "icos": [],
+      "categories": [
+        {
+          "id": "bitcoin-ecosystem",
+          "name": "Bitcoin Ecosystem"
+        },
+        {
+          "id": "bitcoin-layer-2",
+          "name": "Bitcoin Sidechains"
+        },
+        {
+          "id": "bitcoin-meme",
+          "name": "Bitcoin Meme"
+        }
+      ],
+      "nfts": [
+        {
+          "id": "bitcoin-puppets",
+          "name": "Bitcoin Puppets",
+          "symbol": "BITCOIN-PUPPETS",
+          "thumb": "https://coin-images.coingecko.com/nft_contracts/images/3873/thumb/bitcoin-puppets.png"
+        },
+        {
+          "id": "bitcoin-philately",
+          "name": " Bitcoin Philately",
+          "symbol": "PHILATELY",
+          "thumb": "https://coin-images.coingecko.com/nft_contracts/images/26180/thumb/bitcoin_philately.png"
+        },
+        {
+          "id": "bitcoin-boos-boottalion",
+          "name": "Bitcoin Boos: Boottalion",
+          "symbol": "BOOTTALION",
+          "thumb": "https://coin-images.coingecko.com/nft_contracts/images/4045/thumb/bitcoin-boos-boottalion.png"
+        }
+      ]
+    }
+  }
+}

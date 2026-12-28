@@ -1,0 +1,27 @@
+{
+  "operation": "GET data-api.binance.vision/api/v3/ticker/bookTicker",
+  "recorded_at": "2026-11-11T10:22:39.143Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "BTCUSDT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data-api.binance.vision/api/v3/ticker/bookTicker?symbol=BTCUSDT"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "symbol": "BTCUSDT",
+      "bidPrice": "73932.00000000",
+      "bidQty": "0.34285000",
+      "askPrice": "73932.01000000",
+      "askQty": "5.94410000"
+    }
+  }
+}

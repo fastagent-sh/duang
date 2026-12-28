@@ -1,0 +1,41 @@
+{
+  "operation": "GET api.jina.ai/v1/models/{model_id}",
+  "recorded_at": "2026-12-07T06:22:46.052Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "model_id": "jina-embeddings-v3"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.jina.ai/v1/models/jina-embeddings-v3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "id": "jina-ai/jina-embeddings-v3",
+      "hugging_face_id": "jinaai/jina-embeddings-v3",
+      "name": "Sample text 2224",
+      "created": 1726617600,
+      "input_modalities": ["Sample text 2225"],
+      "output_modalities": ["Sample text 2226"],
+      "quantization": "",
+      "context_length": 8192,
+      "max_output_length": 1024,
+      "pricing": {
+        "prompt": "0.00000005",
+        "completion": "0",
+        "image": "0",
+        "request": "0",
+        "input_cache_read": "0",
+        "input_cache_write": "0"
+      },
+      "supported_sampling_parameters": [],
+      "supported_features": []
+    }
+  }
+}

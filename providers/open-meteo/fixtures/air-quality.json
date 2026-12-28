@@ -1,0 +1,42 @@
+{
+  "operation": "GET air-quality-api.open-meteo.com/v1/air-quality",
+  "recorded_at": "2026-11-12T06:06:30.293Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "latitude": 52.52,
+      "longitude": 13.41,
+      "hourly": "pm10,pm2_5",
+      "forecast_days": 1
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=52.52&longitude=13.41&hourly=pm10%2Cpm2_5&forecast_days=1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "latitude": 52.5,
+      "longitude": 13.400002,
+      "generationtime_ms": 0.13709068298339844,
+      "utc_offset_seconds": 0,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "elevation": 38,
+      "hourly_units": {
+        "time": "iso8601",
+        "pm10": "μg/m³",
+        "pm2_5": "μg/m³"
+      },
+      "hourly": {
+        "time": ["2026-11-12T00:00", "2026-11-12T01:00", "2026-11-12T02:00"],
+        "pm10": [32.3, 32, 32.2],
+        "pm2_5": [27.5, 28.1, 28.4]
+      }
+    }
+  }
+}

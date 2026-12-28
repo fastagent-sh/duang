@@ -1,0 +1,56 @@
+{
+  "operation": "GET api.hunter.io/v2/email-finder",
+  "recorded_at": "2026-11-06T10:29:03.740Z",
+  "input": {
+    "query": {
+      "domain": "reddit.com",
+      "full_name": "Jane Doe"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.hunter.io/v2/email-finder?domain=reddit.com&full_name=Jane+Doe"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-used": "1",
+      "x-credits-unit": "credit"
+    },
+    "body": {
+      "data": {
+        "first_name": "Sample text 2217",
+        "last_name": "Sample text 2218",
+        "email": "jane.doe@example.com",
+        "score": 81,
+        "domain": "reddit.com",
+        "accept_all": true,
+        "position": null,
+        "twitter": null,
+        "linkedin_url": null,
+        "phone_number": null,
+        "company": "Reddit",
+        "source_type": "generated",
+        "provenance": "Sample text 2219",
+        "sources": [],
+        "verification": {
+          "date": "2026-11-06",
+          "status": "valid"
+        }
+      },
+      "meta": {
+        "params": {
+          "first_name": null,
+          "last_name": null,
+          "full_name": "Sample text 1861",
+          "domain": "reddit.com",
+          "company": null,
+          "linkedin_handle": null,
+          "max_duration": null
+        }
+      }
+    }
+  },
+  "cut_from": {}
+}

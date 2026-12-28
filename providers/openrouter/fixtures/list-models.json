@@ -1,0 +1,279 @@
+{
+  "operation": "GET openrouter.ai/api/v1/models",
+  "recorded_at": "2026-12-07T10:52:31.914Z",
+  "cut_from": {
+    "data": 464
+  },
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://openrouter.ai/api/v1/models"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": [
+        {
+          "id": "qwen/qwen4-35b-a3b",
+          "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
+          "hugging_face_id": "Qwen/Qwen4-35B-A3B",
+          "is_open_weight": true,
+          "name": "Sample text 6403",
+          "created": 1796350868,
+          "description": "Sample text 6404",
+          "context_length": 1048576,
+          "architecture": {
+            "modality": "Sample text 6405",
+            "input_modalities": [
+              "Sample text 2225",
+              "Sample text 2228",
+              "Sample text 6406"
+            ],
+            "output_modalities": ["Sample text 2225"],
+            "tokenizer": "Sample text 6407",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0.00000006",
+            "completion": "0.00000036",
+            "input_cache_read": "0.000000003"
+          },
+          "top_provider": {
+            "context_length": 1048576,
+            "max_completion_tokens": 65536,
+            "is_moderated": false
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "Sample text 2233",
+            "Sample text 6408",
+            "Sample text 2238",
+            "Sample text 2236",
+            "Sample text 2229",
+            "Sample text 6409",
+            "Sample text 6410",
+            "Sample text 2232",
+            "Sample text 6411",
+            "Sample text 6412",
+            "Sample text 6413",
+            "Sample text 6414",
+            "Sample text 2235",
+            "Sample text 2234",
+            "Sample text 2240",
+            "Sample text 2230",
+            "Sample text 6415",
+            "Sample text 6416",
+            "Sample text 6417",
+            "Sample text 2237",
+            "Sample text 2231"
+          ],
+          "default_parameters": {
+            "temperature": 1,
+            "top_p": 0.95,
+            "top_k": 20
+          },
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "Sample text 6418"
+          },
+          "endpoints": [
+            "Sample text 6419",
+            "Sample text 6420",
+            "Sample text 6421",
+            "Sample text 6422"
+          ],
+          "benchmarks": {
+            "design_arena": [],
+            "artificial_analysis": {
+              "intelligence_index": 25,
+              "coding_index": null,
+              "agentic_index": null,
+              "finance_and_accounting_index": 40,
+              "strategy_and_ops_index": 44,
+              "legal_index": 35,
+              "healthcare_and_medical_index": 34,
+              "engineering_index": 32,
+              "economics_index": 35,
+              "cyber_index": null,
+              "openness_index": 39,
+              "multilingual_index": null,
+              "decision_index": null
+            }
+          },
+          "reasoning": {
+            "mandatory": false,
+            "default_enabled": true,
+            "supported_efforts": [
+              "Sample text 6423",
+              "Sample text 896",
+              "Sample text 6424",
+              "none"
+            ],
+            "default_effort": "Sample text 896"
+          }
+        },
+        {
+          "id": "openai/gpt-6.2-astra-pro",
+          "canonical_slug": "openai/gpt-6.2-astra-pro-20261117",
+          "hugging_face_id": null,
+          "is_open_weight": false,
+          "name": "Sample text 6425",
+          "created": 1794938432,
+          "description": "Sample text 6426",
+          "context_length": 1050000,
+          "architecture": {
+            "modality": "Sample text 6427",
+            "input_modalities": [
+              "Sample text 6428",
+              "Sample text 2228",
+              "Sample text 2225"
+            ],
+            "output_modalities": ["Sample text 2225"],
+            "tokenizer": "GPT",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0.000008",
+            "completion": "0.00004",
+            "web_search": "0.01",
+            "input_cache_read": "0.0000004",
+            "input_cache_write": "0.00001",
+            "overrides": [
+              {
+                "min_prompt_tokens": 272000,
+                "prompt": "0.000016",
+                "completion": "0.00006",
+                "input_cache_read": "0.0000008",
+                "input_cache_write": "0.00002"
+              }
+            ]
+          },
+          "top_provider": {
+            "context_length": 1050000,
+            "max_completion_tokens": 128000,
+            "is_moderated": true
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "Sample text 6408",
+            "Sample text 2229",
+            "Sample text 6409",
+            "Sample text 6411",
+            "Sample text 6412",
+            "Sample text 6414",
+            "Sample text 2235",
+            "Sample text 2240",
+            "Sample text 6415",
+            "Sample text 6416",
+            "Sample text 6429"
+          ],
+          "default_parameters": {},
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "Sample text 6430"
+          },
+          "endpoints": [
+            "Sample text 6419",
+            "Sample text 6420",
+            "Sample text 6421",
+            "Sample text 6422"
+          ],
+          "reasoning": {
+            "mandatory": true,
+            "default_enabled": true,
+            "supported_efforts": [
+              "Sample text 6431",
+              "Sample text 6423",
+              "Sample text 896",
+              "Sample text 6432",
+              "Sample text 6424"
+            ],
+            "default_effort": "Sample text 6432"
+          }
+        },
+        {
+          "id": "openai/gpt-6.2-astra-pro:batch",
+          "canonical_slug": "openai/gpt-6.2-astra-pro-20261117",
+          "hugging_face_id": null,
+          "is_open_weight": false,
+          "name": "Sample text 6433",
+          "created": 1794938432,
+          "description": "Sample text 6426",
+          "context_length": 1050000,
+          "architecture": {
+            "modality": "Sample text 6427",
+            "input_modalities": [
+              "Sample text 6428",
+              "Sample text 2228",
+              "Sample text 2225"
+            ],
+            "output_modalities": ["Sample text 2225"],
+            "tokenizer": "GPT",
+            "instruct_type": null
+          },
+          "pricing": {
+            "prompt": "0.000004",
+            "completion": "0.00002",
+            "web_search": "0.01",
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.000005",
+            "overrides": [
+              {
+                "min_prompt_tokens": 272000,
+                "prompt": "0.000008",
+                "completion": "0.00003",
+                "input_cache_read": "0.0000004",
+                "input_cache_write": "0.00001"
+              }
+            ]
+          },
+          "top_provider": {
+            "context_length": 1050000,
+            "max_completion_tokens": 128000,
+            "is_moderated": true
+          },
+          "per_request_limits": null,
+          "supported_parameters": [
+            "Sample text 6408",
+            "Sample text 6409",
+            "Sample text 6411",
+            "Sample text 6412",
+            "Sample text 6414",
+            "Sample text 2235",
+            "Sample text 2240",
+            "Sample text 6415",
+            "Sample text 6416",
+            "Sample text 6429"
+          ],
+          "default_parameters": {},
+          "supported_voices": null,
+          "knowledge_cutoff": null,
+          "expiration_date": null,
+          "links": {
+            "details": "Sample text 6430"
+          },
+          "endpoints": ["Sample text 6434"],
+          "reasoning": {
+            "mandatory": true,
+            "default_enabled": true,
+            "supported_efforts": [
+              "Sample text 6431",
+              "Sample text 6423",
+              "Sample text 896",
+              "Sample text 6432",
+              "Sample text 6424"
+            ],
+            "default_effort": "Sample text 6432"
+          }
+        }
+      ]
+    }
+  }
+}

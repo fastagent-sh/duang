@@ -1,0 +1,151 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/reddit/app/fetch_subreddit_feed",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "subreddit_name": "sample1570",
+      "sort": "HOT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/reddit/app/fetch_subreddit_feed?subreddit_name=sample1570&sort=HOT",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000014509",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:04",
+      "time_stamp": 1795173604,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/14510",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/14511",
+      "router": "Sample text 14512",
+      "params": {
+        "subreddit_name": "coffee",
+        "sort": "HOT"
+      },
+      "data": {
+        "subredditV3": {
+          "elements": {
+            "dist": 1,
+            "edges": [
+              {
+                "__typename": "FeedElementEdge",
+                "node": {
+                  "__typename": "CellGroup",
+                  "adPayload": null,
+                  "cells": [
+                    {
+                      "__typename": "MetadataCell",
+                      "authorName": "sample00000014513",
+                      "color": {
+                        "__typename": "NativeCellColor"
+                      },
+                      "createdAt": "2026-11-20T11:01:46.763000+0000",
+                      "detailsLink": "Sample text 8917",
+                      "detailsString": "Sample text 14514",
+                      "iconPath": "https://media.example.com/14515.png",
+                      "iconShape": "ROUND",
+                      "id": "sample00000000000000000000014516",
+                      "isBrandAffiliate": false,
+                      "isJoinButtonShown": false,
+                      "isOverflowButtonHidden": false,
+                      "isRecommended": false,
+                      "joinSubredditId": null,
+                      "mediaDomain": null,
+                      "mediaPath": null,
+                      "modUserNoteLabel": null,
+                      "statusIndicators": ["Sample text 14517"]
+                    },
+                    {
+                      "__typename": "TitleCell",
+                      "id": "sample0000000000000000014518",
+                      "isVisited": false,
+                      "title": "Sample text 8919"
+                    }
+                  ],
+                  "crosspostCells": [
+                    {
+                      "__typename": "MetadataCell"
+                    },
+                    {
+                      "__typename": "TitleCell"
+                    }
+                  ],
+                  "groupId": "t3_sample14519",
+                  "groupRecommendationContext": null,
+                  "id": "sample0000014520",
+                  "payload": null
+                }
+              },
+              {
+                "__typename": "FeedElementEdge",
+                "node": {
+                  "__typename": "CellGroup",
+                  "adPayload": null,
+                  "cells": [
+                    {
+                      "__typename": "MetadataCell",
+                      "authorName": "sample00000014513",
+                      "color": {
+                        "__typename": "NativeCellColor"
+                      },
+                      "createdAt": "2026-11-17T17:12:50.586000+0000",
+                      "detailsLink": "Sample text 8917",
+                      "detailsString": "Sample text 14514",
+                      "iconPath": "https://media.example.com/14515.png",
+                      "iconShape": "ROUND",
+                      "id": "sample00000000000000000000014521",
+                      "isBrandAffiliate": false,
+                      "isJoinButtonShown": false,
+                      "isOverflowButtonHidden": false,
+                      "isRecommended": false,
+                      "joinSubredditId": null,
+                      "mediaDomain": null,
+                      "mediaPath": null,
+                      "modUserNoteLabel": null,
+                      "statusIndicators": ["MOD", "Sample text 14517"]
+                    },
+                    {
+                      "__typename": "TitleCell",
+                      "id": "sample0000000000000000014522",
+                      "isVisited": false,
+                      "title": "Sample text 14523"
+                    }
+                  ],
+                  "crosspostCells": [
+                    {
+                      "__typename": "MetadataCell"
+                    },
+                    {
+                      "__typename": "TitleCell"
+                    }
+                  ],
+                  "groupId": "t3_sample14524",
+                  "groupRecommendationContext": null,
+                  "id": "sample0000014525",
+                  "payload": null
+                }
+              }
+            ],
+            "pageInfo": {
+              "endCursor": "Sample text 14526"
+            }
+          }
+        }
+      }
+    }
+  }
+}

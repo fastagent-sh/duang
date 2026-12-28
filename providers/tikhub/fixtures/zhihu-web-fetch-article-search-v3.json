@@ -1,0 +1,291 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/zhihu/web/fetch_article_search_v3",
+  "recorded_at": "2026-12-06",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "keyword": "AI"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/zhihu/web/fetch_article_search_v3?keyword=AI",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015897",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-12-06 03:48:03",
+      "time_stamp": 1796557683,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15898",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "router": "Sample text 15899",
+      "params": {
+        "keyword": "AI"
+      },
+      "data": {
+        "paging": {
+          "is_end": false,
+          "next": "https://api.zhihu.com/search_v3?advert_count=0&correction=1&filter_fields=&gk_version=gz-gaokao&lc_idx=0&limit=20&offset=20&q=AI&search_hash_id=6579260ba68ac9c88cf81e168a681d70&search_source=Normal&show_all_topics=0&sort=&t=general&time_interval=&vertical=&vertical_info=6%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C0%2C2%2C0%2C0"
+        },
+        "data": [
+          {
+            "type": "search_result",
+            "highlight": {
+              "description": "Sample text 15900",
+              "title": "Sample text 15901"
+            },
+            "object": {
+              "id": "900000000015902",
+              "title": "Sample text 15901",
+              "type": "article",
+              "url": "https://api.zhihu.com/articles/900000000015902",
+              "excerpt": "Sample text 15900",
+              "voteup_count": 236,
+              "comment_count": 89,
+              "zfav_count": 0,
+              "created_time": 1794394870,
+              "updated_time": 1794982811,
+              "content": "Sample text 15903",
+              "thumbnail_info": {
+                "count": 4,
+                "thumbnails": [
+                  {
+                    "data_url": "",
+                    "url": "https://media.example.com/15904.jpg",
+                    "type": "image",
+                    "width": 1672,
+                    "height": 941
+                  },
+                  {
+                    "data_url": "",
+                    "url": "https://media.example.com/15905.jpg",
+                    "type": "image",
+                    "width": 1672,
+                    "height": 941
+                  },
+                  {
+                    "data_url": "",
+                    "url": "https://media.example.com/15906.jpg",
+                    "type": "image",
+                    "width": 1672,
+                    "height": 941
+                  },
+                  {
+                    "data_url": "",
+                    "url": "https://media.example.com/15907.jpg",
+                    "type": "image",
+                    "width": 1672,
+                    "height": 941
+                  }
+                ],
+                "type": "thumbnail_info",
+                "total_count": 4
+              },
+              "author": {
+                "id": "sample00000000000000000000015908",
+                "url_token": "Sample text 15909",
+                "name": "Sample text 15910",
+                "headline": "Sample text 15911",
+                "gender": -1,
+                "is_followed": false,
+                "is_following": false,
+                "user_type": "organization",
+                "url": "https://api.zhihu.com/people/sample00000000000000000000015908",
+                "type": "people",
+                "avatar_url": "https://media.example.com/15912.jpg",
+                "badge": [
+                  {
+                    "type": "identity",
+                    "description": "Sample text 15913",
+                    "topics": []
+                  },
+                  {
+                    "type": "identity",
+                    "description": "Sample text 15914",
+                    "topics": []
+                  }
+                ],
+                "authority_info": null,
+                "voteup_count": 0,
+                "follower_count": 46779,
+                "badge_v2": {
+                  "title": "Sample text 15915",
+                  "merged_badges": [
+                    {
+                      "type": "identity",
+                      "detail_type": "identity_org",
+                      "title": "Sample text 5797",
+                      "description": "Sample text 15915",
+                      "url": "https://www.zhihu.com/sample15916/sample000000015917",
+                      "sources": [],
+                      "icon": "",
+                      "night_icon": ""
+                    }
+                  ],
+                  "detail_badges": [
+                    {
+                      "type": "identity",
+                      "detail_type": "identity_org",
+                      "title": "Sample text 15915",
+                      "description": "Sample text 15915",
+                      "url": "https://www.zhihu.com/sample15916/sample000000015917",
+                      "sources": [],
+                      "icon": "https://media.example.com/15918.png",
+                      "night_icon": "https://media.example.com/5800.png"
+                    }
+                  ],
+                  "icon": "https://media.example.com/5800.png",
+                  "night_icon": "https://media.example.com/5800.png"
+                },
+                "old_badges": [
+                  {
+                    "type": "identity",
+                    "description": "Sample text 15915"
+                  }
+                ],
+                "badge_v2_string": "{\"title\":\"Sample text 15915\",\"merged_badges\":[{\"type\":\"identity\",\"detail_type\":\"identity_org\",\"title\":\"Sample text 5797\",\"description\":\"Sample text 15915\",\"url\":\"https://www.zhihu.com/sample15916/sample000000015917\",\"sources\":[],\"icon\":\"\",\"night_icon\":\"\",\"badge_status\":\"passed\"}],\"detail_badges\":[{\"type\":\"identity\",\"detail_type\":\"identity_org\",\"title\":\"Sample text 15915\",\"description\":\"Sample text 15915\",\"url\":\"https://www.zhihu.com/sample15916/sample000000015917\",\"sources\":[],\"icon\":\"https://media.example.com/15918.png\",\"night_icon\":\"https://media.example.com/5800.png\",\"badge_status\":\"passed\"}],\"icon\":\"https://media.example.com/5800.png\",\"night_icon\":\"https://media.example.com/5800.png\"}",
+                "topic_bayes_map": null,
+                "topic_map": {},
+                "verify_bayes": ""
+              },
+              "voting": 0,
+              "relationship": {
+                "is_voted": false,
+                "is_author": false,
+                "following_upvoter": [],
+                "following_upvoter_count": 0,
+                "following_collect": [],
+                "following_collect_count": 0,
+                "high_level_creator": [],
+                "high_level_creator_count": 0
+              },
+              "flag": {
+                "flag_type": "author_follower",
+                "flag_text": "Sample text 15919"
+              },
+              "is_zhi_plus": false,
+              "is_zhi_plus_content": false,
+              "extra": "",
+              "settings": {
+                "table_of_contents": {
+                  "enabled": false
+                }
+              },
+              "attached_info_bytes": "Sample text 15920",
+              "article_type": "normal",
+              "subtype": "normal",
+              "biz_encoded_params": "Sample text 15921",
+              "native": 0
+            },
+            "hit_labels": null,
+            "index": 0
+          },
+          {
+            "type": "search_result",
+            "highlight": {
+              "description": "Sample text 15922",
+              "title": "Sample text 15923"
+            },
+            "object": {
+              "id": "900000000015924",
+              "title": "Sample text 15923",
+              "description": "Sample text 15922",
+              "url": "https://api.zhihu.com/questions/900000000015924",
+              "type": "question",
+              "follower_count": 188,
+              "comment_count": 0,
+              "answer_count": 63,
+              "visits_count": 22124,
+              "updated_time": 1794983235,
+              "relationship": {
+                "is_following": false
+              },
+              "is_anonymous": false,
+              "thumbnail_info": {
+                "count": 0,
+                "thumbnails": [],
+                "type": "thumbnail_info",
+                "total_count": 0
+              },
+              "attached_info_bytes": "Sample text 15925"
+            },
+            "hit_labels": null,
+            "index": 1
+          },
+          {
+            "type": "search_result",
+            "highlight": {
+              "description": "Sample text 15926",
+              "title": "Sample text 15927"
+            },
+            "object": {
+              "id": "900000000015928",
+              "title": "Sample text 15927",
+              "description": "Sample text 15926",
+              "url": "https://api.zhihu.com/questions/900000000015928",
+              "type": "question",
+              "follower_count": 165,
+              "comment_count": 0,
+              "answer_count": 72,
+              "visits_count": 8513,
+              "updated_time": 1794988639,
+              "relationship": {
+                "is_following": false
+              },
+              "is_anonymous": false,
+              "thumbnail_info": {
+                "count": 0,
+                "thumbnails": [],
+                "type": "thumbnail_info",
+                "total_count": 0
+              },
+              "attached_info_bytes": "Sample text 15929"
+            },
+            "hit_labels": null,
+            "index": 2
+          }
+        ],
+        "hit_labels": null,
+        "related_search_result": [],
+        "search_action_info": {
+          "attached_info_bytes": "Sample text 15930",
+          "lc_idx": 20,
+          "search_hash_id": "sample00000000000000000000015931",
+          "isfeed": false
+        },
+        "is_brand_word": false,
+        "pendant": null,
+        "sensitive_level": -1,
+        "warning": "",
+        "filter_items": null,
+        "ab_params": "Sample text 15932",
+        "item_in_view": [
+          {
+            "type": "user_survey",
+            "index": 5,
+            "token": "Sample text 15933"
+          },
+          {
+            "type": "ask_question",
+            "index": 9
+          }
+        ],
+        "domain_info": {
+          "first_category": "Sample text 15934"
+        },
+        "is_koc_words": false
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/instagram/post",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "url": "https://www.instagram.com/p/sample04147/"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/instagram/post?url=https%3A%2F%2Fwww.instagram.com%2Fp%2Fsample04147%2F",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "data": {
+        "xdt_shortcode_media": {
+          "__typename": "XDTGraphVideo",
+          "__isXDTGraphMediaInterface": "Sample text 8419",
+          "id": "900000000004109",
+          "shortcode": "sample04147",
+          "thumbnail_src": "https://media.example.com/8420.jpg",
+          "display_url": "https://media.example.com/8420.jpg",
+          "video_url": "https://media.example.com/8421.mp4",
+          "video_play_count": 4323400,
+          "has_audio": true,
+          "product_type": "clips",
+          "video_duration": 63.466,
+          "is_video": true,
+          "owner": {
+            "id": "900000111",
+            "username": "sample4114",
+            "is_verified": true,
+            "profile_pic_url": "https://media.example.com/8422.jpg",
+            "full_name": "NASA"
+          },
+          "edge_media_to_caption": {
+            "edges": [
+              {
+                "node": {
+                  "id": "900000000004109",
+                  "text": "Sample text 4111",
+                  "created_at": "1794076541"
+                }
+              }
+            ]
+          },
+          "created_at": "2026-11-07T18:35:41.000Z",
+          "taken_at_timestamp": 1794076541,
+          "edge_media_preview_like": {
+            "count": 104659,
+            "edges": []
+          },
+          "like_and_view_counts_disabled": false,
+          "comment_count": 1570,
+          "edge_media_preview_comment": {
+            "count": 1570,
+            "edges": [
+              {
+                "node": {
+                  "id": "900000000008406",
+                  "text": "Sample text 4137",
+                  "owner": {
+                    "id": "90000000231",
+                    "username": "sample00008409",
+                    "is_verified": false,
+                    "profile_pic_url": "https://media.example.com/8423.jpg",
+                    "full_name": ""
+                  },
+                  "edge_liked_by": {
+                    "count": 0
+                  },
+                  "created_at": 1795168922
+                }
+              },
+              {
+                "node": {
+                  "id": "900000000008410",
+                  "text": "Sample text 8424",
+                  "owner": {
+                    "id": "90000000232",
+                    "username": "sample00008413",
+                    "is_verified": true,
+                    "profile_pic_url": "https://media.example.com/8425.jpg",
+                    "full_name": ""
+                  },
+                  "edge_liked_by": {
+                    "count": 0
+                  },
+                  "created_at": 1795167477
+                }
+              }
+            ]
+          },
+          "edge_media_to_parent_comment": {
+            "count": 1570,
+            "edges": [
+              {
+                "node": {
+                  "id": "900000000008406",
+                  "text": "Sample text 4137",
+                  "owner": {
+                    "id": "90000000231",
+                    "username": "sample00008409",
+                    "is_verified": false,
+                    "profile_pic_url": "https://media.example.com/8423.jpg",
+                    "full_name": ""
+                  },
+                  "edge_liked_by": {
+                    "count": 0
+                  },
+                  "created_at": 1795168922
+                }
+              },
+              {
+                "node": {
+                  "id": "900000000008410",
+                  "text": "Sample text 8424",
+                  "owner": {
+                    "id": "90000000232",
+                    "username": "sample00008413",
+                    "is_verified": true,
+                    "profile_pic_url": "https://media.example.com/8425.jpg",
+                    "full_name": ""
+                  },
+                  "edge_liked_by": {
+                    "count": 0
+                  },
+                  "created_at": 1795167477
+                }
+              }
+            ]
+          },
+          "edge_media_to_tagged_user": {
+            "edges": []
+          },
+          "clips_music_attribution_info": {
+            "artist_name": "Sample text 5267",
+            "song_name": "Sample text 4170",
+            "uses_original_audio": true,
+            "should_mute_audio": false,
+            "should_mute_audio_reason": "",
+            "audio_id": "900000000004169"
+          },
+          "clips_metadata": {
+            "music_info": null,
+            "original_sound_info": {
+              "audio_asset_id": "900000000004169",
+              "original_audio_title": "Sample text 4170",
+              "ig_artist": {
+                "username": "sample4114",
+                "id": "900000111"
+              },
+              "is_explicit": false,
+              "should_mute_audio": false,
+              "consumption_info": {
+                "should_mute_audio_reason": "",
+                "is_trending_in_clips": false
+              },
+              "audio_filter_infos": []
+            }
+          },
+          "is_ad": false,
+          "is_paid_partnership": false,
+          "ai_label_info": null,
+          "location": null,
+          "coauthor_producers": []
+        }
+      },
+      "extensions": {
+        "is_final": true
+      },
+      "status": "ok"
+    }
+  }
+}

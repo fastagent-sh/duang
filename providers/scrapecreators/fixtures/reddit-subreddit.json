@@ -1,0 +1,115 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/reddit/subreddit",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "subreddit": "sample1570"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/reddit/subreddit?subreddit=sample1570",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "posts": [
+        {
+          "id": "sample8896",
+          "author": "Sample text 8897",
+          "author_fullname": "Sample text 8898",
+          "subreddit": "Coffee",
+          "title": "Sample text 8899",
+          "link_flair_text": null,
+          "selftext": "Sample text 8900",
+          "selftext_html": "Sample text 8901",
+          "downs": 0,
+          "name": "Sample text 8902",
+          "upvote_ratio": 0.7916666666666666,
+          "ups": 14,
+          "total_awards_received": 0,
+          "score": 14,
+          "created": 1795072744,
+          "created_utc": 1795072744,
+          "created_at_iso": "2026-11-19T07:19:04.000Z",
+          "num_comments": 34,
+          "url": "https://www.reddit.com/r/sample8903/comments/sample8896/sample00000000000000000008904/",
+          "permalink": "Sample text 8905",
+          "subreddit_subscribers": null,
+          "is_video": false,
+          "over_18": false,
+          "spoiler": false,
+          "domain": "self.Coffee",
+          "subreddit_id": "t5_sample8906",
+          "post_hint": "Sample text 2225"
+        },
+        {
+          "id": "sample8907",
+          "author": "Sample text 8908",
+          "author_fullname": "Sample text 8909",
+          "subreddit": "Coffee",
+          "title": "Sample text 8910",
+          "link_flair_text": null,
+          "selftext": "Sample text 8911",
+          "selftext_html": "Sample text 8912",
+          "downs": 0,
+          "name": "Sample text 8913",
+          "upvote_ratio": 0.6666666666666666,
+          "ups": 3,
+          "total_awards_received": 0,
+          "score": 3,
+          "created": 1795086217,
+          "created_utc": 1795086217,
+          "created_at_iso": "2026-11-19T11:03:37.000Z",
+          "num_comments": 33,
+          "url": "https://www.reddit.com/r/sample8903/comments/sample8907/sample0000000000000008914/",
+          "permalink": "Sample text 8915",
+          "subreddit_subscribers": null,
+          "is_video": false,
+          "over_18": false,
+          "spoiler": false,
+          "domain": "self.Coffee",
+          "subreddit_id": "t5_sample8906",
+          "post_hint": "Sample text 2225"
+        },
+        {
+          "id": "sample8916",
+          "author": "Sample text 8917",
+          "author_fullname": "Sample text 8918",
+          "subreddit": "Coffee",
+          "title": "Sample text 8919",
+          "link_flair_text": null,
+          "selftext": "Sample text 8920",
+          "selftext_html": "Sample text 8921",
+          "downs": 0,
+          "name": "Sample text 8922",
+          "upvote_ratio": 1,
+          "ups": 2,
+          "total_awards_received": 0,
+          "score": 2,
+          "created": 1795086066,
+          "created_utc": 1795086066,
+          "created_at_iso": "2026-11-19T11:01:06.000Z",
+          "num_comments": 1,
+          "url": "https://www.reddit.com/r/sample8903/comments/sample8916/sample00000000000000000008923/",
+          "permalink": "Sample text 8924",
+          "subreddit_subscribers": null,
+          "is_video": false,
+          "over_18": false,
+          "spoiler": false,
+          "domain": "self.Coffee",
+          "subreddit_id": "t5_sample8906",
+          "post_hint": "Sample text 2225"
+        }
+      ],
+      "after": "Sample text 8925"
+    }
+  }
+}

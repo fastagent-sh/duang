@@ -1,0 +1,138 @@
+{
+  "operation": "GET api.lever.co/v0/postings/{company}",
+  "recorded_at": "2026-12-07T10:25:46.507Z",
+  "cut_from": {
+    "postings": 302
+  },
+  "input": {
+    "path": {
+      "company": "palantir"
+    },
+    "query": {
+      "mode": "json"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.lever.co/v0/postings/palantir?mode=json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "additionalPlain": "Sample text 6043",
+        "additional": "Sample text 6044",
+        "categories": {
+          "commitment": "Sample text 6045",
+          "location": "Sample text 6046",
+          "team": "Sample text 6047",
+          "allLocations": ["Sample text 6046"]
+        },
+        "createdAt": 1786469891368,
+        "descriptionPlain": "Sample text 6048",
+        "description": "Sample text 6049",
+        "id": "6ed76ce8-4156-4b60-b120-403538bd66cd",
+        "lists": [
+          {
+            "text": "Sample text 6050",
+            "content": "Sample text 6051"
+          },
+          {
+            "text": "Sample text 6052",
+            "content": "Sample text 6053"
+          },
+          {
+            "text": "Sample text 6054",
+            "content": "Sample text 6055"
+          }
+        ],
+        "text": "Sample text 6056",
+        "country": "SG",
+        "workplaceType": "hybrid",
+        "opening": "Sample text 6057",
+        "openingPlain": "Sample text 6058",
+        "descriptionBody": "Sample text 6059",
+        "descriptionBodyPlain": "Sample text 6060",
+        "hostedUrl": "https://example.com/6061",
+        "applyUrl": "https://example.com/6062"
+      },
+      {
+        "additionalPlain": "Sample text 6063",
+        "additional": "Sample text 6064",
+        "categories": {
+          "commitment": "Sample text 6045",
+          "location": "Sample text 6065",
+          "team": "Sample text 6047",
+          "allLocations": ["Sample text 6065"]
+        },
+        "createdAt": 1711403416463,
+        "descriptionPlain": "Sample text 6048",
+        "description": "Sample text 6049",
+        "id": "ac978161-6f46-4f6b-ad9e-a258e642751c",
+        "lists": [
+          {
+            "text": "Sample text 6050",
+            "content": "Sample text 6051"
+          },
+          {
+            "text": "Sample text 6052",
+            "content": "Sample text 6053"
+          },
+          {
+            "text": "Sample text 6054",
+            "content": "Sample text 6055"
+          }
+        ],
+        "text": "Sample text 6056",
+        "country": "GB",
+        "workplaceType": "onsite",
+        "opening": "Sample text 6057",
+        "openingPlain": "Sample text 6058",
+        "descriptionBody": "Sample text 6059",
+        "descriptionBodyPlain": "Sample text 6060",
+        "hostedUrl": "https://example.com/6066",
+        "applyUrl": "https://example.com/6067"
+      },
+      {
+        "additionalPlain": "Sample text 6068",
+        "additional": "Sample text 6069",
+        "categories": {
+          "commitment": "Sample text 6070",
+          "location": "Sample text 179",
+          "team": "Sample text 6071",
+          "allLocations": ["Sample text 179"]
+        },
+        "createdAt": 1750119374985,
+        "descriptionPlain": "Sample text 6072",
+        "description": "Sample text 6073",
+        "id": "0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0",
+        "lists": [
+          {
+            "text": "Sample text 6074",
+            "content": "Sample text 6075"
+          },
+          {
+            "text": "Sample text 6052",
+            "content": "Sample text 6076"
+          },
+          {
+            "text": "Sample text 6054",
+            "content": "Sample text 6077"
+          }
+        ],
+        "text": "Sample text 6078",
+        "country": "US",
+        "workplaceType": "remote",
+        "opening": "",
+        "openingPlain": "",
+        "descriptionBody": "Sample text 6079",
+        "descriptionBodyPlain": "Sample text 6072",
+        "hostedUrl": "https://example.com/6080",
+        "applyUrl": "https://example.com/6081"
+      }
+    ]
+  }
+}

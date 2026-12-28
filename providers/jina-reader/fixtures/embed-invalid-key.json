@@ -1,0 +1,30 @@
+{
+  "operation": "POST api.jina.ai/v1/embeddings",
+  "recorded_at": "2026-12-07T06:22:35.273Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "model": "jina-embeddings-v3",
+      "input": ["hello"]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.jina.ai/v1/embeddings",
+    "body": {
+      "model": "jina-embeddings-v3",
+      "input": ["hello"]
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "detail": "Invalid API key. Verify your API key at https://jina.ai/api-dashboard/key-manager or generate a new one.",
+      "request_id": "f13d5f9f2e56949fdb09c1aff08fe88a",
+      "code": "AUTH_INVALID_API_KEY"
+    }
+  }
+}

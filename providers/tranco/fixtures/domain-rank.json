@@ -1,0 +1,46 @@
+{
+  "operation": "GET tranco-list.eu/api/ranks/domain/{domain}",
+  "recorded_at": "2026-12-07T10:52:31.914Z",
+  "cut_from": {
+    "ranks": 42
+  },
+  "input": {
+    "path": {
+      "domain": "stripe.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://tranco-list.eu/api/ranks/domain/stripe.com"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "ranks": [
+        {
+          "date": "2026-12-06",
+          "rank": 230
+        },
+        {
+          "date": "2026-12-05",
+          "rank": 228
+        },
+        {
+          "date": "2026-12-04",
+          "rank": 228
+        },
+        {
+          "date": "2026-12-03",
+          "rank": 228
+        },
+        {
+          "date": "2026-12-02",
+          "rank": 227
+        }
+      ]
+    }
+  }
+}

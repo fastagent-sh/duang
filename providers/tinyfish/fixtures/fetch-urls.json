@@ -1,0 +1,41 @@
+{
+  "operation": "POST api.fetch.tinyfish.ai/",
+  "recorded_at": "2026-11-20T04:00:49.888Z",
+  "input": {
+    "body": {
+      "urls": ["https://example.com"],
+      "format": "markdown"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.fetch.tinyfish.ai/",
+    "body": {
+      "urls": ["https://example.com"],
+      "format": "markdown"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "results": [
+        {
+          "url": "https://example.com/88",
+          "final_url": "https://example.com/88",
+          "title": "Sample text 825",
+          "description": null,
+          "language": "en",
+          "text": "Sample text 6017",
+          "author": null,
+          "published_date": null,
+          "latency_ms": 35.280207986943424,
+          "format": "markdown"
+        }
+      ],
+      "errors": []
+    }
+  }
+}

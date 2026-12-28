@@ -1,0 +1,95 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=tripadvisor",
+  "recorded_at": "2026-12-08T05:16:58.493Z",
+  "cut_from": {
+    "places": 30
+  },
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=tripadvisor&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b1789b525c657cce459a81d",
+        "status": "Success"
+      },
+      "search_parameters": {
+        "engine": "Sample text 12565",
+        "q": "Sample text 1568",
+        "tripadvisor_domain": "Sample text 12566",
+        "ssrc": "Sample text 12567",
+        "offset": 0,
+        "limit": 30
+      },
+      "serpapi_pagination": {
+        "next": "https://example.com/12568"
+      },
+      "places": [
+        {
+          "position": 1,
+          "title": "Sample text 12569",
+          "place_type": "EATERY",
+          "place_id": "510960",
+          "link": "https://www.tripadvisor.com/sample0000000000000000000000000000000000000000000000000000000000000000000000012570",
+          "serpapi_link": "https://example.com/12571",
+          "description": "Sample text 12572",
+          "rating": 4.3,
+          "reviews": 3700,
+          "location": "Sample text 12573",
+          "thumbnail": "https://media.example.com/12574.jpg",
+          "highlighted_review": {
+            "text": "Sample text 12575",
+            "highlighted_texts": ["Sample text 4950"],
+            "mention_count": 1506
+          }
+        },
+        {
+          "position": 2,
+          "title": "Sample text 12576",
+          "place_type": "EATERY",
+          "place_id": "2563134",
+          "link": "https://www.tripadvisor.com/sample0000000000000000000000000000000000000000000000000000000000000000000000000000000012577",
+          "serpapi_link": "https://example.com/12578",
+          "description": "Sample text 12579",
+          "rating": 4.6,
+          "reviews": 1752,
+          "location": "Sample text 12580",
+          "thumbnail": "https://media.example.com/12581.jpg",
+          "highlighted_review": {
+            "text": "Sample text 12582",
+            "highlighted_texts": ["Sample text 1568"],
+            "mention_count": 364
+          }
+        },
+        {
+          "position": 3,
+          "title": "Sample text 12583",
+          "place_type": "EATERY",
+          "place_id": "1762735",
+          "link": "https://www.tripadvisor.com/sample00000000000000000000000000000000000000000000000000000000000000000000000000000012584",
+          "serpapi_link": "https://example.com/12585",
+          "description": "Sample text 12586",
+          "rating": 4.4,
+          "reviews": 2541,
+          "location": "Sample text 12580",
+          "thumbnail": "https://media.example.com/12587.jpg",
+          "highlighted_review": {
+            "text": "Sample text 12588",
+            "highlighted_texts": ["Sample text 4950"],
+            "mention_count": 554
+          }
+        }
+      ]
+    }
+  }
+}

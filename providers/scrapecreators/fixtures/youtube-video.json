@@ -1,0 +1,259 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/youtube/video",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "url": "https://www.youtube.com/watch?v=sample05715"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/youtube/video?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dsample05715",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "type": "video",
+      "id": "sample05715",
+      "title": "Sample text 5717",
+      "description": "Sample text 5718",
+      "descriptionLinks": [
+        "https://www.youtube.com/hashtag/sample000010313",
+        "https://example.com/10314",
+        "https://example.com/10315"
+      ],
+      "commentCountText": "2.4M",
+      "commentCountInt": 2400000,
+      "likeCountText": "19512051",
+      "likeCountInt": 19512051,
+      "viewCountText": "1,839,055,064",
+      "viewCountInt": 1839055064,
+      "publishDateText": "Sample text 5724",
+      "collaborators": [],
+      "channel": {
+        "id": "sample0005719",
+        "url": "https://www.youtube.com/@sample010316",
+        "handle": "sample010316",
+        "title": "Sample text 5720",
+        "thumbnail": "https://media.example.com/5722"
+      },
+      "chapters": [],
+      "watchNextVideos": [
+        {
+          "id": "sample10317",
+          "title": "Sample text 10318",
+          "thumbnail": "https://media.example.com/10319.jpg",
+          "channel": {
+            "title": "Sample text 10320",
+            "url": "https://www.youtube.com/channel/UCsample0000000000010321",
+            "handle": "sample00000000000000000000010322",
+            "id": "UCsample0000000000010321"
+          },
+          "publishedTimeText": "Sample text 10323",
+          "publishedTime": null,
+          "publishDateText": "Sample text 10323",
+          "publishDate": null,
+          "viewCountText": "2.5B",
+          "viewCountInt": 2500000000,
+          "lengthText": "4:04",
+          "lengthInSeconds": 244,
+          "videoUrl": "https://www.youtube.com/watch?v=sample10317"
+        },
+        {
+          "id": "sample10324",
+          "title": "Sample text 10325",
+          "thumbnail": "https://media.example.com/10326.jpg",
+          "channel": {
+            "title": "Sample text 10327",
+            "url": "https://www.youtube.com/@sample00000000010328",
+            "handle": "sample00000000010328",
+            "id": "UCsample0000000000010329"
+          },
+          "publishedTimeText": "Sample text 10330",
+          "publishedTime": null,
+          "publishDateText": "Sample text 10330",
+          "publishDate": null,
+          "viewCountText": "2.3K",
+          "viewCountInt": 2300,
+          "lengthText": "1:37:01",
+          "lengthInSeconds": 5821,
+          "videoUrl": "https://www.youtube.com/watch?v=sample10324"
+        },
+        {
+          "id": "sample10331",
+          "title": "Sample text 10332",
+          "thumbnail": "https://media.example.com/10333.jpg",
+          "channel": {
+            "title": "Sample text 10334",
+            "url": "https://www.youtube.com/channel/UCsample0000000000010335",
+            "handle": "sample00000000000000000000010336",
+            "id": "UCsample0000000000010335"
+          },
+          "publishedTimeText": "Sample text 10337",
+          "publishedTime": null,
+          "publishDateText": "Sample text 10337",
+          "publishDate": null,
+          "viewCountText": "1.2B",
+          "viewCountInt": 1200000000,
+          "lengthText": "3:57",
+          "lengthInSeconds": 237,
+          "videoUrl": "https://www.youtube.com/watch?v=sample10331"
+        }
+      ],
+      "thumbnail": "https://media.example.com/10338.jpg",
+      "publishDate": "2009-10-24T23:57:33-07:00",
+      "keywords": [
+        "Sample text 10339",
+        "Sample text 10340",
+        "Sample text 10341"
+      ],
+      "genre": "Sample text 3717",
+      "durationMs": 214000,
+      "durationFormatted": "00:03:34",
+      "captionTracks": [
+        {
+          "baseUrl": "https://www.youtube.com/api/sample5746?v=sample05715",
+          "name": {
+            "simpleText": "Sample text 1577"
+          },
+          "vssId": "sample10342",
+          "languageCode": "en",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "baseUrl": "https://www.youtube.com/api/sample5746?v=sample05715",
+          "name": {
+            "simpleText": "Sample text 10311"
+          },
+          "vssId": "sample10312",
+          "languageCode": "en",
+          "kind": "asr",
+          "isTranslatable": true,
+          "trackName": ""
+        },
+        {
+          "baseUrl": "https://www.youtube.com/api/sample5746?v=sample05715",
+          "name": {
+            "simpleText": "Sample text 10343"
+          },
+          "vssId": "sample10344",
+          "languageCode": "de-DE",
+          "isTranslatable": true,
+          "trackName": ""
+        }
+      ],
+      "audioTracks": [],
+      "downloadOptions": {
+        "expiresInSeconds": "21540",
+        "hlsManifestUrl": null,
+        "dashManifestUrl": null,
+        "formats": [
+          {
+            "itag": 18,
+            "url": null,
+            "cdnUrl": "https://media.example.com/10345",
+            "expiresAt": "2026-11-20T16:31:50.000Z",
+            "mimeType": "Sample text 5733",
+            "codecs": "Sample text 10346",
+            "bitrate": 444226,
+            "width": 640,
+            "height": 360,
+            "quality": "medium",
+            "qualityLabel": "Sample text 10347",
+            "fps": 25,
+            "audioQuality": "Sample text 10348",
+            "audioSampleRate": "44100",
+            "audioChannels": 2,
+            "approxDurationMs": "213089",
+            "projectionType": "RECTANGULAR",
+            "hasVideo": true,
+            "hasAudio": true,
+            "requiresSignatureDecipher": true,
+            "signatureCipher": {
+              "url": "https://media.example.com/10345",
+              "signature": "Sample text 10349",
+              "signatureParameter": "Sample text 10350",
+              "expiresAt": "2026-11-20T16:31:50.000Z"
+            }
+          }
+        ],
+        "note": "Sample text 10351"
+      },
+      "most_replayed": {
+        "markers": [
+          {
+            "startMillis": 0,
+            "durationMillis": 2140,
+            "intensityScoreNormalized": 1
+          },
+          {
+            "startMillis": 2140,
+            "durationMillis": 2140,
+            "intensityScoreNormalized": 0.4230315549340408
+          },
+          {
+            "startMillis": 4280,
+            "durationMillis": 2140,
+            "intensityScoreNormalized": 0.3533035491809836
+          }
+        ],
+        "ranges": [
+          {
+            "visibleTimeRangeStartMillis": 0,
+            "visibleTimeRangeEndMillis": 6420,
+            "decorationTimeMillis": 2140,
+            "label": "Sample text 10352"
+          }
+        ]
+      },
+      "isPaidPromotion": false,
+      "descriptionCards": [
+        {
+          "section": "Sample text 3717",
+          "title": "Sample text 5728",
+          "subtitle": "Sample text 5720",
+          "secondarySubtitle": "Sample text 5729",
+          "image": "https://media.example.com/5731",
+          "videoId": null,
+          "channelId": null,
+          "playlistId": null,
+          "musicCredits": {
+            "song": "Sample text 5728",
+            "artist": "Sample text 5720",
+            "album": "Sample text 5729",
+            "writers": "Sample text 10353",
+            "licensedToYouTubeBy": null,
+            "rawText": "Sample text 5730"
+          }
+        }
+      ],
+      "isMadeWithAI": false,
+      "aiDisclosure": null,
+      "ownerByline": {
+        "channelId": "sample0005719",
+        "name": "Sample text 5720",
+        "url": "https://www.youtube.com/channel/sample0005719",
+        "subscriberCountText": "4.56M subscribers",
+        "badges": [
+          {
+            "style": "Sample text 10354",
+            "label": "Sample text 10355"
+          }
+        ]
+      },
+      "uploader": {
+        "channelId": "sample0005719",
+        "author": "Sample text 5720",
+        "url": "https://example.com/10356"
+      }
+    }
+  }
+}

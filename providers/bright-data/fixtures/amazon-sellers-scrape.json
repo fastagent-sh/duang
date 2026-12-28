@@ -1,0 +1,99 @@
+{
+  "operation": "POST api.brightdata.com/datasets/v3/scrape",
+  "recorded_at": "2026-12-03T11:25:00.000Z",
+  "cut_from": {
+    "[0].feedbacks": 15
+  },
+  "input": {
+    "query": {
+      "dataset_id": "gd_lhotzucw1etoe5iw1k",
+      "format": "json"
+    },
+    "body": {
+      "input": [
+        {
+          "url": "https://www.amazon.com/sp?seller=A35BKAA6VXTYCT"
+        }
+      ],
+      "limit_per_input": 1
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.brightdata.com/datasets/v3/scrape?dataset_id=gd_lhotzucw1etoe5iw1k&format=json",
+    "body": {
+      "input": [
+        {
+          "url": "https://www.amazon.com/sp?seller=A35BKAA6VXTYCT"
+        }
+      ],
+      "limit_per_input": 1
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "seller_id": "A35BKAA6VXTYCT",
+        "url": "https://www.amazon.com/sp?seller=A35BKAA6VXTYCT",
+        "seller_name": "Sample text 198",
+        "description": "Sample text 281",
+        "detailed_info": [
+          {
+            "title": "Sample text 282",
+            "value": "Sample text 283"
+          },
+          {
+            "title": "Sample text 284",
+            "value": "Sample text 285"
+          }
+        ],
+        "stars": "Sample text 286",
+        "feedbacks": [
+          {
+            "date": "Sample text 287",
+            "stars": "Sample text 286",
+            "text": "Sample text 288"
+          },
+          {
+            "date": "Sample text 289",
+            "stars": "Sample text 286",
+            "text": "Sample text 290"
+          }
+        ],
+        "return_policy": [],
+        "shipping_policies": "Sample text 291",
+        "privacy_security": "Sample text 292",
+        "privacy_policy": "Sample text 293",
+        "help_content": "Sample text 294",
+        "products_link": "https://www.amazon.com/s",
+        "buisness_name": "Sample text 283",
+        "buisness_address": "Sample text 285",
+        "rating_positive": "96%",
+        "feedbacks_percentages": {
+          "star_5": "90%",
+          "star_4": "7%",
+          "star_3": "0%",
+          "star_2": "0%",
+          "star_1": "2%"
+        },
+        "rating_count_m12": 1015,
+        "rating_count_m3": 221,
+        "rating_count_lifetime": 68310,
+        "rating_count_m1": 40,
+        "country": "US",
+        "seller_phone_number": "+15550100000",
+        "rating_count": 121015,
+        "delivery_rates": "Sample text 291",
+        "products_count": 173,
+        "timestamp": "2026-12-03T11:23:59.488Z",
+        "input": {
+          "url": "https://www.amazon.com/sp?seller=A35BKAA6VXTYCT"
+        }
+      }
+    ]
+  }
+}

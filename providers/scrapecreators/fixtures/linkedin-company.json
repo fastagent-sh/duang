@@ -1,0 +1,113 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/linkedin/company",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "url": "https://www.linkedin.com/company/sample811/"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/linkedin/company?url=https%3A%2F%2Fwww.linkedin.com%2Fcompany%2Fsample811%2F",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "id": "90004357",
+      "name": "Stripe",
+      "url": "https://www.linkedin.com/company/sample811",
+      "handle": "sample811",
+      "description": "Sample text 4358",
+      "location": {
+        "city": "Sample text 809",
+        "state": "California",
+        "country": "US"
+      },
+      "followers": 1833045,
+      "website": "https://example.com/4360",
+      "logo": "https://media.example.com/4364",
+      "coverImage": "https://media.example.com/4365",
+      "slogan": "Sample text 4359",
+      "similarPages": [
+        {
+          "link": "https://au.linkedin.com/company/sample4376",
+          "name": "Sample text 8660",
+          "image": "https://media.example.com/4378"
+        },
+        {
+          "link": "https://uk.linkedin.com/company/sample4379",
+          "name": "Sample text 8661",
+          "image": "https://media.example.com/4381"
+        },
+        {
+          "link": "https://www.linkedin.com/company/sample4382",
+          "name": "Sample text 8662",
+          "image": "https://media.example.com/4384"
+        }
+      ],
+      "industry": "Technology, Information and Internet",
+      "size": "Sample text 4362",
+      "founded": 2010,
+      "headquarters": "Sample text 4363",
+      "type": "Privately Held",
+      "specialties": [""],
+      "funding": {
+        "numberOfRounds": null,
+        "lastRound": {
+          "type": "",
+          "date": null,
+          "amount": ""
+        },
+        "investors": []
+      },
+      "employees": [
+        {
+          "name": "Sample text 8663",
+          "title": "",
+          "link": "https://www.linkedin.com/in/sample00008664",
+          "image": "https://media.example.com/8665"
+        },
+        {
+          "name": "Sample text 8666",
+          "title": "",
+          "link": "https://www.linkedin.com/in/sample8667",
+          "image": "https://media.example.com/8668"
+        },
+        {
+          "name": "Sample text 8669",
+          "title": "",
+          "link": "https://www.linkedin.com/in/sample8670",
+          "image": "https://media.example.com/8671"
+        }
+      ],
+      "posts": [
+        {
+          "url": "https://www.linkedin.com/posts/sample00000000000000000000000000000000000000000000000000000000000000000000000008651",
+          "id": "900000000008652",
+          "datePublished": "2026-11-19T19:21:49.341Z",
+          "text": "Sample text 8653"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/sample0000000000000000000000000000000000000000000000000000000000000000000000008654",
+          "id": "900000000008655",
+          "datePublished": "2026-11-19T16:06:34.303Z",
+          "text": "Sample text 8656"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/sample00000000000000000000000000000000000000000000000000000000000000000000008657",
+          "id": "900000000008658",
+          "datePublished": "2026-11-11T16:12:43.294Z",
+          "text": "Sample text 8659"
+        }
+      ],
+      "paginationToken": "Sample text 8672"
+    }
+  }
+}

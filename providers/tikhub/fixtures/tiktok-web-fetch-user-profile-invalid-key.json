@@ -1,0 +1,37 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/tiktok/web/fetch_user_profile",
+  "recorded_at": "2026-11-12T10:42:05.717Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "uniqueId": "sample4618"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/tiktok/web/fetch_user_profile?uniqueId=sample4618"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "detail": {
+        "code": 401,
+        "request_id": "sample000000000000000000000000015155",
+        "message": "Invalid API token, your submitted API token is 01234567***. See the docs for more information: https://docs.tikhub.io/4592766m0#api-token-introduction",
+        "message_zh": "无效的API令牌，您提交的API令牌为 01234567***。更多信息请查看文档：https://docs.tikhub.io/4579297m0#api%E4%BB%A4%E7%89%8C%E7%AE%80%E4%BB%8B",
+        "docs": null,
+        "support": "Sample text 13354",
+        "time": "2026-11-12 02:42:05",
+        "time_stamp": 1794480125,
+        "time_zone": "Sample text 13355",
+        "router": "Sample text 15156",
+        "params": {
+          "uniqueId": "sample4618"
+        }
+      }
+    }
+  }
+}

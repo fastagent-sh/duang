@@ -1,0 +1,28 @@
+{
+  "operation": "POST api.exa.ai/search",
+  "recorded_at": "2026-11-09T02:13:43.267Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "query": "open source search engines"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.exa.ai/search",
+    "body": {
+      "query": "open source search engines"
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "requestId": "a476c37348c192882b1c9f8fde1cd37b",
+      "error": "Invalid API key. Provide a valid key using 'Authorization: Bearer <key>' or 'x-api-key: <key>'. Create a key at https://dashboard.exa.ai/api-keys",
+      "tag": "Sample text 1803"
+    }
+  }
+}

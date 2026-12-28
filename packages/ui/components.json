@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-vega",
+  "rsc": false,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/styles.css",
+    "baseColor": "neutral",
+    "cssVariables": true
+  },
+  "iconLibrary": "lucide",
+  "aliases": {
+    "components": "@duang-ai/ui/components",
+    "utils": "@duang-ai/ui/lib/utils",
+    "ui": "@duang-ai/ui/components",
+    "lib": "@duang-ai/ui/lib",
+    "hooks": "@duang-ai/ui/hooks"
+  },
+  "menuColor": "default",
+  "menuAccent": "subtle",
+  "rtl": false
+}

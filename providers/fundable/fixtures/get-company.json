@@ -1,0 +1,129 @@
+{
+  "operation": "GET www.tryfundable.ai/api/v1/company",
+  "recorded_at": "2026-11-20T06:32:11.868Z",
+  "input": {
+    "query": {
+      "domain": "stripe.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.tryfundable.ai/api/v1/company?domain=stripe.com"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "company": {
+          "id": "sample000000000000000000000000001969",
+          "name": "Stripe",
+          "legal_name": "Sample text 1970",
+          "guru_permalink": "Sample text 1971",
+          "domain": "stripe.com",
+          "region": "Sample text 810",
+          "short_description": "Sample text 1972",
+          "long_description": "Sample text 1973",
+          "operating_status": "active",
+          "founded_date": "2010-01-01T00:00:00.000Z",
+          "acquired": false,
+          "num_employees": "Sample text 1964",
+          "linkedin": "https://www.linkedin.com/company/sample811",
+          "twitter": "https://x.com/sample811",
+          "facebook": "https://www.facebook.com/sample1974",
+          "pitchbook": "https://example.com/1975",
+          "crunchbase": "https://example.com/838",
+          "address": "Sample text 1976",
+          "ipo_status": "private",
+          "num_funding_rounds": 15,
+          "num_investors": 26,
+          "total_raised": 8885000000,
+          "latest_valuation_usd": 91500000000,
+          "latest_valuation_date": "2025-02-27T14:32:21.000Z",
+          "industries": [
+            {
+              "permalink": "Sample text 1977",
+              "name": "Sample text 1978"
+            },
+            {
+              "permalink": "Sample text 1979",
+              "name": "Sample text 1980"
+            },
+            {
+              "permalink": "Sample text 1981",
+              "name": "Sample text 1982"
+            }
+          ],
+          "location": {
+            "region": {
+              "name": "Sample text 179",
+              "permalink": "Sample text 1983"
+            },
+            "country": {
+              "name": "Sample text 180",
+              "permalink": "Sample text 1984"
+            },
+            "state": {
+              "name": "Sample text 810",
+              "permalink": "Sample text 1985"
+            },
+            "city": {
+              "name": "Sample text 809",
+              "permalink": "Sample text 1986"
+            }
+          },
+          "latest_deal": {
+            "id": "sample000000000000000000000000001987",
+            "type": "EQUITY",
+            "total_round_raised": null,
+            "date": "2025-02-27T14:32:21.000Z",
+            "extension": false,
+            "pre": false,
+            "intermediate": "NONE",
+            "description": {
+              "short_description": "Sample text 1988",
+              "long_description": "Sample text 1989"
+            },
+            "investors": [],
+            "angel_investor_ids": [],
+            "financings": [
+              {
+                "id": "sample000000000000000000000000001990",
+                "type": "EQUITY",
+                "size_usd": 0,
+                "size_native": 0,
+                "currency": "usd"
+              }
+            ],
+            "articles": [
+              {
+                "link": "https://example.com/1991",
+                "date": "2025-02-27T14:32:21+00:00",
+                "is_primary": true
+              },
+              {
+                "link": "https://example.com/1992",
+                "date": "2025-02-27T15:10:00+00:00",
+                "is_primary": false
+              }
+            ]
+          },
+          "all_investor_ids": [
+            "sample000000000000000000000000001993",
+            "sample000000000000000000000000001994",
+            "sample000000000000000000000000001995"
+          ],
+          "similarity": null
+        }
+      },
+      "meta": {
+        "page": 0,
+        "page_size": 1,
+        "credits_used": 1
+      }
+    }
+  }
+}

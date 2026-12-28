@@ -1,0 +1,392 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_flights",
+  "recorded_at": "2026-12-09T06:35:38.071Z",
+  "cut_from": {
+    "other_flights": 16
+  },
+  "input": {
+    "query": {
+      "departure_id": "SFO",
+      "arrival_id": "JFK",
+      "outbound_date": "2027-01-08",
+      "type": "2",
+      "currency": "USD",
+      "hl": "en"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_flights&departure_id=SFO&arrival_id=JFK&outbound_date=2027-01-08&type=2&currency=USD&hl=en"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b18f6b5e65cad37a186efeb",
+        "status": "Success"
+      },
+      "search_parameters": {
+        "engine": "Sample text 10714",
+        "hl": "Sample text 4177",
+        "gl": "Sample text 256",
+        "type": "2",
+        "departure_id": "SFO",
+        "arrival_id": "JFK",
+        "outbound_date": "2027-01-08",
+        "currency": "USD"
+      },
+      "best_flights": [
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Sample text 10715",
+                "id": "SFO",
+                "time": "2027-01-08 11:03"
+              },
+              "arrival_airport": {
+                "name": "Sample text 10716",
+                "id": "JFK",
+                "time": "2027-01-08 19:39"
+              },
+              "duration": 336,
+              "airplane": "Sample text 10717",
+              "airline": "Sample text 10718",
+              "airline_logo": "https://media.example.com/10719.png",
+              "travel_class": "Sample text 7355",
+              "flight_number": "Sample text 10720",
+              "legroom": "Sample text 10721",
+              "extensions": [
+                "Sample text 10722",
+                "Sample text 10723",
+                "Sample text 10724",
+                "Sample text 10725",
+                "Sample text 10726"
+              ]
+            }
+          ],
+          "total_duration": 336,
+          "carbon_emissions": {
+            "this_flight": 483000,
+            "typical_for_this_route": 389000,
+            "difference_percent": 24
+          },
+          "price": 159,
+          "type": "One way",
+          "airline_logo": "https://media.example.com/10719.png",
+          "extensions": ["Sample text 10727"],
+          "booking_token": "Sample text 10728"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Sample text 10715",
+                "id": "SFO",
+                "time": "2027-01-08 12:00"
+              },
+              "arrival_airport": {
+                "name": "Sample text 10716",
+                "id": "JFK",
+                "time": "2027-01-08 20:35"
+              },
+              "duration": 335,
+              "airplane": "Sample text 10729",
+              "airline": "Sample text 10730",
+              "airline_logo": "https://media.example.com/10731.png",
+              "travel_class": "Sample text 7355",
+              "flight_number": "Sample text 10732",
+              "legroom": "Sample text 10733",
+              "extensions": [
+                "Sample text 10734",
+                "Sample text 10723",
+                "Sample text 10735",
+                "Sample text 10736",
+                "Sample text 10737"
+              ],
+              "often_delayed_by_over_30_min": true
+            }
+          ],
+          "total_duration": 335,
+          "carbon_emissions": {
+            "this_flight": 347000,
+            "typical_for_this_route": 389000,
+            "difference_percent": -11
+          },
+          "price": 159,
+          "type": "One way",
+          "airline_logo": "https://media.example.com/10731.png",
+          "extensions": ["Sample text 10727"],
+          "booking_token": "Sample text 10738"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Sample text 10715",
+                "id": "SFO",
+                "time": "2027-01-08 13:19"
+              },
+              "arrival_airport": {
+                "name": "Sample text 10716",
+                "id": "JFK",
+                "time": "2027-01-08 21:50"
+              },
+              "duration": 331,
+              "airplane": "Sample text 10717",
+              "airline": "Sample text 10718",
+              "airline_logo": "https://media.example.com/10719.png",
+              "travel_class": "Sample text 7355",
+              "flight_number": "Sample text 10739",
+              "legroom": "Sample text 10721",
+              "extensions": [
+                "Sample text 10722",
+                "Sample text 10723",
+                "Sample text 10724",
+                "Sample text 10725",
+                "Sample text 10726"
+              ]
+            }
+          ],
+          "total_duration": 331,
+          "carbon_emissions": {
+            "this_flight": 483000,
+            "typical_for_this_route": 389000,
+            "difference_percent": 24
+          },
+          "price": 159,
+          "type": "One way",
+          "airline_logo": "https://media.example.com/10719.png",
+          "extensions": ["Sample text 10727"],
+          "booking_token": "Sample text 10740"
+        }
+      ],
+      "other_flights": [
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Sample text 10715",
+                "id": "SFO",
+                "time": "2027-01-08 06:00"
+              },
+              "arrival_airport": {
+                "name": "Sample text 10716",
+                "id": "JFK",
+                "time": "2027-01-08 14:23"
+              },
+              "duration": 323,
+              "airplane": "Sample text 10717",
+              "airline": "Sample text 10718",
+              "airline_logo": "https://media.example.com/10719.png",
+              "travel_class": "Sample text 7355",
+              "flight_number": "Sample text 10741",
+              "legroom": "Sample text 10721",
+              "extensions": [
+                "Sample text 10722",
+                "Sample text 10723",
+                "Sample text 10724",
+                "Sample text 10725",
+                "Sample text 10726"
+              ]
+            }
+          ],
+          "total_duration": 323,
+          "carbon_emissions": {
+            "this_flight": 483000,
+            "typical_for_this_route": 389000,
+            "difference_percent": 24
+          },
+          "price": 159,
+          "type": "One way",
+          "airline_logo": "https://media.example.com/10719.png",
+          "extensions": ["Sample text 10727"],
+          "booking_token": "Sample text 10742"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Sample text 10715",
+                "id": "SFO",
+                "time": "2027-01-08 07:00"
+              },
+              "arrival_airport": {
+                "name": "Sample text 10716",
+                "id": "JFK",
+                "time": "2027-01-08 15:30"
+              },
+              "duration": 330,
+              "airplane": "Sample text 10743",
+              "airline": "Sample text 10730",
+              "airline_logo": "https://media.example.com/10731.png",
+              "travel_class": "Sample text 7355",
+              "flight_number": "Sample text 10744",
+              "legroom": "Sample text 10733",
+              "extensions": [
+                "Sample text 10734",
+                "Sample text 10723",
+                "Sample text 10724",
+                "Sample text 10725",
+                "Sample text 10745"
+              ]
+            }
+          ],
+          "total_duration": 330,
+          "carbon_emissions": {
+            "this_flight": 486000,
+            "typical_for_this_route": 389000,
+            "difference_percent": 25
+          },
+          "price": 159,
+          "type": "One way",
+          "airline_logo": "https://media.example.com/10731.png",
+          "extensions": ["Sample text 10727"],
+          "booking_token": "Sample text 10746"
+        },
+        {
+          "flights": [
+            {
+              "departure_airport": {
+                "name": "Sample text 10715",
+                "id": "SFO",
+                "time": "2027-01-08 07:00"
+              },
+              "arrival_airport": {
+                "name": "Sample text 10716",
+                "id": "JFK",
+                "time": "2027-01-08 15:37"
+              },
+              "duration": 337,
+              "airplane": "Sample text 10747",
+              "airline": "Sample text 735",
+              "airline_logo": "https://media.example.com/10748.png",
+              "travel_class": "Sample text 7355",
+              "flight_number": "Sample text 10749",
+              "legroom": "Sample text 10733",
+              "extensions": [
+                "Sample text 10734",
+                "Sample text 10750",
+                "Sample text 10724",
+                "Sample text 10751",
+                "Sample text 10752"
+              ]
+            }
+          ],
+          "total_duration": 337,
+          "carbon_emissions": {
+            "this_flight": 295000,
+            "typical_for_this_route": 389000,
+            "difference_percent": -24
+          },
+          "price": 159,
+          "type": "One way",
+          "airline_logo": "https://media.example.com/10748.png",
+          "extensions": ["Sample text 10727"],
+          "booking_token": "Sample text 10753"
+        }
+      ],
+      "price_insights": {
+        "lowest_price": 159,
+        "price_level": "typical",
+        "typical_price_range": [105, 220],
+        "price_history": [
+          [1791529200, 189],
+          [1791615600, 189],
+          [1791702000, 189],
+          [1791788400, 189],
+          [1791874800, 189],
+          [1791961200, 189],
+          [1792047600, 189],
+          [1792134000, 189],
+          [1792220400, 189],
+          [1792306800, 189],
+          [1792393200, 189],
+          [1792479600, 189],
+          [1792566000, 174],
+          [1792652400, 184],
+          [1792738800, 174],
+          [1792825200, 174],
+          [1792911600, 174],
+          [1792998000, 174],
+          [1793084400, 174],
+          [1793170800, 174],
+          [1793257200, 174],
+          [1793343600, 174],
+          [1793430000, 174],
+          [1793516400, 174],
+          [1793606400, 164],
+          [1793692800, 164],
+          [1793779200, 164],
+          [1793865600, 164],
+          [1793952000, 169],
+          [1794038400, 169],
+          [1794124800, 169],
+          [1794211200, 169],
+          [1794297600, 169],
+          [1794384000, 169],
+          [1794470400, 169],
+          [1794556800, 169],
+          [1794643200, 174],
+          [1794729600, 174],
+          [1794816000, 174],
+          [1794902400, 173],
+          [1794988800, 173],
+          [1795075200, 173],
+          [1795161600, 173],
+          [1795248000, 173],
+          [1795334400, 173],
+          [1795420800, 170],
+          [1795507200, 170],
+          [1795593600, 170],
+          [1795680000, 170],
+          [1795766400, 170],
+          [1795852800, 170],
+          [1795939200, 170],
+          [1796025600, 147],
+          [1796112000, 142],
+          [1796198400, 142],
+          [1796284800, 142],
+          [1796371200, 147],
+          [1796457600, 159],
+          [1796544000, 159],
+          [1796630400, 159],
+          [1796716800, 159]
+        ]
+      },
+      "airports": [
+        {
+          "departure": [
+            {
+              "airport": {
+                "id": "SFO",
+                "name": "Sample text 10715"
+              },
+              "city": "Sample text 2007",
+              "country": "United States",
+              "country_code": "US",
+              "image": "https://media.example.com/10754",
+              "thumbnail": "https://media.example.com/10755"
+            }
+          ],
+          "arrival": [
+            {
+              "airport": {
+                "id": "JFK",
+                "name": "Sample text 10716"
+              },
+              "city": "Sample text 2016",
+              "country": "United States",
+              "country_code": "US",
+              "image": "https://media.example.com/10756",
+              "thumbnail": "https://media.example.com/10757"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

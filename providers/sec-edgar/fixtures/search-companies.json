@@ -1,0 +1,127 @@
+{
+  "operation": "GET efts.sec.gov/LATEST/search-index",
+  "recorded_at": "2026-11-12T04:24:04.979Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "keysTyped": "apple"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://efts.sec.gov/LATEST/search-index?keysTyped=apple"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "took": 4,
+      "timed_out": false,
+      "_shards": {
+        "total": 1,
+        "successful": 1,
+        "skipped": 0,
+        "failed": 0
+      },
+      "hits": {
+        "total": {
+          "value": 230,
+          "relation": "Sample text 6435"
+        },
+        "max_score": 30.13419,
+        "hits": [
+          {
+            "_index": "Sample text 10440",
+            "_id": "320193",
+            "_score": 30.13419,
+            "_source": {
+              "entity": "Sample text 10441",
+              "entity_words": "Sample text 10441",
+              "tickers": "AAPL",
+              "rank": 40256958
+            }
+          },
+          {
+            "_index": "Sample text 10440",
+            "_id": "1418121",
+            "_score": 24.830162,
+            "_source": {
+              "entity": "Sample text 10442",
+              "entity_words": "Sample text 10442",
+              "tickers": "APLE",
+              "rank": 64517079
+            }
+          },
+          {
+            "_index": "Sample text 10440",
+            "_id": "1215379",
+            "_score": 21.685352,
+            "_source": {
+              "entity": "Sample text 10443",
+              "entity_words": "Sample text 10443",
+              "rank": 180
+            }
+          }
+        ]
+      },
+      "query": {
+        "query": {
+          "bool": {
+            "should": [
+              {
+                "match": {
+                  "entity": {
+                    "query": "Sample text 1173",
+                    "operator": "Sample text 10438"
+                  }
+                }
+              },
+              {
+                "match": {
+                  "tickers": {
+                    "query": "Sample text 1173",
+                    "operator": "Sample text 10438",
+                    "boost": 100
+                  }
+                }
+              },
+              {
+                "exists": {
+                  "field": "Sample text 10439",
+                  "boost": 10
+                }
+              }
+            ],
+            "must": [
+              {
+                "bool": {
+                  "should": [
+                    {
+                      "match": {
+                        "entity": {
+                          "query": "Sample text 1173",
+                          "operator": "Sample text 10438"
+                        }
+                      }
+                    },
+                    {
+                      "match": {
+                        "_id": {
+                          "query": "Sample text 1173"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "from": 0,
+        "size": 10
+      }
+    }
+  }
+}

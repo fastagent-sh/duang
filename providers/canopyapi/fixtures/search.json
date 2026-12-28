@@ -1,0 +1,109 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/search",
+  "recorded_at": "2026-12-03T07:18:31.252Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "searchTerm": "wireless earbuds",
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/search?searchTerm=wireless+earbuds&domain=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "data": {
+        "amazonProductSearchResults": {
+          "availableRefinements": [
+            {
+              "name": "Sample text 573",
+              "options": [
+                {
+                  "name": "Sample text 574"
+                }
+              ]
+            },
+            {
+              "name": "Sample text 575",
+              "options": [
+                {
+                  "name": "Sample text 576"
+                }
+              ]
+            },
+            {
+              "name": "Sample text 577",
+              "options": [
+                {
+                  "name": "Sample text 578"
+                }
+              ]
+            }
+          ],
+          "productResults": {
+            "results": [
+              {
+                "title": "Sample text 275",
+                "url": "https://www.amazon.com/sample0000000000000000000000000000000000000000000258/dp/sample0273/sample0579",
+                "asin": "B0HJBQVNXQ",
+                "price": null,
+                "mainImageUrl": "https://media.example.com/279.jpg",
+                "rating": 4.5,
+                "ratingsTotal": 817,
+                "isPrime": false,
+                "sponsored": false,
+                "coupon": null
+              },
+              {
+                "title": "Sample text 270",
+                "url": "https://www.amazon.com/sample000000000000000000000000267/dp/sample0268/sample0580",
+                "asin": "B0BQPNMXQV",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 29.95,
+                  "currency": "USD",
+                  "display": "$29.95"
+                },
+                "mainImageUrl": "https://media.example.com/272.jpg",
+                "rating": 4.2,
+                "ratingsTotal": 42016,
+                "isPrime": false,
+                "sponsored": false,
+                "coupon": null
+              },
+              {
+                "title": "Sample text 581",
+                "url": "https://www.amazon.com/sample0000000000000000000000000000000000000000000000582/dp/sample0583/sample0274",
+                "asin": "B0FQFB8FMG",
+                "price": {
+                  "symbol": "Sample text 469",
+                  "value": 189,
+                  "currency": "USD",
+                  "display": "$189.00"
+                },
+                "mainImageUrl": "https://media.example.com/584.jpg",
+                "rating": 4.4,
+                "ratingsTotal": 18650,
+                "isPrime": false,
+                "sponsored": false,
+                "coupon": null
+              }
+            ],
+            "pageInfo": {
+              "currentPage": 1,
+              "totalPages": 20,
+              "hasNextPage": true,
+              "hasPrevPage": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "operation": "GET api.g.alchemy.com/prices/v1/tokens/by-symbol",
+  "recorded_at": "2026-11-12T11:48:26.543Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbols": ["ETH"]
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.g.alchemy.com/prices/v1/tokens/by-symbol?symbols=ETH"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": "Must be authenticated!"
+  }
+}

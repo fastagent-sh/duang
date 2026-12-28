@@ -1,0 +1,46 @@
+{
+  "operation": "GET coins.llama.fi/chart/{coins}",
+  "recorded_at": "2026-11-11T10:19:30.613Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "coins": "coingecko:ethereum"
+    },
+    "query": {
+      "span": 3,
+      "period": "1d"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://coins.llama.fi/chart/coingecko%3Aethereum?span=3&period=1d"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "coins": {
+        "coingecko:ethereum": {
+          "symbol": "ETH",
+          "confidence": 0.99,
+          "prices": [
+            {
+              "timestamp": 1794219530,
+              "price": 2100.4176881214717
+            },
+            {
+              "timestamp": 1794305913,
+              "price": 2094.2229204000005
+            },
+            {
+              "timestamp": 1794392303,
+              "price": 2054.04
+            }
+          ]
+        }
+      }
+    }
+  }
+}

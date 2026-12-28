@@ -1,0 +1,9 @@
+language js
+
+// A state is said by StatusBadge, which gives each tone its meaning, and not by a Badge that has
+// taken a tone's variant.
+
+`<Badge $props>$children</Badge>` as $badge where {
+  $props <: contains r".*variant=.(?:destructive|success|warning|info).*",
+  register_diagnostic(span=$badge, message="A state is said by StatusBadge (@duang-ai/ui/blocks/status-badge), which gives each tone its meaning.", severity="error")
+}

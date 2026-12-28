@@ -1,0 +1,147 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_images",
+  "recorded_at": "2026-11-09T01:21:07.684Z",
+  "cut_from": {
+    "suggested_searches": 33,
+    "images_results": 100,
+    "related_searches": 12
+  },
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_images&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11e3fd12e2ed0dcc704da",
+        "status": "Success",
+        "json_endpoint": "https://example.com/11067",
+        "markdown_endpoint": "https://example.com/11068",
+        "created_at": "Sample text 11069",
+        "processed_at": "Sample text 11069",
+        "google_images_url": "https://www.google.com/search?q=sample1570",
+        "raw_html_file": "https://example.com/11070",
+        "total_time_taken": 1.18
+      },
+      "search_parameters": {
+        "engine": "Sample text 10984",
+        "q": "Sample text 1568",
+        "google_domain": "Sample text 1430",
+        "hl": "Sample text 4177",
+        "gl": "Sample text 256",
+        "device": "Sample text 1050"
+      },
+      "search_information": {
+        "image_results_state": "Results for exact spelling"
+      },
+      "suggested_searches": [
+        {
+          "name": "Sample text 10365",
+          "link": "https://www.google.com/search?q=sample11029",
+          "uds": "Sample text 11030",
+          "q": "Sample text 11031",
+          "serpapi_link": "https://example.com/11071",
+          "thumbnail": "https://media.example.com/11072.jpg"
+        },
+        {
+          "name": "Sample text 11034",
+          "link": "https://www.google.com/search?q=sample0000011035",
+          "uds": "Sample text 11036",
+          "q": "Sample text 11037",
+          "serpapi_link": "https://example.com/11073",
+          "thumbnail": "https://media.example.com/11074.jpg"
+        },
+        {
+          "name": "Sample text 11040",
+          "link": "https://www.google.com/search?q=sample11041",
+          "uds": "Sample text 11042",
+          "q": "Sample text 5152",
+          "serpapi_link": "https://example.com/11075",
+          "thumbnail": "https://media.example.com/11076.jpg"
+        }
+      ],
+      "images_results": [
+        {
+          "position": 1,
+          "thumbnail": "https://media.example.com/11077",
+          "related_content_id": "Y0hoQW1Kcnc4RXRiV01cIixcIlU2b0pNbkYtZWVWVEFN",
+          "serpapi_related_content_link": "https://example.com/11078",
+          "source": "Sample text 11079",
+          "source_logo": "https://media.example.com/11080.png",
+          "title": "Sample text 11081",
+          "link": "https://en.wikipedia.org/wiki/sample8903",
+          "original": "https://media.example.com/11082.jpg",
+          "original_height": 2000,
+          "original_width": 3200,
+          "is_product": false
+        },
+        {
+          "position": 2,
+          "thumbnail": "https://media.example.com/11083",
+          "related_content_id": "aDNGRUpTRTFhV09LQU1cIixcIjkwajVJVFE3WllSZTFN",
+          "serpapi_related_content_link": "https://example.com/11084",
+          "source": "Sample text 11085",
+          "source_logo": "https://media.example.com/11086.png",
+          "title": "Sample text 11087",
+          "link": "https://example.com/11088",
+          "tag": "Sample text 11089",
+          "original": "https://media.example.com/11090.jpg",
+          "original_height": 1125,
+          "original_width": 1500,
+          "is_product": false
+        },
+        {
+          "position": 3,
+          "thumbnail": "https://media.example.com/11091",
+          "related_content_id": "WlFyUm1LYjV2ZC11dE1cIixcImxRS21vbTlOdklMaGJN",
+          "serpapi_related_content_link": "https://example.com/11092",
+          "source": "Sample text 11093",
+          "source_logo": "https://media.example.com/11094.jpg",
+          "title": "Sample text 11095",
+          "link": "https://example.com/11096",
+          "tag": "Sample text 11089",
+          "original": "https://media.example.com/11097.jpg",
+          "original_height": 960,
+          "original_width": 1280,
+          "is_product": false
+        }
+      ],
+      "related_searches": [
+        {
+          "link": "https://www.google.com/search?q=sample00011098",
+          "serpapi_link": "https://example.com/11099",
+          "query": "Sample text 11100",
+          "highlighted_words": ["Sample text 11101"],
+          "thumbnail": "https://media.example.com/11102.jpg"
+        },
+        {
+          "link": "https://www.google.com/search?q=sample000011103",
+          "serpapi_link": "https://example.com/11104",
+          "query": "Sample text 11105",
+          "highlighted_words": ["Sample text 11106"],
+          "thumbnail": "https://media.example.com/11107.jpg"
+        },
+        {
+          "link": "https://www.google.com/search?q=sample0011108",
+          "serpapi_link": "https://example.com/11109",
+          "query": "Sample text 11110",
+          "highlighted_words": ["Sample text 11111"],
+          "thumbnail": "https://media.example.com/11112.jpg"
+        }
+      ],
+      "serpapi_pagination": {
+        "current": 0,
+        "next": "https://example.com/11113"
+      }
+    }
+  }
+}

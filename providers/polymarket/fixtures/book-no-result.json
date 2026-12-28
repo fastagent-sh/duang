@@ -1,0 +1,23 @@
+{
+  "operation": "GET clob.polymarket.com/book",
+  "recorded_at": "2026-11-11T10:25:07.322Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "token_id": "123"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://clob.polymarket.com/book?token_id=123"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": "No orderbook exists for the requested token id"
+    }
+  }
+}

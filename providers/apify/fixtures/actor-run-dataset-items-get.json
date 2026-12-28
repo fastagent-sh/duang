@@ -1,0 +1,25 @@
+{
+  "operation": "GET api.apify.com/v2/actor-runs/{runId}/dataset/items",
+  "recorded_at": "2026-11-17T01:56:42.193Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "runId": "guyhZeljObjG7XSC9"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.apify.com/v2/actor-runs/guyhZeljObjG7XSC9/dataset/items"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "message": "Sample text 27"
+      }
+    ]
+  }
+}

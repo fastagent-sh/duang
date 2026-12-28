@@ -1,0 +1,21 @@
+{
+  "operation": "GET api.llama.fi/tvl/{protocol}",
+  "recorded_at": "2026-11-11T10:19:27.749Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "protocol": "aave"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.llama.fi/tvl/aave"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": 16205648545.663147
+  }
+}

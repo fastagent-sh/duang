@@ -1,0 +1,937 @@
+{
+  "operation": "GET api.opensanctions.org/search/default",
+  "recorded_at": "2026-12-08T05:21:34.982Z",
+  "input": {
+    "query": {
+      "q": "Wagner Group",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.opensanctions.org/search/default?q=Wagner+Group&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "limit": 3,
+      "offset": 0,
+      "total": {
+        "value": 48,
+        "relation": "Sample text 6435"
+      },
+      "results": [
+        {
+          "id": "Q36597284",
+          "caption": "Sample text 6436",
+          "schema": "Sample text 6437",
+          "properties": {
+            "alias": [
+              "Sample text 6438",
+              "Sample text 6439",
+              "Sample text 6440",
+              "Sample text 6441",
+              "Sample text 6442",
+              "Sample text 6443",
+              "Sample text 6444",
+              "Sample text 6445",
+              "Sample text 6446",
+              "Sample text 6447",
+              "Sample text 6448",
+              "Sample text 6449",
+              "Sample text 6450",
+              "Sample text 6451",
+              "Sample text 6452",
+              "Sample text 6453",
+              "Sample text 6454",
+              "Sample text 6455",
+              "Sample text 6456",
+              "Sample text 6457",
+              "Sample text 6458",
+              "Sample text 6459",
+              "Sample text 6460",
+              "Sample text 6461",
+              "Sample text 6462",
+              "Sample text 6463",
+              "Sample text 6464",
+              "Sample text 6465",
+              "Sample text 6466",
+              "Sample text 6467",
+              "Sample text 6436",
+              "Sample text 6468",
+              "Sample text 6469",
+              "Sample text 6470",
+              "Sample text 6471",
+              "Sample text 6472",
+              "Sample text 6473",
+              "Sample text 6474",
+              "Sample text 6475",
+              "Sample text 6476",
+              "Sample text 6477",
+              "Sample text 6478",
+              "Sample text 6479",
+              "Sample text 6480",
+              "Sample text 6481",
+              "Sample text 6482",
+              "Sample text 6483",
+              "Sample text 6484",
+              "Sample text 6485",
+              "Sample text 6486",
+              "Sample text 6487",
+              "Sample text 6488",
+              "Sample text 6489",
+              "Sample text 6490",
+              "Sample text 6491",
+              "Sample text 6492",
+              "Sample text 6493",
+              "Sample text 6494",
+              "Sample text 6495",
+              "Sample text 6496"
+            ],
+            "name": [
+              "Sample text 6440",
+              "Sample text 6438",
+              "Sample text 6439",
+              "Sample text 6497",
+              "Sample text 6441",
+              "Sample text 6443",
+              "Sample text 6444",
+              "Sample text 6445",
+              "Sample text 6447",
+              "Sample text 6448",
+              "Sample text 6449",
+              "Sample text 6498",
+              "Sample text 6451",
+              "Sample text 6499",
+              "Sample text 6455",
+              "Sample text 6454",
+              "Sample text 6453",
+              "Sample text 6456",
+              "Sample text 6458",
+              "Sample text 6459",
+              "Sample text 6460",
+              "Sample text 6461",
+              "Sample text 6500",
+              "Sample text 6462",
+              "Sample text 6463",
+              "Sample text 6501",
+              "Sample text 6464",
+              "Sample text 6466",
+              "Sample text 6502",
+              "Sample text 6465",
+              "Sample text 6467",
+              "Sample text 6503",
+              "Sample text 6436",
+              "Sample text 6504",
+              "Sample text 6505",
+              "Sample text 6468",
+              "Sample text 6506",
+              "Sample text 6469",
+              "Sample text 6507",
+              "Sample text 6508",
+              "Sample text 6471",
+              "Sample text 6478",
+              "Sample text 6476",
+              "Sample text 6479",
+              "Sample text 6480",
+              "Sample text 6481",
+              "Sample text 6482",
+              "Sample text 6483",
+              "Sample text 6484",
+              "Sample text 6485",
+              "Sample text 6487",
+              "Sample text 6509",
+              "Sample text 6488",
+              "Sample text 6510",
+              "Sample text 6491",
+              "Sample text 6511",
+              "Sample text 6493",
+              "Sample text 6512",
+              "Sample text 6495",
+              "Sample text 6513"
+            ],
+            "address": [
+              "Sample text 6514",
+              "Sample text 6515",
+              "Sample text 6516",
+              "Sample text 6517",
+              "Sample text 6518"
+            ],
+            "topics": [
+              "Sample text 6519",
+              "Sample text 6520",
+              "Sample text 6521",
+              "Sample text 6522",
+              "Sample text 6523",
+              "Sample text 6524"
+            ],
+            "sourceUrl": [
+              "https://example.com/6525",
+              "https://example.com/6526",
+              "https://example.com/6527",
+              "https://example.com/6528",
+              "https://media.example.com/6529.pdf",
+              "https://example.com/6530",
+              "https://example.com/6531",
+              "https://example.com/6532",
+              "https://example.com/6533",
+              "https://example.com/6534",
+              "https://example.com/6535",
+              "https://example.com/6536",
+              "https://example.com/6537",
+              "https://example.com/6538",
+              "https://example.com/6539",
+              "https://example.com/6540",
+              "https://example.com/6541",
+              "https://example.com/6542"
+            ],
+            "country": ["ru"],
+            "description": ["Sample text 6543"],
+            "programId": [
+              "US-BIS-EL",
+              "AU-UKRAINE",
+              "EU-HR",
+              "EU-UKR",
+              "UA-SA1644",
+              "GB-RUS",
+              "CA-SEMA",
+              "SECO-UKRAINE",
+              "NZ-RSA2022",
+              "US-UKRRUS-REL",
+              "GB-LBY"
+            ],
+            "notes": [
+              "Sample text 6544",
+              "Sample text 6545",
+              "Sample text 6443",
+              "Sample text 6546",
+              "Sample text 6547",
+              "Sample text 6548",
+              "Sample text 6549",
+              "Sample text 6550",
+              "Sample text 6551",
+              "Sample text 6552",
+              "Sample text 6553",
+              "Sample text 6554",
+              "Sample text 6555"
+            ],
+            "modifiedAt": ["2024-12-04"],
+            "innCode": ["7810057664"],
+            "jurisdiction": ["Sample text 6556"],
+            "uniqueEntityId": ["UARBDNN57QM4"],
+            "createdAt": ["2018-06-29"],
+            "dissolutionDate": ["2018-12-27"],
+            "okvedCode": ["87", "88", "85.42"],
+            "ogrnCode": ["1067847932130"],
+            "legalForm": ["Sample text 6557"],
+            "incorporationDate": ["2006-04-10"],
+            "kppCode": ["781001001"],
+            "wikidataId": ["Q36597284"]
+          },
+          "datasets": [
+            "Sample text 6558",
+            "Sample text 6559",
+            "Sample text 6560",
+            "Sample text 6561",
+            "Sample text 6562",
+            "Sample text 6563",
+            "Sample text 6564",
+            "Sample text 6565",
+            "Sample text 6566",
+            "Sample text 6567",
+            "Sample text 6568",
+            "Sample text 6569",
+            "Sample text 6570",
+            "Sample text 6571",
+            "Sample text 6572",
+            "Sample text 6573",
+            "Sample text 6574",
+            "Sample text 6575",
+            "Sample text 6576",
+            "Sample text 6577",
+            "Sample text 6578",
+            "Sample text 6579",
+            "Sample text 6580",
+            "Sample text 6581"
+          ],
+          "referents": [
+            "Sample text 6582",
+            "Sample text 6583",
+            "Sample text 6584",
+            "Sample text 6585",
+            "Sample text 6586",
+            "Sample text 6587",
+            "Sample text 6588",
+            "Sample text 6589",
+            "Sample text 6590",
+            "Sample text 6591",
+            "Sample text 6592",
+            "Sample text 6593",
+            "Sample text 6594",
+            "Sample text 6595",
+            "Sample text 6596",
+            "Sample text 6597",
+            "Sample text 6598",
+            "Sample text 6599",
+            "Sample text 6600",
+            "Sample text 6601",
+            "Sample text 6602",
+            "Sample text 6603",
+            "Sample text 6604",
+            "Sample text 6605",
+            "Sample text 6606",
+            "Sample text 6607",
+            "Sample text 6608",
+            "Sample text 6609",
+            "Sample text 6610",
+            "Sample text 6611",
+            "Sample text 6612",
+            "Sample text 6613",
+            "Sample text 6614",
+            "Sample text 6615",
+            "Sample text 6616",
+            "Sample text 6617",
+            "Sample text 6618",
+            "Sample text 6619",
+            "Sample text 6620",
+            "Sample text 6621",
+            "Sample text 6622",
+            "Sample text 6623",
+            "Sample text 6624",
+            "Sample text 6625"
+          ],
+          "target": true,
+          "first_seen": "2022-05-18T00:39:02",
+          "last_seen": "2026-12-04T12:53:06",
+          "last_change": "2026-12-04T10:02:13"
+        },
+        {
+          "id": "NK-Z9oNBzxf4NzcB6GKXwgPUL",
+          "caption": "Sample text 6626",
+          "schema": "Sample text 6437",
+          "properties": {
+            "notes": [
+              "Sample text 6627",
+              "Sample text 6628",
+              "Sample text 6629",
+              "Sample text 6630",
+              "Sample text 6631",
+              "Sample text 6632",
+              "Sample text 6633",
+              "Sample text 6634",
+              "Sample text 6635",
+              "Sample text 6636",
+              "Sample text 6637"
+            ],
+            "name": [
+              "Sample text 6638",
+              "Sample text 6639",
+              "Sample text 6640",
+              "Sample text 6641",
+              "Sample text 6642",
+              "Sample text 6643",
+              "Sample text 6644",
+              "Sample text 6645",
+              "Sample text 6646",
+              "Sample text 6647",
+              "Sample text 6648",
+              "Sample text 6649",
+              "Sample text 6650",
+              "Sample text 6651",
+              "Sample text 6652",
+              "Sample text 6653",
+              "Sample text 6654",
+              "Sample text 6655",
+              "Sample text 6656",
+              "Sample text 6657",
+              "Sample text 6658",
+              "Sample text 6659",
+              "Sample text 6660",
+              "Sample text 6661",
+              "Sample text 6626",
+              "Sample text 6662",
+              "Sample text 6663",
+              "Sample text 6664",
+              "Sample text 6665"
+            ],
+            "legalForm": [
+              "Sample text 6666",
+              "Sample text 6667",
+              "Sample text 6668"
+            ],
+            "country": ["ru"],
+            "okvedCode": [
+              "63.99",
+              "72.11",
+              "71.12",
+              "62.01",
+              "70.22",
+              "77.39",
+              "63.11",
+              "63.91",
+              "62.03",
+              "77.34",
+              "58.29",
+              "74.20",
+              "72.20",
+              "62.09",
+              "58.14",
+              "58.13",
+              "58.12",
+              "72.19",
+              "71.20",
+              "58.19",
+              "58.11",
+              "62.02",
+              "58.21",
+              "68.20",
+              "63.12",
+              "77.35"
+            ],
+            "jurisdiction": ["Sample text 6556"],
+            "incorporationDate": ["2022-12-27"],
+            "sourceUrl": [
+              "https://example.com/6669",
+              "https://example.com/6670",
+              "https://example.com/6537",
+              "https://example.com/6534",
+              "https://example.com/6671",
+              "https://example.com/6672"
+            ],
+            "status": ["Inactive"],
+            "address": [
+              "Sample text 6673",
+              "Sample text 6674",
+              "Sample text 6675",
+              "Sample text 6676",
+              "Sample text 6677",
+              "Sample text 6678",
+              "Sample text 6679",
+              "Sample text 6680",
+              "Sample text 6681",
+              "Sample text 6682",
+              "Sample text 6683",
+              "Sample text 6684",
+              "Sample text 6685",
+              "Sample text 6686",
+              "Sample text 6687",
+              "Sample text 6688",
+              "Sample text 6689",
+              "Sample text 6690"
+            ],
+            "permId": ["5086622555"],
+            "topics": [
+              "Sample text 6524",
+              "Sample text 6522",
+              "Sample text 6519"
+            ],
+            "alias": [
+              "Sample text 6638",
+              "Sample text 6691",
+              "Sample text 6640",
+              "Sample text 6641",
+              "Sample text 6643",
+              "Sample text 6644",
+              "Sample text 6645",
+              "Sample text 6649",
+              "Sample text 6647",
+              "Sample text 6648",
+              "Sample text 6692",
+              "Sample text 6651",
+              "Sample text 6650",
+              "Sample text 6652",
+              "Sample text 6693",
+              "Sample text 6657",
+              "Sample text 6661",
+              "Sample text 6663",
+              "Sample text 6664",
+              "Sample text 6665"
+            ],
+            "ogrnCode": ["1227800167242"],
+            "programId": ["SECO-UKRAINE", "UA-SA1644", "US-RUSHAR", "EU-UKR"],
+            "innCode": ["7811783517"],
+            "email": ["jane.doe@example.com"],
+            "kppCode": ["781101001"],
+            "dissolutionDate": ["2024-10-25"],
+            "website": ["https://example.com/6694"],
+            "registrationNumber": ["1227800167242"],
+            "modifiedAt": ["2024-03-14"],
+            "addressEntity": ["Sample text 6695", "Sample text 6696"],
+            "taxNumber": ["7811783517"],
+            "uniqueEntityId": ["CS33ZT4DMDT3", "CS8FCQUDV4C9", "UKX9N1CUZBT3"],
+            "createdAt": ["2024-02-23"]
+          },
+          "datasets": [
+            "Sample text 6563",
+            "Sample text 6577",
+            "Sample text 6559",
+            "Sample text 6564",
+            "Sample text 6578",
+            "Sample text 6579",
+            "Sample text 6571",
+            "Sample text 6572",
+            "Sample text 6566",
+            "Sample text 6560",
+            "Sample text 6580",
+            "Sample text 6573",
+            "Sample text 6697",
+            "Sample text 6581"
+          ],
+          "referents": [
+            "Sample text 6698",
+            "Sample text 6699",
+            "Sample text 6700",
+            "Sample text 6701",
+            "Sample text 6702",
+            "Sample text 6703",
+            "Sample text 6704",
+            "Sample text 6705",
+            "Sample text 6706",
+            "Sample text 6707",
+            "Sample text 6708",
+            "Sample text 6709",
+            "Sample text 6710",
+            "Sample text 6711",
+            "Sample text 6712"
+          ],
+          "target": true,
+          "first_seen": "2023-04-20T10:50:14",
+          "last_seen": "2026-12-02T06:53:05",
+          "last_change": "2026-11-16T09:16:08"
+        },
+        {
+          "id": "Q126361127",
+          "caption": "Sample text 6713",
+          "schema": "Sample text 6714",
+          "properties": {
+            "topics": ["Sample text 6715", "Sample text 6716"],
+            "wikidataId": ["Q126361127"],
+            "country": ["ru"],
+            "name": ["Sample text 6713"]
+          },
+          "datasets": ["Sample text 6717", "Sample text 6718"],
+          "referents": [],
+          "target": false,
+          "first_seen": "2024-09-27T12:48:03",
+          "last_seen": "2026-12-01T13:43:18",
+          "last_change": "2026-01-15T03:48:43"
+        }
+      ],
+      "facets": {
+        "topics": {
+          "label": "Sample text 6719",
+          "values": [
+            {
+              "name": "Sample text 6519",
+              "label": "Sample text 6720",
+              "count": 42
+            },
+            {
+              "name": "Sample text 6522",
+              "label": "Sample text 6721",
+              "count": 26
+            },
+            {
+              "name": "Sample text 6521",
+              "label": "Sample text 6546",
+              "count": 19
+            },
+            {
+              "name": "Sample text 6722",
+              "label": "Sample text 6723",
+              "count": 12
+            },
+            {
+              "name": "Sample text 6520",
+              "label": "Sample text 6724",
+              "count": 9
+            },
+            {
+              "name": "Sample text 6524",
+              "label": "Sample text 6725",
+              "count": 7
+            },
+            {
+              "name": "Sample text 6726",
+              "label": "Sample text 6727",
+              "count": 4
+            },
+            {
+              "name": "Sample text 6728",
+              "label": "PEP",
+              "count": 3
+            },
+            {
+              "name": "Sample text 6729",
+              "label": "Sample text 2029",
+              "count": 2
+            },
+            {
+              "name": "Sample text 6730",
+              "label": "Sample text 6731",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6523",
+              "label": "Sample text 6732",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6715",
+              "label": "Sample text 6733",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6716",
+              "label": "Sample text 6734",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6735",
+              "label": "Sample text 6736",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6737",
+              "label": "Sample text 6738",
+              "count": 1
+            }
+          ]
+        },
+        "datasets": {
+          "label": "Sample text 6739",
+          "values": [
+            {
+              "name": "Sample text 6566",
+              "label": "Sample text 6740",
+              "count": 38
+            },
+            {
+              "name": "Sample text 6571",
+              "label": "Sample text 6741",
+              "count": 35
+            },
+            {
+              "name": "Sample text 6580",
+              "label": "Sample text 6742",
+              "count": 35
+            },
+            {
+              "name": "Sample text 6573",
+              "label": "Sample text 6743",
+              "count": 35
+            },
+            {
+              "name": "Sample text 6572",
+              "label": "Sample text 6744",
+              "count": 35
+            },
+            {
+              "name": "Sample text 6577",
+              "label": "Sample text 6745",
+              "count": 35
+            },
+            {
+              "name": "Sample text 6563",
+              "label": "Sample text 6746",
+              "count": 34
+            },
+            {
+              "name": "Sample text 6579",
+              "label": "Sample text 6747",
+              "count": 26
+            },
+            {
+              "name": "Sample text 6581",
+              "label": "Sample text 6748",
+              "count": 26
+            },
+            {
+              "name": "Sample text 6578",
+              "label": "Sample text 6749",
+              "count": 26
+            },
+            {
+              "name": "Sample text 6567",
+              "label": "Sample text 6750",
+              "count": 24
+            },
+            {
+              "name": "Sample text 6559",
+              "label": "Sample text 6751",
+              "count": 23
+            },
+            {
+              "name": "Sample text 6752",
+              "label": "Sample text 6753",
+              "count": 22
+            },
+            {
+              "name": "Sample text 6560",
+              "label": "Sample text 6754",
+              "count": 20
+            },
+            {
+              "name": "Sample text 6568",
+              "label": "Sample text 6755",
+              "count": 19
+            },
+            {
+              "name": "Sample text 6756",
+              "label": "Sample text 6757",
+              "count": 19
+            },
+            {
+              "name": "Sample text 6558",
+              "label": "Sample text 6758",
+              "count": 16
+            },
+            {
+              "name": "Sample text 6565",
+              "label": "Sample text 6759",
+              "count": 13
+            },
+            {
+              "name": "Sample text 6760",
+              "label": "Sample text 6761",
+              "count": 12
+            },
+            {
+              "name": "Sample text 6570",
+              "label": "Sample text 6762",
+              "count": 10
+            },
+            {
+              "name": "Sample text 6574",
+              "label": "Sample text 6763",
+              "count": 10
+            },
+            {
+              "name": "Sample text 6576",
+              "label": "Sample text 6764",
+              "count": 9
+            },
+            {
+              "name": "Sample text 6697",
+              "label": "Sample text 6765",
+              "count": 8
+            },
+            {
+              "name": "Sample text 6564",
+              "label": "Sample text 6766",
+              "count": 7
+            },
+            {
+              "name": "Sample text 6569",
+              "label": "Sample text 6767",
+              "count": 5
+            },
+            {
+              "name": "Sample text 6561",
+              "label": "Sample text 6768",
+              "count": 5
+            },
+            {
+              "name": "Sample text 6769",
+              "label": "Sample text 6770",
+              "count": 4
+            },
+            {
+              "name": "Sample text 6718",
+              "label": "Sample text 6771",
+              "count": 3
+            },
+            {
+              "name": "Sample text 6717",
+              "label": "Sample text 6772",
+              "count": 3
+            },
+            {
+              "name": "Sample text 6773",
+              "label": "Sample text 6774",
+              "count": 2
+            },
+            {
+              "name": "Sample text 6775",
+              "label": "Sample text 6776",
+              "count": 2
+            },
+            {
+              "name": "Sample text 6777",
+              "label": "Sample text 6778",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6779",
+              "label": "Sample text 6780",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6562",
+              "label": "Sample text 6781",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6782",
+              "label": "Sample text 6783",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6784",
+              "label": "Sample text 6785",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6786",
+              "label": "Sample text 6787",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6575",
+              "label": "Sample text 6788",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6789",
+              "label": "Sample text 6790",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6791",
+              "label": "Sample text 6792",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6793",
+              "label": "Sample text 6794",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6795",
+              "label": "Sample text 6796",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6797",
+              "label": "Sample text 6798",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6799",
+              "label": "Sample text 6800",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6801",
+              "label": "Sample text 6802",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6803",
+              "label": "Sample text 6804",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6805",
+              "label": "Sample text 6806",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6807",
+              "label": "Sample text 6808",
+              "count": 1
+            }
+          ]
+        },
+        "countries": {
+          "label": "Sample text 6809",
+          "values": [
+            {
+              "name": "Sample text 6556",
+              "label": "Sample text 6810",
+              "count": 34
+            },
+            {
+              "name": "Sample text 6811",
+              "label": "Sample text 6812",
+              "count": 7
+            },
+            {
+              "name": "Sample text 6813",
+              "label": "Sample text 6814",
+              "count": 4
+            },
+            {
+              "name": "Sample text 6815",
+              "label": "Sample text 6816",
+              "count": 3
+            },
+            {
+              "name": "Sample text 6817",
+              "label": "Sample text 6818",
+              "count": 2
+            },
+            {
+              "name": "Sample text 6819",
+              "label": "Sample text 6820",
+              "count": 2
+            },
+            {
+              "name": "Sample text 6821",
+              "label": "Sample text 6822",
+              "count": 2
+            },
+            {
+              "name": "Sample text 6823",
+              "label": "Sample text 6824",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6825",
+              "label": "Sample text 6826",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6827",
+              "label": "Sample text 6828",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6829",
+              "label": "Sample text 6830",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6831",
+              "label": "Sample text 6832",
+              "count": 1
+            },
+            {
+              "name": "no",
+              "label": "Sample text 6833",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6834",
+              "label": "Sample text 6835",
+              "count": 1
+            },
+            {
+              "name": "Sample text 256",
+              "label": "Sample text 180",
+              "count": 1
+            },
+            {
+              "name": "Sample text 6836",
+              "label": "Sample text 6837",
+              "count": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

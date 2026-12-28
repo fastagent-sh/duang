@@ -1,0 +1,75 @@
+{
+  "operation": "POST api.octen.ai/pulse-search",
+  "recorded_at": "2026-11-19T12:21:44.375Z",
+  "input": {
+    "body": {
+      "query": "cloudflare workers",
+      "mode": "standard",
+      "count": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.octen.ai/pulse-search",
+    "body": {
+      "query": "cloudflare workers",
+      "mode": "standard",
+      "count": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_id": "20261119122144438I84CFGSX8L",
+      "code": 0,
+      "msg": "success",
+      "data": {
+        "query": "Sample text 5787",
+        "results": [
+          {
+            "title": "Sample text 760",
+            "url": "https://example.com/6197",
+            "highlight": "Sample text 6198",
+            "full_content": "",
+            "authors": "",
+            "time_published": "",
+            "time_last_crawled": "2026-11-19T12:19:49Z",
+            "favicon": "https://example.com/6199"
+          },
+          {
+            "title": "Sample text 760",
+            "url": "https://example.com/6200",
+            "highlight": "Sample text 6201",
+            "full_content": "",
+            "authors": "",
+            "time_published": "",
+            "time_last_crawled": "2026-08-20T18:27:06Z",
+            "favicon": "https://example.com/6202"
+          },
+          {
+            "title": "Sample text 763",
+            "url": "https://example.com/764",
+            "highlight": "Sample text 6203",
+            "full_content": "",
+            "authors": "",
+            "time_published": "2026-10-08T00:00:00Z",
+            "time_last_crawled": "2026-11-18T20:47:34Z",
+            "favicon": "https://example.com/6204"
+          }
+        ]
+      },
+      "meta": {
+        "latency": 12,
+        "warning": "",
+        "usage": {
+          "num_search_queries": 1,
+          "full_content_extra_count": 0,
+          "billed_mode": "standard"
+        }
+      }
+    }
+  }
+}

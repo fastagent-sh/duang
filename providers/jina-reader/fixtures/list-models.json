@@ -1,0 +1,96 @@
+{
+  "operation": "GET api.jina.ai/v1/models",
+  "recorded_at": "2026-12-07T06:22:45.796Z",
+  "cut_from": {
+    "data": 30
+  },
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://api.jina.ai/v1/models"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": [
+        {
+          "id": "jina-ai/jina-ocr-v1",
+          "hugging_face_id": "jinaai/jina-ocr-v1",
+          "name": "Sample text 2227",
+          "created": 1788998400,
+          "input_modalities": ["Sample text 2225", "Sample text 2228"],
+          "output_modalities": ["Sample text 2225"],
+          "quantization": "",
+          "context_length": 32768,
+          "max_output_length": 8192,
+          "pricing": {
+            "prompt": "0.0000005",
+            "completion": "0.000002",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0",
+            "input_cache_write": "0"
+          },
+          "supported_sampling_parameters": [
+            "Sample text 2229",
+            "Sample text 2230",
+            "Sample text 2231",
+            "Sample text 2232",
+            "Sample text 2233",
+            "Sample text 2234",
+            "Sample text 2235",
+            "Sample text 2236",
+            "Sample text 2237",
+            "Sample text 2238"
+          ],
+          "supported_features": ["Sample text 2239", "Sample text 2240"]
+        },
+        {
+          "id": "jina-ai/jina-vlm",
+          "hugging_face_id": "jinaai/jina-vlm",
+          "name": "Sample text 2241",
+          "created": 1764806400,
+          "input_modalities": ["Sample text 2225", "Sample text 2228"],
+          "output_modalities": ["Sample text 2225"],
+          "quantization": "",
+          "context_length": 32768,
+          "max_output_length": 0,
+          "pricing": {
+            "prompt": "0.00000005",
+            "completion": "0",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0",
+            "input_cache_write": "0"
+          },
+          "supported_sampling_parameters": [],
+          "supported_features": []
+        },
+        {
+          "id": "jina-ai/jina-reranker-v3",
+          "hugging_face_id": "jinaai/jina-reranker-v3",
+          "name": "Sample text 2242",
+          "created": 1759276800,
+          "input_modalities": ["Sample text 2225"],
+          "output_modalities": ["Sample text 2225"],
+          "quantization": "",
+          "context_length": 134144,
+          "max_output_length": 256,
+          "pricing": {
+            "prompt": "0.00000005",
+            "completion": "0",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0",
+            "input_cache_write": "0"
+          },
+          "supported_sampling_parameters": [],
+          "supported_features": []
+        }
+      ]
+    }
+  }
+}

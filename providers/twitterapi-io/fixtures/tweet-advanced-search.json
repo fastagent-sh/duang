@@ -1,0 +1,546 @@
+{
+  "operation": "GET api.twitterapi.io/twitter/tweet/advanced_search",
+  "recorded_at": "2026-11-17T02:47:04.587Z",
+  "cut_from": {
+    "tweets": 20
+  },
+  "input": {
+    "query": {
+      "query": "cloudflare workers",
+      "queryType": "Latest"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.twitterapi.io/twitter/tweet/advanced_search?query=cloudflare+workers&queryType=Latest"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "tweets": [
+        {
+          "type": "tweet",
+          "id": "900000000005202",
+          "url": "https://x.com/sample00005203/status/900000000005202",
+          "twitterUrl": "https://twitter.com/sample00005203/status/900000000005202",
+          "text": "Sample text 5210",
+          "source": "",
+          "retweetCount": 0,
+          "replyCount": 0,
+          "likeCount": 0,
+          "quoteCount": 0,
+          "viewCount": 77,
+          "createdAt": "Tue Nov 17 01:46:31 +0000 2026",
+          "lang": "ja",
+          "bookmarkCount": 0,
+          "isReply": false,
+          "possiblySensitive": false,
+          "inReplyToId": null,
+          "conversationId": "900000000005202",
+          "displayTextRange": [0, 154],
+          "inReplyToUserId": null,
+          "inReplyToUsername": null,
+          "author": {
+            "type": "user",
+            "userName": "sample00005203",
+            "url": "https://example.com/16023",
+            "twitterUrl": "https://example.com/16024",
+            "id": "90000161",
+            "name": "Sample text 5205",
+            "isVerified": false,
+            "isBlueVerified": true,
+            "verifiedType": null,
+            "profilePicture": "https://media.example.com/5206.jpg",
+            "coverPicture": "https://example.com/16025",
+            "description": "",
+            "location": "",
+            "followers": 1103,
+            "following": 2631,
+            "status": "",
+            "canDm": true,
+            "canMediaTag": true,
+            "createdAt": "Sun Nov 08 12:13:50 +0000 2009",
+            "entities": {
+              "description": {
+                "urls": []
+              },
+              "url": {}
+            },
+            "fastFollowersCount": 0,
+            "favouritesCount": 286777,
+            "hasCustomTimelines": true,
+            "isTranslator": false,
+            "mediaCount": 23788,
+            "statusesCount": 571054,
+            "withheldInCountries": [],
+            "affiliatesHighlightedLabel": {},
+            "possiblySensitive": false,
+            "pinnedTweetIds": ["900000000016026"],
+            "profile_bio": {
+              "description": "Sample text 16027",
+              "entities": {
+                "description": {},
+                "url": {
+                  "urls": [
+                    {
+                      "display_url": "Sample text 10181",
+                      "expanded_url": "https://example.com/16028",
+                      "indices": [0, 23],
+                      "url": "https://example.com/16029"
+                    }
+                  ]
+                }
+              }
+            },
+            "isAutomated": false,
+            "automatedBy": null
+          },
+          "extendedEntities": {},
+          "card": null,
+          "place": {},
+          "entities": {
+            "hashtags": [],
+            "smarttags": [],
+            "symbols": [],
+            "urls": [],
+            "user_mentions": []
+          },
+          "quoted_tweet": null,
+          "retweeted_tweet": null,
+          "article": null
+        },
+        {
+          "type": "tweet",
+          "id": "900000000016030",
+          "url": "https://x.com/sample000016031/status/900000000016030",
+          "twitterUrl": "https://twitter.com/sample000016031/status/900000000016030",
+          "text": "Sample text 16032",
+          "source": "",
+          "retweetCount": 0,
+          "replyCount": 0,
+          "likeCount": 1,
+          "quoteCount": 0,
+          "viewCount": 33,
+          "createdAt": "Tue Nov 17 01:41:48 +0000 2026",
+          "lang": "zh",
+          "bookmarkCount": 0,
+          "isReply": false,
+          "possiblySensitive": false,
+          "inReplyToId": null,
+          "conversationId": "900000000016030",
+          "displayTextRange": [0, 166],
+          "inReplyToUserId": null,
+          "inReplyToUsername": null,
+          "author": {
+            "type": "user",
+            "userName": "sample000016031",
+            "url": "https://example.com/16033",
+            "twitterUrl": "https://example.com/16034",
+            "id": "9000000000000000425",
+            "name": "Sample text 16035",
+            "isVerified": false,
+            "isBlueVerified": true,
+            "verifiedType": null,
+            "profilePicture": "https://example.com/16036",
+            "coverPicture": "https://example.com/16037",
+            "description": "",
+            "location": "",
+            "followers": 880,
+            "following": 915,
+            "status": "",
+            "canDm": true,
+            "canMediaTag": true,
+            "createdAt": "Wed May 20 10:16:56 +0000 2026",
+            "entities": {
+              "description": {
+                "urls": []
+              },
+              "url": {}
+            },
+            "fastFollowersCount": 0,
+            "favouritesCount": 257,
+            "hasCustomTimelines": true,
+            "isTranslator": false,
+            "mediaCount": 30,
+            "statusesCount": 496,
+            "withheldInCountries": [],
+            "affiliatesHighlightedLabel": {},
+            "possiblySensitive": false,
+            "pinnedTweetIds": [],
+            "profile_bio": {
+              "description": "Sample text 16038",
+              "entities": {
+                "description": {}
+              }
+            },
+            "isAutomated": false,
+            "automatedBy": null
+          },
+          "extendedEntities": {
+            "media": [
+              {
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "display_url": "Sample text 16039",
+                "expanded_url": "https://x.com/sample000016031/status/900000000016030/sample8317/90005217",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": []
+                  },
+                  "medium": {
+                    "faces": []
+                  },
+                  "orig": {
+                    "faces": []
+                  },
+                  "small": {
+                    "faces": []
+                  }
+                },
+                "id_str": "2122505442555473920",
+                "indices": [167, 190],
+                "media_key": "Sample text 16040",
+                "media_results": {
+                  "result": {
+                    "media_key": "Sample text 16040"
+                  }
+                },
+                "media_url_https": "https://media.example.com/16041.jpg",
+                "original_info": {
+                  "focus_rects": [
+                    {
+                      "h": 768,
+                      "w": 1372,
+                      "x": 0,
+                      "y": 328
+                    },
+                    {
+                      "h": 1096,
+                      "w": 1096,
+                      "x": 0,
+                      "y": 0
+                    },
+                    {
+                      "h": 1096,
+                      "w": 961,
+                      "x": 0,
+                      "y": 0
+                    }
+                  ],
+                  "height": 1096,
+                  "width": 1372
+                },
+                "sizes": {
+                  "large": {
+                    "h": 1096,
+                    "resize": "Sample text 5220",
+                    "w": 1372
+                  },
+                  "medium": {
+                    "h": 959,
+                    "resize": "Sample text 5220",
+                    "w": 1200
+                  },
+                  "small": {
+                    "h": 543,
+                    "resize": "Sample text 5220",
+                    "w": 680
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "resize": "Sample text 5221",
+                    "w": 150
+                  }
+                },
+                "type": "photo",
+                "url": "https://t.co/sample16042"
+              }
+            ]
+          },
+          "card": null,
+          "place": {},
+          "entities": {
+            "hashtags": [],
+            "smarttags": [],
+            "symbols": [],
+            "timestamps": [],
+            "urls": [
+              {
+                "display_url": "Sample text 16043",
+                "expanded_url": "http://github.com/sample16044/sample16045",
+                "indices": [320, 343],
+                "url": "https://t.co/sample16046"
+              }
+            ],
+            "user_mentions": []
+          },
+          "quoted_tweet": null,
+          "retweeted_tweet": null,
+          "article": null
+        },
+        {
+          "type": "tweet",
+          "id": "900000000016047",
+          "url": "https://x.com/sample000016048/status/900000000016047",
+          "twitterUrl": "https://twitter.com/sample000016048/status/900000000016047",
+          "text": "Sample text 16049",
+          "source": "",
+          "retweetCount": 0,
+          "replyCount": 1,
+          "likeCount": 0,
+          "quoteCount": 0,
+          "viewCount": 21,
+          "createdAt": "Tue Nov 17 01:37:13 +0000 2026",
+          "lang": "ja",
+          "bookmarkCount": 0,
+          "isReply": false,
+          "possiblySensitive": false,
+          "inReplyToId": null,
+          "conversationId": "900000000016047",
+          "displayTextRange": [0, 143],
+          "inReplyToUserId": null,
+          "inReplyToUsername": null,
+          "author": {
+            "type": "user",
+            "userName": "sample000016048",
+            "url": "https://example.com/16050",
+            "twitterUrl": "https://example.com/16051",
+            "id": "9000000000000000426",
+            "name": "Sample text 16052",
+            "isVerified": false,
+            "isBlueVerified": false,
+            "verifiedType": null,
+            "profilePicture": "https://example.com/16053",
+            "coverPicture": "https://example.com/16054",
+            "description": "",
+            "location": "Sample text 1590",
+            "followers": 25,
+            "following": 206,
+            "status": "",
+            "canDm": false,
+            "canMediaTag": true,
+            "createdAt": "Fri May 09 02:55:39 +0000 2025",
+            "entities": {
+              "description": {
+                "urls": []
+              },
+              "url": {}
+            },
+            "fastFollowersCount": 0,
+            "favouritesCount": 47,
+            "hasCustomTimelines": true,
+            "isTranslator": false,
+            "mediaCount": 48,
+            "statusesCount": 172,
+            "withheldInCountries": [],
+            "affiliatesHighlightedLabel": {},
+            "possiblySensitive": false,
+            "pinnedTweetIds": ["900000000016055"],
+            "profile_bio": {
+              "description": "Sample text 16056",
+              "entities": {
+                "description": {},
+                "url": {
+                  "urls": [
+                    {
+                      "display_url": "Sample text 16057",
+                      "expanded_url": "https://example.com/16058",
+                      "indices": [0, 23],
+                      "url": "https://example.com/16059"
+                    }
+                  ]
+                }
+              }
+            },
+            "isAutomated": false,
+            "automatedBy": null
+          },
+          "extendedEntities": {
+            "media": [
+              {
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "display_url": "Sample text 16060",
+                "expanded_url": "https://x.com/sample000016048/status/900000000016047/sample8317/90005217",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": []
+                  },
+                  "medium": {
+                    "faces": []
+                  },
+                  "orig": {
+                    "faces": []
+                  },
+                  "small": {
+                    "faces": []
+                  }
+                },
+                "id_str": "2122504091649945600",
+                "indices": [144, 167],
+                "media_key": "Sample text 16061",
+                "media_results": {
+                  "result": {
+                    "media_key": "Sample text 16061"
+                  }
+                },
+                "media_url_https": "https://media.example.com/16062.jpg",
+                "original_info": {
+                  "focus_rects": [
+                    {
+                      "h": 717,
+                      "w": 1280,
+                      "x": 0,
+                      "y": 0
+                    },
+                    {
+                      "h": 720,
+                      "w": 720,
+                      "x": 280,
+                      "y": 0
+                    },
+                    {
+                      "h": 720,
+                      "w": 632,
+                      "x": 324,
+                      "y": 0
+                    }
+                  ],
+                  "height": 720,
+                  "width": 1280
+                },
+                "sizes": {
+                  "large": {
+                    "h": 720,
+                    "resize": "Sample text 5220",
+                    "w": 1280
+                  },
+                  "medium": {
+                    "h": 675,
+                    "resize": "Sample text 5220",
+                    "w": 1200
+                  },
+                  "small": {
+                    "h": 383,
+                    "resize": "Sample text 5220",
+                    "w": 680
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "resize": "Sample text 5221",
+                    "w": 150
+                  }
+                },
+                "type": "photo",
+                "url": "https://t.co/sample16063"
+              }
+            ]
+          },
+          "card": null,
+          "place": {},
+          "entities": {
+            "media": [
+              {
+                "allow_download_status": {
+                  "allow_download": true
+                },
+                "display_url": "Sample text 16060",
+                "expanded_url": "https://x.com/sample000016048/status/900000000016047/sample8317/90005217",
+                "ext_media_availability": {
+                  "status": "Available"
+                },
+                "features": {
+                  "large": {
+                    "faces": []
+                  },
+                  "medium": {
+                    "faces": []
+                  },
+                  "orig": {
+                    "faces": []
+                  },
+                  "small": {
+                    "faces": []
+                  }
+                },
+                "id_str": "2122504091649945600",
+                "indices": [144, 167],
+                "media_key": "Sample text 16061",
+                "media_results": {
+                  "result": {
+                    "media_key": "Sample text 16061"
+                  }
+                },
+                "media_url_https": "https://media.example.com/16062.jpg",
+                "original_info": {
+                  "focus_rects": [
+                    {
+                      "h": 717,
+                      "w": 1280,
+                      "x": 0,
+                      "y": 0
+                    },
+                    {
+                      "h": 720,
+                      "w": 720,
+                      "x": 280,
+                      "y": 0
+                    },
+                    {
+                      "h": 720,
+                      "w": 632,
+                      "x": 324,
+                      "y": 0
+                    }
+                  ],
+                  "height": 720,
+                  "width": 1280
+                },
+                "sizes": {
+                  "large": {
+                    "h": 720,
+                    "resize": "Sample text 5220",
+                    "w": 1280
+                  },
+                  "medium": {
+                    "h": 675,
+                    "resize": "Sample text 5220",
+                    "w": 1200
+                  },
+                  "small": {
+                    "h": 383,
+                    "resize": "Sample text 5220",
+                    "w": 680
+                  },
+                  "thumb": {
+                    "h": 150,
+                    "resize": "Sample text 5221",
+                    "w": 150
+                  }
+                },
+                "type": "photo",
+                "url": "https://t.co/sample16063"
+              }
+            ]
+          },
+          "quoted_tweet": null,
+          "retweeted_tweet": null,
+          "article": null
+        }
+      ],
+      "has_next_page": true,
+      "next_cursor": "Sample text 16064"
+    }
+  }
+}

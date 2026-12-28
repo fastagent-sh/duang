@@ -1,0 +1,100 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/tiktok/ad-library/search",
+  "recorded_at": "2026-11-20T09:39:52.464Z",
+  "input": {
+    "query": {
+      "query": "sample1570"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/tiktok/ad-library/search?query=sample1570"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "source": "Sample text 9243",
+      "query": "Sample text 1568",
+      "ads": [
+        {
+          "id": "900000000009244",
+          "name": "Sample text 9245",
+          "audit_status": "1",
+          "type": "2",
+          "first_shown_date": 1793923200000,
+          "last_shown_date": 1795046400000,
+          "videos": [
+            {
+              "video_url": "https://library.tiktok.com/api/v1/sample9246/9000009247/video/sample0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009248/sample000000000000000000000000009249",
+              "cover_img": "https://media.example.com/9250.jpeg"
+            }
+          ],
+          "estimated_audience": "Sample text 9251",
+          "spent": "",
+          "impression": 0,
+          "show_mode": 1,
+          "image_urls": ["https://media.example.com/9250.jpeg"],
+          "rejection_info": null,
+          "sor_audit_status": "1",
+          "title": "Sample text 9252",
+          "subject": "Sample text 9253",
+          "adv_biz_ids": null,
+          "url": "https://library.tiktok.com/sample8247/sample8640/"
+        },
+        {
+          "id": "900000000009254",
+          "name": "Sample text 9255",
+          "audit_status": "1",
+          "type": "2",
+          "first_shown_date": 1794873600000,
+          "last_shown_date": 1794960000000,
+          "videos": [
+            {
+              "video_url": "https://library.tiktok.com/api/v1/sample9246/9000009247/video/sample000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000009256/sample000000000000000000000000009257",
+              "cover_img": "https://media.example.com/9258"
+            }
+          ],
+          "estimated_audience": "Sample text 9259",
+          "spent": "",
+          "impression": 0,
+          "show_mode": 1,
+          "image_urls": [],
+          "rejection_info": null,
+          "sor_audit_status": "1",
+          "title": "Sample text 9260",
+          "subject": "Sample text 9253",
+          "adv_biz_ids": null,
+          "url": "https://library.tiktok.com/sample8247/sample8640/"
+        },
+        {
+          "id": "900000000009261",
+          "name": "Sample text 9262",
+          "audit_status": "1",
+          "type": "2",
+          "first_shown_date": 1791590400000,
+          "last_shown_date": 1792627200000,
+          "videos": [],
+          "estimated_audience": "Sample text 9263",
+          "spent": "",
+          "impression": 0,
+          "show_mode": 2,
+          "image_urls": ["https://media.example.com/9264.jpeg"],
+          "rejection_info": null,
+          "sor_audit_status": "1",
+          "title": "Sample text 9265",
+          "subject": "Sample text 9253",
+          "adv_biz_ids": null,
+          "url": "https://library.tiktok.com/sample8247/sample8640/"
+        }
+      ],
+      "total": 5000,
+      "has_more": true,
+      "cursor": "Sample text 9266"
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "operation": "GET data.sec.gov/submissions/{file}.json",
+  "recorded_at": "2026-11-12T04:24:06.669Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "file": "CIK0000320193"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data.sec.gov/submissions/CIK0000320193.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "cik": "0000320193",
+      "entityType": "operating",
+      "sic": "3571",
+      "sicDescription": "Sample text 10461",
+      "ownerOrg": "Sample text 10462",
+      "insiderTransactionForOwnerExists": 0,
+      "insiderTransactionForIssuerExists": 1,
+      "name": "Sample text 10401",
+      "tickers": ["AAPL"],
+      "exchanges": ["Sample text 10463"],
+      "ein": "942404110",
+      "lei": null,
+      "description": "",
+      "website": "",
+      "investorWebsite": "",
+      "category": "Large accelerated filer",
+      "fiscalYearEnd": "0926",
+      "stateOfIncorporation": "CA",
+      "stateOfIncorporationDescription": "CA",
+      "addresses": {
+        "mailing": {
+          "street1": "Sample text 10464",
+          "street2": null,
+          "city": "Sample text 10465",
+          "stateOrCountry": "CA",
+          "zipCode": "95014",
+          "stateOrCountryDescription": "CA",
+          "isForeignLocation": 0,
+          "foreignStateTerritory": null,
+          "country": null,
+          "countryCode": null
+        },
+        "business": {
+          "street1": "Sample text 10464",
+          "street2": null,
+          "city": "Sample text 10465",
+          "stateOrCountry": "CA",
+          "zipCode": "95014",
+          "stateOrCountryDescription": "CA",
+          "isForeignLocation": null,
+          "foreignStateTerritory": null,
+          "country": null,
+          "countryCode": null
+        }
+      },
+      "phone": "Sample text 10466",
+      "flags": "",
+      "formerNames": [
+        {
+          "name": "Sample text 10467",
+          "from": "2007-01-10T05:00:00.000Z",
+          "to": "2019-08-05T04:00:00.000Z"
+        },
+        {
+          "name": "Sample text 10468",
+          "from": "1994-01-26T05:00:00.000Z",
+          "to": "2007-01-04T05:00:00.000Z"
+        },
+        {
+          "name": "Sample text 10469",
+          "from": "1997-07-28T04:00:00.000Z",
+          "to": "1997-07-28T04:00:00.000Z"
+        }
+      ],
+      "filings": {
+        "recent": {
+          "accessionNumber": [
+            "Sample text 10470",
+            "Sample text 10471",
+            "Sample text 10423"
+          ],
+          "filingDate": ["2026-11-09", "2026-11-09", "2026-11-06"],
+          "reportDate": ["", "2026-11-05", ""],
+          "acceptanceDateTime": [
+            "2026-11-09T22:00:55.000Z",
+            "2026-11-09T21:30:40.000Z",
+            "2026-11-06T21:30:47.000Z"
+          ],
+          "act": ["34", "34", "33"],
+          "form": [
+            "Sample text 10472",
+            "Sample text 10473",
+            "Sample text 10424"
+          ],
+          "fileNumber": [
+            "Sample text 10474",
+            "Sample text 10451",
+            "Sample text 10475"
+          ],
+          "filmNumber": ["261536843", "261536464", "261532487"],
+          "items": ["", "Sample text 10476", ""],
+          "core_type": ["25-NSE", "XBRL", "424B2"],
+          "size": [3110, 1029343, 930109],
+          "isXBRL": [0, 1, 1],
+          "isInlineXBRL": [0, 1, 1],
+          "isXBRLNumeric": [0, 0, 0],
+          "primaryDocument": [
+            "Sample text 10477",
+            "Sample text 10478",
+            "Sample text 10479"
+          ],
+          "primaryDocDescription": ["", "", "Sample text 10424"]
+        },
+        "files": [
+          {
+            "name": "Sample text 10480",
+            "filingCount": 1278,
+            "filingFrom": "1994-01-26",
+            "filingTo": "2015-10-05"
+          }
+        ]
+      }
+    }
+  }
+}

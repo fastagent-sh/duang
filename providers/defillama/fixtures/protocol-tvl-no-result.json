@@ -1,0 +1,21 @@
+{
+  "operation": "GET api.llama.fi/tvl/{protocol}",
+  "recorded_at": "2026-11-11T10:19:28.119Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "protocol": "zzzznoprotocol"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.llama.fi/tvl/zzzznoprotocol"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8"
+    },
+    "body": "Protocol not found"
+  }
+}

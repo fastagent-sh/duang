@@ -1,0 +1,80 @@
+{
+  "operation": "GET api.trychannel3.com/v1/categories/search",
+  "recorded_at": "2026-11-19T11:23:08.929Z",
+  "input": {
+    "query": {
+      "query": "boots"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.trychannel3.com/v1/categories/search?query=boots"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "categories": [
+        {
+          "slug": "boots",
+          "title": "Sample text 608",
+          "path": [
+            {
+              "slug": "apparel-accessories",
+              "title": "Sample text 609"
+            },
+            {
+              "slug": "shoes",
+              "title": "Sample text 610"
+            },
+            {
+              "slug": "boots",
+              "title": "Sample text 608"
+            }
+          ],
+          "has_children": false
+        },
+        {
+          "slug": "cv-boots",
+          "title": "Sample text 657",
+          "path": [
+            {
+              "slug": "vehicles-parts",
+              "title": "Sample text 658"
+            },
+            {
+              "slug": "vehicle-parts-accessories",
+              "title": "Sample text 659"
+            },
+            {
+              "slug": "motor-vehicle-parts",
+              "title": "Sample text 660"
+            }
+          ],
+          "has_children": false
+        },
+        {
+          "slug": "wetsuit-hoods-gloves-boots",
+          "title": "Sample text 661",
+          "path": [
+            {
+              "slug": "sporting-goods",
+              "title": "Sample text 662"
+            },
+            {
+              "slug": "outdoor-recreation",
+              "title": "Sample text 663"
+            },
+            {
+              "slug": "boating-water-sports",
+              "title": "Sample text 664"
+            }
+          ],
+          "has_children": true
+        }
+      ]
+    }
+  }
+}

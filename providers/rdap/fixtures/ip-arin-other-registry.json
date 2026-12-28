@@ -1,0 +1,198 @@
+{
+  "operation": "GET rdap.arin.net/registry/ip/{ip}",
+  "recorded_at": "2026-11-12T06:16:26.623Z",
+  "cut_from": {
+    "rdapConformance": 4
+  },
+  "input": {
+    "path": {
+      "ip": "1.1.1.1"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.arin.net/registry/ip/1.1.1.1"
+  },
+  "response": {
+    "status": 303,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "objectClassName": "Sample text 8104",
+      "arin_originas0_originautnums": [],
+      "cidr0_cidrs": [
+        {
+          "v4prefix": "Sample text 8127",
+          "length": 8
+        }
+      ],
+      "endAddress": "Sample text 8128",
+      "entities": [
+        {
+          "objectClassName": "Sample text 7844",
+          "entities": [
+            {
+              "objectClassName": "Sample text 7844",
+              "events": [
+                {
+                  "eventAction": "last changed",
+                  "eventDate": "2013-05-16T12:05:52-04:00"
+                },
+                {
+                  "eventAction": "registration",
+                  "eventDate": "2003-03-17T20:07:21-05:00"
+                }
+              ],
+              "handle": "sample8129",
+              "links": [
+                {
+                  "href": "https://example.com/8130",
+                  "rel": "Sample text 7852",
+                  "type": "application/rdap+json",
+                  "value": "https://example.com/8131"
+                },
+                {
+                  "href": "https://example.com/8132",
+                  "rel": "Sample text 8133",
+                  "type": "application/xml",
+                  "value": "https://example.com/8131"
+                }
+              ],
+              "port43": "Sample text 8134",
+              "remarks": [
+                {
+                  "description": ["Sample text 8135"],
+                  "title": "Sample text 8136"
+                }
+              ],
+              "roles": [
+                "Sample text 7850",
+                "Sample text 7857",
+                "Sample text 7906"
+              ],
+              "status": ["validated"],
+              "vcardArray": [
+                "Sample text 7846",
+                [
+                  ["Sample text 7847", {}, "Sample text 2225"],
+                  [
+                    "Sample text 7903",
+                    {
+                      "label": "Sample text 8137"
+                    },
+                    "Sample text 2225"
+                  ],
+                  ["Sample text 7848", {}, "Sample text 2225"]
+                ]
+              ]
+            }
+          ],
+          "events": [
+            {
+              "eventAction": "last changed",
+              "eventDate": "2012-01-24T07:53:55-05:00"
+            }
+          ],
+          "handle": "sample8138",
+          "links": [
+            {
+              "href": "https://example.com/8139",
+              "rel": "Sample text 7852",
+              "type": "text/html",
+              "value": "https://example.com/8131"
+            },
+            {
+              "href": "https://example.com/8140",
+              "rel": "Sample text 7852",
+              "type": "application/rdap+json",
+              "value": "https://example.com/8131"
+            },
+            {
+              "href": "https://example.com/8141",
+              "rel": "Sample text 8133",
+              "type": "application/xml",
+              "value": "https://example.com/8131"
+            }
+          ],
+          "port43": "Sample text 8142",
+          "roles": ["Sample text 7860"],
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              [
+                "Sample text 7903",
+                {
+                  "label": "Sample text 8143"
+                },
+                "Sample text 2225"
+              ]
+            ]
+          ]
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "last changed",
+          "eventDate": "2010-07-30T09:23:43-04:00"
+        }
+      ],
+      "handle": "sample0008144",
+      "ipVersion": "Sample text 8145",
+      "links": [
+        {
+          "href": "https://example.com/8146",
+          "rel": "Sample text 7852",
+          "type": "text/html",
+          "value": "https://example.com/8131"
+        },
+        {
+          "href": "https://example.com/8147",
+          "rel": "Sample text 7852",
+          "type": "application/rdap+json",
+          "value": "https://example.com/8131"
+        },
+        {
+          "href": "https://example.com/8148",
+          "rel": "Sample text 8133",
+          "type": "application/xml",
+          "value": "https://example.com/8131"
+        }
+      ],
+      "name": "Sample text 8149",
+      "notices": [
+        {
+          "description": ["Sample text 7827"],
+          "links": [
+            {
+              "href": "https://example.com/7828",
+              "rel": "Sample text 7829",
+              "type": "text/html",
+              "value": "https://example.com/8131"
+            }
+          ],
+          "title": "Sample text 7831"
+        },
+        {
+          "description": ["Sample text 7832"],
+          "links": [
+            {
+              "href": "https://example.com/7833",
+              "rel": "Sample text 7834",
+              "type": "text/html",
+              "value": "https://example.com/8131"
+            }
+          ],
+          "title": "Sample text 7835"
+        },
+        {
+          "description": ["Sample text 7836"],
+          "title": "Sample text 7837"
+        }
+      ],
+      "port43": "Sample text 8150"
+    }
+  }
+}

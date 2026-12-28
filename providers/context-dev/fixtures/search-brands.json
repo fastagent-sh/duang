@@ -1,0 +1,50 @@
+{
+  "operation": "GET api.context.dev/v1/brand/search",
+  "recorded_at": "2026-11-20T05:30:14.735Z",
+  "input": {
+    "query": {
+      "query": "sample811"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.context.dev/v1/brand/search?query=sample811"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-used": "1"
+    },
+    "body": {
+      "results": [
+        {
+          "domain": "stripe.com",
+          "name": "Sample text 790",
+          "description": "Sample text 791",
+          "country": "US",
+          "language": "english",
+          "logo": "https://example.com/830"
+        },
+        {
+          "domain": "getbouncer.com",
+          "name": "Sample text 831",
+          "description": "Sample text 832",
+          "country": "US",
+          "logo": "https://example.com/833"
+        },
+        {
+          "domain": "stripe.dev",
+          "name": "Sample text 790",
+          "description": "Sample text 834",
+          "language": "english",
+          "logo": "https://example.com/835"
+        }
+      ],
+      "key_metadata": {
+        "credits_consumed": 1
+      },
+      "request_id": "sample000000000000000000000000000836"
+    }
+  }
+}

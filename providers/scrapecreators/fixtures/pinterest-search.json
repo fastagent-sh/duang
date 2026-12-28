@@ -1,0 +1,446 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/pinterest/search",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "query": "minimalist desk"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/pinterest/search?query=minimalist+desk",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "pins": [
+        {
+          "node_id": "sample00000000000000000000008748",
+          "url": "https://www.pinterest.com/pin/900000000008749",
+          "auto_alt_text": "Sample text 8750",
+          "id": "900000000008749",
+          "is_promoted": false,
+          "description": "Sample text 8751",
+          "title": "",
+          "images": {
+            "170x": {
+              "width": 236,
+              "height": 354,
+              "url": "https://media.example.com/8752.jpg"
+            },
+            "236x": {
+              "width": 236,
+              "height": 354,
+              "url": "https://media.example.com/8752.jpg"
+            },
+            "474x": {
+              "width": 474,
+              "height": 711,
+              "url": "https://media.example.com/8753.jpg"
+            },
+            "736x": {
+              "width": 736,
+              "height": 1104,
+              "url": "https://media.example.com/8754.jpg"
+            },
+            "orig": {
+              "width": 960,
+              "height": 1440,
+              "url": "https://media.example.com/8755.jpg"
+            }
+          },
+          "link": "https://example.com/8756",
+          "domain": "1stdibs.com",
+          "seo_alt_text": "Sample text 8750",
+          "board": {
+            "node_id": "sample00000000000000000000008757",
+            "name": "Sample text 8758",
+            "board_order_modified_at": "Wed, 22 Apr 2026 22:09:29 +0000",
+            "is_collaborative": false,
+            "url": "Sample text 8759",
+            "type": "board",
+            "images": {
+              "236x": [
+                {
+                  "url": "https://media.example.com/8760.jpg",
+                  "width": 236,
+                  "height": 236,
+                  "dominant_color": "#BBB9B7"
+                },
+                {
+                  "url": "https://media.example.com/8761.jpg",
+                  "width": 236,
+                  "height": 419,
+                  "dominant_color": "#938A83"
+                }
+              ]
+            },
+            "image_cover_url": "https://media.example.com/8762.jpg",
+            "section_count": 0,
+            "owner": {
+              "node_id": "sample00000000000000000000008763",
+              "is_ads_only_profile": false,
+              "full_name": "Sample text 8764",
+              "username": "sample00008765",
+              "image_large_url": "https://example.com/8766",
+              "image_medium_url": "https://example.com/8767",
+              "verified_identity": {},
+              "id": "900000000000000244",
+              "image_small_url": "https://example.com/8768",
+              "follower_count": 1,
+              "is_verified_merchant": false
+            },
+            "cover_images": {
+              "236x": {
+                "url": "https://media.example.com/8769.jpg",
+                "width": 236
+              }
+            },
+            "collaborator_count": 0,
+            "id": "900000000008770",
+            "collaborating_users": [],
+            "pin_thumbnail_urls": [
+              "https://media.example.com/8771.jpg",
+              "https://media.example.com/8772.jpg"
+            ],
+            "image_cover_hd_url": "https://media.example.com/8773.jpg",
+            "pin_count": 229
+          },
+          "grid_title": "Sample text 8774",
+          "created_at": "Fri, 12 Aug 2022 21:55:07 +0000",
+          "pinner": {
+            "node_id": "sample00000000000000000000008763",
+            "is_ads_only_profile": false,
+            "full_name": "Sample text 8764",
+            "username": "sample00008765",
+            "image_large_url": "https://example.com/8766",
+            "image_medium_url": "https://example.com/8767",
+            "verified_identity": {},
+            "id": "900000000000000244",
+            "image_small_url": "https://example.com/8768",
+            "follower_count": 1,
+            "is_verified_merchant": false
+          }
+        },
+        {
+          "node_id": "sample00000000000000000000008775",
+          "url": "https://www.pinterest.com/pin/900000000008776",
+          "id": "900000000008776",
+          "is_promoted": false,
+          "description": "Sample text 8777",
+          "title": "Sample text 8778",
+          "images": {
+            "170x": {
+              "width": 236,
+              "height": 419,
+              "url": "https://media.example.com/8779.jpg"
+            },
+            "236x": {
+              "width": 236,
+              "height": 419,
+              "url": "https://media.example.com/8779.jpg"
+            },
+            "474x": {
+              "width": 474,
+              "height": 842,
+              "url": "https://media.example.com/8780.jpg"
+            },
+            "736x": {
+              "width": 736,
+              "height": 1308,
+              "url": "https://media.example.com/8781.jpg"
+            },
+            "orig": {
+              "width": 1080,
+              "height": 1920,
+              "url": "https://media.example.com/8782.jpg"
+            }
+          },
+          "domain": "Uploaded by user",
+          "seo_alt_text": "Sample text 8783",
+          "board": {
+            "node_id": "sample000000000000000000000000008784",
+            "name": "Sample text 8785",
+            "board_order_modified_at": "Thu, 12 Nov 2026 07:36:28 +0000",
+            "is_collaborative": false,
+            "url": "Sample text 8786",
+            "type": "board",
+            "images": {
+              "236x": [
+                {
+                  "url": "https://media.example.com/8787.jpg",
+                  "width": 236,
+                  "height": 419,
+                  "dominant_color": "#B8AB98"
+                },
+                {
+                  "url": "https://media.example.com/8788.jpg",
+                  "width": 236,
+                  "height": 419,
+                  "dominant_color": "#CDC7BB"
+                }
+              ]
+            },
+            "image_cover_url": "https://media.example.com/8789.jpg",
+            "section_count": 0,
+            "owner": {
+              "node_id": "sample00000000000000000000008790",
+              "is_ads_only_profile": false,
+              "full_name": "Sample text 8791",
+              "username": "sample00008792",
+              "image_large_url": "https://example.com/8793",
+              "image_medium_url": "https://example.com/8794",
+              "verified_identity": {},
+              "id": "9000000000000000245",
+              "image_small_url": "https://example.com/8795",
+              "follower_count": 0,
+              "is_verified_merchant": false
+            },
+            "cover_images": {},
+            "collaborator_count": 0,
+            "id": "900000000008796",
+            "collaborating_users": [],
+            "pin_thumbnail_urls": [
+              "https://media.example.com/8797.jpg",
+              "https://media.example.com/8798.jpg"
+            ],
+            "image_cover_hd_url": "https://media.example.com/8789.jpg",
+            "pin_count": 19
+          },
+          "grid_title": "Sample text 8778",
+          "created_at": "Thu, 12 Nov 2026 08:25:39 +0000",
+          "pinner": {
+            "node_id": "sample00000000000000000000008790",
+            "is_ads_only_profile": false,
+            "full_name": "Sample text 8791",
+            "username": "sample00008792",
+            "image_large_url": "https://example.com/8793",
+            "image_medium_url": "https://example.com/8794",
+            "verified_identity": {},
+            "id": "9000000000000000245",
+            "image_small_url": "https://example.com/8795",
+            "follower_count": 0,
+            "is_verified_merchant": false
+          },
+          "story_pin_data": {
+            "node_id": "sample00000000000000000000000000000000008799",
+            "page_count": 1,
+            "has_product_pins": false,
+            "total_video_duration": 0,
+            "metadata": {
+              "is_editable": false,
+              "canvas_aspect_ratio": 0.5625,
+              "pin_title": "Sample text 8778",
+              "root_user_id": "9000000000000000245",
+              "root_pin_id": "sample000000000000000000000000000000000000000000000008800",
+              "compatible_version": "Sample text 8801",
+              "is_compatible": false,
+              "version": "Sample text 8801",
+              "pin_image_signature": "Sample text 8802",
+              "is_promotable": true
+            },
+            "type": "storypindata",
+            "static_page_count": 1,
+            "has_affiliate_products": false,
+            "id": "900000000008803",
+            "pages": [
+              {
+                "image_signature": "Sample text 8802",
+                "should_mute": false,
+                "type": "storypinpage",
+                "image_signature_adjusted": "Sample text 8802",
+                "blocks": [
+                  {
+                    "text": "",
+                    "block_style": {
+                      "x_coord": 0,
+                      "y_coord": 0,
+                      "width": 100,
+                      "height": 100,
+                      "corner_radius": 0,
+                      "rotation": 0
+                    },
+                    "image_signature": "Sample text 8802",
+                    "type": "story_pin_image_block",
+                    "block_type": 2,
+                    "tracking_id": "900000000008804"
+                  }
+                ],
+                "layout": 0,
+                "id": "9000008805",
+                "music_attributions": []
+              }
+            ]
+          }
+        },
+        {
+          "node_id": "sample00000000000000000000008806",
+          "url": "https://www.pinterest.com/pin/900000000008807",
+          "id": "900000000008807",
+          "is_promoted": false,
+          "description": "Sample text 8808",
+          "title": "Sample text 8809",
+          "images": {
+            "170x": {
+              "width": 236,
+              "height": 351,
+              "url": "https://media.example.com/8810.jpg"
+            },
+            "236x": {
+              "width": 236,
+              "height": 351,
+              "url": "https://media.example.com/8810.jpg"
+            },
+            "474x": {
+              "width": 474,
+              "height": 706,
+              "url": "https://media.example.com/8811.jpg"
+            },
+            "736x": {
+              "width": 736,
+              "height": 1097,
+              "url": "https://media.example.com/8812.jpg"
+            },
+            "orig": {
+              "width": 848,
+              "height": 1264,
+              "url": "https://media.example.com/8813.png"
+            }
+          },
+          "domain": "Uploaded by user",
+          "seo_alt_text": "Sample text 8814",
+          "board": {
+            "node_id": "sample000000000000000000000000008815",
+            "name": "Sample text 8816",
+            "board_order_modified_at": "Wed, 18 Nov 2026 13:55:31 +0000",
+            "is_collaborative": false,
+            "url": "Sample text 8817",
+            "type": "board",
+            "images": {
+              "236x": [
+                {
+                  "url": "https://media.example.com/8818.jpg",
+                  "width": 236,
+                  "height": 351,
+                  "dominant_color": "#82664E"
+                },
+                {
+                  "url": "https://media.example.com/8819.jpg",
+                  "width": 236,
+                  "height": 351,
+                  "dominant_color": "#6A4A2F"
+                }
+              ]
+            },
+            "image_cover_url": "https://media.example.com/8820.jpg",
+            "section_count": 0,
+            "owner": {
+              "node_id": "sample00000000000000000000008821",
+              "is_ads_only_profile": false,
+              "full_name": "Sample text 8822",
+              "username": "sample00008823",
+              "image_large_url": "https://example.com/8824",
+              "image_medium_url": "https://example.com/8825",
+              "verified_identity": {},
+              "id": "9000000000000000246",
+              "image_small_url": "https://example.com/8826",
+              "follower_count": 0,
+              "is_verified_merchant": false
+            },
+            "cover_images": {
+              "236x": {
+                "url": "https://media.example.com/8827.jpg",
+                "width": 236
+              }
+            },
+            "collaborator_count": 0,
+            "id": "900000000008828",
+            "collaborating_users": [],
+            "pin_thumbnail_urls": [
+              "https://media.example.com/8829.jpg",
+              "https://media.example.com/8830.jpg"
+            ],
+            "image_cover_hd_url": "https://media.example.com/8831.jpg",
+            "pin_count": 94
+          },
+          "grid_title": "Sample text 8809",
+          "created_at": "Wed, 11 Nov 2026 13:23:18 +0000",
+          "pinner": {
+            "node_id": "sample00000000000000000000008821",
+            "is_ads_only_profile": false,
+            "full_name": "Sample text 8822",
+            "username": "sample00008823",
+            "image_large_url": "https://example.com/8824",
+            "image_medium_url": "https://example.com/8825",
+            "verified_identity": {},
+            "id": "9000000000000000246",
+            "image_small_url": "https://example.com/8826",
+            "follower_count": 0,
+            "is_verified_merchant": false
+          },
+          "story_pin_data": {
+            "node_id": "sample00000000000000000000000000000000008832",
+            "page_count": 1,
+            "has_product_pins": false,
+            "total_video_duration": 0,
+            "metadata": {
+              "is_editable": false,
+              "canvas_aspect_ratio": 0.6708860759493671,
+              "pin_title": "Sample text 8809",
+              "root_user_id": "9000000000000000246",
+              "root_pin_id": "sample000000000000000000000000000000000000000000000008833",
+              "compatible_version": "Sample text 8834",
+              "is_compatible": false,
+              "version": "Sample text 8834",
+              "pin_image_signature": "Sample text 8835",
+              "is_promotable": true
+            },
+            "type": "storypindata",
+            "static_page_count": 1,
+            "has_affiliate_products": false,
+            "id": "900000000008836",
+            "pages": [
+              {
+                "image_signature": "Sample text 8835",
+                "should_mute": false,
+                "type": "storypinpage",
+                "image_signature_adjusted": "Sample text 8835",
+                "blocks": [
+                  {
+                    "text": "",
+                    "block_style": {
+                      "x_coord": 0,
+                      "y_coord": 0,
+                      "width": 100,
+                      "height": 100,
+                      "corner_radius": 0,
+                      "rotation": 0
+                    },
+                    "image_signature": "Sample text 8835",
+                    "type": "story_pin_image_block",
+                    "block_type": 2,
+                    "tracking_id": "900000000008837"
+                  }
+                ],
+                "layout": 0,
+                "style": {
+                  "background_color": "#a49382"
+                },
+                "id": "9000008838",
+                "music_attributions": []
+              }
+            ]
+          }
+        }
+      ],
+      "cursor": "Sample text 8839"
+    }
+  }
+}

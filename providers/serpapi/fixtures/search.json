@@ -1,0 +1,422 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google",
+  "recorded_at": "2026-11-09T01:15:51.713Z",
+  "cut_from": {
+    "related_questions": 4,
+    "organic_results": 8,
+    "perspectives": 12,
+    "related_searches": 8
+  },
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af114ff12ba362768ccc2a9",
+        "status": "Success",
+        "json_endpoint": "https://example.com/11990",
+        "markdown_endpoint": "https://example.com/11991",
+        "created_at": "Sample text 11992",
+        "processed_at": "Sample text 11992",
+        "google_url": "https://www.google.com/search?q=sample1570",
+        "raw_html_file": "https://example.com/11993",
+        "total_time_taken": 0.8
+      },
+      "search_parameters": {
+        "engine": "Sample text 1224",
+        "q": "Sample text 1568",
+        "google_domain": "Sample text 1430",
+        "device": "Sample text 1050"
+      },
+      "search_information": {
+        "query_displayed": "Sample text 1568",
+        "total_results": 2060000,
+        "time_taken_displayed": 0.32,
+        "organic_results_state": "Results for exact spelling"
+      },
+      "local_map": {
+        "link": "https://www.google.com/search?q=sample1570",
+        "image": "https://media.example.com/11994.gif",
+        "gps_coordinates": {
+          "latitude": 37.046408899699564,
+          "longitude": -95.2734375
+        }
+      },
+      "local_results": {
+        "places": [
+          {
+            "position": 1,
+            "title": "Sample text 11995",
+            "type": "Coffee shop",
+            "rating": 4.9,
+            "reviews": 78,
+            "price": "Sample text 10782",
+            "thumbnail": "https://media.example.com/11996",
+            "thumbnail_large": "https://media.example.com/11997",
+            "links": {
+              "phone": "Sample text 11998",
+              "website": "https://example.com/11999"
+            },
+            "place_id": "4990808234815662523",
+            "place_id_search": "https://example.com/12000",
+            "provider_id": "/g/11nvsdp3ld",
+            "gps_coordinates": {
+              "latitude": 36.741313,
+              "longitude": -95.916714
+            },
+            "address": "Sample text 12001",
+            "hours": "Sample text 11660",
+            "phone": "Sample text 12002",
+            "extensions": ["Sample text 12003"]
+          },
+          {
+            "position": 2,
+            "title": "Sample text 10599",
+            "type": "Coffee shop",
+            "rating": 4.8,
+            "reviews": 413,
+            "price": "Sample text 10782",
+            "description": "Sample text 12004",
+            "thumbnail": "https://media.example.com/12005",
+            "thumbnail_large": "https://media.example.com/12006",
+            "links": {
+              "phone": "Sample text 12007",
+              "website": "https://example.com/12008"
+            },
+            "place_id": "2441854318411746379",
+            "place_id_search": "https://example.com/12009",
+            "provider_id": "/g/11y87lzvq_",
+            "gps_coordinates": {
+              "latitude": 36.746805,
+              "longitude": -95.934703
+            },
+            "address": "Sample text 12010",
+            "hours": "Sample text 11669",
+            "phone": "Sample text 12011"
+          },
+          {
+            "position": 3,
+            "title": "Sample text 10582",
+            "type": "Coffee shop",
+            "rating": 4.4,
+            "reviews": 102,
+            "price": "Sample text 10782",
+            "description": "Sample text 12012",
+            "thumbnail": "https://media.example.com/12013",
+            "thumbnail_large": "https://media.example.com/12014",
+            "links": {
+              "phone": "Sample text 12015",
+              "website": "https://example.com/10585"
+            },
+            "place_id": "6488039785144263502",
+            "place_id_search": "https://example.com/12016",
+            "provider_id": "/g/11sgjxlzt4",
+            "gps_coordinates": {
+              "latitude": 37.223542,
+              "longitude": -95.710525
+            },
+            "address": "Sample text 12017",
+            "hours": "Sample text 12018",
+            "phone": "Sample text 12019"
+          }
+        ],
+        "more_locations_link": "https://www.google.com/search?q=sample1570"
+      },
+      "knowledge_graph": {
+        "title": "Sample text 4950",
+        "type": "Beverages",
+        "entity_type": "food",
+        "kgmid": "Sample text 11681",
+        "knowledge_graph_search_link": "https://www.google.com/search?q=sample8903",
+        "serpapi_knowledge_graph_search_link": "https://example.com/12020",
+        "header_images": [
+          {
+            "image": "https://media.example.com/11683",
+            "source": "https://example.com/11088"
+          },
+          {
+            "image": "https://media.example.com/11684",
+            "source": "https://example.com/11096"
+          },
+          {
+            "image": "https://media.example.com/12021.webp",
+            "source": "https://en.wikipedia.org/wiki/sample8903"
+          },
+          {
+            "image": "https://media.example.com/11686",
+            "source": "https://example.com/11687"
+          }
+        ],
+        "place_id": "ChIJvd--zscTt4cRuylIqqXpQkU",
+        "description": "Sample text 12022",
+        "source": {
+          "name": "Sample text 12023",
+          "link": "https://en.wikipedia.org/wiki/sample8903"
+        },
+        "sources_include": "Sample text 11688",
+        "sources_include_links": [
+          {
+            "text": "USDA",
+            "link": "https://example.com/11689"
+          },
+          {
+            "text": "USDA",
+            "link": "https://example.com/11690"
+          },
+          {
+            "text": "USDA",
+            "link": "https://example.com/11691"
+          },
+          {
+            "text": "USDA",
+            "link": "https://example.com/11692"
+          },
+          {
+            "text": "USDA",
+            "link": "https://example.com/11693"
+          },
+          {
+            "text": "USDA",
+            "link": "https://example.com/11694"
+          },
+          {
+            "text": "USDA",
+            "link": "https://example.com/11695"
+          }
+        ],
+        "people_also_search_for": [
+          {
+            "name": "Sample text 11696",
+            "image": "https://media.example.com/12024.jpg",
+            "link": "https://www.google.com/search?q=sample11698",
+            "serpapi_link": "https://example.com/12025"
+          },
+          {
+            "name": "Sample text 11700",
+            "image": "https://media.example.com/12026.jpg",
+            "link": "https://www.google.com/search?q=sample11702",
+            "serpapi_link": "https://example.com/12027"
+          },
+          {
+            "name": "Sample text 11704",
+            "image": "https://media.example.com/12028.jpg",
+            "link": "https://www.google.com/search?q=sample11706",
+            "serpapi_link": "https://example.com/12029"
+          },
+          {
+            "name": "Sample text 11708",
+            "image": "https://media.example.com/12030.jpg",
+            "link": "https://www.google.com/search?q=sample11710",
+            "serpapi_link": "https://example.com/12031"
+          }
+        ],
+        "people_also_search_for_link": "https://www.google.com/search?q=sample8903",
+        "people_also_search_for_stick": "Sample text 11712"
+      },
+      "related_questions": [
+        {
+          "question": "Sample text 12032",
+          "type": "ai_overview",
+          "page_token": "Sample text 12033",
+          "serpapi_ai_overview_link": "https://example.com/12034",
+          "next_page_token": "Sample text 12035",
+          "serpapi_link": "https://example.com/12036"
+        },
+        {
+          "question": "Sample text 12037",
+          "type": "ai_overview",
+          "page_token": "Sample text 12038",
+          "serpapi_ai_overview_link": "https://example.com/12039",
+          "next_page_token": "Sample text 12040",
+          "serpapi_link": "https://example.com/12041"
+        },
+        {
+          "question": "Sample text 12042",
+          "type": "ai_overview",
+          "page_token": "Sample text 12043",
+          "serpapi_ai_overview_link": "https://example.com/12044",
+          "next_page_token": "Sample text 12045",
+          "serpapi_link": "https://example.com/12046"
+        }
+      ],
+      "ai_overview": {
+        "page_token": "Sample text 12047",
+        "serpapi_link": "https://example.com/12048"
+      },
+      "organic_results": [
+        {
+          "position": 1,
+          "title": "Sample text 12049",
+          "link": "https://example.com/12050",
+          "redirect_link": "https://www.google.com/sample11862",
+          "displayed_link": "https://example.com/12051",
+          "snippet": "Sample text 12052",
+          "snippet_highlighted_words": ["Sample text 12053"],
+          "about_this_result": {
+            "source": {
+              "description": "Sample text 12052",
+              "source_info_link": "https://example.com/12050",
+              "icon": "https://media.example.com/12054.png"
+            },
+            "languages": ["Sample text 4177"],
+            "regions": ["US"]
+          },
+          "about_page_link": "https://www.google.com/search/sample00000011869",
+          "about_page_serpapi_link": "https://example.com/12055",
+          "source": "Sample text 12056",
+          "read_more_link": "https://example.com/12057"
+        },
+        {
+          "position": 2,
+          "title": "Sample text 12058",
+          "link": "https://www.youtube.com/watch?v=sample12059",
+          "displayed_link": "46.4K+ views",
+          "date": "10 years ago",
+          "thumbnail": "https://media.example.com/12060.jpg",
+          "snippet": "Sample text 12061",
+          "duration": "2:57",
+          "key_moments": [
+            {
+              "time": "00:13",
+              "title": "Sample text 12062",
+              "link": "https://www.youtube.com/watch?v=sample12059"
+            },
+            {
+              "time": "00:55",
+              "title": "Sample text 12063",
+              "link": "https://www.youtube.com/watch?v=sample12059"
+            },
+            {
+              "time": "01:12",
+              "title": "Sample text 12064",
+              "link": "https://www.youtube.com/watch?v=sample12059"
+            }
+          ],
+          "about_this_result": {
+            "source": {
+              "description": "Sample text 12061",
+              "icon": "https://media.example.com/11808.png"
+            }
+          },
+          "about_page_link": "https://www.google.com/search/sample00000011869",
+          "about_page_serpapi_link": "https://example.com/12065",
+          "video_link": "https://media.example.com/12066",
+          "source": "Sample text 12067"
+        },
+        {
+          "position": 3,
+          "title": "Sample text 12068",
+          "link": "https://example.com/12069",
+          "redirect_link": "https://www.google.com/sample11862",
+          "displayed_link": "Sample text 12070",
+          "snippet": "Sample text 12071",
+          "snippet_highlighted_words": ["Sample text 12072"],
+          "about_this_result": {
+            "source": {
+              "description": "Sample text 12071",
+              "source_info_link": "https://example.com/12069",
+              "icon": "https://media.example.com/12073.png"
+            },
+            "languages": ["Sample text 4177"],
+            "regions": ["US"]
+          },
+          "about_page_link": "https://www.google.com/search/sample00000011869",
+          "about_page_serpapi_link": "https://example.com/12074",
+          "source": "Sample text 12075"
+        }
+      ],
+      "perspectives": [
+        {
+          "author": "Sample text 12076",
+          "source": "Sample text 1439",
+          "duration": "27:47",
+          "extensions": ["Sample text 12077"],
+          "thumbnails": ["https://media.example.com/12078"],
+          "title": "Sample text 11713",
+          "link": "https://www.youtube.com/watch?v=sample11714",
+          "date": "3 days ago"
+        },
+        {
+          "author": "Sample text 12079",
+          "source": "Sample text 12080",
+          "extensions": ["Sample text 12081"],
+          "title": "Sample text 12082",
+          "link": "https://www.reddit.com/sample000012083/comments/sample12084/sample00000000000000000000000000000012085/",
+          "date": "10 hours ago"
+        },
+        {
+          "author": "Sample text 12086",
+          "source": "Sample text 317",
+          "duration": "0:15",
+          "extensions": ["Sample text 12087"],
+          "thumbnails": ["https://media.example.com/12088"],
+          "title": "Sample text 12089",
+          "link": "https://www.instagram.com/reel/sample12090/",
+          "date": "4 hours ago"
+        }
+      ],
+      "related_searches": [
+        {
+          "block_position": 1,
+          "query": "Sample text 11963",
+          "link": "https://www.google.com/search?q=sample00000011964",
+          "serpapi_link": "https://example.com/12091"
+        },
+        {
+          "block_position": 1,
+          "query": "Sample text 11966",
+          "link": "https://www.google.com/search?q=sample0000000000000011967",
+          "serpapi_link": "https://example.com/12092"
+        },
+        {
+          "block_position": 1,
+          "query": "Sample text 12093",
+          "link": "https://www.google.com/search?q=sample000000000012094",
+          "serpapi_link": "https://example.com/12095"
+        }
+      ],
+      "pagination": {
+        "current": 1,
+        "next": "https://www.google.com/search?q=sample1570",
+        "other_pages": {
+          "2": "https://www.google.com/search?q=sample1570",
+          "3": "https://www.google.com/search?q=sample1570",
+          "4": "https://www.google.com/search?q=sample1570",
+          "5": "https://www.google.com/search?q=sample1570",
+          "6": "https://www.google.com/search?q=sample1570",
+          "7": "https://www.google.com/search?q=sample1570",
+          "8": "https://www.google.com/search?q=sample1570",
+          "9": "https://www.google.com/search?q=sample1570",
+          "10": "https://www.google.com/search?q=sample1570"
+        }
+      },
+      "serpapi_pagination": {
+        "current": 1,
+        "next_link": "https://example.com/12096",
+        "next": "https://example.com/12096",
+        "other_pages": {
+          "2": "https://example.com/12096",
+          "3": "https://example.com/11982",
+          "4": "https://example.com/11983",
+          "5": "https://example.com/11984",
+          "6": "https://example.com/11985",
+          "7": "https://example.com/11986",
+          "8": "https://example.com/11987",
+          "9": "https://example.com/11988",
+          "10": "https://example.com/11989"
+        }
+      }
+    }
+  }
+}

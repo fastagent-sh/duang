@@ -1,0 +1,187 @@
+{
+  "operation": "POST api.dataforseo.com/v3/merchant/amazon/asin/live/advanced",
+  "recorded_at": "2026-12-03T08:45:44.005Z",
+  "cut_from": {},
+  "input": {
+    "body": [
+      {
+        "asin": "B073JYC4XM",
+        "location_code": 2840,
+        "language_code": "en_US"
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/merchant/amazon/asin/live/advanced",
+    "body": [
+      {
+        "asin": "B073JYC4XM",
+        "location_code": 2840,
+        "language_code": "en_US"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1044",
+      "cost": 0.005,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "12030845-3113-0648-0000-3289ec4d5167",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1045",
+          "cost": 0.005,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1047", "Sample text 1048"],
+          "data": {
+            "api": "Sample text 1047",
+            "function": "Sample text 1049",
+            "se": "Sample text 1048",
+            "asin": "B073JYC4XM",
+            "location_code": 2840,
+            "language_code": "en_US",
+            "se_type": "asin",
+            "device": "Sample text 1050",
+            "os": "Sample text 1051"
+          },
+          "result": [
+            {
+              "asin": "B073JYC4XM",
+              "type": "asin",
+              "se_domain": "Sample text 1052",
+              "location_code": 2840,
+              "language_code": "en_US",
+              "check_url": "https://www.amazon.com/dp/sample0205",
+              "datetime": "Sample text 1053",
+              "item_types": ["amazon_product_info"],
+              "items_count": 1,
+              "items": [
+                {
+                  "type": "amazon_product_info",
+                  "rank_group": 1,
+                  "rank_absolute": 1,
+                  "position": "Sample text 1054",
+                  "xpath": "Sample text 1055",
+                  "title": "Sample text 197",
+                  "details": "Sample text 1056",
+                  "image_url": "https://media.example.com/1057.jpg",
+                  "author": "Sample text 565",
+                  "data_asin": "B073JYC4XM",
+                  "parent_asin": "B08CLNX58K",
+                  "product_asins": [
+                    "Sample text 1058",
+                    "Sample text 1059",
+                    "Sample text 1060"
+                  ],
+                  "price_from": 31.5,
+                  "price_to": null,
+                  "percentage_discount": null,
+                  "currency": "USD",
+                  "is_amazon_choice": true,
+                  "rating": {
+                    "type": "rating_element",
+                    "position": "Sample text 1061",
+                    "rating_type": "Max5",
+                    "value": 4.7,
+                    "votes_count": 865048,
+                    "rating_max": 5
+                  },
+                  "is_newer_model_available": false,
+                  "is_prime_video": false,
+                  "applicable_vouchers": null,
+                  "newer_model": null,
+                  "categories": [
+                    {
+                      "category": "Electronics",
+                      "url": "https://amazon.com/sample00000000245/sample246/sample00247"
+                    },
+                    {
+                      "category": "Sample text 202",
+                      "url": "https://amazon.com/sample0000000000000000000000000000000248/sample246/sample00249"
+                    },
+                    {
+                      "category": "Sample text 203",
+                      "url": "https://amazon.com/sample00000000000000000000250/sample246/sample00251"
+                    }
+                  ],
+                  "product_information": [
+                    {
+                      "type": "product_information_extended_item",
+                      "section_name": "Sample text 1062",
+                      "contents": [
+                        {
+                          "type": "product_information_rows",
+                          "title": "Sample text 1063",
+                          "rows": [
+                            {
+                              "type": "product_information_text_row",
+                              "text": "Sample text 1064"
+                            },
+                            {
+                              "type": "product_information_image_row",
+                              "alt": "Sample text 1065",
+                              "url": "https://media.example.com/230.jpg"
+                            },
+                            {
+                              "type": "product_information_image_row",
+                              "alt": "Sample text 1065",
+                              "url": "https://media.example.com/231.jpg"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "product_information_details_item",
+                      "section_name": "Sample text 1066",
+                      "body": {
+                        "Flash Memory Type": "Sample text 224",
+                        "Memory Storage Capacity": "Sample text 225",
+                        "Compatible Devices": "Sample text 226",
+                        "Additional Features": "Sample text 1067",
+                        "Read Speed": "Sample text 1068",
+                        "Media Speed": "Sample text 1069",
+                        "Hardware Connectivity": "Sample text 1070",
+                        "Secure Digital Association Speed Class": "Sample text 1071"
+                      }
+                    },
+                    {
+                      "type": "product_information_details_item",
+                      "section_name": "Sample text 1072",
+                      "body": {
+                        "Item Weight": "Sample text 207",
+                        "Item Dimensions L x W": "Sample text 208",
+                        "Item Dimensions D x W x H": "Sample text 1073"
+                      }
+                    }
+                  ],
+                  "product_images_list": [
+                    "https://media.example.com/206.jpg",
+                    "https://media.example.com/222.jpg",
+                    "https://media.example.com/223.jpg"
+                  ],
+                  "product_videos_list": ["https://media.example.com/241.m3u8"],
+                  "description": "Sample text 1074",
+                  "is_available": true,
+                  "top_local_reviews": null,
+                  "top_global_reviews": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

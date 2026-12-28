@@ -1,0 +1,53 @@
+{
+  "operation": "GET api.helius.xyz/v1/wallet/{wallet}/balances",
+  "recorded_at": "2026-11-17T01:52:27.990Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "wallet": "83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.helius.xyz/v1/wallet/83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri/balances"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "balances": [
+        {
+          "mint": "So11111111111111111111111111111111111111111",
+          "symbol": "SOL",
+          "name": "Solana",
+          "balance": 0.001,
+          "balanceRaw": "1000000",
+          "decimals": 9,
+          "usdValue": 0.0717673110961914,
+          "pricePerToken": 71.7673110961914,
+          "tokenProgram": "spl-token"
+        },
+        {
+          "mint": "89ANUnyMToTe56hCf3726SaiUwNrbbppaU5fT2YGUmVy",
+          "symbol": "TACOCAT",
+          "name": "TACOCAT",
+          "balance": 1,
+          "balanceRaw": "100000",
+          "decimals": 5,
+          "usdValue": null,
+          "pricePerToken": null,
+          "logoUri": "https://nftstorage.link/ipfs/bafybeicwgnfj4xyahrhtnks2kjg5qwkfu56ynkvrc65b7rs3hweqtpt32i",
+          "tokenProgram": "spl-token"
+        }
+      ],
+      "totalUsdValue": 0.0717673110961914,
+      "pagination": {
+        "page": 1,
+        "limit": 100,
+        "hasMore": false
+      }
+    }
+  }
+}

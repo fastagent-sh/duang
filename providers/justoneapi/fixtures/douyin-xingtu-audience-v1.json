@@ -1,0 +1,433 @@
+{
+  "operation": "GET api.justoneapi.com/api/douyin-xingtu/gw/api/data_sp/author_audience_distribution/v1",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "input": {
+    "query": {
+      "oAuthorId": "9000000000000000101"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/douyin-xingtu/gw/api/data_sp/author_audience_distribution/v1?oAuthorId=9000000000000000101",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "base_resp": {
+          "status_code": 0,
+          "status_message": ""
+        },
+        "distributions": [
+          {
+            "description": "Sample text 3762",
+            "distribution_list": [
+              {
+                "distribution_key": "Sample text 3763",
+                "distribution_value": "27643011"
+              },
+              {
+                "distribution_key": "Sample text 3764",
+                "distribution_value": "56247867"
+              }
+            ],
+            "image": ["Sample text 3765"],
+            "origin_type": 0,
+            "type": 1,
+            "type_display": "Sample text 3766"
+          },
+          {
+            "description": "Sample text 3767",
+            "distribution_list": [
+              {
+                "distribution_key": "Sample text 3768",
+                "distribution_value": "349795"
+              },
+              {
+                "distribution_key": "Sample text 3769",
+                "distribution_value": "2685671"
+              },
+              {
+                "distribution_key": "Sample text 3770",
+                "distribution_value": "2200026"
+              },
+              {
+                "distribution_key": "Sample text 3771",
+                "distribution_value": "1616922"
+              },
+              {
+                "distribution_key": "Sample text 3620",
+                "distribution_value": "3085310"
+              },
+              {
+                "distribution_key": "Sample text 3772",
+                "distribution_value": "2340742"
+              },
+              {
+                "distribution_key": "Sample text 3773",
+                "distribution_value": "6358245"
+              },
+              {
+                "distribution_key": "Sample text 2282",
+                "distribution_value": "8193864"
+              },
+              {
+                "distribution_key": "Sample text 3774",
+                "distribution_value": "446780"
+              },
+              {
+                "distribution_key": "Sample text 3775",
+                "distribution_value": "685824"
+              },
+              {
+                "distribution_key": "Sample text 3776",
+                "distribution_value": "20594"
+              },
+              {
+                "distribution_key": "Sample text 3742",
+                "distribution_value": "2454940"
+              },
+              {
+                "distribution_key": "Sample text 3777",
+                "distribution_value": "1244140"
+              },
+              {
+                "distribution_key": "Sample text 3778",
+                "distribution_value": "3415384"
+              },
+              {
+                "distribution_key": "Sample text 3779",
+                "distribution_value": "2071397"
+              },
+              {
+                "distribution_key": "Sample text 3780",
+                "distribution_value": "2397568"
+              },
+              {
+                "distribution_key": "Sample text 3781",
+                "distribution_value": "1375820"
+              },
+              {
+                "distribution_key": "Sample text 3782",
+                "distribution_value": "5422057"
+              },
+              {
+                "distribution_key": "Sample text 3783",
+                "distribution_value": "453826"
+              },
+              {
+                "distribution_key": "Sample text 3784",
+                "distribution_value": "1272183"
+              },
+              {
+                "distribution_key": "Sample text 2292",
+                "distribution_value": "4725641"
+              },
+              {
+                "distribution_key": "Sample text 3785",
+                "distribution_value": "105148"
+              },
+              {
+                "distribution_key": "Sample text 3786",
+                "distribution_value": "2293030"
+              },
+              {
+                "distribution_key": "Sample text 3787",
+                "distribution_value": "946420"
+              },
+              {
+                "distribution_key": "Sample text 3788",
+                "distribution_value": "149686"
+              },
+              {
+                "distribution_key": "Sample text 3503",
+                "distribution_value": "4605841"
+              },
+              {
+                "distribution_key": "Sample text 3789",
+                "distribution_value": "1443947"
+              },
+              {
+                "distribution_key": "Sample text 3790",
+                "distribution_value": "1538991"
+              },
+              {
+                "distribution_key": "Sample text 3791",
+                "distribution_value": "5699382"
+              },
+              {
+                "distribution_key": "Sample text 3792",
+                "distribution_value": "2905331"
+              },
+              {
+                "distribution_key": "Sample text 3793",
+                "distribution_value": "4253901"
+              },
+              {
+                "distribution_key": "Sample text 3794",
+                "distribution_value": "2187434"
+              },
+              {
+                "distribution_key": "Sample text 3795",
+                "distribution_value": "2851025"
+              },
+              {
+                "distribution_key": "Sample text 3796",
+                "distribution_value": "1503842"
+              }
+            ],
+            "image": ["Sample text 3797"],
+            "origin_type": 2,
+            "type": 4,
+            "type_display": "Sample text 3798"
+          },
+          {
+            "description": "Sample text 3799",
+            "distribution_list": [
+              {
+                "distribution_key": "Sample text 2991",
+                "distribution_value": "35808667"
+              },
+              {
+                "distribution_key": "Sample text 3800",
+                "distribution_value": "6778866"
+              },
+              {
+                "distribution_key": "Sample text 3801",
+                "distribution_value": "6579340"
+              },
+              {
+                "distribution_key": "Sample text 3802",
+                "distribution_value": "5731641"
+              },
+              {
+                "distribution_key": "Sample text 2916",
+                "distribution_value": "4468387"
+              },
+              {
+                "distribution_key": "Sample text 3803",
+                "distribution_value": "3795387"
+              },
+              {
+                "distribution_key": "Sample text 3498",
+                "distribution_value": "2709191"
+              },
+              {
+                "distribution_key": "Sample text 3804",
+                "distribution_value": "2553796"
+              }
+            ],
+            "image": ["Sample text 3805"],
+            "origin_type": 6,
+            "type": 64,
+            "type_display": "Sample text 3806"
+          },
+          {
+            "description": "Sample text 3807",
+            "distribution_list": [
+              {
+                "distribution_key": "Sample text 3771",
+                "distribution_value": "1616928"
+              },
+              {
+                "distribution_key": "Sample text 3808",
+                "distribution_value": "1028910"
+              },
+              {
+                "distribution_key": "Sample text 3809",
+                "distribution_value": "1128948"
+              },
+              {
+                "distribution_key": "Sample text 3810",
+                "distribution_value": "1172036"
+              },
+              {
+                "distribution_key": "Sample text 3811",
+                "distribution_value": "1190557"
+              },
+              {
+                "distribution_key": "Sample text 3812",
+                "distribution_value": "1319516"
+              },
+              {
+                "distribution_key": "Sample text 3781",
+                "distribution_value": "1375820"
+              },
+              {
+                "distribution_key": "Sample text 3813",
+                "distribution_value": "1474242"
+              },
+              {
+                "distribution_key": "Sample text 3814",
+                "distribution_value": "1518182"
+              },
+              {
+                "distribution_key": "Sample text 3790",
+                "distribution_value": "1538991"
+              }
+            ],
+            "image": ["Sample text 3815"],
+            "origin_type": 8,
+            "type": 256,
+            "type_display": "Sample text 3816"
+          },
+          {
+            "description": "Sample text 3817",
+            "distribution_list": [
+              {
+                "distribution_key": "Sample text 3818",
+                "distribution_value": "5438209"
+              },
+              {
+                "distribution_key": "50+",
+                "distribution_value": "8145824"
+              },
+              {
+                "distribution_key": "Sample text 3819",
+                "distribution_value": "15665167"
+              },
+              {
+                "distribution_key": "Sample text 3820",
+                "distribution_value": "16548263"
+              },
+              {
+                "distribution_key": "Sample text 3821",
+                "distribution_value": "21143565"
+              }
+            ],
+            "image": ["Sample text 3822"],
+            "origin_type": 1,
+            "type": 2,
+            "type_display": "Sample text 3823"
+          },
+          {
+            "description": "Sample text 3824",
+            "distribution_list": [
+              {
+                "distribution_key": "Sample text 3825",
+                "distribution_value": "4498355"
+              },
+              {
+                "distribution_key": "Sample text 3826",
+                "distribution_value": "5317546"
+              },
+              {
+                "distribution_key": "Sample text 3827",
+                "distribution_value": "8385480"
+              },
+              {
+                "distribution_key": "Sample text 3828",
+                "distribution_value": "19769977"
+              },
+              {
+                "distribution_key": "Sample text 3829",
+                "distribution_value": "5206464"
+              },
+              {
+                "distribution_key": "Sample text 3830",
+                "distribution_value": "15235676"
+              },
+              {
+                "distribution_key": "Sample text 3831",
+                "distribution_value": "22023059"
+              },
+              {
+                "distribution_key": "Sample text 3832",
+                "distribution_value": "2295845"
+              }
+            ],
+            "image": ["Sample text 3833"],
+            "origin_type": 10,
+            "type": 1024,
+            "type_display": "Sample text 3834"
+          },
+          {
+            "description": "Sample text 3835",
+            "distribution_list": [
+              {
+                "distribution_key": "Sample text 3836",
+                "distribution_value": "3878033"
+              },
+              {
+                "distribution_key": "Sample text 3837",
+                "distribution_value": "7634946"
+              },
+              {
+                "distribution_key": "Sample text 3838",
+                "distribution_value": "30941398"
+              },
+              {
+                "distribution_key": "Sample text 3839",
+                "distribution_value": "12192914"
+              },
+              {
+                "distribution_key": "Sample text 3840",
+                "distribution_value": "9504001"
+              },
+              {
+                "distribution_key": "Sample text 3841",
+                "distribution_value": "6321289"
+              },
+              {
+                "distribution_key": "Sample text 3842",
+                "distribution_value": "3426665"
+              },
+              {
+                "distribution_key": "Sample text 3843",
+                "distribution_value": "10070040"
+              }
+            ],
+            "image": ["Sample text 3844"],
+            "origin_type": 3,
+            "type": 8,
+            "type_display": "Sample text 3845"
+          },
+          {
+            "description": "Sample text 3846",
+            "distribution_list": [
+              {
+                "distribution_key": "Sample text 3847",
+                "distribution_value": "12238219"
+              },
+              {
+                "distribution_key": "Sample text 3848",
+                "distribution_value": "15075734"
+              },
+              {
+                "distribution_key": "Sample text 3849",
+                "distribution_value": "15754011"
+              },
+              {
+                "distribution_key": "Sample text 3850",
+                "distribution_value": "19399434"
+              },
+              {
+                "distribution_key": "Sample text 3851",
+                "distribution_value": "20834102"
+              }
+            ],
+            "image": ["Sample text 3852"],
+            "origin_type": 5,
+            "type": 32,
+            "type_display": "Sample text 3853"
+          }
+        ],
+        "last_update_time": "1795236631"
+      },
+      "message": null,
+      "recordTime": "2026-11-21T12:50:31.837216985",
+      "requestId": "sample00000000000000000000003854",
+      "requestParams": {
+        "query": {
+          "oAuthorId": "9000000000000000101"
+        },
+        "body": null
+      }
+    }
+  }
+}

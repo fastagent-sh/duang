@@ -1,0 +1,377 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/xiaohongshu/app_v2/search_notes",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "keyword": "咖啡",
+      "page": 1
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/xiaohongshu/app_v2/search_notes?keyword=%E5%92%96%E5%95%A1&page=1",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015761",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:42",
+      "time_stamp": 1795173642,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15762",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15763",
+      "router": "Sample text 15764",
+      "params": {
+        "keyword": "Sample text 2753",
+        "page": "1"
+      },
+      "data": {
+        "code": 0,
+        "success": true,
+        "data": {
+          "request_dqa_instant": false,
+          "ai_mode_enable": false,
+          "search_dqa_new_page_exp": 1,
+          "items": [
+            {
+              "mix_track_id": "sample0000000000000000000000000000000000000000015765",
+              "new_help_style": false,
+              "model_type": "note",
+              "note": {
+                "shared_count": 2,
+                "geo_info": {
+                  "distance": ""
+                },
+                "liked": false,
+                "title": "Sample text 15766",
+                "click_score": 0.053032856434583664,
+                "result_from": "",
+                "collected_count": 15,
+                "collected": false,
+                "comments_count": 5,
+                "nice_count": 0,
+                "niced": false,
+                "cover_image_index": 0,
+                "tag_info": {
+                  "title": "",
+                  "type": ""
+                },
+                "type": "normal",
+                "images_list": [
+                  {
+                    "need_load_original_image": false,
+                    "fileid": "Sample text 15767",
+                    "height": 4032,
+                    "live_photo_file_id": "sample00000000000000000000000000000000000000000000000015768",
+                    "width": 3024,
+                    "original": "",
+                    "url_size_large": "https://media.example.com/15769",
+                    "live_photo": {
+                      "media": {
+                        "userLevel": 0,
+                        "video": {
+                          "biz_id": "900000000015770",
+                          "height": 1920,
+                          "stream_types": [16],
+                          "md5": "",
+                          "bound": [
+                            {
+                              "y": 0,
+                              "w": 1920,
+                              "x": 0,
+                              "h": 1440
+                            }
+                          ],
+                          "width": 1440,
+                          "duration": 3,
+                          "opaque1": {
+                            "domestic": "0",
+                            "livephoto_flag": "1",
+                            "amend_mobile": "60",
+                            "amend": "15"
+                          },
+                          "drm_type": 0,
+                          "biz_name": 10,
+                          "hdr_type": 0
+                        },
+                        "stream": {
+                          "h265": [
+                            {
+                              "audio_bitrate": 0,
+                              "master_url": "https://media.example.com/15771.mp4",
+                              "weight": 66,
+                              "stream_type": 16,
+                              "volume": 0,
+                              "video_duration": 2933,
+                              "duration": 2934,
+                              "vmaf": -1,
+                              "psnr": 40.78300094604492,
+                              "video_codec": "hevc",
+                              "backup_urls": [
+                                "https://media.example.com/15772.mp4"
+                              ],
+                              "audio_channels": 0,
+                              "default_stream": 1,
+                              "video_bitrate": 1040375,
+                              "fps": 30,
+                              "opaque1": {
+                                "pcdn_302_flag": "false",
+                                "amend": "0",
+                                "use_pcdn": "0",
+                                "encode_stream": "0",
+                                "didLoudnorm": "false",
+                                "has_soundtrack": "0",
+                                "pcdn_supplier": ""
+                              },
+                              "size": 383612,
+                              "rotate": 0,
+                              "format": "mp4",
+                              "sr": 0,
+                              "audio_duration": 0,
+                              "stream_desc": "Sample text 15773",
+                              "width": 1080,
+                              "quality_type": "FHD",
+                              "hdrType": 0,
+                              "height": 1440,
+                              "avg_bitrate": 1045976,
+                              "ssim": 0
+                            }
+                          ],
+                          "h266": [],
+                          "h264": [],
+                          "av1": []
+                        },
+                        "video_id": 900000000015774
+                      }
+                    },
+                    "trace_id": "sample00000000000000000000000000000000000000000000000015775",
+                    "url": "https://media.example.com/15776"
+                  },
+                  {
+                    "fileid": "Sample text 15777",
+                    "height": 4032,
+                    "need_load_original_image": false,
+                    "width": 3024,
+                    "original": "",
+                    "url_size_large": "https://media.example.com/15778",
+                    "trace_id": "sample00000000000000000000000000000000000000000000000015779",
+                    "url": ""
+                  }
+                ],
+                "note_attributes": [],
+                "id": "sample000000000000015780",
+                "user": {
+                  "images": "https://example.com/15781",
+                  "userid": "sample0015782",
+                  "red_id": "900000422",
+                  "nickname": "Sample text 15783",
+                  "followed": false,
+                  "red_official_verify_type": 0,
+                  "show_red_official_verify_icon": false,
+                  "red_official_verified": false,
+                  "track_duration": 0
+                },
+                "corner_tag_info": [
+                  {
+                    "text_en": "",
+                    "icon": "",
+                    "style": 0,
+                    "type": "ubt_sig_token",
+                    "location": -1,
+                    "text": "Sample text 15784"
+                  },
+                  {
+                    "text_en": "Sample text 15785",
+                    "style": 0,
+                    "icon": "https://media.example.com/5550.png",
+                    "type": "publish_time",
+                    "location": 5,
+                    "text": "Sample text 15785"
+                  }
+                ],
+                "timestamp": 1791731522,
+                "extract_text_enabled": 0,
+                "interaction_area": {
+                  "type": 1,
+                  "text": "40",
+                  "status": false
+                },
+                "xsec_token": "Sample text 15786",
+                "update_time": 1791731572000,
+                "liked_count": 40,
+                "debug_info_str": "",
+                "widgets_context": "{\"flags\":{},\"author_id\":\"sample0015782\",\"author_name\":\"sample15787\"}",
+                "desc": "Sample text 15788",
+                "last_update_time": 0,
+                "advanced_widgets_groups": {
+                  "groups": [
+                    {
+                      "mode": 1,
+                      "fetch_types": ["guos_test", "note_next_step"]
+                    },
+                    {
+                      "mode": 0,
+                      "fetch_types": ["guos_test", "vote_stickers"]
+                    }
+                  ]
+                },
+                "has_music": false
+              }
+            },
+            {
+              "mix_track_id": "sample0000000000000000000000000000000000000000015789",
+              "new_help_style": false,
+              "note": {
+                "last_update_time": 0,
+                "geo_info": {
+                  "distance": ""
+                },
+                "liked": false,
+                "click_score": 0.0661262646317482,
+                "title": "Sample text 15790",
+                "result_from": "",
+                "collected_count": 313,
+                "collected": false,
+                "nice_count": 0,
+                "comments_count": 50,
+                "niced": false,
+                "cover_image_index": 0,
+                "abstract_show": "Sample text 15791",
+                "note_attributes": [],
+                "type": "normal",
+                "tag_info": {
+                  "type": "",
+                  "title": ""
+                },
+                "images_list": [
+                  {
+                    "fileid": "Sample text 15792",
+                    "height": 4032,
+                    "trace_id": "sample0000000000000000000000000000000000000000000015793",
+                    "width": 3024,
+                    "original": "",
+                    "url_size_large": "https://media.example.com/15794",
+                    "need_load_original_image": false,
+                    "url": "https://media.example.com/15795"
+                  },
+                  {
+                    "fileid": "Sample text 15796",
+                    "height": 4033,
+                    "url": "",
+                    "width": 3024,
+                    "original": "",
+                    "url_size_large": "https://media.example.com/15797",
+                    "trace_id": "sample0000000000000000000000000000000000000000000015798",
+                    "need_load_original_image": false
+                  }
+                ],
+                "corner_tag_info": [
+                  {
+                    "text_en": "",
+                    "style": 0,
+                    "icon": "",
+                    "type": "ubt_sig_token",
+                    "location": -1,
+                    "text": "Sample text 15799"
+                  },
+                  {
+                    "text_en": "Sample text 15800",
+                    "style": 0,
+                    "icon": "https://media.example.com/5550.png",
+                    "type": "publish_time",
+                    "location": 5,
+                    "text": "Sample text 15800"
+                  }
+                ],
+                "user": {
+                  "userid": "sample0015801",
+                  "red_id": "900000424",
+                  "track_duration": 0,
+                  "red_official_verify_type": 0,
+                  "followed": false,
+                  "nickname": "Sample text 15802",
+                  "images": "https://example.com/15803",
+                  "show_red_official_verify_icon": false,
+                  "red_official_verified": false
+                },
+                "id": "sample000000000000015804",
+                "timestamp": 1778238696,
+                "extract_text_enabled": 0,
+                "debug_info_str": "",
+                "interaction_area": {
+                  "status": false,
+                  "text": "760",
+                  "type": 1
+                },
+                "widgets_context": "{\"flags\":{},\"author_id\":\"sample0015801\",\"author_name\":\"sample15805\"}",
+                "update_time": 1778592322000,
+                "xsec_token": "Sample text 15806",
+                "liked_count": 760,
+                "desc": "Sample text 15807",
+                "shared_count": 77,
+                "advanced_widgets_groups": {
+                  "groups": [
+                    {
+                      "mode": 1,
+                      "fetch_types": ["guos_test", "note_next_step"]
+                    },
+                    {
+                      "mode": 0,
+                      "fetch_types": ["guos_test", "vote_stickers"]
+                    }
+                  ]
+                },
+                "has_music": false
+              },
+              "model_type": "note"
+            }
+          ],
+          "can_cut": false,
+          "strategy_info": {
+            "query_average_impression_count": 19,
+            "query_can_guide_to_feed": true
+          },
+          "cur_cut_number": 0,
+          "request_dqa": 0,
+          "query_type": 0,
+          "taxonomy1": "Sample text 5591",
+          "is_broad_query": true,
+          "video_intent_grade_v3": 1,
+          "show_single_col": false,
+          "query_debug_info": {
+            "is_forbidden": false
+          },
+          "query_intent": {
+            "search_ask_intent": true,
+            "goodsIntent": 3,
+            "low_supply_intent": false
+          },
+          "service_status": "{\"filter\":\"Sample text 5619\",\"note\":\"success\",\"onebox\":\"Sample text 5619\",\"cost\":{\"all\":637,\"zone\":\"Sample text 5620\"}}",
+          "extra_info": {
+            "atmosphere_v3_enable": "0"
+          },
+          "search_pull_down_opt_exp": 1,
+          "dqa_authorized_user_by_shared": false
+        },
+        "msg": "Sample text 15680",
+        "search_id": "sample0000015808",
+        "search_session_id": "sample00000000000000000000015809",
+        "page": 1,
+        "next_page": 2,
+        "debug_id": "sample15810",
+        "debug_info": "Sample text 15811"
+      }
+    }
+  }
+}

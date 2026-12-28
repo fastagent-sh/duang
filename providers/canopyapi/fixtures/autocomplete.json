@@ -1,0 +1,36 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/autocomplete",
+  "recorded_at": "2026-12-03T07:18:32.294Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "searchTerm": "wireless",
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/autocomplete?searchTerm=wireless&domain=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "data": {
+        "amazonSearchAutocompleteResults": [
+          {
+            "suggestion": "Sample text 462"
+          },
+          {
+            "suggestion": "Sample text 463"
+          },
+          {
+            "suggestion": "Sample text 265"
+          }
+        ]
+      }
+    }
+  }
+}

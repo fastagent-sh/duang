@@ -1,0 +1,54 @@
+{
+  "operation": "GET api.search.tinyfish.ai/",
+  "recorded_at": "2026-11-20T04:00:48.456Z",
+  "input": {
+    "query": {
+      "query": "EU AI Act",
+      "domain_type": "news"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.search.tinyfish.ai/?query=EU+AI+Act&domain_type=news"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "query": "Sample text 10384",
+      "results": [
+        {
+          "date": "Fri, 20 Nov 2026 02:31:06 GMT",
+          "position": 1,
+          "publisher": "Sample text 15994",
+          "site_name": "Sample text 15995",
+          "snippet": "",
+          "title": "Sample text 15996",
+          "url": "https://example.com/15997"
+        },
+        {
+          "date": "Thu, 19 Nov 2026 14:38:11 GMT",
+          "position": 2,
+          "publisher": "Sample text 15998",
+          "site_name": "Sample text 15999",
+          "snippet": "",
+          "title": "Sample text 16000",
+          "url": "https://example.com/16001"
+        },
+        {
+          "date": "Thu, 19 Nov 2026 15:51:21 GMT",
+          "position": 3,
+          "publisher": "Sample text 16002",
+          "site_name": "Sample text 16003",
+          "snippet": "",
+          "title": "Sample text 16004",
+          "url": "https://example.com/16005"
+        }
+      ],
+      "total_results": 10,
+      "page": 0
+    }
+  }
+}

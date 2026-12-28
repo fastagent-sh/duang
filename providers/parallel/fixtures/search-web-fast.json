@@ -1,0 +1,64 @@
+{
+  "operation": "POST api.parallel.ai/v1/search",
+  "recorded_at": "2026-11-20T03:18:15.854Z",
+  "input": {
+    "body": {
+      "objective": "Latest developments in solid-state batteries",
+      "search_queries": ["solid state batteries 2026"],
+      "mode": "fast",
+      "advanced_settings": {
+        "max_results": 3
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.parallel.ai/v1/search",
+    "body": {
+      "objective": "Latest developments in solid-state batteries",
+      "search_queries": ["solid state batteries 2026"],
+      "mode": "fast",
+      "advanced_settings": {
+        "max_results": 3
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_id": "search_1c0fce79d1bb13947a184245b7e12913",
+      "results": [
+        {
+          "url": "https://media.example.com/7031.pdf",
+          "title": "Sample text 7032",
+          "publish_date": null,
+          "excerpts": ["Sample text 7033"]
+        },
+        {
+          "url": "https://example.com/7034",
+          "title": "Sample text 7035",
+          "publish_date": null,
+          "excerpts": ["Sample text 7036"]
+        },
+        {
+          "url": "https://example.com/7037",
+          "title": "Sample text 7038",
+          "publish_date": null,
+          "excerpts": ["Sample text 7039"]
+        }
+      ],
+      "warnings": null,
+      "usage": [
+        {
+          "name": "sku_search",
+          "count": 1
+        }
+      ],
+      "metadata": null,
+      "session_id": "session_1c0fce79d1bb13947a184245b7e12913"
+    }
+  }
+}

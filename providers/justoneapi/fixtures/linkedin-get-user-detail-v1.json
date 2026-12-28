@@ -1,0 +1,225 @@
+{
+  "operation": "GET api.justoneapi.com/api/linkedin/get-user-detail/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "username": "sample004386"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/linkedin/get-user-detail/v1?username=sample004386",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "id": "sample004386",
+        "name": "Sample text 4387",
+        "city": "Sample text 4388",
+        "country_code": "US",
+        "position": "Sample text 4389",
+        "about": "Sample text 4390",
+        "posts": [
+          {
+            "title": "Sample text 4391",
+            "attribution": "Sample text 4392",
+            "link": "https://www.linkedin.com/sample4393/sample0000000000000000000000000000000000000000000000000000004394",
+            "created_at": "2026-10-21T00:00:00.000Z",
+            "interaction": "Sample text 4395",
+            "id": "900000000004396"
+          },
+          {
+            "title": "Sample text 4397",
+            "attribution": "Sample text 4398",
+            "link": "https://www.linkedin.com/sample4393/sample00000000000000000000000000000004399",
+            "created_at": "2026-10-08T00:00:00.000Z",
+            "interaction": "Sample text 4400",
+            "id": "900000000004401"
+          },
+          {
+            "title": "Sample text 4402",
+            "attribution": "Sample text 4403",
+            "link": "https://www.linkedin.com/sample4393/sample0000000000000000000000000000000000000000000000000000000004404",
+            "created_at": "2026-06-02T00:00:00.000Z",
+            "interaction": "Sample text 4405",
+            "id": "900000000004406"
+          }
+        ],
+        "current_company": {
+          "name": "Microsoft",
+          "company_id": "sample4407",
+          "title": "Sample text 4408",
+          "location": "Sample text 4409"
+        },
+        "experience": [
+          {
+            "title": "Sample text 4408",
+            "location": "Sample text 4409",
+            "description_html": null,
+            "start_date": "Sample text 4410",
+            "end_date": "Sample text 4411",
+            "company": "Microsoft",
+            "company_id": "sample4407",
+            "url": "https://www.linkedin.com/company/sample4407",
+            "company_logo_url": null
+          },
+          {
+            "title": "Sample text 4412",
+            "description_html": null,
+            "start_date": "2018",
+            "end_date": "Sample text 4411",
+            "company": "University of Chicago",
+            "url": "https://www.linkedin.com/school/sample4413/",
+            "company_logo_url": null
+          },
+          {
+            "title": "Sample text 4414",
+            "description_html": null,
+            "start_date": "2017",
+            "end_date": "2024",
+            "company": "Starbucks",
+            "company_id": "sample4415",
+            "url": "https://www.linkedin.com/company/sample4415",
+            "company_logo_url": null
+          }
+        ],
+        "url": "https://de.linkedin.com/in/sample004386",
+        "people_also_viewed": [
+          {
+            "profile_link": "https://www.linkedin.com/in/sample0000000004416",
+            "name": "Sample text 4417",
+            "about": "Sample text 4418",
+            "location": "Sample text 4419"
+          },
+          {
+            "profile_link": "https://www.linkedin.com/in/sample0000004420",
+            "name": "Sample text 4421",
+            "about": "Sample text 4422",
+            "location": "Sample text 4423"
+          },
+          {
+            "profile_link": "https://www.linkedin.com/in/sample4424",
+            "name": "Sample text 4425",
+            "about": "Sample text 4426",
+            "location": "Sample text 4427"
+          }
+        ],
+        "educations_details": "Sample text 4428",
+        "education": [
+          {
+            "title": "Sample text 4428",
+            "url": "https://www.linkedin.com/school/sample0000000000000000000000000000004429/",
+            "start_year": "1994",
+            "end_year": "1996",
+            "description": null,
+            "description_html": null,
+            "institute_logo_url": null
+          },
+          {
+            "title": "Sample text 4430",
+            "degree": "Sample text 4431",
+            "field": "Sample text 4432",
+            "url": "https://in.linkedin.com/school/sample0000000000000000000004433/",
+            "description": null,
+            "description_html": null,
+            "institute_logo_url": null
+          },
+          {
+            "title": "Sample text 4434",
+            "degree": "Sample text 4435",
+            "field": "Sample text 4436",
+            "url": "https://www.linkedin.com/school/sample04437/",
+            "description": null,
+            "description_html": null,
+            "institute_logo_url": null
+          }
+        ],
+        "avatar": "https://media.example.com/4438",
+        "followers": 12329018,
+        "connections": 500,
+        "current_company_company_id": "sample4407",
+        "current_company_name": "Sample text 4439",
+        "location": "Sample text 4440",
+        "input_url": "https://www.linkedin.com/in/sample004386/",
+        "linkedin_id": "sample004386",
+        "activity": [
+          {
+            "interaction": "Sample text 4441",
+            "link": "https://www.linkedin.com/posts/sample00000000000000000000000000000000000000000000000000000000000000000000000000000004442",
+            "title": "Sample text 4443",
+            "img": "https://media.example.com/4444",
+            "id": "900000000004445"
+          },
+          {
+            "interaction": "Sample text 4441",
+            "link": "https://www.linkedin.com/posts/sample000000000000000000000000000000000000000000000000000000000000000000000000000004446",
+            "title": "Sample text 4447",
+            "img": "https://media.example.com/4448",
+            "id": "900000000004449"
+          },
+          {
+            "interaction": null,
+            "link": "https://www.linkedin.com/posts/sample00000000000000000000000000000000000000000000000000000000000004450",
+            "title": "Sample text 4451",
+            "img": "https://media.example.com/4452",
+            "id": "900000000004453"
+          }
+        ],
+        "linkedin_num_id": "90004454",
+        "banner_image": "https://media.example.com/4455",
+        "honors_and_awards": null,
+        "similar_profiles": [
+          {
+            "url": "https://www.linkedin.com/in/sample0000000004416",
+            "name": "Sample text 4417",
+            "title": "Sample text 4418",
+            "url_text": "https://www.linkedin.com/in/sample0000000004416"
+          },
+          {
+            "url": "https://www.linkedin.com/in/sample0000004420",
+            "name": "Sample text 4421",
+            "title": "Sample text 4422",
+            "url_text": "https://www.linkedin.com/in/sample0000004420"
+          },
+          {
+            "url": "https://www.linkedin.com/in/sample4424",
+            "name": "Sample text 4425",
+            "title": "Sample text 4426",
+            "url_text": "https://www.linkedin.com/in/sample4424"
+          }
+        ],
+        "default_avatar": false,
+        "memorialized_account": false,
+        "bio_links": [
+          {
+            "title": "Sample text 4456",
+            "link": "https://example.com/4457"
+          }
+        ],
+        "first_name": "Sample text 4458",
+        "last_name": "Sample text 4459",
+        "influencer": true,
+        "timestamp": "2026-11-20T10:45:12.381Z",
+        "input": {
+          "url": "https://www.linkedin.com/in/sample004386/"
+        }
+      },
+      "message": null,
+      "recordTime": "2026-11-20T18:45:13.575006865",
+      "requestId": "sample00000000000000000000004460",
+      "requestParams": {
+        "query": {
+          "username": "sample004386"
+        },
+        "body": null
+      }
+    }
+  }
+}

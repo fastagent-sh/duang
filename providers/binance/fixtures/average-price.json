@@ -1,0 +1,25 @@
+{
+  "operation": "GET data-api.binance.vision/api/v3/avgPrice",
+  "recorded_at": "2026-11-11T10:22:40.519Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "BTCUSDT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data-api.binance.vision/api/v3/avgPrice?symbol=BTCUSDT"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "mins": 5,
+      "price": "73848.07342342",
+      "closeTime": 1794392562747
+    }
+  }
+}

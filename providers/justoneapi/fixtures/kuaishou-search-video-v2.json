@@ -1,0 +1,723 @@
+{
+  "operation": "GET api.justoneapi.com/api/kuaishou/search-video/v2",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "keyword": "咖啡",
+      "page": 1
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/kuaishou/search-video/v2?keyword=%E5%92%96%E5%95%A1&page=1",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "result": 1,
+        "recoPcursor": "Sample text 4253",
+        "ussid": "Sample text 4254",
+        "portalFlag": true,
+        "extParams": {
+          "disablePhotoInsert": false,
+          "sessionParams": "",
+          "rsRecoAfterPlayInterval": 2,
+          "dynamicShard": false,
+          "isShowPymkUserPhotos": true,
+          "searchTaskParam": {},
+          "streamExtParams": "{\"single\":false,\"predict\":false,\"searchDetailCost\":{\"filterItem\":1,\"getView\":263}}",
+          "isShowScrollTopButton": false,
+          "subtagWithPic": false
+        },
+        "feeds": [
+          {
+            "editInfo": {
+              "editVersion": 2,
+              "editTime": 1760357940765
+            },
+            "supportType": 0,
+            "inputPromptGuide": "Sample text 4255",
+            "fastCommentType": 1,
+            "enableFullScreenPlay": false,
+            "poi": {
+              "id": 900000000004256,
+              "address": "Sample text 4257",
+              "city": "Sample text 4258",
+              "title": "Sample text 4259",
+              "latitude": 23.098707,
+              "longitude": 113.263056,
+              "category": 1
+            },
+            "ptp": "",
+            "enableRecommendedGuide": true,
+            "sourcePhotoPage": "Sample text 4260",
+            "hasVote": false,
+            "commentInfo": {
+              "permissions": 189,
+              "commentCountSpecialEffect": false,
+              "commentEducationGuide": {
+                "guideType": 3,
+                "triggerCharCount": 0
+              },
+              "commentIconType": 0,
+              "enableAIPresetGuide": false
+            },
+            "videoColdStartType": 0,
+            "savePlayProgressStrategy": 0,
+            "feedSwitches": {
+              "disableCommentLikeAnimation": false,
+              "disable61ActivityAnimation": true,
+              "enablePlayerPanel": false,
+              "enablePictureCommentForPhoto": true
+            },
+            "type": 1,
+            "plcFeatureEntryAbFlag": 0,
+            "noNeedToRequestPLCApi": true,
+            "plcResponseTime": 0,
+            "plcHighPriorityThanBottomEntry": false,
+            "verified": false,
+            "kwaiId": "sample4261",
+            "following": 0,
+            "user_name": "sample4262",
+            "headurls": [
+              {
+                "cdn": "Sample text 4263",
+                "url": "https://media.example.com/4264.jpg"
+              },
+              {
+                "cdn": "Sample text 4265",
+                "url": "https://media.example.com/4266.jpg"
+              }
+            ],
+            "headurl": "https://media.example.com/4264.jpg",
+            "user_sex": "Sample text 4267",
+            "us_l": true,
+            "location": {},
+            "time": "2025-10-13 20:18:15",
+            "timestamp": 1760357895552,
+            "caption": "Sample text 4268",
+            "like_count": 307,
+            "forward_count": 0,
+            "view_count": 109687,
+            "share_count": 269,
+            "photo_id": 900000000004269,
+            "photo_status": 0,
+            "shareGuide": {},
+            "us_d": 1,
+            "share_info": "",
+            "forward_stats_params": {
+              "fid": "5745077392",
+              "et": "Sample text 4270"
+            },
+            "recoTags": [],
+            "hasMusicTag": true,
+            "tag_hash_type": 1,
+            "tags": [],
+            "adminTags": [],
+            "liked": 0,
+            "main_url": "https://media.example.com/4271.jpg",
+            "main_mv_urls": [
+              {
+                "cdn": "Sample text 4272",
+                "url": "https://media.example.com/4273.mp4"
+              },
+              {
+                "cdn": "Sample text 4274",
+                "url": "https://media.example.com/4275.mp4"
+              }
+            ],
+            "thumbnail_url": "https://media.example.com/4276.jpg",
+            "cover_thumbnail_urls": [
+              {
+                "cdn": "Sample text 4277",
+                "url": "https://media.example.com/4278.jpg"
+              },
+              {
+                "cdn": "Sample text 4279",
+                "url": "https://media.example.com/4280.jpg"
+              }
+            ],
+            "thumbnail_urls": [
+              {
+                "cdn": "Sample text 4277",
+                "url": "https://media.example.com/4281.jpg"
+              },
+              {
+                "cdn": "Sample text 4279",
+                "url": "https://media.example.com/4282.jpg"
+              }
+            ],
+            "main_mv_url": "Sample text 4283",
+            "us_c": 0,
+            "comment_count": 52,
+            "slideCommentEntryDisabled": false,
+            "frameStyle": 0,
+            "user_id": 9000000120,
+            "ext_params": {
+              "mtype": 6,
+              "color": "Sample text 4284",
+              "f": 0,
+              "atlas": {
+                "volume": 1,
+                "musicCdnList": [
+                  {
+                    "cdn": "Sample text 4272"
+                  },
+                  {
+                    "cdn": "Sample text 4274"
+                  }
+                ],
+                "music": "Sample text 4285",
+                "cdnList": [
+                  {
+                    "cdn": "Sample text 4277"
+                  },
+                  {
+                    "cdn": "Sample text 4279"
+                  }
+                ],
+                "size": [
+                  {
+                    "w": 1080,
+                    "h": 1440
+                  },
+                  {
+                    "w": 1028,
+                    "h": 1370
+                  }
+                ],
+                "type": 1,
+                "cdn": ["Sample text 4277", "Sample text 4279"],
+                "list": ["Sample text 4286", "Sample text 4287"]
+              },
+              "w": 1440,
+              "h": 1920
+            },
+            "serverExpTag": "Sample text 4288",
+            "exp_tag": "Sample text 4270",
+            "followShoot": {
+              "isLipsSyncPhoto": false
+            },
+            "feedLogCtx": {
+              "stidContainer": "Sample text 4289",
+              "stExParams": ""
+            }
+          },
+          {
+            "editInfo": {},
+            "supportType": 0,
+            "bottomEntryInfo": {
+              "eventTrackData": {
+                "query_id": "sample00000000000000000000004290",
+                "is_hotbar": "Sample text 4291",
+                "stg_recall_source": "Sample text 4292",
+                "entry_source": "Sample text 4293",
+                "query_name": "Sample text 4294",
+                "query_list_id": "sample0000000000000000000000000000000000004295",
+                "rel_score": "0.764399",
+                "all_source": "Sample text 4292"
+              },
+              "bizExtraData": {},
+              "bottomBizType": 14,
+              "bottomStyleInfo": {
+                "bottomWeakStyle": {
+                  "title": "Sample text 4296",
+                  "iconUrl": "https://media.example.com/4297.png",
+                  "actionUrl": "Sample text 4298",
+                  "fontColor": "#FFFFFF",
+                  "fontSize": 14,
+                  "visibility": 40,
+                  "backgroundColor": "#222222",
+                  "roundCorner": false,
+                  "enableForceClose": false,
+                  "iconWidth": 48,
+                  "iconHeight": 48,
+                  "notTruncatedTitle": "",
+                  "showSeparator": false,
+                  "iconTextSuffix": "",
+                  "preTitle": "",
+                  "tailIconUrl": "",
+                  "bottomWeakStyleType": 0,
+                  "showArrow": true,
+                  "showClose": false,
+                  "label": "",
+                  "users": [],
+                  "jumpText": ""
+                },
+                "bottomStrongStyle": {
+                  "title": "",
+                  "iconUrl": "",
+                  "actionUrl": "",
+                  "fontColor": "",
+                  "fontSize": 0,
+                  "visibility": 0,
+                  "backgroundColor": "",
+                  "roundCorner": false,
+                  "enableForceClose": false,
+                  "iconWidth": 0,
+                  "iconHeight": 0,
+                  "showSeparator": false,
+                  "preTitle": "",
+                  "tailIconUrl": "",
+                  "labels": [],
+                  "bottomStrongStyleType": 0,
+                  "needToRequestStrongApi": false,
+                  "strongStyleItems": []
+                },
+                "showStrongVideoMillis": 0,
+                "showStrongVideoCountdownMillis": 0,
+                "playVideoEndToStrongMillis": 0,
+                "weakToStrongAction": [],
+                "strongStyleCloseHideWeakStyle": false,
+                "styleTriggers": [],
+                "delayShowWeakStyle": false
+              }
+            },
+            "inputPromptGuide": "Sample text 4299",
+            "fastCommentType": 1,
+            "enableFullScreenPlay": false,
+            "ptp": "",
+            "enableRecommendedGuide": true,
+            "sourcePhotoPage": "Sample text 4260",
+            "hasVote": false,
+            "commentInfo": {
+              "permissions": 189,
+              "commentCountSpecialEffect": true,
+              "commentEducationGuide": {
+                "guideType": 3,
+                "triggerCharCount": 0
+              },
+              "commentIconType": 0,
+              "enableAIPresetGuide": false
+            },
+            "videoColdStartType": 0,
+            "savePlayProgressStrategy": 0,
+            "feedSwitches": {
+              "disableCommentLikeAnimation": false,
+              "disable61ActivityAnimation": true,
+              "enablePlayerPanel": false,
+              "enablePictureCommentForPhoto": true
+            },
+            "type": 1,
+            "duration": 3000,
+            "plcFeatureEntryAbFlag": 0,
+            "noNeedToRequestPLCApi": true,
+            "plcResponseTime": 0,
+            "plcHighPriorityThanBottomEntry": false,
+            "verified": false,
+            "following": 0,
+            "user_name": "sample4300",
+            "headurls": [
+              {
+                "cdn": "Sample text 4263",
+                "url": "https://media.example.com/4301.jpg"
+              },
+              {
+                "cdn": "Sample text 4265",
+                "url": "https://media.example.com/4302.jpg"
+              }
+            ],
+            "headurl": "https://media.example.com/4301.jpg",
+            "user_sex": "Sample text 978",
+            "location": {},
+            "time": "2025-08-18 08:36:18",
+            "timestamp": 1755477378533,
+            "caption": "Sample text 4303",
+            "like_count": 10,
+            "forward_count": 0,
+            "view_count": 2225,
+            "share_count": 28,
+            "photo_id": 900000000004304,
+            "photo_status": 0,
+            "shareGuide": {},
+            "us_d": 0,
+            "share_info": "",
+            "forward_stats_params": {
+              "fid": "5745077392",
+              "et": "Sample text 4305"
+            },
+            "recoTags": [],
+            "tag_hash_type": 1,
+            "tags": [],
+            "adminTags": [],
+            "liked": 0,
+            "streamManifest": {
+              "version": "Sample text 987",
+              "businessType": 2,
+              "mediaType": 2,
+              "videoId": "sample0000004306",
+              "hideAuto": false,
+              "manualDefaultSelect": false,
+              "adaptationSet": [
+                {
+                  "id": 1,
+                  "duration": 3017,
+                  "representation": [
+                    {
+                      "id": 1,
+                      "url": "https://media.example.com/4307.mp4",
+                      "backupUrl": ["https://media.example.com/4308.mp4"],
+                      "maxBitrate": 3300,
+                      "avgBitrate": 582,
+                      "width": 720,
+                      "height": 960,
+                      "frameRate": 24,
+                      "quality": 1,
+                      "qualityType": "720p",
+                      "qualityLabel": "Sample text 4309",
+                      "featureP2sp": false,
+                      "p2spCode": "{\"fRsn\":0,\"fixOpt\":-1,\"schTask\":\"\",\"schCode\":-1,\"schRes\":\"\",\"pushTask\":\"Sample text 4310\",\"pushCode\":-1}",
+                      "hidden": false,
+                      "disableAdaptive": false,
+                      "defaultSelect": false,
+                      "comment": "Sample text 4311",
+                      "hdrType": 0,
+                      "bitratePattern": [1494, 572],
+                      "agc": false,
+                      "mute": false,
+                      "oriLoudness": 0,
+                      "makeupGain": 0,
+                      "realLoudness": 0,
+                      "realNormalizeGain": 0,
+                      "normalizeGain": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            "main_url": "https://media.example.com/4312.jpg",
+            "main_mv_urls": [
+              {
+                "cdn": "Sample text 4272",
+                "url": "https://media.example.com/4313.mp4"
+              },
+              {
+                "cdn": "Sample text 4274",
+                "url": "https://media.example.com/4314.mp4"
+              }
+            ],
+            "thumbnail_url": "https://media.example.com/4315.jpg",
+            "cover_thumbnail_urls": [
+              {
+                "cdn": "Sample text 4277",
+                "url": "https://media.example.com/4316.jpg"
+              },
+              {
+                "cdn": "Sample text 4279",
+                "url": "https://media.example.com/4317.jpg"
+              }
+            ],
+            "thumbnail_urls": [
+              {
+                "cdn": "Sample text 4277",
+                "url": "https://media.example.com/4318.jpg"
+              },
+              {
+                "cdn": "Sample text 4279",
+                "url": "https://media.example.com/4319.jpg"
+              }
+            ],
+            "main_mv_url": "https://media.example.com/4320.mp4",
+            "us_c": 0,
+            "comment_count": 2,
+            "slideCommentEntryDisabled": false,
+            "frameStyle": 0,
+            "user_id": 900000121,
+            "ext_params": {
+              "mtype": 3,
+              "color": "Sample text 4321",
+              "w": 720,
+              "sound": 3017,
+              "h": 960,
+              "interval": 24,
+              "video": 3000
+            },
+            "serverExpTag": "Sample text 4322",
+            "exp_tag": "Sample text 4305",
+            "followShoot": {
+              "isLipsSyncPhoto": false
+            },
+            "feedLogCtx": {
+              "stidContainer": "Sample text 4323",
+              "stExParams": ""
+            }
+          },
+          {
+            "editInfo": {},
+            "supportType": 0,
+            "bottomEntryInfo": {
+              "eventTrackData": {
+                "all_source": "Sample text 4324",
+                "entry_source": "Sample text 4293",
+                "stg_recall_source": "Sample text 4324",
+                "query_name": "Sample text 4325",
+                "query_id": "sample00000000000000000000004326",
+                "query_list_id": "sample0000000000000000000000000000000000004295",
+                "rel_score": "0.459738",
+                "is_hotbar": "Sample text 4291"
+              },
+              "bizExtraData": {},
+              "bottomBizType": 14,
+              "bottomStyleInfo": {
+                "bottomWeakStyle": {
+                  "title": "Sample text 4327",
+                  "iconUrl": "https://media.example.com/4297.png",
+                  "actionUrl": "Sample text 4328",
+                  "fontColor": "#FFFFFF",
+                  "fontSize": 14,
+                  "visibility": 40,
+                  "backgroundColor": "#222222",
+                  "roundCorner": false,
+                  "enableForceClose": false,
+                  "iconWidth": 48,
+                  "iconHeight": 48,
+                  "notTruncatedTitle": "",
+                  "showSeparator": false,
+                  "iconTextSuffix": "",
+                  "preTitle": "",
+                  "tailIconUrl": "",
+                  "bottomWeakStyleType": 0,
+                  "showArrow": true,
+                  "showClose": false,
+                  "label": "",
+                  "users": [],
+                  "jumpText": ""
+                },
+                "bottomStrongStyle": {
+                  "title": "",
+                  "iconUrl": "",
+                  "actionUrl": "",
+                  "fontColor": "",
+                  "fontSize": 0,
+                  "visibility": 0,
+                  "backgroundColor": "",
+                  "roundCorner": false,
+                  "enableForceClose": false,
+                  "iconWidth": 0,
+                  "iconHeight": 0,
+                  "showSeparator": false,
+                  "preTitle": "",
+                  "tailIconUrl": "",
+                  "labels": [],
+                  "bottomStrongStyleType": 0,
+                  "needToRequestStrongApi": false,
+                  "strongStyleItems": []
+                },
+                "showStrongVideoMillis": 0,
+                "showStrongVideoCountdownMillis": 0,
+                "playVideoEndToStrongMillis": 0,
+                "weakToStrongAction": [],
+                "strongStyleCloseHideWeakStyle": false,
+                "styleTriggers": [],
+                "delayShowWeakStyle": false
+              }
+            },
+            "inputPromptGuide": "Sample text 4329",
+            "fastCommentType": 1,
+            "enableFullScreenPlay": false,
+            "captionSearchInfo": {
+              "captionSearchType": 2,
+              "sessionId": "sample0000000000000000000000000000000000004295",
+              "searchWordList": ["Sample text 4330"],
+              "actionUrlList": ["Sample text 4331"],
+              "offsetList": [11],
+              "queryIdList": ["Sample text 4332"],
+              "dataSource": 0
+            },
+            "ptp": "",
+            "enableRecommendedGuide": true,
+            "sourcePhotoPage": "Sample text 4260",
+            "hasVote": false,
+            "commentInfo": {
+              "permissions": 189,
+              "commentCountSpecialEffect": true,
+              "commentEducationGuide": {
+                "guideType": 3,
+                "triggerCharCount": 0
+              },
+              "commentIconType": 0,
+              "enableAIPresetGuide": false
+            },
+            "videoColdStartType": 0,
+            "savePlayProgressStrategy": 0,
+            "feedSwitches": {
+              "disableCommentLikeAnimation": false,
+              "disable61ActivityAnimation": true,
+              "enablePlayerPanel": false,
+              "enablePictureCommentForPhoto": true
+            },
+            "type": 1,
+            "duration": 3166,
+            "plcFeatureEntryAbFlag": 0,
+            "noNeedToRequestPLCApi": true,
+            "plcResponseTime": 0,
+            "plcHighPriorityThanBottomEntry": false,
+            "verified": false,
+            "kwaiId": "sample0004333",
+            "following": 0,
+            "user_name": "sample4334",
+            "headurls": [
+              {
+                "cdn": "Sample text 4263",
+                "url": "https://media.example.com/4335.jpg"
+              },
+              {
+                "cdn": "Sample text 4265",
+                "url": "https://media.example.com/4336.jpg"
+              }
+            ],
+            "headurl": "https://media.example.com/4335.jpg",
+            "user_sex": "Sample text 4267",
+            "us_l": true,
+            "location": {},
+            "time": "2025-04-21 09:04:11",
+            "timestamp": 1745197451329,
+            "caption": "Sample text 4337",
+            "like_count": 206,
+            "forward_count": 0,
+            "view_count": 87225,
+            "share_count": 245,
+            "photo_id": 900000000004338,
+            "photo_status": 0,
+            "shareGuide": {},
+            "us_d": 0,
+            "share_info": "",
+            "forward_stats_params": {
+              "fid": "5745077392",
+              "et": "Sample text 4305"
+            },
+            "enableShareToStory": true,
+            "recoTags": [],
+            "tag_hash_type": 1,
+            "tags": [],
+            "adminTags": [],
+            "liked": 0,
+            "streamManifest": {
+              "version": "Sample text 987",
+              "businessType": 2,
+              "mediaType": 2,
+              "videoId": "sample0000004339",
+              "hideAuto": false,
+              "manualDefaultSelect": false,
+              "adaptationSet": [
+                {
+                  "id": 1,
+                  "duration": 3166,
+                  "representation": [
+                    {
+                      "id": 1,
+                      "url": "https://media.example.com/4340.mp4",
+                      "backupUrl": ["https://media.example.com/4341.mp4"],
+                      "maxBitrate": 4900,
+                      "avgBitrate": 2623,
+                      "width": 720,
+                      "height": 1280,
+                      "frameRate": 60,
+                      "quality": 1,
+                      "qualityType": "720p",
+                      "qualityLabel": "Sample text 4309",
+                      "featureP2sp": false,
+                      "p2spCode": "{\"fRsn\":0,\"fixOpt\":-1,\"schTask\":\"\",\"schCode\":-1,\"schRes\":\"\",\"pushTask\":\"Sample text 4310\",\"pushCode\":-1}",
+                      "hidden": false,
+                      "disableAdaptive": false,
+                      "defaultSelect": false,
+                      "comment": "Sample text 4342",
+                      "hdrType": 5,
+                      "bitratePattern": [3664, 2067],
+                      "agc": false,
+                      "mute": false,
+                      "oriLoudness": 0,
+                      "makeupGain": 0,
+                      "realLoudness": 0,
+                      "realNormalizeGain": 0,
+                      "normalizeGain": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            "main_url": "https://media.example.com/4343.jpg",
+            "main_mv_urls": [
+              {
+                "cdn": "Sample text 4272",
+                "url": "https://media.example.com/4344.mp4"
+              },
+              {
+                "cdn": "Sample text 4274",
+                "url": "https://media.example.com/4345.mp4"
+              }
+            ],
+            "thumbnail_url": "https://media.example.com/4346.jpg",
+            "cover_thumbnail_urls": [
+              {
+                "cdn": "Sample text 4277",
+                "url": "https://media.example.com/4347.jpg"
+              },
+              {
+                "cdn": "Sample text 4279",
+                "url": "https://media.example.com/4348.jpg"
+              }
+            ],
+            "thumbnail_urls": [
+              {
+                "cdn": "Sample text 4277",
+                "url": "https://media.example.com/4349.jpg"
+              },
+              {
+                "cdn": "Sample text 4279",
+                "url": "https://media.example.com/4350.jpg"
+              }
+            ],
+            "main_mv_url": "https://media.example.com/4351.mp4",
+            "us_c": 0,
+            "comment_count": 15,
+            "slideCommentEntryDisabled": false,
+            "frameStyle": 0,
+            "user_id": 9000000122,
+            "ext_params": {
+              "mtype": 3,
+              "color": "Sample text 4352",
+              "w": 720,
+              "sound": 3135,
+              "h": 1280,
+              "interval": 60,
+              "video": 3166
+            },
+            "serverExpTag": "Sample text 4353",
+            "exp_tag": "Sample text 4305",
+            "followShoot": {
+              "isLipsSyncPhoto": false
+            },
+            "feedLogCtx": {
+              "stidContainer": "Sample text 4354",
+              "stExParams": ""
+            }
+          }
+        ],
+        "pcursor": "1",
+        "llsid": "2010311666964626465",
+        "jumpToSlideMode": false,
+        "host-name": "Sample text 4355",
+        "recoInterestFlag": false,
+        "responseCode": 0
+      },
+      "message": null,
+      "recordTime": "2026-11-20T19:01:05.005249533",
+      "requestId": "sample00000000000000000000004356",
+      "requestParams": {
+        "query": {
+          "keyword": "Sample text 2753",
+          "page": "1"
+        },
+        "body": null
+      }
+    }
+  }
+}

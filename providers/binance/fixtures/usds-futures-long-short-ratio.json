@@ -1,0 +1,45 @@
+{
+  "operation": "GET fapi.binance.com/futures/data/globalLongShortAccountRatio",
+  "recorded_at": "2026-11-12T05:41:23.112Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "BTCUSDT",
+      "period": "1h",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://fapi.binance.com/futures/data/globalLongShortAccountRatio?symbol=BTCUSDT&period=1h&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": [
+      {
+        "symbol": "BTCUSDT",
+        "longAccount": "0.7284",
+        "longShortRatio": "2.6819",
+        "shortAccount": "0.2716",
+        "timestamp": 1794452400000
+      },
+      {
+        "symbol": "BTCUSDT",
+        "longAccount": "0.7286",
+        "longShortRatio": "2.6846",
+        "shortAccount": "0.2714",
+        "timestamp": 1794456000000
+      },
+      {
+        "symbol": "BTCUSDT",
+        "longAccount": "0.7298",
+        "longShortRatio": "2.7010",
+        "shortAccount": "0.2702",
+        "timestamp": 1794459600000
+      }
+    ]
+  }
+}

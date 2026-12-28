@@ -1,0 +1,60 @@
+{
+  "operation": "GET api.helius.xyz/v1/wallet/{wallet}/history",
+  "recorded_at": "2026-11-17T01:52:28.267Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "wallet": "83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri"
+    },
+    "query": {
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.helius.xyz/v1/wallet/83astBRguLMdt2h5U1Tpdq5tjFoJ6noeGwaY3mDLVcri/history?limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": [
+        {
+          "signature": "5qyWG36FzwDHkQi8EuXvGfco1BnmPHw1hdSbUZj8hRAjMJkg4hgnc2Qot1s2SWanMjk1gAtj5q6vsfUsTydbJvL2",
+          "timestamp": 1717019931,
+          "slot": 268714328,
+          "fee": 65000,
+          "feePayer": "7y1nkKdE6oLFaYYtz7rncdjPvMxa7EjZvjfctUNbsDCM",
+          "error": null,
+          "balanceChanges": [
+            {
+              "mint": "So11111111111111111111111111111111111111111",
+              "amount": 0.001,
+              "decimals": 9
+            }
+          ]
+        },
+        {
+          "signature": "8hfmNmTS5zTG9Vr5Q71xUbyZmmain4dN4okbYHjkPqMHfzxKTR393gMA3B2sBzxMaxUBKuL4ygyGgNPdAoes9fk",
+          "timestamp": 1717019827,
+          "slot": 268714085,
+          "fee": 125000,
+          "feePayer": "7y1nkKdE6oLFaYYtz7rncdjPvMxa7EjZvjfctUNbsDCM",
+          "error": null,
+          "balanceChanges": [
+            {
+              "mint": "89ANUnyMToTe56hCf3726SaiUwNrbbppaU5fT2YGUmVy",
+              "amount": 1,
+              "decimals": 0
+            }
+          ]
+        }
+      ],
+      "pagination": {
+        "hasMore": false
+      }
+    }
+  }
+}

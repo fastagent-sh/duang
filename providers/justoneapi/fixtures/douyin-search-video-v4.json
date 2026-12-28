@@ -1,0 +1,3865 @@
+{
+  "operation": "GET api.justoneapi.com/api/douyin/search-video/v4",
+  "recorded_at": "2026-11-20T09:39:33.015Z",
+  "input": {
+    "query": {
+      "keyword": "咖啡"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/douyin/search-video/v4?keyword=%E5%92%96%E5%95%A1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "business_data": [
+          {
+            "data_id": "0",
+            "type": 1,
+            "data": {
+              "type": 1,
+              "aweme_info": {
+                "aweme_id": "900000000003391",
+                "desc": "Sample text 3392",
+                "create_time": 1748658290,
+                "author": {
+                  "uid": "9000000000000062",
+                  "short_id": "9000000063",
+                  "nickname": "Sample text 3393",
+                  "gender": 2,
+                  "signature": "Sample text 3394",
+                  "avatar_larger": {
+                    "uri": "sample003395",
+                    "url_list": ["https://media.example.com/3396.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_thumb": {
+                    "uri": "sample003397",
+                    "url_list": ["https://media.example.com/3398.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_medium": {
+                    "uri": "sample003399",
+                    "url_list": ["https://media.example.com/3400.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "birthday": "",
+                  "is_verified": true,
+                  "follow_status": 0,
+                  "aweme_count": 0,
+                  "following_count": 0,
+                  "follower_count": 2219066,
+                  "favoriting_count": 0,
+                  "total_favorited": 0,
+                  "is_block": false,
+                  "hide_search": false,
+                  "constellation": 10,
+                  "location": "",
+                  "hide_location": false,
+                  "weibo_verify": "",
+                  "custom_verify": "",
+                  "unique_id": "sample00003401",
+                  "bind_phone": "",
+                  "special_lock": 1,
+                  "need_recommend": 0,
+                  "is_binded_weibo": false,
+                  "weibo_name": "",
+                  "weibo_schema": "",
+                  "weibo_url": "",
+                  "story_open": false,
+                  "story_count": 0,
+                  "has_facebook_token": false,
+                  "has_twitter_token": false,
+                  "fb_expire_time": 0,
+                  "tw_expire_time": 0,
+                  "has_youtube_token": false,
+                  "youtube_expire_time": 0,
+                  "room_id": 0,
+                  "live_verify": 0,
+                  "authority_status": 0,
+                  "verify_info": "",
+                  "shield_follow_notice": 0,
+                  "shield_digg_notice": 0,
+                  "shield_comment_notice": 0,
+                  "school_name": "",
+                  "school_poi_id": "",
+                  "school_type": 0,
+                  "share_info": {
+                    "share_url": "",
+                    "share_weibo_desc": "",
+                    "share_desc": "",
+                    "share_title": "",
+                    "share_qrcode_url": {
+                      "uri": "sample000000000003402",
+                      "url_list": ["https://example.com/3403"],
+                      "width": 720,
+                      "height": 720
+                    },
+                    "share_title_myself": "",
+                    "share_title_other": "",
+                    "share_desc_info": ""
+                  },
+                  "with_commerce_entry": false,
+                  "verification_type": 1,
+                  "enterprise_verify_reason": "",
+                  "is_ad_fake": false,
+                  "followers_detail": null,
+                  "region": "CN",
+                  "account_region": "",
+                  "sync_to_toutiao": 0,
+                  "commerce_user_level": 0,
+                  "live_agreement": 0,
+                  "platform_sync_info": null,
+                  "with_shop_entry": false,
+                  "is_discipline_member": false,
+                  "secret": 0,
+                  "has_orders": false,
+                  "prevent_download": false,
+                  "show_image_bubble": false,
+                  "geofencing": [],
+                  "unique_id_modify_time": 1795167569,
+                  "video_icon": {
+                    "uri": "",
+                    "url_list": [],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "ins_id": "",
+                  "google_account": "",
+                  "youtube_channel_id": "",
+                  "youtube_channel_title": "",
+                  "apple_account": 0,
+                  "with_dou_entry": false,
+                  "with_fusion_shop_entry": true,
+                  "is_phone_binded": false,
+                  "accept_private_policy": false,
+                  "twitter_id": "",
+                  "twitter_name": "",
+                  "user_canceled": false,
+                  "has_email": false,
+                  "is_gov_media_vip": false,
+                  "live_agreement_time": 0,
+                  "status": 1,
+                  "create_time": 0,
+                  "avatar_uri": "sample0000000000000000000000000000000000000000000000000003404",
+                  "follower_status": 0,
+                  "neiguang_shield": 0,
+                  "comment_setting": 0,
+                  "duet_setting": 0,
+                  "reflow_page_gid": 0,
+                  "reflow_page_uid": 0,
+                  "user_rate": 1,
+                  "download_setting": -1,
+                  "download_prompt_ts": 0,
+                  "react_setting": 0,
+                  "live_commerce": false,
+                  "cover_url": [
+                    {
+                      "uri": "sample00000000002779",
+                      "url_list": ["https://example.com/3292"],
+                      "width": 720,
+                      "height": 720
+                    }
+                  ],
+                  "language": "zh-Hans",
+                  "has_insights": false,
+                  "share_qrcode_uri": "sample000000000003402",
+                  "item_list": null,
+                  "user_mode": 0,
+                  "user_period": 0,
+                  "has_unread_story": false,
+                  "new_story_cover": null,
+                  "is_star": false,
+                  "cv_level": "",
+                  "type_label": null,
+                  "ad_cover_url": null,
+                  "comment_filter_status": 0,
+                  "avatar_168x168": {
+                    "uri": "sample003405",
+                    "url_list": ["https://media.example.com/3406.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_300x300": {
+                    "uri": "sample003407",
+                    "url_list": ["https://media.example.com/3408.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "relative_users": null,
+                  "cha_list": null,
+                  "sec_uid": "MS4wsample000000000000000000000000000000000000000000000000000000000000003409",
+                  "need_points": null,
+                  "homepage_bottom_toast": null,
+                  "aweme_hotsoon_auth": 1,
+                  "can_set_geofencing": null,
+                  "room_id_str": "0",
+                  "white_cover_url": null,
+                  "user_tags": null,
+                  "stitch_setting": 0,
+                  "is_mix_user": false,
+                  "enable_nearby_visible": true,
+                  "ban_user_functions": [],
+                  "aweme_control": {
+                    "can_forward": true,
+                    "can_share": true,
+                    "can_comment": true,
+                    "can_show_comment": true
+                  },
+                  "user_not_show": 1,
+                  "ky_only_predict": 0,
+                  "user_not_see": 0,
+                  "card_entries": null,
+                  "signature_display_lines": 5,
+                  "display_info": null,
+                  "follower_request_status": 0,
+                  "live_status": 0,
+                  "new_friend_type": 0,
+                  "is_not_show": false,
+                  "card_entries_not_display": null,
+                  "card_sort_priority": null,
+                  "show_nearby_active": false,
+                  "interest_tags": null,
+                  "school_id": "900000000003410",
+                  "school_category": 1,
+                  "search_impr": {
+                    "entity_id": "9000000000000062"
+                  },
+                  "link_item_list": null,
+                  "user_permissions": null,
+                  "offline_info_list": null,
+                  "is_cf": 0,
+                  "is_blocking_v2": false,
+                  "is_blocked_v2": false,
+                  "close_friend_type": 0,
+                  "signature_extra": null,
+                  "max_follower_count": 0,
+                  "personal_tag_list": null,
+                  "cf_list": null,
+                  "im_role_ids": null,
+                  "not_seen_item_id_list": null,
+                  "user_age": -1,
+                  "contacts_status": 2,
+                  "risk_notice_text": "",
+                  "follower_list_secondary_information_struct": null,
+                  "endorsement_info_list": null,
+                  "text_extra": [],
+                  "contrail_list": null,
+                  "data_label_list": null,
+                  "not_seen_item_id_list_v2": null,
+                  "is_ban": false,
+                  "special_people_labels": null,
+                  "special_follow_status": 0,
+                  "familiar_visitor_user": null,
+                  "live_high_value": 0,
+                  "awemehts_greet_info": "",
+                  "avatar_schema_list": null,
+                  "profile_mob_params": null,
+                  "disable_image_comment_saved": 0,
+                  "verification_permission_ids": null,
+                  "batch_unfollow_relation_desc": null,
+                  "batch_unfollow_contain_tabs": null,
+                  "creator_tag_list": null,
+                  "account_cert_info": "Sample text 2756",
+                  "private_relation_list": null,
+                  "mate_relation": {
+                    "mate_status": 0,
+                    "mate_apply_forward": 0,
+                    "mate_apply_reverse": 0
+                  },
+                  "mate_add_permission": 1,
+                  "familiar_confidence": 0,
+                  "mate_count": 0,
+                  "social_real_relation_type": 0,
+                  "identity_labels": null,
+                  "profile_component_disabled": null,
+                  "story_ttl": 0,
+                  "story_interactive": 0,
+                  "house_talent_info": 0,
+                  "allow_story_normal_like": false,
+                  "story25_comment": 0,
+                  "profile_signature_components": null,
+                  "webcast_preview_labels": null,
+                  "follow_area": null
+                },
+                "music": {
+                  "id": 900000000003411,
+                  "id_str": "7510430164313213723",
+                  "title": "Sample text 3412",
+                  "author": "Sample text 3393",
+                  "album": "",
+                  "cover_hd": {
+                    "uri": "sample003395",
+                    "url_list": ["https://media.example.com/3396.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "cover_large": {
+                    "uri": "sample003395",
+                    "url_list": ["https://media.example.com/3396.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "cover_medium": {
+                    "uri": "sample003399",
+                    "url_list": ["https://media.example.com/3400.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "cover_thumb": {
+                    "uri": "sample003405",
+                    "url_list": ["https://media.example.com/3406.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "play_url": {
+                    "uri": "https://sf11-cdn-tos.douyinstatic.com/obj/ies-music/7510430171426523913.mp3",
+                    "url_list": [
+                      "https://media.example.com/3413.mp3",
+                      "https://media.example.com/3414.mp3"
+                    ],
+                    "width": 720,
+                    "height": 720,
+                    "url_key": "7510430164313213723"
+                  },
+                  "schema_url": "",
+                  "source_platform": 23,
+                  "start_time": 0,
+                  "end_time": 0,
+                  "duration": 36,
+                  "extra": "{\"aed_music_score\":0.01,\"aed_singing_score\":0.01,\"aggregate_exempt_conf\":[],\"aigc_clip\":false,\"beats\":{\"audio_effect_onset\":\"https://example.com/3415\",\"beats_tracker\":\"https://example.com/3416\",\"energy_trace\":\"https://example.com/3417\",\"merged_beats\":\"https://example.com/3418\"},\"cover_colors\":null,\"douyin_beats_info\":{},\"dsp_switch\":0,\"extract_item_id\":900000000003419,\"has_edited\":0,\"hotsoon_review_time\":-1,\"is_aed_music\":0,\"is_red\":0,\"is_subsidy_exp\":false,\"long_pic_video_usable\":true,\"music_label_id\":null,\"music_tagging\":{\"AEDs\":null,\"Genres\":null,\"Instruments\":null,\"Languages\":null,\"Moods\":null,\"SingingVersions\":null,\"Themes\":null},\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0,\"uniqa_speech_score\":0.98,\"with_aed_model\":1}",
+                  "user_count": 0,
+                  "position": null,
+                  "collect_stat": 0,
+                  "status": 1,
+                  "offline_desc": "",
+                  "owner_id": "9000000000000062",
+                  "owner_nickname": "Sample text 3393",
+                  "is_original": false,
+                  "mid": "900000000003420",
+                  "binded_challenge_id": 0,
+                  "redirect": false,
+                  "is_restricted": false,
+                  "author_deleted": false,
+                  "is_del_video": false,
+                  "is_video_self_see": false,
+                  "owner_handle": "sample00003401",
+                  "author_position": null,
+                  "prevent_download": false,
+                  "strong_beat_url": {
+                    "uri": "https://example.com/3421",
+                    "url_list": [
+                      "https://example.com/3421",
+                      "https://example.com/3422"
+                    ],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "unshelve_countries": null,
+                  "prevent_item_download_status": 0,
+                  "external_song_info": [],
+                  "sec_uid": "MS4wsample000000000000000000000000000000000000000000000000000000000000003409",
+                  "avatar_thumb": {
+                    "uri": "sample003397",
+                    "url_list": ["https://media.example.com/3398.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_medium": {
+                    "uri": "sample003399",
+                    "url_list": ["https://media.example.com/3400.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_large": {
+                    "uri": "sample003395",
+                    "url_list": ["https://media.example.com/3396.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "preview_start_time": 0,
+                  "preview_end_time": 0,
+                  "is_commerce_music": false,
+                  "is_original_sound": true,
+                  "audition_duration": 36,
+                  "shoot_duration": 36,
+                  "reason_type": 0,
+                  "artists": [],
+                  "lyric_short_position": null,
+                  "mute_share": false,
+                  "tag_list": null,
+                  "dmv_auto_show": false,
+                  "is_pgc": false,
+                  "is_matched_metadata": false,
+                  "is_audio_url_with_cookie": false,
+                  "music_chart_ranks": null,
+                  "can_background_play": true,
+                  "music_status": 1,
+                  "video_duration": 36,
+                  "pgc_music_type": 2,
+                  "author_status": 1,
+                  "search_impr": {
+                    "entity_id": "900000000003420"
+                  },
+                  "artist_user_infos": null,
+                  "dsp_status": 10,
+                  "musician_user_infos": null,
+                  "luna_info": {
+                    "is_luna_user": false
+                  },
+                  "music_collect_count": 0,
+                  "music_cover_atmosphere_color_value": "",
+                  "show_origin_clip": false,
+                  "talent_hashtag_name_list": null
+                },
+                "cha_list": [
+                  {
+                    "cid": "900000000003423",
+                    "cha_name": "Sample text 2753",
+                    "desc": "Sample text 3424",
+                    "schema": "Sample text 3425",
+                    "author": {
+                      "followers_detail": null,
+                      "platform_sync_info": null,
+                      "geofencing": null,
+                      "cover_url": null,
+                      "item_list": null,
+                      "new_story_cover": null,
+                      "type_label": null,
+                      "ad_cover_url": null,
+                      "relative_users": null,
+                      "cha_list": null,
+                      "need_points": null,
+                      "homepage_bottom_toast": null,
+                      "can_set_geofencing": null,
+                      "white_cover_url": null,
+                      "user_tags": null,
+                      "ban_user_functions": null,
+                      "card_entries": null,
+                      "display_info": null,
+                      "card_entries_not_display": null,
+                      "card_sort_priority": null,
+                      "interest_tags": null,
+                      "link_item_list": null,
+                      "user_permissions": null,
+                      "offline_info_list": null,
+                      "signature_extra": null,
+                      "personal_tag_list": null,
+                      "cf_list": null,
+                      "im_role_ids": null,
+                      "not_seen_item_id_list": null,
+                      "follower_list_secondary_information_struct": null,
+                      "endorsement_info_list": null,
+                      "text_extra": null,
+                      "contrail_list": null,
+                      "data_label_list": null,
+                      "not_seen_item_id_list_v2": null,
+                      "special_people_labels": null,
+                      "familiar_visitor_user": null,
+                      "avatar_schema_list": null,
+                      "profile_mob_params": null,
+                      "verification_permission_ids": null,
+                      "batch_unfollow_relation_desc": null,
+                      "batch_unfollow_contain_tabs": null,
+                      "creator_tag_list": null,
+                      "private_relation_list": null,
+                      "identity_labels": null,
+                      "profile_component_disabled": null,
+                      "profile_signature_components": null,
+                      "webcast_preview_labels": null,
+                      "follow_area": null
+                    },
+                    "user_count": 0,
+                    "share_info": {
+                      "share_url": "https://example.com/3426",
+                      "share_weibo_desc": "Sample text 3427",
+                      "share_desc": "Sample text 3424",
+                      "share_title": "Sample text 3427",
+                      "bool_persist": 0,
+                      "share_title_myself": "",
+                      "share_title_other": "",
+                      "share_signature_url": "",
+                      "share_signature_desc": "",
+                      "share_quote": "",
+                      "share_desc_info": "Sample text 3427"
+                    },
+                    "connect_music": [],
+                    "type": 2,
+                    "sub_type": 0,
+                    "is_pgcshow": false,
+                    "collect_stat": 0,
+                    "is_challenge": 1,
+                    "view_count": 0,
+                    "is_commerce": false,
+                    "hashtag_profile": "Sample text 3428",
+                    "cha_attrs": null,
+                    "banner_list": null,
+                    "extra_attr": {
+                      "is_live": false
+                    },
+                    "show_items": null,
+                    "search_impr": {
+                      "entity_id": "900000000003423"
+                    },
+                    "challenge_status": 1,
+                    "from_ugc_hashtag_bank": "0",
+                    "insert_template_category_list": null
+                  }
+                ],
+                "video": {
+                  "play_addr": {
+                    "uri": "sample00000000000000000000003429",
+                    "url_list": [
+                      "https://media.example.com/3430",
+                      "https://media.example.com/3431",
+                      "https://example.com/3432"
+                    ],
+                    "width": 576,
+                    "height": 1024,
+                    "url_key": "Sample text 3433",
+                    "data_size": 1612652,
+                    "file_hash": "sample00000000000000000000003434",
+                    "file_cs": "Sample text 3435"
+                  },
+                  "cover": {
+                    "uri": "sample0000000000000000000000000000000000000000000000003436",
+                    "url_list": [
+                      "https://media.example.com/3437.heic",
+                      "https://media.example.com/3438.jpeg"
+                    ],
+                    "width": 540,
+                    "height": 721
+                  },
+                  "height": 1920,
+                  "width": 1080,
+                  "dynamic_cover": {
+                    "uri": "sample0000000000000000000000000000000000000000000000003436",
+                    "url_list": ["https://media.example.com/3439"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "origin_cover": {
+                    "uri": "sample00000000000000000000000000000000000000000000000003440",
+                    "url_list": [
+                      "https://media.example.com/3441.heic",
+                      "https://media.example.com/3442.jpeg"
+                    ],
+                    "width": 360,
+                    "height": 640
+                  },
+                  "ratio": "540p",
+                  "download_addr": {
+                    "uri": "sample00000000000000000000003429",
+                    "url_list": [
+                      "https://media.example.com/3443",
+                      "https://media.example.com/3444",
+                      "https://example.com/3445"
+                    ],
+                    "width": 720,
+                    "height": 720,
+                    "data_size": 5987417,
+                    "file_cs": "Sample text 3446"
+                  },
+                  "has_watermark": true,
+                  "bit_rate": [
+                    {
+                      "gear_name": "Sample text 3447",
+                      "quality_type": 2,
+                      "bit_rate": 511182,
+                      "play_addr": {
+                        "uri": "sample00000000000000000000003429",
+                        "url_list": [
+                          "https://media.example.com/3448",
+                          "https://media.example.com/3449",
+                          "https://example.com/3450"
+                        ],
+                        "width": 1080,
+                        "height": 1920,
+                        "url_key": "Sample text 3451",
+                        "data_size": 2338659,
+                        "file_hash": "sample00000000000000000000003452",
+                        "file_cs": "Sample text 3453"
+                      },
+                      "is_h265": 1,
+                      "is_bytevc1": 1,
+                      "HDR_type": "",
+                      "HDR_bit": "",
+                      "FPS": 30,
+                      "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\":1,\\\"offset\\\":191479},{\\\"time\\\":2,\\\"offset\\\":315143},{\\\"time\\\":3,\\\"offset\\\":354895},{\\\"time\\\":4,\\\"offset\\\":406893},{\\\"time\\\":5,\\\"offset\\\":452104},{\\\"time\\\":10,\\\"offset\\\":658191}]\",\"format\":\"mp4\",\"definition\":\"1080p\",\"quality\":\"adapt_lowest\",\"file_id\":\"sample00000000000000000000003454\",\"applog_map\":{\"feature_id\":\"sample00000000000000000000003455\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":-1,\\\"mvmaf_sr_v960\\\":-1,\\\"mvmaf_sr_v864\\\":-1,\\\"mvmaf_sr_v720\\\":-1,\\\"mvmaf_ori_v1080\\\":93.782,\\\"mvmaf_ori_v960\\\":94.042,\\\"mvmaf_ori_v864\\\":94.829,\\\"mvmaf_ori_v720\\\":95.328}\",\"ufq\":\"{\\\"enh\\\":87.924,\\\"playback\\\":{\\\"ori\\\":85.706,\\\"srv1\\\":85.706},\\\"src\\\":84.684,\\\"trans\\\":85.706,\\\"version\\\":\\\"Sample text 3020\\\"}\",\"audio_metrics\":null,\"audio_score\":null}",
+                      "format": "mp4"
+                    },
+                    {
+                      "gear_name": "Sample text 3456",
+                      "quality_type": 15,
+                      "bit_rate": 417596,
+                      "play_addr": {
+                        "uri": "sample00000000000000000000003429",
+                        "url_list": [
+                          "https://media.example.com/3457",
+                          "https://media.example.com/3458",
+                          "https://example.com/3459"
+                        ],
+                        "width": 720,
+                        "height": 1280,
+                        "url_key": "Sample text 3460",
+                        "data_size": 1910503,
+                        "file_hash": "sample00000000000000000000003461",
+                        "file_cs": "Sample text 3462"
+                      },
+                      "is_h265": 1,
+                      "is_bytevc1": 1,
+                      "HDR_type": "",
+                      "HDR_bit": "",
+                      "FPS": 30,
+                      "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\":1,\\\"offset\\\":167910},{\\\"time\\\":2,\\\"offset\\\":273813},{\\\"time\\\":3,\\\"offset\\\":305920},{\\\"time\\\":4,\\\"offset\\\":347091},{\\\"time\\\":5,\\\"offset\\\":384153},{\\\"time\\\":10,\\\"offset\\\":565543}]\",\"format\":\"mp4\",\"definition\":\"720p\",\"quality\":\"adapt_lowest\",\"file_id\":\"sample00000000000000000000003463\",\"applog_map\":{\"feature_id\":\"sample00000000000000000000003455\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":98.19,\\\"mvmaf_sr_v960\\\":99.167,\\\"mvmaf_sr_v864\\\":99.182,\\\"mvmaf_sr_v720\\\":99.88,\\\"mvmaf_ori_v1080\\\":87.821,\\\"mvmaf_ori_v960\\\":90.639,\\\"mvmaf_ori_v864\\\":92.162,\\\"mvmaf_ori_v720\\\":94.997}\",\"ufq\":\"{\\\"enh\\\":87.924,\\\"playback\\\":{\\\"ori\\\":79.745,\\\"srv1\\\":87.396},\\\"src\\\":84.684,\\\"trans\\\":79.745,\\\"version\\\":\\\"Sample text 3020\\\"}\",\"audio_metrics\":null,\"audio_score\":null}",
+                      "format": "mp4"
+                    },
+                    {
+                      "gear_name": "Sample text 3464",
+                      "quality_type": 28,
+                      "bit_rate": 352492,
+                      "play_addr": {
+                        "uri": "sample00000000000000000000003429",
+                        "url_list": [
+                          "https://media.example.com/3430",
+                          "https://media.example.com/3431",
+                          "https://example.com/3432"
+                        ],
+                        "width": 576,
+                        "height": 1024,
+                        "url_key": "Sample text 3433",
+                        "data_size": 1612652,
+                        "file_hash": "sample00000000000000000000003434",
+                        "file_cs": "Sample text 3435"
+                      },
+                      "is_h265": 1,
+                      "is_bytevc1": 1,
+                      "HDR_type": "",
+                      "HDR_bit": "",
+                      "FPS": 30,
+                      "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\":1,\\\"offset\\\":139998},{\\\"time\\\":2,\\\"offset\\\":219487},{\\\"time\\\":3,\\\"offset\\\":245262},{\\\"time\\\":4,\\\"offset\\\":277737},{\\\"time\\\":5,\\\"offset\\\":308347},{\\\"time\\\":10,\\\"offset\\\":452903}]\",\"format\":\"mp4\",\"definition\":\"540p\",\"quality\":\"adapt\",\"file_id\":\"sample00000000000000000000003465\",\"applog_map\":{\"feature_id\":\"sample00000000000000000000003455\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":95.608,\\\"mvmaf_sr_v960\\\":97.652,\\\"mvmaf_sr_v864\\\":98.594,\\\"mvmaf_sr_v720\\\":98.821,\\\"mvmaf_ori_v1080\\\":82.704,\\\"mvmaf_ori_v960\\\":85.922,\\\"mvmaf_ori_v864\\\":88.176,\\\"mvmaf_ori_v720\\\":91.387}\",\"ufq\":\"{\\\"enh\\\":87.924,\\\"playback\\\":{\\\"ori\\\":75.202,\\\"srv1\\\":86.88},\\\"src\\\":84.684,\\\"trans\\\":75.202,\\\"version\\\":\\\"Sample text 3020\\\"}\",\"audio_metrics\":null,\"audio_score\":null}",
+                      "format": "mp4"
+                    }
+                  ],
+                  "duration": 36600,
+                  "play_addr_265": {
+                    "uri": "sample00000000000000000000003429",
+                    "url_list": [
+                      "https://media.example.com/3430",
+                      "https://media.example.com/3431",
+                      "https://example.com/3432"
+                    ],
+                    "width": 576,
+                    "height": 1024,
+                    "url_key": "Sample text 3433",
+                    "data_size": 1612652,
+                    "file_hash": "sample00000000000000000000003434",
+                    "file_cs": "Sample text 3435"
+                  },
+                  "is_h265": 0,
+                  "play_addr_h264": {
+                    "uri": "sample00000000000000000000003429",
+                    "url_list": [
+                      "https://media.example.com/3466",
+                      "https://media.example.com/3467",
+                      "https://example.com/3468"
+                    ],
+                    "width": 576,
+                    "height": 1024,
+                    "url_key": "Sample text 3469",
+                    "data_size": 3574358,
+                    "file_hash": "sample00000000000000000000003470",
+                    "file_cs": "Sample text 3471"
+                  },
+                  "cdn_url_expired": 1795340405,
+                  "animated_cover": {
+                    "uri": "sample0000000000000000000000000000000000000000000000003436",
+                    "url_list": ["https://media.example.com/3439"]
+                  },
+                  "need_set_token": false,
+                  "CoverTsp": 12.105276,
+                  "misc_download_addrs": "{\"suffix_scene\":{\"uri\":\"sample00000000000000000000003429\",\"url_list\":[\"https://media.example.com/3472\",\"https://media.example.com/3473\",\"https://example.com/3474\",\"https://example.com/3475\"],\"width\":720,\"height\":720,\"data_size\":5959304,\"file_cs\":\"Sample text 3446\"}}",
+                  "is_callback": true,
+                  "tags": [],
+                  "use_static_cover": true,
+                  "big_thumbs": [
+                    {
+                      "img_num": 37,
+                      "uri": "sample00000000000000000000000000000000000000000000000003476",
+                      "img_url": "https://media.example.com/3477",
+                      "img_x_size": 136,
+                      "img_y_size": 240,
+                      "img_x_len": 10,
+                      "img_y_len": 4,
+                      "duration": 36.553185,
+                      "interval": 1,
+                      "fext": "Sample text 3033",
+                      "uris": [],
+                      "img_urls": []
+                    }
+                  ],
+                  "is_bytevc1": 0,
+                  "meta": "{\"aed_info\":\"{\\\"bgm_speech_ratio\\\":0.765,\\\"pure_bgm_ratio\\\":0.099,\\\"pure_noise_ratio\\\":0.038,\\\"speech_ratio\\\":0.098,\\\"total_bgm_ratio\\\":0.864,\\\"total_speech_ratio\\\":0.862,\\\"version\\\":\\\"Sample text 3130\\\"}\",\"bright_ratio_mean\":\"0.5495\",\"brightness\":\"174.79\",\"brightness_mean\":\"191.0519\",\"contrast\":\"90.41\",\"diff_overexposure_ratio\":\"0.0352\",\"format\":\"mp4\",\"gear_vqm\":\"{\\\"1080p_720p\\\":2,\\\"720p_540p\\\":2}\",\"hrids\":\"840000007\",\"is_cdn_peak\":\"false\",\"is_spatial_video\":\"0\",\"isad\":\"0\",\"item_info_video_tags_v2_level_1\":\"628\",\"item_info_video_tags_v2_level_2\":\"62807\",\"item_info_video_tags_v2_level_3\":\"6280703\",\"loudness\":\"-7.7\",\"net_info\":\"{\\\"dns_list\\\":{},\\\"c_isp\\\":0}\",\"overexposure_ratio_mean\":\"0.068\",\"peak\":\"1\",\"qprf\":\"1.000\",\"sdgs\":\"[\\\"Sample text 3447\\\",\\\"Sample text 3456\\\",\\\"Sample text 3464\\\"]\",\"sr_potential\":\"{\\\"v1.0\\\":{\\\"score\\\":45.847}}\",\"sr_score\":\"0.000\",\"std_brightness\":\"11.8418\",\"strategy_tokens\":\"[\\\"Sample text 3478\\\",\\\"Sample text 3479\\\",\\\"Sample text 3480\\\"]\",\"title_info\":\"{\\\"bottom_res_add\\\":[14.6,24.32,6.82,3.18,3.32,0,0,0,0,0,0,0,0,0,0],\\\"bullet_zone\\\":1.87,\\\"progress_bar\\\":[120.17,143,186.57],\\\"ratio_br_l\\\":[159.91,173.69,184.98,189.08,190.12,192.73],\\\"ratio_edge_l\\\":[0,0,0,0,0.12,0.19],\\\"std_br_l\\\":[26.67,22.39,19.9,16.56,12.71,10.28],\\\"top_res_add\\\":[0,0,0,0.09,0.14,0.32,0.14],\\\"version\\\":\\\"Sample text 3020\\\"}\",\"vqs_origin\":\"68.8\"}",
+                  "is_source_HDR": 0,
+                  "audio": {
+                    "original_sound_infos": null
+                  },
+                  "bit_rate_audio": null,
+                  "format": "mp4",
+                  "fuse_video_labels_v2": {
+                    "Top1": [
+                      {
+                        "Level1": {
+                          "TagId": 628
+                        },
+                        "Level2": {
+                          "TagId": 90003481
+                        },
+                        "Level3": {
+                          "TagId": 90003482
+                        }
+                      }
+                    ]
+                  }
+                },
+                "share_url": "https://example.com/3483",
+                "user_digged": 0,
+                "statistics": {
+                  "aweme_id": "900000000003391",
+                  "comment_count": 42436,
+                  "digg_count": 2152819,
+                  "download_count": 2,
+                  "play_count": 0,
+                  "share_count": 961328,
+                  "forward_count": 0,
+                  "lose_count": 0,
+                  "lose_comment_count": 0,
+                  "whatsapp_share_count": 1,
+                  "digest": "",
+                  "exposure_count": 0,
+                  "live_watch_count": 0,
+                  "collect_count": 447823
+                },
+                "status": {
+                  "aweme_id": "900000000003391",
+                  "is_delete": false,
+                  "allow_share": true,
+                  "allow_comment": true,
+                  "is_private": false,
+                  "with_goods": false,
+                  "private_status": 0,
+                  "with_fusion_goods": false,
+                  "in_reviewing": false,
+                  "reviewed": 1,
+                  "self_see": false,
+                  "is_prohibited": false,
+                  "download_status": 0,
+                  "review_result": {
+                    "review_status": 0
+                  },
+                  "dont_share_status": 0,
+                  "video_hide_search": 0,
+                  "aweme_edit_info": {
+                    "button_status": 2,
+                    "button_toast": "Sample text 3257"
+                  },
+                  "part_see": 0,
+                  "listen_video_status": 2
+                },
+                "rate": 12,
+                "text_extra": [
+                  {
+                    "start": 10,
+                    "end": 13,
+                    "type": 1,
+                    "hashtag_name": "Sample text 2753",
+                    "hashtag_id": "900000000003423",
+                    "is_commerce": false,
+                    "caption_start": 0,
+                    "caption_end": 3
+                  },
+                  {
+                    "start": 13,
+                    "end": 23,
+                    "type": 1,
+                    "hashtag_name": "Sample text 3484",
+                    "hashtag_id": "900000000003485",
+                    "is_commerce": false,
+                    "caption_start": 3,
+                    "caption_end": 13
+                  },
+                  {
+                    "start": 24,
+                    "end": 35,
+                    "type": 1,
+                    "hashtag_name": "Sample text 3486",
+                    "hashtag_id": "900000000003487",
+                    "is_commerce": false,
+                    "caption_start": 0,
+                    "caption_end": 0
+                  }
+                ],
+                "is_top": 0,
+                "share_info": {
+                  "share_url": "https://example.com/3483",
+                  "share_weibo_desc": "Sample text 3488",
+                  "share_desc": "Sample text 2908",
+                  "share_title": "Sample text 3392",
+                  "bool_persist": 0,
+                  "share_title_myself": "",
+                  "share_title_other": "",
+                  "share_link_desc": "Sample text 3489",
+                  "share_signature_url": "",
+                  "share_signature_desc": "",
+                  "share_quote": "",
+                  "share_desc_info": "Sample text 3488"
+                },
+                "distance": "",
+                "video_labels": null,
+                "is_vr": false,
+                "duration": 36600,
+                "aweme_type": 0,
+                "is_fantasy": false,
+                "cmt_swt": false,
+                "image_infos": null,
+                "risk_infos": {
+                  "vote": false,
+                  "warn": false,
+                  "risk_sink": false,
+                  "type": 0,
+                  "content": ""
+                },
+                "is_relieve": false,
+                "sort_label": "",
+                "position": null,
+                "uniqid_position": null,
+                "comment_list": null,
+                "author_user_id": 9000000000000069,
+                "bodydance_score": 0,
+                "geofencing": [],
+                "is_hash_tag": 1,
+                "is_pgcshow": false,
+                "region": "CN",
+                "video_text": [],
+                "vr_type": 0,
+                "collect_stat": 0,
+                "label_top_text": null,
+                "promotions": [],
+                "group_id": "900000000003391",
+                "prevent_download": false,
+                "nickname_position": null,
+                "challenge_position": null,
+                "item_comment_settings": 0,
+                "with_promotional_music": false,
+                "xigua_task": {
+                  "is_xigua_task": false
+                },
+                "long_video": null,
+                "item_duet": 0,
+                "item_react": 0,
+                "without_watermark": false,
+                "desc_language": "zh",
+                "interaction_stickers": null,
+                "misc_info": "{\"activity_feed_json\":\"{\\\"root_gid\\\":\\\"7501262867443649792\\\",\\\"content_source\\\":\\\"Sample text 2852\\\"}\",\"common_business_mob\":\"Sample text 2756\",\"is_teen_video\":1,\"music_begin_time\":\"0\",\"original_gid_distance\":10,\"original_group_id\":\"900000000003490\"}",
+                "origin_comment_ids": null,
+                "commerce_config_data": null,
+                "distribute_type": 1,
+                "video_control": {
+                  "allow_download": false,
+                  "share_type": 0,
+                  "show_progress_bar": 1,
+                  "draft_progress_bar": 1,
+                  "allow_duet": true,
+                  "allow_react": true,
+                  "prevent_download_type": 3,
+                  "allow_dynamic_wallpaper": false,
+                  "timer_status": 1,
+                  "allow_music": true,
+                  "allow_stitch": true,
+                  "allow_douplus": true,
+                  "allow_share": true,
+                  "share_grayed": false,
+                  "download_ignore_visibility": true,
+                  "duet_ignore_visibility": true,
+                  "share_ignore_visibility": true,
+                  "download_info": {
+                    "level": 1,
+                    "fail_info": {
+                      "code": 200142,
+                      "reason": "Sample text 3491",
+                      "msg": "Sample text 3492"
+                    }
+                  },
+                  "duet_info": {
+                    "level": 0
+                  },
+                  "allow_transcribe": 1,
+                  "allow_record": true,
+                  "disable_record_reason": "",
+                  "timer_info": {
+                    "timer_status": 0
+                  },
+                  "show_ai_corner": false,
+                  "show_watermark": false
+                },
+                "aweme_control": {
+                  "can_forward": true,
+                  "can_share": true,
+                  "can_comment": true,
+                  "can_show_comment": true
+                },
+                "has_vs_entry": false,
+                "commerce_info": {
+                  "ad_type": 0,
+                  "is_ad": false
+                },
+                "need_vs_entry": true,
+                "is_preview": 0,
+                "anchors": null,
+                "hybrid_label": null,
+                "geofencing_regions": null,
+                "have_dashboard": false,
+                "search_extra": {
+                  "optimize_text_extra": null,
+                  "double_columns_card_btm": {
+                    "btm": "Sample text 3493",
+                    "area_btm": {
+                      "digg_area": "Sample text 3494",
+                      "comment_area": "Sample text 3495",
+                      "collect_area": "Sample text 3496"
+                    }
+                  }
+                },
+                "special_mode": 1,
+                "poi_patch_info": {
+                  "item_patch_poi_prompt_mark": 0,
+                  "extra": ""
+                },
+                "is_story": 0,
+                "report_action": false,
+                "item_stitch": 0,
+                "story_ttl": 0,
+                "city": "131000",
+                "cover_labels": null,
+                "is_first_video": false,
+                "nearby_level": 0,
+                "guide_btn_type": 0,
+                "is_in_scope": false,
+                "poi_biz": {},
+                "images": null,
+                "relation_labels": null,
+                "is_karaoke": false,
+                "impression_data": {
+                  "group_id_list_a": [],
+                  "group_id_list_b": [],
+                  "similar_id_list_a": [7510430154377334000],
+                  "similar_id_list_b": [7510430154377334000],
+                  "group_id_list_c": [],
+                  "group_id_list_d": null
+                },
+                "item_share": 0,
+                "social_tag_list": null,
+                "show_follow_button": {},
+                "duet_aggregate_in_music_tab": false,
+                "is_duet_sing": false,
+                "search_impr": {
+                  "entity_id": "900000000003391",
+                  "entity_type": "GENERAL"
+                },
+                "comment_permission_info": {
+                  "comment_permission_status": 0,
+                  "can_comment": true,
+                  "item_detail_entry": false,
+                  "press_entry": false,
+                  "toast_guide": false
+                },
+                "original_images": null,
+                "series_paid_info": {
+                  "series_paid_status": 0,
+                  "item_price": 0
+                },
+                "img_bitrate": null,
+                "comment_gid": 7510430154377334000,
+                "admire_auth": {
+                  "is_show_admire_tab": 0,
+                  "is_show_admire_button": 0,
+                  "admire_button": 1,
+                  "is_admire": 0,
+                  "is_click_admire_icon_recently": 0,
+                  "is_fifty_admire_author_stable_fans": 0,
+                  "author_can_admire": 0,
+                  "is_iron_fans_in_aweme_post": 0,
+                  "exit_admire_in_aweme_post": 0
+                },
+                "image_album_music_info": {
+                  "begin_time": -1,
+                  "end_time": -1,
+                  "volume": -1
+                },
+                "video_tag": [
+                  {
+                    "tag_id": 90003497,
+                    "tag_name": "Sample text 3498",
+                    "level": 1
+                  },
+                  {
+                    "tag_id": 90003499,
+                    "tag_name": "Sample text 3500",
+                    "level": 2
+                  },
+                  {
+                    "tag_id": 9000003501,
+                    "tag_name": "Sample text 3502",
+                    "level": 3
+                  }
+                ],
+                "is_collects_selected": 0,
+                "chapter_list": null,
+                "ip_attribution": "Sample text 3503",
+                "should_open_ad_report": false,
+                "feed_comment_config": {
+                  "input_config_text": "Sample text 3118",
+                  "common_flags": "{\"api_ab\":\"0\",\"hashtag\":\"[{\\\"name\\\":\\\"Sample text 2753\\\",\\\"id\\\":900000000003423},{\\\"name\\\":\\\"Sample text 3484\\\",\\\"id\\\":900000000003485},{\\\"name\\\":\\\"Sample text 3486\\\",\\\"id\\\":900000000003504}]\",\"item_author_nickname\":\"Sample text 3505\",\"mix_follower_count\":\"{\\\"9000000000000062\\\":2219066}\",\"packer_mnt_type\":\"-\",\"video_labels_v2_tag1\":\"Sample text 3498\",\"video_labels_v2_tag2\":\"Sample text 3506\",\"video_type\":\"all\"}",
+                  "audio_comment_permission": 0,
+                  "double_publish_limit": 1
+                },
+                "is_image_beat": false,
+                "dislike_dimension_list": null,
+                "standard_bar_info_list": null,
+                "photo_search_entrance": {
+                  "ecom_type": 0
+                },
+                "is_life_item": false,
+                "main_arch_common": "{\"has_transcribe\":true}",
+                "image_list": null,
+                "component_info_v2": "{\"desc_lines_limit\":0,\"hide_marquee\":false}",
+                "item_warn_notification": {
+                  "type": 0,
+                  "show": false,
+                  "content": ""
+                },
+                "origin_text_extra": [],
+                "preview_title": "Sample text 3392",
+                "preview_video_status": 1,
+                "guide_scene_info": {
+                  "guide_scene_type": 0,
+                  "feed_origin_gid_info_str": "",
+                  "diamond_expose_info_str": ""
+                },
+                "disable_relation_bar": 0,
+                "packed_clips": null,
+                "vtag_search": {
+                  "vtag_enable": true,
+                  "vtag_delay_ts": 46600,
+                  "default_vtag_data": "",
+                  "default_vtag_enable": false,
+                  "inspiration_vtag_enable": false
+                },
+                "author_mask_tag": 0,
+                "dcm_info": {
+                  "dcm": "Sample text 3507",
+                  "dcm_extra": {
+                    "author_id": "9000000000000062",
+                    "group_id": "900000000003391",
+                    "is_aladdin": "0",
+                    "search_id": "sample0000000000000000000000003508",
+                    "search_keyword": "Sample text 2753",
+                    "search_result_id": "900000000003391",
+                    "token_type": "aweme_video"
+                  }
+                },
+                "user_recommend_status": 0,
+                "collection_corner_mark": 0,
+                "is_share_post": false,
+                "image_comment": {},
+                "visual_search_info": {
+                  "is_show_entrance": false,
+                  "extra": "",
+                  "visual_search_longpress": 1,
+                  "is_ecom_img": false,
+                  "is_high_accuracy_ecom": false,
+                  "is_high_recall_ecom": false,
+                  "panel_entrance_text": "",
+                  "panel_entrance_intent": "",
+                  "tag_space": ""
+                },
+                "tts_id_list": null,
+                "ref_tts_id_list": null,
+                "voice_modify_id_list": null,
+                "ref_voice_modify_id_list": null,
+                "book_bar": {},
+                "authentication_token": "Sample text 3509",
+                "video_game_data_channel_config": {},
+                "dislike_dimension_list_v2": null,
+                "distribute_circle": {
+                  "distribute_type": 0,
+                  "campus_block_interaction": false,
+                  "is_campus": false
+                },
+                "comment_words_recommend": {
+                  "zero_comment": null
+                },
+                "image_crop_ctrl": 0,
+                "yumme_recreason": null,
+                "slides_music_beats": null,
+                "is_ecom_aweme": 1,
+                "jump_tab_info_list": null,
+                "media_type": 4,
+                "reply_smart_emojis": null,
+                "activity_video_type": 0,
+                "boost_status": 0,
+                "create_scale_type": null,
+                "live_appointment_info": {},
+                "entertainment_product_info": {
+                  "sub_title": null,
+                  "market_info": {
+                    "limit_free": {
+                      "in_free": false
+                    },
+                    "marketing_tag": null
+                  },
+                  "biz": 0
+                },
+                "caption": "Sample text 3510",
+                "item_title": "Sample text 3511",
+                "is_use_music": false,
+                "share_rec_extra": "",
+                "original": 0,
+                "xigua_base_info": {
+                  "status": 0,
+                  "star_altar_order_id": 0,
+                  "star_altar_type": 0
+                },
+                "mark_largely_following": false,
+                "friend_recommend_info": {
+                  "friend_recommend_source": 11,
+                  "label_user_list": null,
+                  "disable_friend_recommend_guide_label": false
+                },
+                "enable_comment_sticker_rec": false,
+                "fall_card_struct": {
+                  "recommend_reason_v2": "Sample text 3288"
+                },
+                "video_share_edit_status": 0,
+                "is_24_story": 0,
+                "cf_recheck_ts": 0,
+                "trends_infos": null,
+                "chapter_bar_color": null,
+                "flash_mob_trends": 0,
+                "ent_log_extra": {
+                  "log_extra": "{\"global_log_extra\":null,\"page_log_extra\":null,\"aweme_log_extra\":{\"ce_current_group_id\":\"900000000003391\",\"author_id\":\"9000000000000062\"},\"extra_log_extra\":null}"
+                },
+                "personal_page_botton_diagnose_style": 0,
+                "aweme_type_tags": "",
+                "origin_duet_resource_uri": "",
+                "ecom_comment_atmosphere_type": 0,
+                "can_cache_to_local": true,
+                "mv_info": null,
+                "publish_plus_alienation": {
+                  "alienation_type": 0
+                },
+                "game_tag_info": {
+                  "is_game": false
+                },
+                "aweme_listen_struct": {
+                  "trace_info": "{\"copyright_not_speech\":\"false\",\"copyright_reason\":\"Sample text 2884\",\"copyright_tag_hit\":\"\",\"copyright_use_aed_default\":\"false\",\"copyright_use_tag_default\":\"false\",\"cp_ab\":\"true\",\"desc\":\"\",\"duration_over\":\"false\",\"hit_high_risk\":\"false\",\"media_type\":\"4\",\"reason\":\"Sample text 3294\",\"show\":\"false\"}"
+                },
+                "shoot_way": "Sample text 3006",
+                "entertainment_video_type": 3,
+                "entertainment_video_paid_way": {
+                  "paid_ways": null,
+                  "paid_type": 0,
+                  "enable_use_new_ent_data": true
+                },
+                "is_moment_story": 0,
+                "is_moment_history": 0,
+                "cf_assets_type": 0,
+                "series_basic_info": {},
+                "is_new_text_mode": 0,
+                "interest_points": null,
+                "douplus_user_type": 0,
+                "nearby_hot_comment": null,
+                "follow_shoot_clip_info": {
+                  "clip_video_all": 7510430164313214000,
+                  "clip_from_user": 7510430164313214000
+                },
+                "is_25_story": 0,
+                "ai_follow_images": null,
+                "follow_shot_assets": null,
+                "effect_inflow_effects": null,
+                "douyin_pc_video_extra_seo": "",
+                "product_genre_info": {
+                  "product_genre_type": 2,
+                  "material_genre_sub_type_set": [4],
+                  "special_info": {
+                    "recommend_group_name": 0
+                  }
+                },
+                "item_aigc_follow_shot": 1,
+                "image_follow_shot_assets": null,
+                "enable_decorated_emoji": true,
+                "pack_usage_scene_by_req_path": "Sample text 3512",
+                "diversion_bar_info": null,
+                "encrypt_interest_point_list": null,
+                "encrypt_key_phrase_list": null,
+                "common_left_top_labels": null
+              },
+              "card_info": {
+                "search_autoplay_business": "Sample text 3513"
+              },
+              "doc_type": 153,
+              "sub_card_list": null,
+              "log_data": {
+                "search_id": "sample0000000000000000000000003508",
+                "dcm": "Sample text 3507"
+              },
+              "provider_doc_id": 900000000003419,
+              "provider_doc_id_str": "7510430154377334075",
+              "tab": null,
+              "show_tab": null,
+              "debug_diff_info": {},
+              "aweme_list": null,
+              "send_back": "",
+              "card_type": 1,
+              "card_style_type": 1,
+              "ecom_goods_list": null,
+              "music_info_list": null,
+              "debug_data": {
+                "filter_debug_info_list": null
+              },
+              "recommend_title": "",
+              "ops": null,
+              "card_id": "sample00000000000000003514",
+              "qishui_music_list": null,
+              "shoot_position_list": null
+            },
+            "log": {
+              "search_id": "sample0000000000000000000000003508",
+              "dcm": "Sample text 3507"
+            },
+            "card_id": "sample00000000000000003514"
+          },
+          {
+            "data_id": "1",
+            "type": 1,
+            "data": {
+              "type": 1,
+              "aweme_info": {
+                "aweme_id": "900000000003515",
+                "desc": "Sample text 3516",
+                "create_time": 1778392058,
+                "author": {
+                  "uid": "9000000000000071",
+                  "short_id": "90000000072",
+                  "nickname": "Sample text 3517",
+                  "gender": 0,
+                  "signature": "Sample text 3518",
+                  "avatar_larger": {
+                    "uri": "sample003519",
+                    "url_list": ["https://media.example.com/3520.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_thumb": {
+                    "uri": "sample003521",
+                    "url_list": ["https://media.example.com/3522.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_medium": {
+                    "uri": "sample003523",
+                    "url_list": ["https://media.example.com/3524.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "birthday": "1990-01-01",
+                  "is_verified": true,
+                  "follow_status": 0,
+                  "aweme_count": 0,
+                  "following_count": 0,
+                  "follower_count": 1111,
+                  "favoriting_count": 0,
+                  "total_favorited": 0,
+                  "is_block": false,
+                  "hide_search": false,
+                  "constellation": 12,
+                  "location": "",
+                  "hide_location": false,
+                  "weibo_verify": "",
+                  "custom_verify": "",
+                  "unique_id": "90000000072",
+                  "bind_phone": "",
+                  "special_lock": 1,
+                  "need_recommend": 0,
+                  "is_binded_weibo": false,
+                  "weibo_name": "",
+                  "weibo_schema": "",
+                  "weibo_url": "",
+                  "story_open": false,
+                  "story_count": 0,
+                  "has_facebook_token": false,
+                  "has_twitter_token": false,
+                  "fb_expire_time": 0,
+                  "tw_expire_time": 0,
+                  "has_youtube_token": false,
+                  "youtube_expire_time": 0,
+                  "room_id": 0,
+                  "live_verify": 0,
+                  "authority_status": 0,
+                  "verify_info": "",
+                  "shield_follow_notice": 0,
+                  "shield_digg_notice": 0,
+                  "shield_comment_notice": 0,
+                  "school_name": "",
+                  "school_poi_id": "",
+                  "school_type": 0,
+                  "share_info": {
+                    "share_url": "",
+                    "share_weibo_desc": "",
+                    "share_desc": "",
+                    "share_title": "",
+                    "share_qrcode_url": {
+                      "uri": "",
+                      "url_list": [],
+                      "width": 720,
+                      "height": 720
+                    },
+                    "share_title_myself": "",
+                    "share_title_other": "",
+                    "share_desc_info": ""
+                  },
+                  "with_commerce_entry": false,
+                  "verification_type": 1,
+                  "enterprise_verify_reason": "",
+                  "is_ad_fake": false,
+                  "followers_detail": null,
+                  "region": "CN",
+                  "account_region": "",
+                  "sync_to_toutiao": 0,
+                  "commerce_user_level": 0,
+                  "live_agreement": 0,
+                  "platform_sync_info": null,
+                  "with_shop_entry": false,
+                  "is_discipline_member": false,
+                  "secret": 0,
+                  "has_orders": false,
+                  "prevent_download": false,
+                  "show_image_bubble": false,
+                  "geofencing": [],
+                  "unique_id_modify_time": 1795167569,
+                  "video_icon": {
+                    "uri": "",
+                    "url_list": [],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "ins_id": "",
+                  "google_account": "",
+                  "youtube_channel_id": "",
+                  "youtube_channel_title": "",
+                  "apple_account": 0,
+                  "with_dou_entry": false,
+                  "with_fusion_shop_entry": false,
+                  "is_phone_binded": false,
+                  "accept_private_policy": false,
+                  "twitter_id": "",
+                  "twitter_name": "",
+                  "user_canceled": false,
+                  "has_email": false,
+                  "is_gov_media_vip": false,
+                  "live_agreement_time": 0,
+                  "status": 1,
+                  "create_time": 0,
+                  "avatar_uri": "sample0000000000000000000000000000000000000000000000000003525",
+                  "follower_status": 0,
+                  "neiguang_shield": 0,
+                  "comment_setting": 0,
+                  "duet_setting": 0,
+                  "reflow_page_gid": 0,
+                  "reflow_page_uid": 0,
+                  "user_rate": 1,
+                  "download_setting": -1,
+                  "download_prompt_ts": 0,
+                  "react_setting": 0,
+                  "live_commerce": false,
+                  "cover_url": [
+                    {
+                      "uri": "sample00000000002779",
+                      "url_list": ["https://example.com/3292"],
+                      "width": 720,
+                      "height": 720
+                    }
+                  ],
+                  "language": "zh-Hans",
+                  "has_insights": false,
+                  "share_qrcode_uri": "",
+                  "item_list": null,
+                  "user_mode": 0,
+                  "user_period": 0,
+                  "has_unread_story": false,
+                  "new_story_cover": null,
+                  "is_star": false,
+                  "cv_level": "",
+                  "type_label": null,
+                  "ad_cover_url": null,
+                  "comment_filter_status": 0,
+                  "avatar_168x168": {
+                    "uri": "sample003526",
+                    "url_list": ["https://media.example.com/3527.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_300x300": {
+                    "uri": "sample003528",
+                    "url_list": ["https://media.example.com/3529.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "relative_users": null,
+                  "cha_list": null,
+                  "sec_uid": "MS4wsample000000000000000000000000000000000000000000000000000000000000003530",
+                  "need_points": null,
+                  "homepage_bottom_toast": null,
+                  "aweme_hotsoon_auth": 1,
+                  "aweme_hotsoon_auth_relation": 1,
+                  "can_set_geofencing": null,
+                  "room_id_str": "0",
+                  "white_cover_url": null,
+                  "user_tags": null,
+                  "stitch_setting": 0,
+                  "is_mix_user": false,
+                  "enable_nearby_visible": true,
+                  "ban_user_functions": [],
+                  "aweme_control": {
+                    "can_forward": true,
+                    "can_share": true,
+                    "can_comment": true,
+                    "can_show_comment": true
+                  },
+                  "user_not_show": 1,
+                  "ky_only_predict": 0,
+                  "user_not_see": 0,
+                  "card_entries": null,
+                  "signature_display_lines": 5,
+                  "display_info": null,
+                  "follower_request_status": 0,
+                  "live_status": 0,
+                  "new_friend_type": 0,
+                  "is_not_show": false,
+                  "card_entries_not_display": null,
+                  "card_sort_priority": null,
+                  "show_nearby_active": false,
+                  "interest_tags": null,
+                  "school_id": "",
+                  "school_category": 0,
+                  "search_impr": {
+                    "entity_id": "9000000000000071"
+                  },
+                  "link_item_list": null,
+                  "user_permissions": null,
+                  "offline_info_list": null,
+                  "is_cf": 0,
+                  "is_blocking_v2": false,
+                  "is_blocked_v2": false,
+                  "close_friend_type": 0,
+                  "signature_extra": null,
+                  "max_follower_count": 0,
+                  "personal_tag_list": null,
+                  "cf_list": null,
+                  "im_role_ids": null,
+                  "not_seen_item_id_list": null,
+                  "user_age": 24,
+                  "contacts_status": 2,
+                  "risk_notice_text": "",
+                  "follower_list_secondary_information_struct": null,
+                  "endorsement_info_list": null,
+                  "text_extra": [],
+                  "contrail_list": null,
+                  "data_label_list": null,
+                  "not_seen_item_id_list_v2": null,
+                  "is_ban": false,
+                  "special_people_labels": null,
+                  "special_follow_status": 0,
+                  "familiar_visitor_user": null,
+                  "live_high_value": 0,
+                  "awemehts_greet_info": "",
+                  "avatar_schema_list": null,
+                  "profile_mob_params": null,
+                  "disable_image_comment_saved": 0,
+                  "verification_permission_ids": null,
+                  "batch_unfollow_relation_desc": null,
+                  "batch_unfollow_contain_tabs": null,
+                  "creator_tag_list": null,
+                  "private_relation_list": null,
+                  "mate_relation": {
+                    "mate_status": 0,
+                    "mate_apply_forward": 0,
+                    "mate_apply_reverse": 0
+                  },
+                  "mate_add_permission": 0,
+                  "familiar_confidence": 0,
+                  "mate_count": 0,
+                  "social_real_relation_type": 0,
+                  "identity_labels": null,
+                  "profile_component_disabled": null,
+                  "story_ttl": 7,
+                  "story_interactive": 4,
+                  "house_talent_info": 0,
+                  "allow_story_normal_like": false,
+                  "story25_comment": 1,
+                  "profile_signature_components": null,
+                  "webcast_preview_labels": null,
+                  "follow_area": null
+                },
+                "music": {
+                  "id": 900000000003531,
+                  "id_str": "7533191418242222884",
+                  "title": "Sample text 3532",
+                  "author": "Sample text 3533",
+                  "album": "",
+                  "cover_hd": {
+                    "uri": "sample003534",
+                    "url_list": ["https://media.example.com/3535.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "cover_large": {
+                    "uri": "sample003534",
+                    "url_list": ["https://media.example.com/3535.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "cover_medium": {
+                    "uri": "sample003536",
+                    "url_list": ["https://media.example.com/3537.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "cover_thumb": {
+                    "uri": "sample003538",
+                    "url_list": ["https://media.example.com/3539.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "play_url": {
+                    "uri": "https://media.example.com/3540.mp3",
+                    "url_list": [
+                      "https://media.example.com/3540.mp3",
+                      "https://media.example.com/3541.mp3"
+                    ],
+                    "width": 720,
+                    "height": 720,
+                    "url_key": "7533191418242222884"
+                  },
+                  "schema_url": "",
+                  "source_platform": 23,
+                  "start_time": 0,
+                  "end_time": 0,
+                  "duration": 34,
+                  "extra": "{\"aed_music_score\":0.78,\"aed_singing_score\":0.17,\"aggregate_exempt_conf\":[],\"aigc_clip\":false,\"beats\":{\"audio_effect_onset\":\"https://example.com/3542\",\"beats_tracker\":\"https://example.com/3543\",\"energy_trace\":\"https://example.com/3544\",\"merged_beats\":\"https://example.com/3545\"},\"cover_colors\":null,\"douyin_beats_info\":{},\"dsp_switch\":274877906944,\"extract_item_id\":900000000003546,\"has_edited\":0,\"hotsoon_review_time\":-1,\"is_aed_music\":1,\"is_red\":0,\"is_subsidy_exp\":false,\"long_pic_video_usable\":true,\"music_label_id\":null,\"music_tagging\":{\"AEDs\":null,\"Genres\":null,\"Instruments\":null,\"Languages\":null,\"Moods\":null,\"SingingVersions\":null,\"Themes\":null},\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0,\"uniqa_speech_score\":0.06,\"with_aed_model\":1}",
+                  "user_count": 0,
+                  "position": null,
+                  "collect_stat": 0,
+                  "status": 1,
+                  "offline_desc": "",
+                  "owner_id": "90000000078",
+                  "owner_nickname": "Sample text 3533",
+                  "is_original": false,
+                  "mid": "900000000003547",
+                  "binded_challenge_id": 0,
+                  "redirect": false,
+                  "is_restricted": false,
+                  "author_deleted": false,
+                  "is_del_video": false,
+                  "is_video_self_see": false,
+                  "owner_handle": "sample00003548",
+                  "author_position": null,
+                  "prevent_download": false,
+                  "strong_beat_url": {
+                    "uri": "https://example.com/3549",
+                    "url_list": [
+                      "https://example.com/3549",
+                      "https://example.com/3550"
+                    ],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "unshelve_countries": null,
+                  "prevent_item_download_status": 0,
+                  "external_song_info": [],
+                  "sec_uid": "MS4wsample000000000000000000000000000000000000000003551",
+                  "avatar_thumb": {
+                    "uri": "sample003552",
+                    "url_list": ["https://media.example.com/3553.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_medium": {
+                    "uri": "sample003536",
+                    "url_list": ["https://media.example.com/3537.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_large": {
+                    "uri": "sample003534",
+                    "url_list": ["https://media.example.com/3535.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "preview_start_time": 0,
+                  "preview_end_time": 0,
+                  "is_commerce_music": false,
+                  "is_original_sound": true,
+                  "audition_duration": 34,
+                  "shoot_duration": 34,
+                  "reason_type": 0,
+                  "artists": [],
+                  "lyric_short_position": null,
+                  "mute_share": false,
+                  "tag_list": null,
+                  "dmv_auto_show": false,
+                  "is_pgc": false,
+                  "is_matched_metadata": false,
+                  "is_audio_url_with_cookie": false,
+                  "music_chart_ranks": null,
+                  "can_background_play": true,
+                  "music_status": 1,
+                  "video_duration": 34,
+                  "pgc_music_type": 2,
+                  "author_status": 1,
+                  "search_impr": {
+                    "entity_id": "900000000003547"
+                  },
+                  "artist_user_infos": null,
+                  "dsp_status": 10,
+                  "musician_user_infos": null,
+                  "luna_info": {
+                    "is_luna_user": false
+                  },
+                  "music_collect_count": 0,
+                  "music_cover_atmosphere_color_value": "",
+                  "show_origin_clip": true,
+                  "talent_hashtag_name_list": null
+                },
+                "cha_list": [
+                  {
+                    "cid": "900000000003554",
+                    "cha_name": "Sample text 3555",
+                    "desc": "",
+                    "schema": "Sample text 3556",
+                    "author": {
+                      "followers_detail": null,
+                      "platform_sync_info": null,
+                      "geofencing": null,
+                      "cover_url": null,
+                      "item_list": null,
+                      "new_story_cover": null,
+                      "type_label": null,
+                      "ad_cover_url": null,
+                      "relative_users": null,
+                      "cha_list": null,
+                      "need_points": null,
+                      "homepage_bottom_toast": null,
+                      "can_set_geofencing": null,
+                      "white_cover_url": null,
+                      "user_tags": null,
+                      "ban_user_functions": null,
+                      "card_entries": null,
+                      "display_info": null,
+                      "card_entries_not_display": null,
+                      "card_sort_priority": null,
+                      "interest_tags": null,
+                      "link_item_list": null,
+                      "user_permissions": null,
+                      "offline_info_list": null,
+                      "signature_extra": null,
+                      "personal_tag_list": null,
+                      "cf_list": null,
+                      "im_role_ids": null,
+                      "not_seen_item_id_list": null,
+                      "follower_list_secondary_information_struct": null,
+                      "endorsement_info_list": null,
+                      "text_extra": null,
+                      "contrail_list": null,
+                      "data_label_list": null,
+                      "not_seen_item_id_list_v2": null,
+                      "special_people_labels": null,
+                      "familiar_visitor_user": null,
+                      "avatar_schema_list": null,
+                      "profile_mob_params": null,
+                      "verification_permission_ids": null,
+                      "batch_unfollow_relation_desc": null,
+                      "batch_unfollow_contain_tabs": null,
+                      "creator_tag_list": null,
+                      "private_relation_list": null,
+                      "identity_labels": null,
+                      "profile_component_disabled": null,
+                      "profile_signature_components": null,
+                      "webcast_preview_labels": null,
+                      "follow_area": null
+                    },
+                    "user_count": 0,
+                    "share_info": {
+                      "share_url": "https://example.com/3557",
+                      "share_weibo_desc": "Sample text 3558",
+                      "share_desc": "Sample text 2908",
+                      "share_title": "Sample text 3558",
+                      "bool_persist": 0,
+                      "share_title_myself": "",
+                      "share_title_other": "",
+                      "share_signature_url": "",
+                      "share_signature_desc": "",
+                      "share_quote": "",
+                      "share_desc_info": "Sample text 3558"
+                    },
+                    "connect_music": [],
+                    "type": 0,
+                    "sub_type": 0,
+                    "is_pgcshow": false,
+                    "collect_stat": 0,
+                    "is_challenge": 0,
+                    "view_count": 0,
+                    "is_commerce": false,
+                    "hashtag_profile": "Sample text 3559",
+                    "cha_attrs": null,
+                    "banner_list": null,
+                    "extra_attr": {
+                      "is_live": false
+                    },
+                    "show_items": null,
+                    "search_impr": {
+                      "entity_id": "900000000003554"
+                    },
+                    "challenge_status": 1,
+                    "from_ugc_hashtag_bank": "0",
+                    "insert_template_category_list": null
+                  }
+                ],
+                "video": {
+                  "play_addr": {
+                    "uri": "sample00000000000000000000003560",
+                    "url_list": [
+                      "https://media.example.com/3561",
+                      "https://media.example.com/3562",
+                      "https://example.com/3563"
+                    ],
+                    "width": 1080,
+                    "height": 1920,
+                    "url_key": "Sample text 3564",
+                    "data_size": 3343589,
+                    "file_hash": "sample00000000000000000000003565",
+                    "file_cs": "Sample text 3566"
+                  },
+                  "cover": {
+                    "uri": "sample00000000000000000000000000000000000000000000000003567",
+                    "url_list": [
+                      "https://media.example.com/3568.heic",
+                      "https://media.example.com/3569.jpeg"
+                    ],
+                    "width": 540,
+                    "height": 960
+                  },
+                  "height": 3840,
+                  "width": 2160,
+                  "dynamic_cover": {
+                    "uri": "sample00000000000000000000000000000000000000000000000003570",
+                    "url_list": ["https://media.example.com/3571"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "origin_cover": {
+                    "uri": "sample00000000000000000000000000000000000000000000000003572",
+                    "url_list": [
+                      "https://media.example.com/3573.heic",
+                      "https://media.example.com/3574.jpeg"
+                    ],
+                    "width": 360,
+                    "height": 640
+                  },
+                  "ratio": "540p",
+                  "download_addr": {
+                    "uri": "sample00000000000000000000003560",
+                    "url_list": [
+                      "https://media.example.com/3575",
+                      "https://media.example.com/3576",
+                      "https://example.com/3577"
+                    ],
+                    "width": 720,
+                    "height": 720,
+                    "data_size": 8787824,
+                    "file_cs": "Sample text 3578"
+                  },
+                  "has_watermark": true,
+                  "bit_rate": [
+                    {
+                      "gear_name": "Sample text 3320",
+                      "quality_type": 3,
+                      "bit_rate": 1451053,
+                      "play_addr": {
+                        "uri": "sample00000000000000000000003560",
+                        "url_list": [
+                          "https://media.example.com/3561",
+                          "https://media.example.com/3562",
+                          "https://example.com/3563"
+                        ],
+                        "width": 1080,
+                        "height": 1920,
+                        "url_key": "Sample text 3564",
+                        "data_size": 3343589,
+                        "file_hash": "sample00000000000000000000003565",
+                        "file_cs": "Sample text 3566"
+                      },
+                      "is_h265": 1,
+                      "is_bytevc1": 1,
+                      "HDR_type": "",
+                      "HDR_bit": "",
+                      "FPS": 30,
+                      "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\":1,\\\"offset\\\":192873},{\\\"time\\\":2,\\\"offset\\\":401281},{\\\"time\\\":3,\\\"offset\\\":693363},{\\\"time\\\":4,\\\"offset\\\":923390},{\\\"time\\\":5,\\\"offset\\\":1151045},{\\\"time\\\":10,\\\"offset\\\":2177389}]\",\"format\":\"mp4\",\"definition\":\"1080p\",\"quality\":\"normal\",\"file_id\":\"sample00000000000000000000003579\",\"v_gear_id\":\"sample0000000000003154\",\"u_vmaf\":96.2591,\"applog_map\":{\"feature_id\":\"sample00000000000000000000003580\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":99.546,\\\"mvmaf_sr_v960\\\":99.596,\\\"mvmaf_sr_v864\\\":99.686,\\\"mvmaf_sr_v720\\\":99.881,\\\"mvmaf_ori_v1080\\\":96.082,\\\"mvmaf_ori_v960\\\":96.294,\\\"mvmaf_ori_v864\\\":96.395,\\\"mvmaf_ori_v720\\\":97.567}\",\"ufq\":\"{\\\"enh\\\":90.101,\\\"playback\\\":{\\\"ori\\\":89.318,\\\"srv1\\\":92.782},\\\"src\\\":90.101,\\\"trans\\\":89.318,\\\"version\\\":\\\"Sample text 3581\\\"}\",\"audio_metrics\":null,\"audio_score\":null}",
+                      "format": "mp4"
+                    },
+                    {
+                      "gear_name": "Sample text 3322",
+                      "quality_type": 11,
+                      "bit_rate": 1001244,
+                      "play_addr": {
+                        "uri": "sample00000000000000000000003560",
+                        "url_list": [
+                          "https://media.example.com/3582",
+                          "https://media.example.com/3583",
+                          "https://example.com/3584"
+                        ],
+                        "width": 720,
+                        "height": 1280,
+                        "url_key": "Sample text 3585",
+                        "data_size": 2307118,
+                        "file_hash": "sample00000000000000000000003586",
+                        "file_cs": "Sample text 3587"
+                      },
+                      "is_h265": 1,
+                      "is_bytevc1": 1,
+                      "HDR_type": "",
+                      "HDR_bit": "",
+                      "FPS": 30,
+                      "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\":1,\\\"offset\\\":143671},{\\\"time\\\":2,\\\"offset\\\":288534},{\\\"time\\\":3,\\\"offset\\\":501770},{\\\"time\\\":4,\\\"offset\\\":665651},{\\\"time\\\":5,\\\"offset\\\":822555},{\\\"time\\\":10,\\\"offset\\\":1527928}]\",\"format\":\"mp4\",\"definition\":\"720p\",\"quality\":\"normal\",\"file_id\":\"sample00000000000000000000003588\",\"v_gear_id\":\"sample0000000000003154\",\"u_vmaf\":96.5847,\"applog_map\":{\"feature_id\":\"sample00000000000000000000003580\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":98.112,\\\"mvmaf_sr_v960\\\":98.293,\\\"mvmaf_sr_v864\\\":99.285,\\\"mvmaf_sr_v720\\\":99.473,\\\"mvmaf_ori_v1080\\\":87.876,\\\"mvmaf_ori_v960\\\":90.52,\\\"mvmaf_ori_v864\\\":92.865,\\\"mvmaf_ori_v720\\\":95.2}\",\"ufq\":\"{\\\"enh\\\":90.101,\\\"playback\\\":{\\\"ori\\\":81.977,\\\"srv1\\\":90.049},\\\"src\\\":90.101,\\\"trans\\\":81.977,\\\"version\\\":\\\"Sample text 3581\\\"}\",\"audio_metrics\":null,\"audio_score\":null}",
+                      "format": "mp4"
+                    },
+                    {
+                      "gear_name": "Sample text 3323",
+                      "quality_type": 12,
+                      "bit_rate": 791569,
+                      "play_addr": {
+                        "uri": "sample00000000000000000000003560",
+                        "url_list": [
+                          "https://media.example.com/3589",
+                          "https://media.example.com/3590",
+                          "https://example.com/3591"
+                        ],
+                        "width": 720,
+                        "height": 1280,
+                        "url_key": "Sample text 3592",
+                        "data_size": 1823975,
+                        "file_hash": "sample00000000000000000000003593",
+                        "file_cs": "Sample text 3594"
+                      },
+                      "is_h265": 1,
+                      "is_bytevc1": 1,
+                      "HDR_type": "",
+                      "HDR_bit": "",
+                      "FPS": 30,
+                      "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\":1,\\\"offset\\\":122603},{\\\"time\\\":2,\\\"offset\\\":233848},{\\\"time\\\":3,\\\"offset\\\":400889},{\\\"time\\\":4,\\\"offset\\\":521402},{\\\"time\\\":5,\\\"offset\\\":641089},{\\\"time\\\":10,\\\"offset\\\":1200361}]\",\"format\":\"mp4\",\"definition\":\"720p\",\"quality\":\"normal\",\"file_id\":\"sample00000000000000000000003595\",\"v_gear_id\":\"sample0000000000003154\",\"u_vmaf\":95.4667,\"applog_map\":{\"feature_id\":\"sample00000000000000000000003580\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":96.588,\\\"mvmaf_sr_v960\\\":97.217,\\\"mvmaf_sr_v864\\\":98.485,\\\"mvmaf_sr_v720\\\":99.332,\\\"mvmaf_ori_v1080\\\":85.26,\\\"mvmaf_ori_v960\\\":88.683,\\\"mvmaf_ori_v864\\\":91.132,\\\"mvmaf_ori_v720\\\":94.573}\",\"ufq\":\"{\\\"enh\\\":90.101,\\\"playback\\\":{\\\"ori\\\":79.361,\\\"srv1\\\":87.84},\\\"src\\\":90.101,\\\"trans\\\":79.361,\\\"version\\\":\\\"Sample text 3581\\\"}\",\"audio_metrics\":null,\"audio_score\":null}",
+                      "format": "mp4"
+                    }
+                  ],
+                  "duration": 18434,
+                  "play_addr_265": {
+                    "uri": "sample00000000000000000000003560",
+                    "url_list": [
+                      "https://media.example.com/3561",
+                      "https://media.example.com/3562",
+                      "https://example.com/3563"
+                    ],
+                    "width": 1080,
+                    "height": 1920,
+                    "url_key": "Sample text 3564",
+                    "data_size": 3343589,
+                    "file_hash": "sample00000000000000000000003565",
+                    "file_cs": "Sample text 3566"
+                  },
+                  "is_h265": 0,
+                  "play_addr_h264": {
+                    "uri": "sample00000000000000000000003560",
+                    "url_list": [
+                      "https://media.example.com/3596",
+                      "https://media.example.com/3597",
+                      "https://example.com/3598"
+                    ],
+                    "width": 576,
+                    "height": 1024,
+                    "url_key": "Sample text 3599",
+                    "data_size": 4805984,
+                    "file_hash": "sample00000000000000000000003600",
+                    "file_cs": "Sample text 3601"
+                  },
+                  "cdn_url_expired": 1795171187,
+                  "animated_cover": {
+                    "uri": "sample00000000000000000000000000000000000000000000000003602",
+                    "url_list": ["https://media.example.com/3603"]
+                  },
+                  "need_set_token": false,
+                  "CoverTsp": 0,
+                  "is_callback": true,
+                  "tags": [],
+                  "big_thumbs": null,
+                  "is_bytevc1": 0,
+                  "meta": "{\"aed_info\":\"{\\\"bgm_speech_ratio\\\":0,\\\"pure_bgm_ratio\\\":0.825,\\\"pure_noise_ratio\\\":0.175,\\\"speech_ratio\\\":0,\\\"total_bgm_ratio\\\":0.825,\\\"total_speech_ratio\\\":0,\\\"version\\\":\\\"Sample text 3130\\\"}\",\"bright_ratio_mean\":\"0.1621\",\"brightness\":\"114.14\",\"brightness_mean\":\"126.5926\",\"contrast\":\"89.4\",\"diff_overexposure_ratio\":\"0.0001\",\"format\":\"mp4\",\"gear_vqm\":\"{\\\"1080p_720p\\\":2,\\\"720p_540p\\\":-1}\",\"hrids\":\"840000007\",\"is_cdn_peak\":\"false\",\"is_spatial_video\":\"0\",\"isad\":\"0\",\"item_info_video_tags_v2_level_1\":\"628\",\"item_info_video_tags_v2_level_2\":\"62802\",\"item_info_video_tags_v2_level_3\":\"6280203\",\"loudness\":\"-14\",\"net_info\":\"{\\\"dns_list\\\":{},\\\"c_isp\\\":0}\",\"overexposure_ratio_mean\":\"0.0883\",\"peak\":\"0.90157\",\"qprf\":\"1.000\",\"sdgs\":\"[\\\"Sample text 3320\\\",\\\"Sample text 3322\\\",\\\"Sample text 3323\\\",\\\"Sample text 3604\\\",\\\"Sample text 3605\\\"]\",\"sr_potential\":\"{\\\"v1.0\\\":{\\\"score\\\":42.527}}\",\"sr_score\":\"0.000\",\"std_brightness\":\"3.72\",\"strategy_tokens\":\"[\\\"Sample text 3478\\\",\\\"Sample text 3606\\\",\\\"Sample text 3607\\\"]\",\"title_info\":\"{\\\"avg_br_pc\\\":120,\\\"bottom_res_add\\\":[3.78,4.41,2.36,1.82,1.91,1.91,2.6,1.09,0.27,0.45,0,0,0,0,0],\\\"bullet_zone\\\":0.56,\\\"mean_br_l\\\":[141.57,136.46,130.11,123.16,118.84,114.57],\\\"pc60_br_l\\\":[150.1,143.68,137.55,130.72,127.06,123.25],\\\"progress_bar\\\":[151.49,152.71,157.23],\\\"ratio_br_l\\\":[150,143.48,137.33,130.6,127.02,122.73],\\\"ratio_br_l_thre220\\\":[0,0,0,0,0,0],\\\"ratio_edge_l\\\":[0,0.02,0.08,0.06,0.1,0.19],\\\"std_br_l\\\":[32.81,31.38,29.98,28.47,27.75,27.05],\\\"top_res_add\\\":[0,0,0,0,0,0,0],\\\"version\\\":\\\"Sample text 3020\\\"}\",\"video_speed\":\"[{\\\"speed_down_score\\\":0,\\\"speed_up_score\\\":1,\\\"version\\\":\\\"Sample text 3139\\\"}]\",\"vqs_origin\":\"70.76\"}",
+                  "is_source_HDR": 1,
+                  "audio": {
+                    "original_sound_infos": null
+                  },
+                  "bit_rate_audio": null,
+                  "format": "mp4",
+                  "fuse_video_labels_v2": {
+                    "Top1": [
+                      {
+                        "Level1": {
+                          "TagId": 628
+                        },
+                        "Level2": {
+                          "TagId": 90003608
+                        },
+                        "Level3": {
+                          "TagId": 90003609
+                        }
+                      }
+                    ]
+                  }
+                },
+                "share_url": "https://example.com/3610",
+                "user_digged": 0,
+                "statistics": {
+                  "aweme_id": "900000000003515",
+                  "comment_count": 40034,
+                  "digg_count": 736076,
+                  "download_count": 1248,
+                  "play_count": 0,
+                  "share_count": 194252,
+                  "forward_count": 0,
+                  "lose_count": 0,
+                  "lose_comment_count": 0,
+                  "whatsapp_share_count": 0,
+                  "digest": "",
+                  "exposure_count": 0,
+                  "live_watch_count": 0,
+                  "collect_count": 35043
+                },
+                "status": {
+                  "aweme_id": "900000000003515",
+                  "is_delete": false,
+                  "allow_share": true,
+                  "allow_comment": true,
+                  "is_private": false,
+                  "with_goods": false,
+                  "private_status": 0,
+                  "with_fusion_goods": false,
+                  "in_reviewing": false,
+                  "reviewed": 1,
+                  "self_see": false,
+                  "is_prohibited": false,
+                  "download_status": 0,
+                  "review_result": {
+                    "review_status": 0
+                  },
+                  "dont_share_status": 0,
+                  "video_hide_search": 0,
+                  "aweme_edit_info": {
+                    "button_status": 2,
+                    "button_toast": "Sample text 3257"
+                  },
+                  "part_see": 0,
+                  "listen_video_status": 2
+                },
+                "rate": 12,
+                "text_extra": [
+                  {
+                    "start": 9,
+                    "end": 12,
+                    "type": 1,
+                    "hashtag_name": "Sample text 2753",
+                    "hashtag_id": "900000000003423",
+                    "is_commerce": false,
+                    "caption_start": 9,
+                    "caption_end": 12
+                  },
+                  {
+                    "start": 13,
+                    "end": 18,
+                    "type": 1,
+                    "hashtag_name": "Sample text 3611",
+                    "hashtag_id": "900000000003612",
+                    "is_commerce": false,
+                    "caption_start": 13,
+                    "caption_end": 18
+                  },
+                  {
+                    "start": 19,
+                    "end": 27,
+                    "type": 1,
+                    "hashtag_name": "Sample text 3555",
+                    "hashtag_id": "900000000003554",
+                    "is_commerce": false,
+                    "caption_start": 19,
+                    "caption_end": 27
+                  }
+                ],
+                "is_top": 0,
+                "share_info": {
+                  "share_url": "https://example.com/3610",
+                  "share_weibo_desc": "Sample text 3613",
+                  "share_desc": "Sample text 2908",
+                  "share_title": "Sample text 3516",
+                  "bool_persist": 0,
+                  "share_title_myself": "",
+                  "share_title_other": "",
+                  "share_link_desc": "Sample text 3614",
+                  "share_signature_url": "",
+                  "share_signature_desc": "",
+                  "share_quote": "",
+                  "share_desc_info": "Sample text 3613"
+                },
+                "distance": "",
+                "video_labels": null,
+                "is_vr": false,
+                "duration": 18434,
+                "aweme_type": 0,
+                "is_fantasy": false,
+                "cmt_swt": false,
+                "image_infos": null,
+                "risk_infos": {
+                  "vote": false,
+                  "warn": false,
+                  "risk_sink": false,
+                  "type": 0,
+                  "content": ""
+                },
+                "is_relieve": false,
+                "sort_label": "",
+                "position": null,
+                "uniqid_position": null,
+                "comment_list": null,
+                "author_user_id": 9000000000000084,
+                "bodydance_score": 0,
+                "geofencing": [],
+                "is_hash_tag": 1,
+                "is_pgcshow": false,
+                "region": "CN",
+                "video_text": [],
+                "vr_type": 0,
+                "collect_stat": 0,
+                "label_top_text": null,
+                "promotions": [],
+                "group_id": "900000000003515",
+                "prevent_download": false,
+                "nickname_position": null,
+                "challenge_position": null,
+                "item_comment_settings": 0,
+                "with_promotional_music": false,
+                "xigua_task": {
+                  "is_xigua_task": false
+                },
+                "long_video": null,
+                "item_duet": 0,
+                "item_react": 0,
+                "without_watermark": false,
+                "desc_language": "zh",
+                "interaction_stickers": null,
+                "misc_info": "{\"activity_feed_json\":\"{\\\"root_gid\\\":\\\"7551751088551087379\\\",\\\"content_source\\\":\\\"Sample text 2852\\\"}\",\"common_business_mob\":\"Sample text 2756\",\"is_teen_video\":0,\"music_begin_time\":\"86\",\"mv_asset_extra\":\"{\\\"aigc_task\\\":{\\\"chuyin_task_6\\\":true,\\\"chuyin_task_7\\\":true,\\\"enable_jump_chuyin_speed_up\\\":true,\\\"has_aigc_task\\\":true,\\\"has_create_item_task\\\":true,\\\"use_new_produce_price\\\":true},\\\"is_aigc_template\\\":false}\",\"original_gid_distance\":20,\"original_group_id\":\"900000000003615\"}",
+                "origin_comment_ids": null,
+                "commerce_config_data": null,
+                "distribute_type": 1,
+                "video_control": {
+                  "allow_download": true,
+                  "share_type": 1,
+                  "show_progress_bar": 0,
+                  "draft_progress_bar": 0,
+                  "allow_duet": true,
+                  "allow_react": true,
+                  "prevent_download_type": 0,
+                  "allow_dynamic_wallpaper": true,
+                  "timer_status": 1,
+                  "allow_music": true,
+                  "allow_stitch": true,
+                  "allow_douplus": true,
+                  "allow_share": true,
+                  "share_grayed": false,
+                  "download_ignore_visibility": true,
+                  "duet_ignore_visibility": true,
+                  "share_ignore_visibility": true,
+                  "download_info": {
+                    "level": 0
+                  },
+                  "duet_info": {
+                    "level": 0
+                  },
+                  "allow_record": true,
+                  "disable_record_reason": "",
+                  "timer_info": {
+                    "timer_status": 0
+                  },
+                  "show_ai_corner": false,
+                  "show_watermark": false
+                },
+                "aweme_control": {
+                  "can_forward": true,
+                  "can_share": true,
+                  "can_comment": true,
+                  "can_show_comment": true
+                },
+                "has_vs_entry": false,
+                "commerce_info": {
+                  "ad_type": 0,
+                  "is_ad": false
+                },
+                "need_vs_entry": true,
+                "is_preview": 0,
+                "anchors": null,
+                "hybrid_label": null,
+                "geofencing_regions": null,
+                "have_dashboard": false,
+                "search_extra": {
+                  "optimize_text_extra": null,
+                  "double_columns_card_btm": {
+                    "btm": "Sample text 3493",
+                    "area_btm": {
+                      "digg_area": "Sample text 3494",
+                      "comment_area": "Sample text 3495",
+                      "collect_area": "Sample text 3496"
+                    }
+                  }
+                },
+                "poi_patch_info": {
+                  "item_patch_poi_prompt_mark": 0,
+                  "extra": ""
+                },
+                "is_story": 0,
+                "report_action": false,
+                "item_stitch": 0,
+                "story_ttl": 0,
+                "city": "530100",
+                "cover_labels": null,
+                "is_first_video": false,
+                "nearby_level": 0,
+                "guide_btn_type": 0,
+                "is_in_scope": false,
+                "poi_biz": {},
+                "images": null,
+                "relation_labels": null,
+                "is_karaoke": false,
+                "impression_data": {
+                  "group_id_list_a": [],
+                  "group_id_list_b": [],
+                  "similar_id_list_a": null,
+                  "similar_id_list_b": null,
+                  "group_id_list_c": [],
+                  "group_id_list_d": null
+                },
+                "item_share": 0,
+                "social_tag_list": null,
+                "show_follow_button": {},
+                "duet_aggregate_in_music_tab": false,
+                "is_duet_sing": false,
+                "search_impr": {
+                  "entity_id": "900000000003515",
+                  "entity_type": "GENERAL"
+                },
+                "comment_permission_info": {
+                  "comment_permission_status": 0,
+                  "can_comment": true,
+                  "item_detail_entry": false,
+                  "press_entry": false,
+                  "toast_guide": false
+                },
+                "original_images": null,
+                "series_paid_info": {
+                  "series_paid_status": 0,
+                  "item_price": 0
+                },
+                "img_bitrate": null,
+                "comment_gid": 7638135728166626000,
+                "admire_auth": {
+                  "is_show_admire_tab": 0,
+                  "is_show_admire_button": 0,
+                  "admire_button": 1,
+                  "is_admire": 0,
+                  "is_click_admire_icon_recently": 0,
+                  "is_fifty_admire_author_stable_fans": 0,
+                  "author_can_admire": 0,
+                  "is_iron_fans_in_aweme_post": 0,
+                  "exit_admire_in_aweme_post": 0
+                },
+                "image_album_music_info": {
+                  "begin_time": -1,
+                  "end_time": -1,
+                  "volume": -1
+                },
+                "video_tag": [
+                  {
+                    "tag_id": 90003497,
+                    "tag_name": "Sample text 3498",
+                    "level": 1
+                  },
+                  {
+                    "tag_id": 90003616,
+                    "tag_name": "Sample text 3617",
+                    "level": 2
+                  },
+                  {
+                    "tag_id": 9000003618,
+                    "tag_name": "Sample text 3619",
+                    "level": 3
+                  }
+                ],
+                "is_collects_selected": 0,
+                "chapter_list": null,
+                "ip_attribution": "Sample text 3620",
+                "should_open_ad_report": false,
+                "feed_comment_config": {
+                  "input_config_text": "Sample text 3621",
+                  "common_flags": "{\"api_ab\":\"0\",\"hashtag\":\"[{\\\"name\\\":\\\"Sample text 3555\\\",\\\"id\\\":900000000003554},{\\\"name\\\":\\\"Sample text 3622\\\",\\\"id\\\":900000000003623},{\\\"name\\\":\\\"Sample text 3624\\\",\\\"id\\\":900000000003625},{\\\"name\\\":\\\"Sample text 2753\\\",\\\"id\\\":900000000003423},{\\\"name\\\":\\\"Sample text 3611\\\",\\\"id\\\":900000000003612}]\",\"item_author_nickname\":\"Sample text 3626\",\"mix_follower_count\":\"{\\\"9000000000000071\\\":1111}\",\"packer_mnt_type\":\"-\",\"video_labels_v2_tag1\":\"Sample text 3498\",\"video_labels_v2_tag2\":\"Sample text 3617\",\"video_type\":\"life_fan_life_video\"}",
+                  "audio_comment_permission": 0,
+                  "double_publish_limit": 1
+                },
+                "is_image_beat": false,
+                "dislike_dimension_list": null,
+                "standard_bar_info_list": null,
+                "photo_search_entrance": {
+                  "ecom_type": 0
+                },
+                "is_life_item": false,
+                "image_list": null,
+                "component_info_v2": "{\"desc_lines_limit\":0,\"hide_marquee\":false}",
+                "item_warn_notification": {
+                  "type": 0,
+                  "show": false,
+                  "content": ""
+                },
+                "origin_text_extra": [],
+                "preview_title": "Sample text 3516",
+                "preview_video_status": 1,
+                "guide_scene_info": {
+                  "guide_scene_type": 0,
+                  "feed_origin_gid_info_str": "",
+                  "diamond_expose_info_str": ""
+                },
+                "disable_relation_bar": 0,
+                "packed_clips": null,
+                "author_mask_tag": 0,
+                "dcm_info": {
+                  "dcm": "Sample text 3627",
+                  "dcm_extra": {
+                    "author_id": "9000000000000071",
+                    "group_id": "900000000003515",
+                    "is_aladdin": "0",
+                    "search_id": "sample0000000000000000000000003508",
+                    "search_keyword": "Sample text 2753",
+                    "search_result_id": "900000000003515",
+                    "token_type": "aweme_video"
+                  }
+                },
+                "user_recommend_status": 0,
+                "collection_corner_mark": 0,
+                "is_share_post": false,
+                "image_comment": {},
+                "visual_search_info": {
+                  "is_show_entrance": false,
+                  "extra": "",
+                  "visual_search_longpress": 0,
+                  "is_ecom_img": false,
+                  "is_high_accuracy_ecom": false,
+                  "is_high_recall_ecom": false,
+                  "panel_entrance_text": "",
+                  "panel_entrance_intent": "",
+                  "tag_space": ""
+                },
+                "tts_id_list": null,
+                "ref_tts_id_list": null,
+                "voice_modify_id_list": null,
+                "ref_voice_modify_id_list": null,
+                "book_bar": {},
+                "authentication_token": "Sample text 3628",
+                "video_game_data_channel_config": {},
+                "dislike_dimension_list_v2": null,
+                "distribute_circle": {
+                  "distribute_type": 0,
+                  "campus_block_interaction": false,
+                  "is_campus": false
+                },
+                "comment_words_recommend": {
+                  "zero_comment": null
+                },
+                "image_crop_ctrl": 0,
+                "yumme_recreason": null,
+                "slides_music_beats": null,
+                "is_ecom_aweme": 1,
+                "jump_tab_info_list": null,
+                "media_type": 4,
+                "reply_smart_emojis": null,
+                "activity_video_type": 0,
+                "boost_status": 0,
+                "create_scale_type": null,
+                "live_appointment_info": {},
+                "entertainment_product_info": {
+                  "sub_title": null,
+                  "market_info": {
+                    "limit_free": {
+                      "in_free": false
+                    },
+                    "marketing_tag": null
+                  },
+                  "biz": 0
+                },
+                "caption": "Sample text 3516",
+                "item_title": "",
+                "is_use_music": true,
+                "share_rec_extra": "",
+                "original": 0,
+                "xigua_base_info": {
+                  "status": 0,
+                  "star_altar_order_id": 0,
+                  "star_altar_type": 0
+                },
+                "mark_largely_following": false,
+                "friend_recommend_info": {
+                  "friend_recommend_source": 11,
+                  "label_user_list": null,
+                  "disable_friend_recommend_guide_label": false
+                },
+                "enable_comment_sticker_rec": false,
+                "fall_card_struct": {
+                  "recommend_reason_v2": "Sample text 3288"
+                },
+                "video_share_edit_status": 0,
+                "is_24_story": 0,
+                "cf_recheck_ts": 0,
+                "trends_infos": [
+                  {
+                    "trends_materials": null,
+                    "trends_music_info": null,
+                    "trends_unified_music_group": null,
+                    "insert_music_ids": null,
+                    "track_pass_through": "{\"trends_universe_id\":\"900000000003629\"}"
+                  }
+                ],
+                "chapter_bar_color": null,
+                "flash_mob_trends": 0,
+                "ent_log_extra": {
+                  "log_extra": "{\"global_log_extra\":null,\"page_log_extra\":null,\"aweme_log_extra\":{\"ce_current_group_id\":\"900000000003515\",\"author_id\":\"9000000000000071\"},\"extra_log_extra\":null}"
+                },
+                "personal_page_botton_diagnose_style": 0,
+                "aweme_type_tags": "",
+                "origin_duet_resource_uri": "",
+                "ecom_comment_atmosphere_type": 1,
+                "can_cache_to_local": true,
+                "mv_info": null,
+                "publish_plus_alienation": {
+                  "alienation_type": 0
+                },
+                "game_tag_info": {
+                  "is_game": false
+                },
+                "aweme_listen_struct": {
+                  "trace_info": "{\"copyright_not_speech\":\"false\",\"copyright_reason\":\"Sample text 2884\",\"copyright_tag_hit\":\"\",\"copyright_use_aed_default\":\"false\",\"copyright_use_tag_default\":\"false\",\"cp_ab\":\"true\",\"desc\":\"\",\"duration_over\":\"false\",\"hit_high_risk\":\"false\",\"media_type\":\"4\",\"reason\":\"Sample text 3294\",\"show\":\"false\"}"
+                },
+                "shoot_way": "Sample text 3006",
+                "entertainment_video_type": 3,
+                "entertainment_video_paid_way": {
+                  "paid_ways": null,
+                  "paid_type": 0,
+                  "enable_use_new_ent_data": true
+                },
+                "is_moment_story": 0,
+                "is_moment_history": 0,
+                "cf_assets_type": 0,
+                "series_basic_info": {},
+                "is_new_text_mode": 0,
+                "interest_points": null,
+                "douplus_user_type": 0,
+                "nearby_hot_comment": null,
+                "follow_shoot_clip_info": {
+                  "clip_video_all": 7638135678735338000,
+                  "origin_clip_id": 900000000003531
+                },
+                "is_25_story": 0,
+                "ai_follow_images": null,
+                "follow_shot_assets": null,
+                "effect_inflow_effects": null,
+                "douyin_pc_video_extra_seo": "",
+                "product_genre_info": {
+                  "product_genre_type": 2,
+                  "material_genre_sub_type_set": [4],
+                  "special_info": {
+                    "recommend_group_name": 0
+                  }
+                },
+                "item_aigc_follow_shot": 1,
+                "image_follow_shot_assets": null,
+                "enable_decorated_emoji": true,
+                "pack_usage_scene_by_req_path": "Sample text 3512",
+                "diversion_bar_info": null,
+                "encrypt_interest_point_list": null,
+                "encrypt_key_phrase_list": null,
+                "common_left_top_labels": null
+              },
+              "card_info": {
+                "search_autoplay_business": "Sample text 3513"
+              },
+              "doc_type": 153,
+              "sub_card_list": null,
+              "log_data": {
+                "search_id": "sample0000000000000000000000003508",
+                "dcm": "Sample text 3627"
+              },
+              "provider_doc_id": 900000000003630,
+              "provider_doc_id_str": "7638135728166626505",
+              "tab": null,
+              "show_tab": null,
+              "debug_diff_info": {},
+              "aweme_list": null,
+              "send_back": "",
+              "card_type": 1,
+              "card_style_type": 1,
+              "ecom_goods_list": null,
+              "music_info_list": null,
+              "debug_data": {
+                "filter_debug_info_list": null
+              },
+              "recommend_title": "",
+              "ops": null,
+              "card_id": "sample00000000000000003514",
+              "qishui_music_list": null,
+              "shoot_position_list": null
+            },
+            "log": {
+              "search_id": "sample0000000000000000000000003508",
+              "dcm": "Sample text 3627"
+            },
+            "card_id": "sample00000000000000003514"
+          },
+          {
+            "data_id": "2",
+            "type": 1,
+            "data": {
+              "type": 1,
+              "aweme_info": {
+                "aweme_id": "900000000003631",
+                "desc": "Sample text 3632",
+                "create_time": 1782783979,
+                "author": {
+                  "uid": "9000000000000086",
+                  "short_id": "90000000087",
+                  "nickname": "Sample text 3633",
+                  "gender": 1,
+                  "signature": "Sample text 3634",
+                  "avatar_larger": {
+                    "uri": "sample003635",
+                    "url_list": ["https://media.example.com/3636.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_thumb": {
+                    "uri": "sample003637",
+                    "url_list": ["https://media.example.com/3638.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_medium": {
+                    "uri": "sample003639",
+                    "url_list": ["https://media.example.com/3640.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "birthday": "1990-01-01",
+                  "is_verified": true,
+                  "follow_status": 0,
+                  "aweme_count": 0,
+                  "following_count": 0,
+                  "follower_count": 6301,
+                  "favoriting_count": 0,
+                  "total_favorited": 0,
+                  "is_block": false,
+                  "hide_search": false,
+                  "constellation": 9,
+                  "location": "",
+                  "hide_location": false,
+                  "weibo_verify": "",
+                  "custom_verify": "",
+                  "unique_id": "90000000087",
+                  "bind_phone": "",
+                  "special_lock": 1,
+                  "need_recommend": 0,
+                  "is_binded_weibo": false,
+                  "weibo_name": "",
+                  "weibo_schema": "",
+                  "weibo_url": "",
+                  "story_open": false,
+                  "story_count": 0,
+                  "has_facebook_token": false,
+                  "has_twitter_token": false,
+                  "fb_expire_time": 0,
+                  "tw_expire_time": 0,
+                  "has_youtube_token": false,
+                  "youtube_expire_time": 0,
+                  "room_id": 0,
+                  "live_verify": 0,
+                  "authority_status": 0,
+                  "verify_info": "",
+                  "shield_follow_notice": 0,
+                  "shield_digg_notice": 0,
+                  "shield_comment_notice": 0,
+                  "school_name": "",
+                  "school_poi_id": "",
+                  "school_type": 0,
+                  "share_info": {
+                    "share_url": "",
+                    "share_weibo_desc": "",
+                    "share_desc": "",
+                    "share_title": "",
+                    "share_qrcode_url": {
+                      "uri": "sample000000000003641",
+                      "url_list": ["https://example.com/3642"],
+                      "width": 720,
+                      "height": 720
+                    },
+                    "share_title_myself": "",
+                    "share_title_other": "",
+                    "share_desc_info": ""
+                  },
+                  "with_commerce_entry": false,
+                  "verification_type": 1,
+                  "enterprise_verify_reason": "",
+                  "is_ad_fake": false,
+                  "followers_detail": null,
+                  "region": "CN",
+                  "account_region": "",
+                  "sync_to_toutiao": 0,
+                  "commerce_user_level": 0,
+                  "live_agreement": 0,
+                  "platform_sync_info": null,
+                  "with_shop_entry": false,
+                  "is_discipline_member": false,
+                  "secret": 0,
+                  "has_orders": false,
+                  "prevent_download": false,
+                  "show_image_bubble": false,
+                  "geofencing": [],
+                  "unique_id_modify_time": 1795167569,
+                  "video_icon": {
+                    "uri": "",
+                    "url_list": [],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "ins_id": "",
+                  "google_account": "",
+                  "youtube_channel_id": "",
+                  "youtube_channel_title": "",
+                  "apple_account": 0,
+                  "with_dou_entry": false,
+                  "with_fusion_shop_entry": false,
+                  "is_phone_binded": false,
+                  "accept_private_policy": false,
+                  "twitter_id": "",
+                  "twitter_name": "",
+                  "user_canceled": false,
+                  "has_email": false,
+                  "is_gov_media_vip": false,
+                  "live_agreement_time": 0,
+                  "status": 1,
+                  "create_time": 0,
+                  "avatar_uri": "sample0000000000000000000000000000000000000000000000000003643",
+                  "follower_status": 0,
+                  "neiguang_shield": 0,
+                  "comment_setting": 0,
+                  "duet_setting": 0,
+                  "reflow_page_gid": 0,
+                  "reflow_page_uid": 0,
+                  "user_rate": 1,
+                  "download_setting": -1,
+                  "download_prompt_ts": 0,
+                  "react_setting": 0,
+                  "live_commerce": false,
+                  "cover_url": [
+                    {
+                      "uri": "sample00000000002779",
+                      "url_list": ["https://example.com/3292"],
+                      "width": 720,
+                      "height": 720
+                    }
+                  ],
+                  "language": "zh-Hans",
+                  "has_insights": false,
+                  "share_qrcode_uri": "sample000000000003641",
+                  "item_list": null,
+                  "user_mode": 0,
+                  "user_period": 0,
+                  "has_unread_story": false,
+                  "new_story_cover": null,
+                  "is_star": false,
+                  "cv_level": "",
+                  "type_label": null,
+                  "ad_cover_url": null,
+                  "comment_filter_status": 0,
+                  "avatar_168x168": {
+                    "uri": "sample003644",
+                    "url_list": ["https://media.example.com/3645.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_300x300": {
+                    "uri": "sample003646",
+                    "url_list": ["https://media.example.com/3647.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "relative_users": null,
+                  "cha_list": null,
+                  "sec_uid": "MS4wsample000000000000000000000000000000000000000000000000000000000000003648",
+                  "need_points": null,
+                  "homepage_bottom_toast": null,
+                  "aweme_hotsoon_auth": 1,
+                  "aweme_hotsoon_auth_relation": 1,
+                  "can_set_geofencing": null,
+                  "room_id_str": "0",
+                  "white_cover_url": null,
+                  "user_tags": null,
+                  "stitch_setting": 0,
+                  "is_mix_user": true,
+                  "enable_nearby_visible": true,
+                  "ban_user_functions": [],
+                  "aweme_control": {
+                    "can_forward": true,
+                    "can_share": true,
+                    "can_comment": true,
+                    "can_show_comment": true
+                  },
+                  "user_not_show": 1,
+                  "ky_only_predict": 0,
+                  "user_not_see": 0,
+                  "card_entries": null,
+                  "signature_display_lines": 5,
+                  "display_info": null,
+                  "follower_request_status": 0,
+                  "live_status": 0,
+                  "new_friend_type": 0,
+                  "is_not_show": false,
+                  "card_entries_not_display": null,
+                  "card_sort_priority": null,
+                  "show_nearby_active": false,
+                  "interest_tags": null,
+                  "school_id": "",
+                  "school_category": 0,
+                  "search_impr": {
+                    "entity_id": "9000000000000086"
+                  },
+                  "link_item_list": null,
+                  "user_permissions": null,
+                  "offline_info_list": null,
+                  "is_cf": 0,
+                  "is_blocking_v2": false,
+                  "is_blocked_v2": false,
+                  "close_friend_type": 0,
+                  "signature_extra": null,
+                  "max_follower_count": 0,
+                  "personal_tag_list": null,
+                  "cf_list": null,
+                  "im_role_ids": null,
+                  "not_seen_item_id_list": null,
+                  "user_age": 21,
+                  "contacts_status": 1,
+                  "risk_notice_text": "",
+                  "follower_list_secondary_information_struct": null,
+                  "endorsement_info_list": null,
+                  "text_extra": [],
+                  "contrail_list": null,
+                  "data_label_list": null,
+                  "not_seen_item_id_list_v2": null,
+                  "is_ban": false,
+                  "special_people_labels": null,
+                  "special_follow_status": 0,
+                  "familiar_visitor_user": null,
+                  "live_high_value": 0,
+                  "awemehts_greet_info": "",
+                  "avatar_schema_list": null,
+                  "profile_mob_params": null,
+                  "disable_image_comment_saved": 0,
+                  "verification_permission_ids": null,
+                  "batch_unfollow_relation_desc": null,
+                  "batch_unfollow_contain_tabs": null,
+                  "creator_tag_list": null,
+                  "account_cert_info": "Sample text 2756",
+                  "private_relation_list": null,
+                  "mate_relation": {
+                    "mate_status": 0,
+                    "mate_apply_forward": 0,
+                    "mate_apply_reverse": 0
+                  },
+                  "mate_add_permission": 1,
+                  "familiar_confidence": 0,
+                  "mate_count": 0,
+                  "social_real_relation_type": 0,
+                  "identity_labels": null,
+                  "profile_component_disabled": null,
+                  "story_ttl": 3,
+                  "story_interactive": 4,
+                  "house_talent_info": 0,
+                  "allow_story_normal_like": false,
+                  "story25_comment": 1,
+                  "profile_signature_components": null,
+                  "webcast_preview_labels": null,
+                  "follow_area": null
+                },
+                "music": {
+                  "id": 900000000003649,
+                  "id_str": "7652306140318944052",
+                  "title": "Sample text 3650",
+                  "author": "Sample text 3651",
+                  "album": "",
+                  "cover_hd": {
+                    "uri": "sample003652",
+                    "url_list": ["https://media.example.com/3653.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "cover_large": {
+                    "uri": "sample003652",
+                    "url_list": ["https://media.example.com/3653.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "cover_medium": {
+                    "uri": "sample003654",
+                    "url_list": ["https://media.example.com/3655.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "cover_thumb": {
+                    "uri": "sample003656",
+                    "url_list": ["https://media.example.com/3657.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "play_url": {
+                    "uri": "https://media.example.com/3658.mp3",
+                    "url_list": [
+                      "https://media.example.com/3658.mp3",
+                      "https://media.example.com/3659.mp3"
+                    ],
+                    "width": 720,
+                    "height": 720,
+                    "url_key": "7652306140318944052"
+                  },
+                  "schema_url": "",
+                  "source_platform": 23,
+                  "start_time": 0,
+                  "end_time": 0,
+                  "duration": 14,
+                  "extra": "{\"aed_music_score\":0.91,\"aed_singing_score\":0.07,\"aggregate_exempt_conf\":[],\"aigc_clip\":false,\"beats\":{},\"cover_colors\":null,\"douyin_beats_info\":{},\"dsp_switch\":0,\"extract_item_id\":900000000003660,\"has_edited\":0,\"hotsoon_review_time\":-1,\"is_aed_music\":1,\"is_red\":0,\"is_subsidy_exp\":false,\"long_pic_video_usable\":true,\"music_label_id\":null,\"music_tagging\":{\"AEDs\":[\"Sample text 2969\"],\"Genres\":[\"Sample text 2965\",\"Sample text 3661\"],\"Instruments\":null,\"Languages\":[\"Sample text 3084\"],\"Moods\":[\"Sample text 3662\"],\"SingingVersions\":null,\"Themes\":[\"Sample text 2968\"]},\"review_unshelve_reason\":0,\"reviewed\":0,\"schedule_search_time\":0,\"uniqa_speech_score\":0.08,\"with_aed_model\":1}",
+                  "user_count": 0,
+                  "position": null,
+                  "collect_stat": 0,
+                  "status": 1,
+                  "offline_desc": "",
+                  "owner_id": "900000000000093",
+                  "owner_nickname": "Sample text 3651",
+                  "is_original": false,
+                  "mid": "900000000003663",
+                  "binded_challenge_id": 0,
+                  "redirect": false,
+                  "is_restricted": false,
+                  "author_deleted": false,
+                  "is_del_video": false,
+                  "is_video_self_see": false,
+                  "owner_handle": "sample00003664",
+                  "author_position": null,
+                  "prevent_download": false,
+                  "strong_beat_url": {
+                    "uri": "https://example.com/3665",
+                    "url_list": [
+                      "https://example.com/3665",
+                      "https://example.com/3666"
+                    ],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "unshelve_countries": null,
+                  "prevent_item_download_status": 0,
+                  "external_song_info": [],
+                  "sec_uid": "MS4wsample000000000000000000000000000000000000000003667",
+                  "avatar_thumb": {
+                    "uri": "sample003668",
+                    "url_list": ["https://media.example.com/3669.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_medium": {
+                    "uri": "sample003654",
+                    "url_list": ["https://media.example.com/3655.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "avatar_large": {
+                    "uri": "sample003652",
+                    "url_list": ["https://media.example.com/3653.jpg"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "preview_start_time": 0,
+                  "preview_end_time": 0,
+                  "is_commerce_music": false,
+                  "is_original_sound": true,
+                  "audition_duration": 14,
+                  "shoot_duration": 14,
+                  "reason_type": 0,
+                  "artists": [],
+                  "lyric_short_position": null,
+                  "mute_share": false,
+                  "tag_list": null,
+                  "dmv_auto_show": false,
+                  "is_pgc": false,
+                  "is_matched_metadata": false,
+                  "is_audio_url_with_cookie": false,
+                  "music_chart_ranks": null,
+                  "can_background_play": true,
+                  "music_status": 1,
+                  "video_duration": 14,
+                  "pgc_music_type": 2,
+                  "author_status": 1,
+                  "search_impr": {
+                    "entity_id": "900000000003663"
+                  },
+                  "artist_user_infos": null,
+                  "dsp_status": 10,
+                  "musician_user_infos": null,
+                  "luna_info": {
+                    "is_luna_user": false
+                  },
+                  "music_collect_count": 0,
+                  "music_cover_atmosphere_color_value": "",
+                  "show_origin_clip": false,
+                  "talent_hashtag_name_list": null
+                },
+                "cha_list": [
+                  {
+                    "cid": "900000000003670",
+                    "cha_name": "Sample text 3671",
+                    "desc": "",
+                    "schema": "Sample text 3672",
+                    "author": {
+                      "followers_detail": null,
+                      "platform_sync_info": null,
+                      "geofencing": null,
+                      "cover_url": null,
+                      "item_list": null,
+                      "new_story_cover": null,
+                      "type_label": null,
+                      "ad_cover_url": null,
+                      "relative_users": null,
+                      "cha_list": null,
+                      "need_points": null,
+                      "homepage_bottom_toast": null,
+                      "can_set_geofencing": null,
+                      "white_cover_url": null,
+                      "user_tags": null,
+                      "ban_user_functions": null,
+                      "card_entries": null,
+                      "display_info": null,
+                      "card_entries_not_display": null,
+                      "card_sort_priority": null,
+                      "interest_tags": null,
+                      "link_item_list": null,
+                      "user_permissions": null,
+                      "offline_info_list": null,
+                      "signature_extra": null,
+                      "personal_tag_list": null,
+                      "cf_list": null,
+                      "im_role_ids": null,
+                      "not_seen_item_id_list": null,
+                      "follower_list_secondary_information_struct": null,
+                      "endorsement_info_list": null,
+                      "text_extra": null,
+                      "contrail_list": null,
+                      "data_label_list": null,
+                      "not_seen_item_id_list_v2": null,
+                      "special_people_labels": null,
+                      "familiar_visitor_user": null,
+                      "avatar_schema_list": null,
+                      "profile_mob_params": null,
+                      "verification_permission_ids": null,
+                      "batch_unfollow_relation_desc": null,
+                      "batch_unfollow_contain_tabs": null,
+                      "creator_tag_list": null,
+                      "private_relation_list": null,
+                      "identity_labels": null,
+                      "profile_component_disabled": null,
+                      "profile_signature_components": null,
+                      "webcast_preview_labels": null,
+                      "follow_area": null
+                    },
+                    "user_count": 0,
+                    "share_info": {
+                      "share_url": "https://example.com/3673",
+                      "share_weibo_desc": "Sample text 3674",
+                      "share_desc": "Sample text 2908",
+                      "share_title": "Sample text 3674",
+                      "bool_persist": 0,
+                      "share_title_myself": "",
+                      "share_title_other": "",
+                      "share_signature_url": "",
+                      "share_signature_desc": "",
+                      "share_quote": "",
+                      "share_desc_info": "Sample text 3674"
+                    },
+                    "connect_music": [],
+                    "type": 1,
+                    "sub_type": 0,
+                    "is_pgcshow": false,
+                    "collect_stat": 0,
+                    "is_challenge": 0,
+                    "view_count": 0,
+                    "is_commerce": false,
+                    "hashtag_profile": "Sample text 3675",
+                    "cha_attrs": null,
+                    "banner_list": null,
+                    "extra_attr": {
+                      "is_live": false
+                    },
+                    "show_items": null,
+                    "search_impr": {
+                      "entity_id": "900000000003670"
+                    },
+                    "challenge_status": 1,
+                    "from_ugc_hashtag_bank": "0",
+                    "insert_template_category_list": null
+                  }
+                ],
+                "video": {
+                  "play_addr": {
+                    "uri": "sample00000000000000000000003676",
+                    "url_list": [
+                      "https://media.example.com/3677",
+                      "https://media.example.com/3678",
+                      "https://example.com/3679"
+                    ],
+                    "width": 1080,
+                    "height": 1440,
+                    "url_key": "Sample text 3680",
+                    "data_size": 877073,
+                    "file_hash": "sample00000000000000000000003681",
+                    "file_cs": "Sample text 3682"
+                  },
+                  "cover": {
+                    "uri": "sample0000000000000000000000000000000000000000003683",
+                    "url_list": [
+                      "https://media.example.com/3684.heic",
+                      "https://media.example.com/3685.jpeg"
+                    ],
+                    "width": 540,
+                    "height": 720
+                  },
+                  "height": 1440,
+                  "width": 1080,
+                  "dynamic_cover": {
+                    "uri": "sample0000000000000000000000000000000000000000003683",
+                    "url_list": ["https://media.example.com/3686"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "origin_cover": {
+                    "uri": "sample00000000000000000000000000000000000000000003687",
+                    "url_list": [
+                      "https://media.example.com/3688.heic",
+                      "https://media.example.com/3689.jpeg"
+                    ],
+                    "width": 360,
+                    "height": 480
+                  },
+                  "ratio": "540p",
+                  "download_addr": {
+                    "uri": "sample00000000000000000000003676",
+                    "url_list": [
+                      "https://media.example.com/3690.mp4",
+                      "https://media.example.com/3691.mp4",
+                      "https://example.com/3692"
+                    ],
+                    "width": 720,
+                    "height": 720,
+                    "data_size": 1008762,
+                    "file_cs": "Sample text 3693"
+                  },
+                  "has_watermark": true,
+                  "bit_rate": [
+                    {
+                      "gear_name": "Sample text 3320",
+                      "quality_type": 3,
+                      "bit_rate": 599708,
+                      "play_addr": {
+                        "uri": "sample00000000000000000000003676",
+                        "url_list": [
+                          "https://media.example.com/3677",
+                          "https://media.example.com/3678",
+                          "https://example.com/3679"
+                        ],
+                        "width": 1080,
+                        "height": 1440,
+                        "url_key": "Sample text 3680",
+                        "data_size": 877073,
+                        "file_hash": "sample00000000000000000000003681",
+                        "file_cs": "Sample text 3682"
+                      },
+                      "is_h265": 1,
+                      "is_bytevc1": 1,
+                      "HDR_type": "",
+                      "HDR_bit": "",
+                      "FPS": 30,
+                      "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\":1,\\\"offset\\\":155696},{\\\"time\\\":2,\\\"offset\\\":215718},{\\\"time\\\":3,\\\"offset\\\":292085},{\\\"time\\\":4,\\\"offset\\\":355946},{\\\"time\\\":5,\\\"offset\\\":428695},{\\\"time\\\":10,\\\"offset\\\":807609}]\",\"format\":\"mp4\",\"definition\":\"1080p\",\"quality\":\"normal\",\"file_id\":\"sample00000000000000000000003694\",\"v_gear_id\":\"sample0000000000003154\",\"u_vmaf\":97.0869,\"applog_map\":{\"feature_id\":\"sample00000000000000000000003695\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":99.988,\\\"mvmaf_sr_v960\\\":100,\\\"mvmaf_sr_v864\\\":99.975,\\\"mvmaf_sr_v720\\\":100,\\\"mvmaf_ori_v1080\\\":97.232,\\\"mvmaf_ori_v960\\\":97.622,\\\"mvmaf_ori_v864\\\":97.705,\\\"mvmaf_ori_v720\\\":98.061}\",\"ufq\":\"{\\\"enh\\\":90.87,\\\"playback\\\":{\\\"ori\\\":90.316,\\\"srv1\\\":93.072},\\\"src\\\":86.7,\\\"trans\\\":90.316,\\\"version\\\":\\\"Sample text 3581\\\"}\",\"audio_metrics\":null,\"audio_score\":null}",
+                      "format": "mp4"
+                    },
+                    {
+                      "gear_name": "Sample text 3322",
+                      "quality_type": 11,
+                      "bit_rate": 397799,
+                      "play_addr": {
+                        "uri": "sample00000000000000000000003676",
+                        "url_list": [
+                          "https://media.example.com/3696",
+                          "https://media.example.com/3697",
+                          "https://example.com/3698"
+                        ],
+                        "width": 720,
+                        "height": 960,
+                        "url_key": "Sample text 3699",
+                        "data_size": 581782,
+                        "file_hash": "sample00000000000000000000003700",
+                        "file_cs": "Sample text 3701"
+                      },
+                      "is_h265": 1,
+                      "is_bytevc1": 1,
+                      "HDR_type": "",
+                      "HDR_bit": "",
+                      "FPS": 30,
+                      "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\":1,\\\"offset\\\":102714},{\\\"time\\\":2,\\\"offset\\\":136982},{\\\"time\\\":3,\\\"offset\\\":185748},{\\\"time\\\":4,\\\"offset\\\":225748},{\\\"time\\\":5,\\\"offset\\\":271749},{\\\"time\\\":10,\\\"offset\\\":531618}]\",\"format\":\"mp4\",\"definition\":\"720p\",\"quality\":\"normal\",\"file_id\":\"sample00000000000000000000003702\",\"v_gear_id\":\"sample0000000000003154\",\"u_vmaf\":97.8861,\"applog_map\":{\"feature_id\":\"sample00000000000000000000003703\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":100,\\\"mvmaf_sr_v960\\\":100,\\\"mvmaf_sr_v864\\\":100,\\\"mvmaf_sr_v720\\\":100,\\\"mvmaf_ori_v1080\\\":91.413,\\\"mvmaf_ori_v960\\\":94.454,\\\"mvmaf_ori_v864\\\":95.544,\\\"mvmaf_ori_v720\\\":97.88}\",\"ufq\":\"{\\\"enh\\\":90.87,\\\"playback\\\":{\\\"ori\\\":86.283,\\\"srv1\\\":93.651},\\\"src\\\":86.7,\\\"trans\\\":86.283,\\\"version\\\":\\\"Sample text 3581\\\"}\",\"audio_metrics\":null,\"audio_score\":null}",
+                      "format": "mp4"
+                    },
+                    {
+                      "gear_name": "Sample text 3323",
+                      "quality_type": 12,
+                      "bit_rate": 307617,
+                      "play_addr": {
+                        "uri": "sample00000000000000000000003676",
+                        "url_list": [
+                          "https://media.example.com/3704",
+                          "https://media.example.com/3705",
+                          "https://example.com/3706"
+                        ],
+                        "width": 720,
+                        "height": 960,
+                        "url_key": "Sample text 3707",
+                        "data_size": 449891,
+                        "file_hash": "sample00000000000000000000003708",
+                        "file_cs": "Sample text 3709"
+                      },
+                      "is_h265": 1,
+                      "is_bytevc1": 1,
+                      "HDR_type": "",
+                      "HDR_bit": "",
+                      "FPS": 30,
+                      "video_extra": "{\"PktOffsetMap\":\"[{\\\"time\\\":1,\\\"offset\\\":83973},{\\\"time\\\":2,\\\"offset\\\":109954},{\\\"time\\\":3,\\\"offset\\\":148417},{\\\"time\\\":4,\\\"offset\\\":178445},{\\\"time\\\":5,\\\"offset\\\":214768},{\\\"time\\\":10,\\\"offset\\\":410345}]\",\"format\":\"mp4\",\"definition\":\"720p\",\"quality\":\"normal\",\"file_id\":\"sample00000000000000000000003710\",\"v_gear_id\":\"sample0000000000003154\",\"u_vmaf\":96.3777,\"applog_map\":{\"feature_id\":\"sample00000000000000000000003703\"},\"mvmaf\":\"{\\\"mvmaf_sr_v1080\\\":98.618,\\\"mvmaf_sr_v960\\\":99.543,\\\"mvmaf_sr_v864\\\":100,\\\"mvmaf_sr_v720\\\":100,\\\"mvmaf_ori_v1080\\\":89.169,\\\"mvmaf_ori_v960\\\":92.541,\\\"mvmaf_ori_v864\\\":93.912,\\\"mvmaf_ori_v720\\\":96.415}\",\"ufq\":\"{\\\"enh\\\":90.87,\\\"playback\\\":{\\\"ori\\\":84.039,\\\"srv1\\\":91.789},\\\"src\\\":86.7,\\\"trans\\\":84.039,\\\"version\\\":\\\"Sample text 3581\\\"}\",\"audio_metrics\":null,\"audio_score\":null}",
+                      "format": "mp4"
+                    }
+                  ],
+                  "duration": 11700,
+                  "play_addr_265": {
+                    "uri": "sample00000000000000000000003676",
+                    "url_list": [
+                      "https://media.example.com/3677",
+                      "https://media.example.com/3678",
+                      "https://example.com/3679"
+                    ],
+                    "width": 1080,
+                    "height": 1440,
+                    "url_key": "Sample text 3680",
+                    "data_size": 877073,
+                    "file_hash": "sample00000000000000000000003681",
+                    "file_cs": "Sample text 3682"
+                  },
+                  "is_h265": 0,
+                  "play_addr_h264": {
+                    "uri": "sample00000000000000000000003676",
+                    "url_list": [
+                      "https://media.example.com/3711",
+                      "https://media.example.com/3712",
+                      "https://example.com/3713"
+                    ],
+                    "width": 576,
+                    "height": 768,
+                    "url_key": "Sample text 3714",
+                    "data_size": 1008762,
+                    "file_hash": "sample00000000000000000000003715",
+                    "file_cs": "Sample text 3716"
+                  },
+                  "cdn_url_expired": 1795340380,
+                  "animated_cover": {
+                    "uri": "sample0000000000000000000000000000000000000000003683",
+                    "url_list": ["https://media.example.com/3686"]
+                  },
+                  "need_set_token": false,
+                  "CoverTsp": 4.316057378819027,
+                  "is_callback": true,
+                  "tags": [],
+                  "use_static_cover": true,
+                  "big_thumbs": null,
+                  "is_bytevc1": 0,
+                  "meta": "{\"aed_info\":\"{\\\"bgm_speech_ratio\\\":0,\\\"pure_bgm_ratio\\\":0.973,\\\"pure_noise_ratio\\\":0.027,\\\"speech_ratio\\\":0,\\\"total_bgm_ratio\\\":0.973,\\\"total_speech_ratio\\\":0,\\\"version\\\":\\\"Sample text 3130\\\"}\",\"aed_tags_info\":\"[{\\\"main_tag\\\":[\\\"Sample text 3717\\\",\\\"Sample text 3718\\\",\\\"Sample text 3719\\\"],\\\"main_tag_ratio\\\":[0.881,0.013,0.007],\\\"sub_tag\\\":[\\\"Sample text 3720\\\",\\\"Sample text 3721\\\",\\\"Sample text 3722\\\",\\\"Sample text 3723\\\",\\\"Sample text 3724\\\"],\\\"sub_tag_ratio\\\":[0.704,0.481,0.315,0.091,0.061],\\\"version\\\":\\\"Sample text 3130\\\"}]\",\"bright_ratio_mean\":\"0.2583\",\"brightness\":\"137.31\",\"brightness_mean\":\"142.0591\",\"contrast\":\"97.55\",\"diff_overexposure_ratio\":\"0.0039\",\"format\":\"mp4\",\"gear_vqm\":\"{\\\"1080p_720p\\\":2,\\\"720p_540p\\\":-1}\",\"hrids\":\"840000007\",\"is_cdn_peak\":\"false\",\"is_spatial_video\":\"0\",\"isad\":\"0\",\"item_info_video_tags_v2_level_1\":\"628\",\"item_info_video_tags_v2_level_2\":\"62802\",\"item_info_video_tags_v2_level_3\":\"6280203\",\"loudness\":\"-17.7\",\"net_info\":\"{\\\"dns_list\\\":{},\\\"c_isp\\\":0}\",\"overexposure_ratio_mean\":\"0.0393\",\"peak\":\"0.93325\",\"qprf\":\"1.000\",\"sdgs\":\"[\\\"Sample text 3320\\\",\\\"Sample text 3322\\\",\\\"Sample text 3323\\\",\\\"Sample text 3604\\\"]\",\"sr_potential\":\"{\\\"v1.0\\\":{\\\"score\\\":55.308}}\",\"sr_score\":\"0.000\",\"std_brightness\":\"2.5829\",\"strategy_tokens\":\"[\\\"Sample text 3478\\\",\\\"Sample text 3606\\\",\\\"Sample text 3607\\\"]\",\"title_info\":\"{\\\"avg_br_pc\\\":141,\\\"bottom_res_add\\\":[9,10.91,2,7.27,14.55,2.36,0,0,44.91,0,0,0,0,0,0],\\\"bullet_zone\\\":10.26,\\\"mean_br_l\\\":[0,26.23,54.86,72.56,73.71,74.71],\\\"pc60_br_l\\\":[0,26.02,53.41,69.87,69.91,70.57],\\\"progress_bar\\\":[0,0,0],\\\"ratio_br_l\\\":[0,25.96,52.76,69.6,69.26,69.67],\\\"ratio_br_l_thre220\\\":[0,0,0,0,0,0],\\\"ratio_edge_l\\\":[0,0.02,0.04,0.11,0.14,0.25],\\\"std_br_l\\\":[0,1.56,4.43,5.88,8.32,10.02],\\\"top_res_add\\\":[0,0,0,0,0,0,57.73],\\\"version\\\":\\\"Sample text 3020\\\"}\",\"video_speed\":\"[{\\\"speed_down_score\\\":0,\\\"speed_up_score\\\":1,\\\"version\\\":\\\"Sample text 3139\\\"}]\",\"vqs_origin\":\"70.21\"}",
+                  "is_source_HDR": 0,
+                  "audio": {
+                    "original_sound_infos": null
+                  },
+                  "bit_rate_audio": null,
+                  "format": "mp4",
+                  "fuse_video_labels_v2": {
+                    "Top1": [
+                      {
+                        "Level1": {
+                          "TagId": 628
+                        },
+                        "Level2": {
+                          "TagId": 90003608
+                        },
+                        "Level3": {
+                          "TagId": 90003609
+                        }
+                      }
+                    ]
+                  }
+                },
+                "share_url": "https://example.com/3725",
+                "user_digged": 0,
+                "statistics": {
+                  "aweme_id": "900000000003631",
+                  "comment_count": 10946,
+                  "digg_count": 160218,
+                  "download_count": 159,
+                  "play_count": 0,
+                  "share_count": 47625,
+                  "forward_count": 0,
+                  "lose_count": 0,
+                  "lose_comment_count": 0,
+                  "whatsapp_share_count": 0,
+                  "digest": "",
+                  "exposure_count": 0,
+                  "live_watch_count": 0,
+                  "collect_count": 3615
+                },
+                "status": {
+                  "aweme_id": "900000000003631",
+                  "is_delete": false,
+                  "allow_share": true,
+                  "allow_comment": true,
+                  "is_private": false,
+                  "with_goods": false,
+                  "private_status": 0,
+                  "with_fusion_goods": false,
+                  "in_reviewing": false,
+                  "reviewed": 1,
+                  "self_see": false,
+                  "is_prohibited": false,
+                  "download_status": 0,
+                  "review_result": {
+                    "review_status": 0
+                  },
+                  "dont_share_status": 0,
+                  "video_hide_search": 0,
+                  "aweme_edit_info": {
+                    "button_status": 2,
+                    "button_toast": "Sample text 3257"
+                  },
+                  "part_see": 0,
+                  "listen_video_status": 2
+                },
+                "rate": 12,
+                "text_extra": [
+                  {
+                    "start": 5,
+                    "end": 10,
+                    "type": 1,
+                    "hashtag_name": "Sample text 3726",
+                    "hashtag_id": "900000000003727",
+                    "is_commerce": false,
+                    "caption_start": 0,
+                    "caption_end": 5
+                  },
+                  {
+                    "start": 11,
+                    "end": 17,
+                    "type": 1,
+                    "hashtag_name": "Sample text 3671",
+                    "hashtag_id": "900000000003670",
+                    "is_commerce": false,
+                    "caption_start": 6,
+                    "caption_end": 12
+                  }
+                ],
+                "is_top": 0,
+                "share_info": {
+                  "share_url": "https://example.com/3725",
+                  "share_weibo_desc": "Sample text 3728",
+                  "share_desc": "Sample text 2908",
+                  "share_title": "Sample text 3632",
+                  "bool_persist": 0,
+                  "share_title_myself": "",
+                  "share_title_other": "",
+                  "share_link_desc": "Sample text 3729",
+                  "share_signature_url": "",
+                  "share_signature_desc": "",
+                  "share_quote": "",
+                  "share_desc_info": "Sample text 3728"
+                },
+                "distance": "",
+                "video_labels": null,
+                "is_vr": false,
+                "duration": 11700,
+                "aweme_type": 0,
+                "is_fantasy": false,
+                "cmt_swt": false,
+                "image_infos": null,
+                "risk_infos": {
+                  "vote": false,
+                  "warn": false,
+                  "risk_sink": false,
+                  "type": 0,
+                  "content": ""
+                },
+                "is_relieve": false,
+                "sort_label": "",
+                "position": null,
+                "uniqid_position": null,
+                "comment_list": null,
+                "author_user_id": 9000000000000099,
+                "bodydance_score": 0,
+                "geofencing": [],
+                "is_hash_tag": 1,
+                "is_pgcshow": false,
+                "region": "CN",
+                "video_text": [],
+                "vr_type": 0,
+                "collect_stat": 0,
+                "label_top_text": null,
+                "promotions": [],
+                "group_id": "900000000003631",
+                "prevent_download": false,
+                "nickname_position": null,
+                "challenge_position": null,
+                "item_comment_settings": 0,
+                "with_promotional_music": false,
+                "xigua_task": {
+                  "is_xigua_task": false
+                },
+                "long_video": null,
+                "item_duet": 0,
+                "item_react": 0,
+                "without_watermark": false,
+                "desc_language": "zh",
+                "interaction_stickers": null,
+                "misc_info": "{\"activity_feed_json\":\"{\\\"root_gid\\\":\\\"7656031320010755379\\\",\\\"content_source\\\":\\\"Sample text 2852\\\"}\",\"common_business_mob\":\"Sample text 2756\",\"is_teen_video\":0,\"music_begin_time\":\"0\",\"mv_asset_extra\":\"{\\\"aigc_task\\\":{\\\"chuyin_task_6\\\":false,\\\"chuyin_task_7\\\":false,\\\"enable_jump_chuyin_speed_up\\\":false,\\\"has_aigc_task\\\":true,\\\"has_create_item_task\\\":true,\\\"has_starlight_fund\\\":true,\\\"switch_to_starlight\\\":true},\\\"is_aigc_template\\\":false}\",\"original_gid_distance\":1,\"original_group_id\":\"900000000003730\"}",
+                "origin_comment_ids": null,
+                "commerce_config_data": null,
+                "distribute_type": 1,
+                "video_control": {
+                  "allow_download": true,
+                  "share_type": 1,
+                  "show_progress_bar": 0,
+                  "draft_progress_bar": 0,
+                  "allow_duet": true,
+                  "allow_react": true,
+                  "prevent_download_type": 0,
+                  "allow_dynamic_wallpaper": true,
+                  "timer_status": 1,
+                  "allow_music": true,
+                  "allow_stitch": true,
+                  "allow_douplus": true,
+                  "allow_share": true,
+                  "share_grayed": false,
+                  "download_ignore_visibility": true,
+                  "duet_ignore_visibility": true,
+                  "share_ignore_visibility": true,
+                  "download_info": {
+                    "level": 0
+                  },
+                  "duet_info": {
+                    "level": 0
+                  },
+                  "allow_record": true,
+                  "disable_record_reason": "",
+                  "timer_info": {
+                    "timer_status": 0
+                  },
+                  "show_ai_corner": false,
+                  "show_watermark": false
+                },
+                "aweme_control": {
+                  "can_forward": true,
+                  "can_share": true,
+                  "can_comment": true,
+                  "can_show_comment": true
+                },
+                "has_vs_entry": false,
+                "mix_info": {
+                  "mix_id": "900000000003731",
+                  "mix_name": "Sample text 3732",
+                  "cover_url": {
+                    "uri": "sample0000000000000000000000000000000000000000000003733",
+                    "url_list": ["https://media.example.com/3734"],
+                    "width": 720,
+                    "height": 720
+                  },
+                  "status": {
+                    "status": 2,
+                    "is_collected": 0
+                  },
+                  "statis": {
+                    "play_vv": 0,
+                    "collect_vv": 0,
+                    "current_episode": 3,
+                    "updated_to_episode": 21
+                  },
+                  "desc": "Sample text 3735",
+                  "extra": "{\"audit_locktime\":1793210316,\"ban_fields\":[],\"create_source\":0,\"first_reviewed\":1,\"is_author_set_self_see\":0,\"last_added_item_time\":1795138524,\"mix_ad_info\":{\"copy_right_item_count\":21,\"music_physical_game_count\":0,\"risk_copy_right_item_count\":0},\"mix_pic_type\":0,\"next_info\":{\"cover\":\"Sample text 3736\",\"desc\":\"Sample text 3735\",\"name\":\"Sample text 3732\"},\"pic_item_count\":0,\"segmentation\":\"Sample text 3737\",\"top_item_content_label\":{\"2001\":19,\"2029\":2},\"total_duration\":409}",
+                  "share_info": {
+                    "share_url": "https://example.com/3738",
+                    "share_weibo_desc": "Sample text 3739",
+                    "share_desc": "Sample text 3740",
+                    "share_title": "Sample text 3741",
+                    "share_title_myself": "",
+                    "share_title_other": "",
+                    "share_desc_info": "Sample text 3739"
+                  },
+                  "mix_type": 0,
+                  "create_time": 1782289031,
+                  "update_time": 1795138524,
+                  "ids": null,
+                  "watched_item": "",
+                  "is_serial_mix": 0,
+                  "mix_pic_type": 0,
+                  "is_iaa": 0,
+                  "paid_episodes": null,
+                  "info_mode": 0
+                },
+                "commerce_info": {
+                  "ad_type": 0,
+                  "is_ad": false
+                },
+                "need_vs_entry": true,
+                "is_preview": 0,
+                "anchors": null,
+                "hybrid_label": null,
+                "geofencing_regions": null,
+                "have_dashboard": false,
+                "search_extra": {
+                  "optimize_text_extra": null,
+                  "double_columns_card_btm": {
+                    "btm": "Sample text 3493",
+                    "area_btm": {
+                      "digg_area": "Sample text 3494",
+                      "comment_area": "Sample text 3495",
+                      "collect_area": "Sample text 3496"
+                    }
+                  }
+                },
+                "poi_patch_info": {
+                  "item_patch_poi_prompt_mark": 0,
+                  "extra": ""
+                },
+                "is_story": 0,
+                "report_action": false,
+                "item_stitch": 0,
+                "story_ttl": 0,
+                "city": "210200",
+                "cover_labels": null,
+                "is_first_video": false,
+                "nearby_level": 0,
+                "guide_btn_type": 0,
+                "is_in_scope": false,
+                "poi_biz": {},
+                "images": null,
+                "relation_labels": null,
+                "is_karaoke": false,
+                "impression_data": {
+                  "group_id_list_a": [],
+                  "group_id_list_b": [],
+                  "similar_id_list_a": null,
+                  "similar_id_list_b": null,
+                  "group_id_list_c": [],
+                  "group_id_list_d": null
+                },
+                "item_share": 0,
+                "social_tag_list": null,
+                "show_follow_button": {},
+                "duet_aggregate_in_music_tab": false,
+                "is_duet_sing": false,
+                "search_impr": {
+                  "entity_id": "900000000003631",
+                  "entity_type": "GENERAL"
+                },
+                "comment_permission_info": {
+                  "comment_permission_status": 0,
+                  "can_comment": true,
+                  "item_detail_entry": false,
+                  "press_entry": false,
+                  "toast_guide": false
+                },
+                "original_images": null,
+                "series_paid_info": {
+                  "series_paid_status": 0,
+                  "item_price": 0
+                },
+                "img_bitrate": null,
+                "comment_gid": 7656998878348810000,
+                "admire_auth": {
+                  "is_show_admire_tab": 0,
+                  "is_show_admire_button": 0,
+                  "admire_button": 1,
+                  "is_admire": 0,
+                  "is_click_admire_icon_recently": 0,
+                  "is_fifty_admire_author_stable_fans": 0,
+                  "author_can_admire": 0,
+                  "is_iron_fans_in_aweme_post": 0,
+                  "exit_admire_in_aweme_post": 0
+                },
+                "image_album_music_info": {
+                  "begin_time": -1,
+                  "end_time": -1,
+                  "volume": -1
+                },
+                "video_tag": [
+                  {
+                    "tag_id": 90003497,
+                    "tag_name": "Sample text 3498",
+                    "level": 1
+                  },
+                  {
+                    "tag_id": 90003616,
+                    "tag_name": "Sample text 3617",
+                    "level": 2
+                  },
+                  {
+                    "tag_id": 9000003618,
+                    "tag_name": "Sample text 3619",
+                    "level": 3
+                  }
+                ],
+                "is_collects_selected": 0,
+                "chapter_list": null,
+                "ip_attribution": "Sample text 3742",
+                "should_open_ad_report": false,
+                "feed_comment_config": {
+                  "input_config_text": "Sample text 3118",
+                  "common_flags": "{\"api_ab\":\"0\",\"hashtag\":\"[{\\\"name\\\":\\\"Sample text 3671\\\",\\\"id\\\":900000000003670},{\\\"name\\\":\\\"Sample text 3726\\\",\\\"id\\\":900000000003727}]\",\"item_author_nickname\":\"Sample text 3633\",\"mix_follower_count\":\"{\\\"9000000000000086\\\":6301}\",\"packer_mnt_type\":\"-\",\"video_labels_v2_tag1\":\"Sample text 3498\",\"video_labels_v2_tag2\":\"Sample text 3617\",\"video_type\":\"life_fan_life_video\"}",
+                  "audio_comment_permission": 0,
+                  "double_publish_limit": 1
+                },
+                "is_image_beat": false,
+                "dislike_dimension_list": null,
+                "standard_bar_info_list": null,
+                "photo_search_entrance": {
+                  "ecom_type": 0
+                },
+                "is_life_item": false,
+                "image_list": null,
+                "component_info_v2": "{\"desc_lines_limit\":0,\"hide_marquee\":false}",
+                "item_warn_notification": {
+                  "type": 0,
+                  "show": false,
+                  "content": ""
+                },
+                "origin_text_extra": [],
+                "preview_title": "Sample text 3632",
+                "preview_video_status": 1,
+                "guide_scene_info": {
+                  "guide_scene_type": 0,
+                  "feed_origin_gid_info_str": "",
+                  "diamond_expose_info_str": ""
+                },
+                "disable_relation_bar": 0,
+                "packed_clips": null,
+                "vtag_search": {
+                  "vtag_enable": true,
+                  "vtag_delay_ts": 11702,
+                  "default_vtag_data": "",
+                  "default_vtag_enable": false,
+                  "inspiration_vtag_enable": false
+                },
+                "author_mask_tag": 0,
+                "dcm_info": {
+                  "dcm": "Sample text 3743",
+                  "dcm_extra": {
+                    "author_id": "9000000000000086",
+                    "group_id": "900000000003631",
+                    "is_aladdin": "0",
+                    "search_id": "sample0000000000000000000000003508",
+                    "search_keyword": "Sample text 2753",
+                    "search_result_id": "900000000003631",
+                    "token_type": "aweme_video"
+                  }
+                },
+                "user_recommend_status": 0,
+                "collection_corner_mark": 0,
+                "is_share_post": false,
+                "image_comment": {},
+                "visual_search_info": {
+                  "is_show_entrance": false,
+                  "extra": "",
+                  "visual_search_longpress": 1,
+                  "is_ecom_img": false,
+                  "is_high_accuracy_ecom": false,
+                  "is_high_recall_ecom": false,
+                  "panel_entrance_text": "",
+                  "panel_entrance_intent": "",
+                  "tag_space": ""
+                },
+                "tts_id_list": null,
+                "ref_tts_id_list": null,
+                "voice_modify_id_list": null,
+                "ref_voice_modify_id_list": null,
+                "book_bar": {},
+                "authentication_token": "Sample text 3744",
+                "video_game_data_channel_config": {},
+                "dislike_dimension_list_v2": null,
+                "distribute_circle": {
+                  "distribute_type": 0,
+                  "campus_block_interaction": false,
+                  "is_campus": false
+                },
+                "comment_words_recommend": {
+                  "zero_comment": null
+                },
+                "image_crop_ctrl": 0,
+                "yumme_recreason": null,
+                "slides_music_beats": null,
+                "is_ecom_aweme": 1,
+                "jump_tab_info_list": null,
+                "media_type": 4,
+                "reply_smart_emojis": null,
+                "activity_video_type": 0,
+                "boost_status": 0,
+                "create_scale_type": null,
+                "live_appointment_info": {},
+                "entertainment_product_info": {
+                  "sub_title": null,
+                  "market_info": {
+                    "limit_free": {
+                      "in_free": false
+                    },
+                    "marketing_tag": null
+                  },
+                  "biz": 0
+                },
+                "caption": "Sample text 3745",
+                "item_title": "Sample text 3746",
+                "is_use_music": true,
+                "share_rec_extra": "",
+                "original": 0,
+                "xigua_base_info": {
+                  "status": 0,
+                  "star_altar_order_id": 0,
+                  "star_altar_type": 0
+                },
+                "mark_largely_following": false,
+                "friend_recommend_info": {
+                  "friend_recommend_source": 11,
+                  "label_user_list": null,
+                  "disable_friend_recommend_guide_label": false
+                },
+                "enable_comment_sticker_rec": false,
+                "fall_card_struct": {
+                  "recommend_reason_v2": "Sample text 3288"
+                },
+                "video_share_edit_status": 0,
+                "is_24_story": 0,
+                "cf_recheck_ts": 0,
+                "trends_infos": null,
+                "chapter_bar_color": null,
+                "flash_mob_trends": 0,
+                "ent_log_extra": {
+                  "log_extra": "{\"global_log_extra\":null,\"page_log_extra\":null,\"aweme_log_extra\":{\"ce_current_group_id\":\"900000000003631\",\"author_id\":\"9000000000000086\"},\"extra_log_extra\":null}"
+                },
+                "personal_page_botton_diagnose_style": 0,
+                "aweme_type_tags": "",
+                "origin_duet_resource_uri": "",
+                "ecom_comment_atmosphere_type": 0,
+                "can_cache_to_local": true,
+                "mv_info": null,
+                "publish_plus_alienation": {
+                  "alienation_type": 0
+                },
+                "game_tag_info": {
+                  "is_game": false
+                },
+                "aweme_listen_struct": {
+                  "trace_info": "{\"copyright_not_speech\":\"true\",\"copyright_reason\":\"Sample text 3060\",\"copyright_tag_hit\":\"0\",\"copyright_use_aed_default\":\"false\",\"copyright_use_tag_default\":\"false\",\"cp_ab\":\"true\",\"desc\":\"\",\"duration_over\":\"false\",\"hit_high_risk\":\"false\",\"media_type\":\"4\",\"reason\":\"Sample text 3294\",\"show\":\"false\"}"
+                },
+                "shoot_way": "Sample text 3006",
+                "entertainment_video_type": 2,
+                "entertainment_video_paid_way": {
+                  "paid_ways": null,
+                  "paid_type": 0,
+                  "enable_use_new_ent_data": true
+                },
+                "is_moment_story": 0,
+                "is_moment_history": 0,
+                "cf_assets_type": 0,
+                "series_basic_info": {},
+                "is_new_text_mode": 0,
+                "interest_points": null,
+                "douplus_user_type": 0,
+                "nearby_hot_comment": null,
+                "follow_shoot_clip_info": {
+                  "clip_video_all": 7656998866684464000,
+                  "clip_from_user": 7656998844106182000,
+                  "origin_clip_id": 900000000003649
+                },
+                "is_25_story": 0,
+                "ai_follow_images": null,
+                "follow_shot_assets": null,
+                "effect_inflow_effects": null,
+                "douyin_pc_video_extra_seo": "",
+                "product_genre_info": {
+                  "product_genre_type": 2,
+                  "material_genre_sub_type_set": [4],
+                  "special_info": {
+                    "recommend_group_name": 0
+                  }
+                },
+                "item_aigc_follow_shot": 1,
+                "image_follow_shot_assets": null,
+                "enable_decorated_emoji": true,
+                "pack_usage_scene_by_req_path": "Sample text 3512",
+                "diversion_bar_info": null,
+                "encrypt_interest_point_list": null,
+                "encrypt_key_phrase_list": null,
+                "common_left_top_labels": null
+              },
+              "card_info": {
+                "search_autoplay_business": "Sample text 3513"
+              },
+              "doc_type": 153,
+              "sub_card_list": null,
+              "log_data": {
+                "search_id": "sample0000000000000000000000003508",
+                "dcm": "Sample text 3743"
+              },
+              "provider_doc_id": 900000000003747,
+              "provider_doc_id_str": "7656998878348809963",
+              "tab": null,
+              "show_tab": null,
+              "debug_diff_info": {},
+              "aweme_list": null,
+              "send_back": "",
+              "card_type": 1,
+              "card_style_type": 1,
+              "ecom_goods_list": null,
+              "music_info_list": null,
+              "debug_data": {
+                "filter_debug_info_list": null
+              },
+              "recommend_title": "",
+              "ops": null,
+              "card_id": "sample00000000000000003514",
+              "qishui_music_list": null,
+              "shoot_position_list": null
+            },
+            "log": {
+              "search_id": "sample0000000000000000000000003508",
+              "dcm": "Sample text 3743"
+            },
+            "card_id": "sample00000000000000003514"
+          }
+        ],
+        "render_info": [
+          {
+            "render_id": "0",
+            "render_type": 0,
+            "render_extra": {
+              "type": 8119168,
+              "card_type_name": "Sample text 3748"
+            },
+            "ui_info": {
+              "card_exposure_ratio": [0.5]
+            }
+          },
+          {
+            "render_id": "1",
+            "render_type": 0,
+            "render_extra": {
+              "card_type_name": "Sample text 3749",
+              "type": 9689472
+            },
+            "ui_info": null
+          }
+        ],
+        "struct": {
+          "id": "90003750",
+          "layout_type": 1,
+          "children": [
+            {
+              "id": "90003751",
+              "layout_type": 2,
+              "layout_info": {
+                "item_gap": "2"
+              },
+              "children": [
+                {
+                  "id": "0",
+                  "data_id": "0",
+                  "render_id": "0",
+                  "fp": ""
+                },
+                {
+                  "id": "1",
+                  "data_id": "1",
+                  "render_id": "0",
+                  "fp": ""
+                },
+                {
+                  "id": "2",
+                  "data_id": "2",
+                  "render_id": "0",
+                  "fp": ""
+                }
+              ],
+              "fp": ""
+            }
+          ],
+          "fp": ""
+        },
+        "business_config": {
+          "keyword": "Sample text 2753",
+          "has_more": 1,
+          "is_filter_search": 1,
+          "search_nil_info": null,
+          "next_page": {
+            "keyword": "Sample text 2753",
+            "search_request_id": "sample0000000000000000000000003508",
+            "search_id": "sample0000000000000000000000003508",
+            "cursor": 12,
+            "poi_search_info": ""
+          },
+          "card_count": 12,
+          "extra_fresh_struct": null,
+          "ad_info": null,
+          "feelgood_msg": {},
+          "filter_bar": {},
+          "general_search_config": {
+            "keyword": "Sample text 2753"
+          },
+          "backtrace": "Sample text 3752",
+          "extra": {
+            "req_start_ts": 1795167568379,
+            "guide_search_words": [
+              {
+                "id": "900000000003753",
+                "word": "Sample text 3754",
+                "type": "recom",
+                "query_id": "900000000003755",
+                "attached_text": null
+              },
+              {
+                "id": "900000000003756",
+                "word": "Sample text 3757",
+                "type": "recom",
+                "query_id": "900000000003755",
+                "attached_text": null
+              },
+              {
+                "id": "900000000003758",
+                "word": "Sample text 3759",
+                "type": "recom",
+                "query_id": "900000000003755",
+                "attached_text": null
+              }
+            ],
+            "is_filter_search": 1
+          },
+          "feedback": null,
+          "pre_loadmore_config": null,
+          "poi_search_info": ""
+        },
+        "global_config": {
+          "guide_search_words": [
+            {
+              "id": "900000000003753",
+              "word": "Sample text 3754",
+              "type": "recom",
+              "query_id": "900000000003755",
+              "attached_text": null
+            },
+            {
+              "id": "900000000003756",
+              "word": "Sample text 3757",
+              "type": "recom",
+              "query_id": "900000000003755",
+              "attached_text": null
+            },
+            {
+              "id": "900000000003758",
+              "word": "Sample text 3759",
+              "type": "recom",
+              "query_id": "900000000003755",
+              "attached_text": null
+            }
+          ],
+          "hidden_filter": false
+        },
+        "status_code": 0,
+        "log_pb": {
+          "impr_id": "sample0000000000000000000000003508"
+        },
+        "extra": {
+          "now": 1795167569000,
+          "logid": "Sample text 3760",
+          "fatal_item_ids": [],
+          "search_request_id": "",
+          "device_score": 0,
+          "scenes": null
+        },
+        "log": {
+          "search_id": "sample0000000000000000000000003508",
+          "impr_id": "sample0000000000000000000000003508",
+          "search_keyword": "Sample text 2753"
+        },
+        "time_cost": {
+          "stream_inner": 1145
+        },
+        "path": "Sample text 3512",
+        "mock_recall_path": "Sample text 3512",
+        "success": true
+      },
+      "message": null,
+      "recordTime": "2026-11-20T17:39:31.543795761",
+      "requestId": "sample00000000000000000000003761",
+      "requestParams": {
+        "query": {
+          "keyword": "Sample text 2753"
+        },
+        "body": null
+      }
+    }
+  }
+}

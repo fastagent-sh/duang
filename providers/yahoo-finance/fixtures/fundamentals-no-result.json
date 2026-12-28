@@ -1,0 +1,38 @@
+{
+  "operation": "GET query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/{symbol}",
+  "recorded_at": "2026-11-12T06:02:59.682Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "symbol": "ZZZNOPE"
+    },
+    "query": {
+      "type": "annualTotalRevenue",
+      "period1": 1577836800,
+      "period2": 1735689600
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/ZZZNOPE?type=annualTotalRevenue&period1=1577836800&period2=1735689600"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": ["ZZZNOPE"],
+              "type": ["annualTotalRevenue"]
+            }
+          }
+        ],
+        "error": null
+      }
+    }
+  }
+}

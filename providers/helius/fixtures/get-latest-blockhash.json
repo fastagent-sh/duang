@@ -1,0 +1,42 @@
+{
+  "operation": "POST mainnet.helius-rpc.com/:getLatestBlockhash",
+  "recorded_at": "2026-11-17T01:52:25.593Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getLatestBlockhash",
+      "params": []
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://mainnet.helius-rpc.com/",
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "getLatestBlockhash",
+      "params": []
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "id": 1,
+      "jsonrpc": "2.0",
+      "result": {
+        "context": {
+          "slot": 470356162
+        },
+        "value": {
+          "blockhash": "F5hJypUj216qZn23qFGr7dMuwVThN9iqkUTQJgweHcpp",
+          "lastValidBlockHeight": 448371161
+        }
+      }
+    }
+  }
+}

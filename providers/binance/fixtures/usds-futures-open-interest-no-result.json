@@ -1,0 +1,24 @@
+{
+  "operation": "GET fapi.binance.com/fapi/v1/openInterest",
+  "recorded_at": "2026-11-12T05:41:22.915Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbol": "ZZZNOPE"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://fapi.binance.com/fapi/v1/openInterest?symbol=ZZZNOPE"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": -1121,
+      "msg": "Invalid symbol."
+    }
+  }
+}

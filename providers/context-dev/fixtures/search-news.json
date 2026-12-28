@@ -1,0 +1,98 @@
+{
+  "operation": "POST api.context.dev/v1/news/search",
+  "recorded_at": "2026-11-20T05:30:15.414Z",
+  "input": {
+    "body": {
+      "searchBy": {
+        "type": "natural_language",
+        "query": "EU AI Act"
+      },
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.context.dev/v1/news/search",
+    "body": {
+      "searchBy": {
+        "type": "natural_language",
+        "query": "EU AI Act"
+      },
+      "limit": 3
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-used": "1"
+    },
+    "body": {
+      "data": [
+        {
+          "id": "sample0000000000000000000000000000000000000000000000000000000843",
+          "story_id": "sample0000000000000000000000000000000000000000000000000000000844",
+          "url": "https://example.com/845",
+          "title": "Sample text 846",
+          "description": "Sample text 847",
+          "language": "en",
+          "authors": ["Sample text 848"],
+          "image_url": "https://media.example.com/849.jpg",
+          "published_at": "2025-08-05T16:24:10.000Z",
+          "type": "editorial",
+          "source": {
+            "name": "Sample text 850",
+            "domain": "techcrunch.com",
+            "direct": false
+          },
+          "match": null
+        },
+        {
+          "id": "sample0000000000000000000000000000000000000000000000000000000851",
+          "story_id": "sample0000000000000000000000000000000000000000000000000000000852",
+          "url": "https://example.com/853",
+          "title": "Sample text 854",
+          "description": "Sample text 855",
+          "language": "en",
+          "authors": ["Sample text 856"],
+          "image_url": "https://media.example.com/857.jpg",
+          "published_at": "2024-08-01T11:33:13.000Z",
+          "type": "editorial",
+          "source": {
+            "name": "Sample text 850",
+            "domain": "techcrunch.com",
+            "direct": false
+          },
+          "match": null
+        },
+        {
+          "id": "sample0000000000000000000000000000000000000000000000000000000858",
+          "story_id": "sample0000000000000000000000000000000000000000000000000000000859",
+          "url": "https://example.com/860",
+          "title": "Sample text 861",
+          "description": "Sample text 862",
+          "language": "en",
+          "authors": ["Sample text 863"],
+          "image_url": "https://media.example.com/864.jpg",
+          "published_at": "2023-12-18T05:00:00.000Z",
+          "type": "editorial",
+          "source": {
+            "name": "Sample text 865",
+            "domain": "thehindu.com",
+            "direct": false
+          },
+          "match": null
+        }
+      ],
+      "has_more": true,
+      "next_cursor": "Sample text 866",
+      "meta": {
+        "count": 3
+      },
+      "key_metadata": {
+        "credits_consumed": 1
+      },
+      "request_id": "sample000000000000000000000000000867"
+    }
+  }
+}

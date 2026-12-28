@@ -1,0 +1,85 @@
+{
+  "operation": "GET context7.com/api/v1/search",
+  "recorded_at": "2026-12-09T06:02:23.847Z",
+  "cut_from": {
+    "results": 30
+  },
+  "input": {
+    "query": {
+      "query": "react"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://context7.com/api/v1/search?query=react"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "results": [
+        {
+          "id": "/reactjs/react.dev",
+          "title": "Sample text 928",
+          "description": "Sample text 929",
+          "branch": "Sample text 930",
+          "lastUpdateDate": "2026-12-08T23:24:45.945Z",
+          "state": "finalized",
+          "totalTokens": 755121,
+          "totalSnippets": 5023,
+          "stars": 11311,
+          "trustScore": 9.7,
+          "benchmarkScore": 82.04,
+          "versions": ["Sample text 931", "Sample text 932"],
+          "score": 681.1690063476562,
+          "vip": true,
+          "verified": true
+        },
+        {
+          "id": "/react/react",
+          "title": "Sample text 928",
+          "description": "Sample text 933",
+          "branch": "Sample text 930",
+          "lastUpdateDate": "2026-11-29T13:56:01.283Z",
+          "state": "finalized",
+          "totalTokens": 947262,
+          "totalSnippets": 5532,
+          "stars": 245757,
+          "trustScore": 8.3,
+          "benchmarkScore": 65.07,
+          "versions": [
+            "Sample text 934",
+            "Sample text 935",
+            "Sample text 936",
+            "Sample text 937",
+            "Sample text 938",
+            "Sample text 939",
+            "Sample text 940"
+          ],
+          "score": 656.87890625,
+          "vip": true,
+          "verified": true
+        },
+        {
+          "id": "/websites/react_dev",
+          "title": "Sample text 928",
+          "description": "Sample text 941",
+          "branch": "Sample text 942",
+          "lastUpdateDate": "2026-11-13T11:18:35.060Z",
+          "state": "finalized",
+          "totalTokens": 709165,
+          "totalSnippets": 5636,
+          "stars": -1,
+          "trustScore": 10,
+          "benchmarkScore": 75.29,
+          "versions": [],
+          "score": 654.886962890625,
+          "vip": false,
+          "verified": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "operation": "POST api.dataforseo.com/v3/on_page/instant_pages",
+  "recorded_at": "2026-11-17T03:07:15.245Z",
+  "cut_from": {
+    "tasks[0].path": 3,
+    "tasks[0].result[0].items[0].meta.htags.h2": 10,
+    "tasks[0].result[0].items[0].meta.htags.h3": 10,
+    "tasks[0].result[0].items[0].meta.htags.h4": 8,
+    "tasks[0].result[0].items[0].meta.htags.h5": 3,
+    "tasks[0].result[0].items[0].resource_errors.errors": 12,
+    "tasks[0].result[0].items[0].resource_errors.warnings": 3
+  },
+  "input": {
+    "body": [
+      {
+        "url": "https://dataforseo.com"
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/on_page/instant_pages",
+    "body": [
+      {
+        "url": "https://dataforseo.com"
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1304",
+      "cost": 0.00015,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11170307-3113-0275-0000-649f6733a0b6",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1305",
+          "cost": 0.00015,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1306"],
+          "data": {
+            "api": "Sample text 1306",
+            "function": "Sample text 1307",
+            "url": "https://example.com/1308"
+          },
+          "result": [
+            {
+              "crawl_progress": "Sample text 1309",
+              "crawl_status": null,
+              "crawl_gateway_address": "Sample text 1310",
+              "items_count": 1,
+              "items": [
+                {
+                  "resource_type": "html",
+                  "status_code": 200,
+                  "location": null,
+                  "url": "https://example.com/1311",
+                  "meta": {
+                    "title": "Sample text 1290",
+                    "charset": 65001,
+                    "follow": true,
+                    "generator": "Sample text 1312",
+                    "htags": {
+                      "h1": ["Sample text 1313"],
+                      "h2": ["Sample text 1314", "Sample text 1315"],
+                      "h3": ["Sample text 1316", "Sample text 1317"],
+                      "h4": ["Sample text 1318", "Sample text 1319"],
+                      "h5": ["Sample text 1320", "Sample text 1321"]
+                    },
+                    "description": "Sample text 1291",
+                    "favicon": "https://media.example.com/1322.png",
+                    "meta_keywords": "Sample text 1292",
+                    "canonical": "https://example.com/1311",
+                    "internal_links_count": 133,
+                    "external_links_count": 33,
+                    "inbound_links_count": 0,
+                    "images_count": 58,
+                    "images_size": 0,
+                    "scripts_count": 46,
+                    "scripts_size": 0,
+                    "stylesheets_count": 0,
+                    "stylesheets_size": 0,
+                    "title_length": 57,
+                    "description_length": 152,
+                    "render_blocking_scripts_count": 12,
+                    "render_blocking_stylesheets_count": 0,
+                    "cumulative_layout_shift": 0,
+                    "meta_title": null,
+                    "content": {
+                      "plain_text_size": 7325,
+                      "plain_text_rate": 0.012559173854971975,
+                      "plain_text_word_count": 1165,
+                      "automated_readability_index": 14.926917016161582,
+                      "coleman_liau_readability_index": 13.52584694754944,
+                      "dale_chall_readability_index": 8.40018148700581,
+                      "flesch_kincaid_readability_index": 31.255318405952266,
+                      "smog_readability_index": 16.032878516388138,
+                      "description_to_content_consistency": 0.7142857313156128,
+                      "title_to_content_consistency": 1,
+                      "meta_keywords_to_content_consistency": 0
+                    },
+                    "deprecated_tags": null,
+                    "duplicate_meta_tags": null,
+                    "spell": null,
+                    "social_media_tags": {
+                      "og:locale": "Sample text 1323",
+                      "og:type": "Sample text 1324",
+                      "og:title": "Sample text 1290",
+                      "og:description": "Sample text 1291",
+                      "og:url": "https://example.com/1308",
+                      "og:site_name": "Sample text 1325",
+                      "og:updated_time": "2026-05-11T11:05:19+03:00",
+                      "og:image": "https://media.example.com/1326.png",
+                      "og:image:secure_url": "https://media.example.com/1326.png",
+                      "og:image:width": "512",
+                      "og:image:height": "512",
+                      "og:image:alt": "Sample text 1327",
+                      "og:image:type": "image/png",
+                      "article:published_time": "2016-07-21T16:24:26+03:00",
+                      "article:modified_time": "2026-05-11T11:05:19+03:00",
+                      "twitter:card": "Sample text 1328",
+                      "twitter:title": "Sample text 1290",
+                      "twitter:description": "Sample text 1291",
+                      "twitter:image": "https://media.example.com/1326.png",
+                      "twitter:label1": "Sample text 1329",
+                      "twitter:data1": "Sample text 1330",
+                      "twitter:label2": "Sample text 1331",
+                      "twitter:data2": "Sample text 1332"
+                    }
+                  },
+                  "page_timing": {
+                    "time_to_interactive": 57,
+                    "dom_complete": 57,
+                    "largest_contentful_paint": 0,
+                    "first_input_delay": 0,
+                    "connection_time": 7,
+                    "time_to_secure_connection": 13,
+                    "request_sent_time": 0,
+                    "waiting_time": 0,
+                    "download_time": 37,
+                    "duration_time": 57,
+                    "fetch_start": 0,
+                    "fetch_end": 57
+                  },
+                  "onpage_score": 97.07,
+                  "total_dom_size": 583264,
+                  "custom_js_response": null,
+                  "custom_js_client_exception": null,
+                  "resource_errors": {
+                    "errors": [
+                      {
+                        "line": 1330,
+                        "column": 1,
+                        "message": "Sample text 1333",
+                        "status_code": 501
+                      },
+                      {
+                        "line": 1333,
+                        "column": 1,
+                        "message": "Sample text 1333",
+                        "status_code": 501
+                      }
+                    ],
+                    "warnings": [
+                      {
+                        "line": 4,
+                        "column": 1,
+                        "message": "Sample text 1334",
+                        "status_code": 1
+                      },
+                      {
+                        "line": 0,
+                        "column": 0,
+                        "message": "Sample text 1335",
+                        "status_code": 2
+                      }
+                    ]
+                  },
+                  "broken_resources": false,
+                  "broken_links": false,
+                  "duplicate_title": false,
+                  "duplicate_description": false,
+                  "duplicate_content": false,
+                  "click_depth": 0,
+                  "size": 583264,
+                  "encoded_size": 0,
+                  "total_transfer_size": 0,
+                  "fetch_time": "Sample text 1336",
+                  "cache_control": {
+                    "cachable": true,
+                    "ttl": 14400
+                  },
+                  "checks": {
+                    "no_content_encoding": false,
+                    "high_loading_time": false,
+                    "from_sitemap": false,
+                    "is_redirect": false,
+                    "is_4xx_code": false,
+                    "is_5xx_code": false,
+                    "is_broken": false,
+                    "is_www": false,
+                    "is_https": true,
+                    "is_http": false,
+                    "high_waiting_time": false,
+                    "has_micromarkup": false,
+                    "has_micromarkup_errors": false,
+                    "no_doctype": false,
+                    "has_html_doctype": true,
+                    "canonical": true,
+                    "no_encoding_meta_tag": false,
+                    "no_h1_tag": false,
+                    "https_to_http_links": true,
+                    "size_greater_than_3mb": false,
+                    "meta_charset_consistency": false,
+                    "has_meta_refresh_redirect": false,
+                    "has_render_blocking_resources": true,
+                    "low_content_rate": true,
+                    "high_content_rate": false,
+                    "low_character_count": false,
+                    "high_character_count": false,
+                    "small_page_size": false,
+                    "large_page_size": false,
+                    "low_readability_rate": false,
+                    "irrelevant_description": false,
+                    "irrelevant_title": false,
+                    "irrelevant_meta_keywords": true,
+                    "title_too_long": false,
+                    "has_meta_title": false,
+                    "title_too_short": false,
+                    "deprecated_html_tags": false,
+                    "duplicate_meta_tags": false,
+                    "duplicate_title_tag": false,
+                    "no_image_alt": true,
+                    "no_image_title": true,
+                    "no_description": false,
+                    "no_title": false,
+                    "no_favicon": false,
+                    "seo_friendly_url": true,
+                    "flash": false,
+                    "frame": false,
+                    "lorem_ipsum": false,
+                    "seo_friendly_url_characters_check": true,
+                    "seo_friendly_url_dynamic_check": true,
+                    "seo_friendly_url_keywords_check": true,
+                    "seo_friendly_url_relative_length_check": true
+                  },
+                  "content_encoding": "Sample text 1337",
+                  "media_type": "text/html",
+                  "server": "Sample text 1338",
+                  "is_resource": false,
+                  "url_length": 23,
+                  "relative_url_length": 1,
+                  "last_modified": {
+                    "header": "Sample text 1339",
+                    "sitemap": null,
+                    "meta_tag": "Sample text 1340"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

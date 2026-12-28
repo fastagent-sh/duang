@@ -1,0 +1,52 @@
+{
+  "operation": "POST api.firecrawl.dev/v2/scrape",
+  "recorded_at": "2026-11-16T16:26:29.359Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "url": "https://example.com",
+      "formats": ["markdown", "links"],
+      "onlyMainContent": false,
+      "maxAge": 0
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.firecrawl.dev/v2/scrape",
+    "body": {
+      "url": "https://example.com",
+      "formats": ["markdown", "links"],
+      "onlyMainContent": false,
+      "maxAge": 0
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "markdown": "Sample text 1863",
+        "metadata": {
+          "language": "en",
+          "viewport": "Sample text 828",
+          "title": "Sample text 825",
+          "favicon": "Sample text 826",
+          "scrapeId": "01a1e52e-6c84-72ed-8d6d-262ff016cca9",
+          "sourceURL": "https://example.com/88",
+          "url": "https://example.com/823",
+          "statusCode": 200,
+          "contentType": "text/html; charset=utf-8",
+          "timezone": "America/New_York",
+          "proxyUsed": "Sample text 1866",
+          "indexId": "19451309-2f50-42e1-a33c-5f93e05f42e1",
+          "creditsUsed": 1,
+          "concurrencyLimited": false
+        },
+        "links": ["https://example.com/1899"]
+      }
+    }
+  }
+}

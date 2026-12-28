@@ -1,0 +1,41 @@
+{
+  "operation": "GET www.okx.com/api/v5/public/instruments",
+  "recorded_at": "2026-11-11T10:23:56.384Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "instType": "SPOT",
+      "instId": "BTC-USDT"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.okx.com/api/v5/public/instruments?instType=SPOT&instId=BTC-USDT"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": "0",
+      "data": [
+        {
+          "alias": "",
+          "auctionEndTime": "",
+          "baseCcy": "BTC",
+          "category": "1",
+          "contTdSwTime": "",
+          "ctMult": "",
+          "ctType": "",
+          "ctVal": "",
+          "ctValCcy": "",
+          "expTime": "",
+          "floatPxLmtPct": "0.005",
+          "freq": ""
+        }
+      ],
+      "msg": ""
+    }
+  }
+}

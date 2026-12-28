@@ -1,0 +1,134 @@
+{
+  "operation": "GET api.justoneapi.com/api/youtube/get-channel-videos/v1",
+  "recorded_at": "2026-11-20",
+  "cut_from": "justoneapi live probe (trimmed)",
+  "input": {
+    "query": {
+      "channelId": "UCsample0000000000005652"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/youtube/get-channel-videos/v1?channelId=UCsample0000000000005652",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "channel": {
+          "id": "UCsample0000000000005652",
+          "name": "Sample text 5653",
+          "description": "Sample text 5654",
+          "handle_url": "http://www.youtube.com/@sample5655",
+          "avatar": "https://media.example.com/5656",
+          "url": "https://www.youtube.com/channel/UCsample0000000000005652",
+          "rss_url": "https://www.youtube.com/sample5657/sample5658",
+          "keywords": "Sample text 5659",
+          "is_family_safe": true,
+          "is_verified": true
+        },
+        "videos": [
+          {
+            "video_id": "sample05660",
+            "title": "Sample text 5661",
+            "thumbnail": "https://media.example.com/5662.jpg",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/5663.jpg",
+                "width": 360,
+                "height": 202
+              },
+              {
+                "url": "https://media.example.com/5662.jpg",
+                "width": 720,
+                "height": 404
+              }
+            ],
+            "moving_thumbnail": "https://media.example.com/5664.webp",
+            "duration": "14:19",
+            "duration_accessibility": "Sample text 5665",
+            "view_count": "Sample text 5666",
+            "short_view_count": "Sample text 5666",
+            "published_time": "Sample text 2460",
+            "description": "",
+            "is_live": false,
+            "is_verified": true,
+            "url": "https://www.youtube.com/watch?v=sample05660",
+            "playback_url": "https://media.example.com/5667"
+          },
+          {
+            "video_id": "sample05668",
+            "title": "Sample text 5669",
+            "thumbnail": "https://media.example.com/5670.jpg",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/5671.jpg",
+                "width": 360,
+                "height": 202
+              },
+              {
+                "url": "https://media.example.com/5670.jpg",
+                "width": 720,
+                "height": 404
+              }
+            ],
+            "moving_thumbnail": "https://media.example.com/5672.webp",
+            "duration": "15:14",
+            "duration_accessibility": "Sample text 5673",
+            "view_count": "Sample text 5674",
+            "short_view_count": "Sample text 5674",
+            "published_time": "Sample text 5675",
+            "description": "",
+            "is_live": false,
+            "is_verified": true,
+            "url": "https://www.youtube.com/watch?v=sample05668",
+            "playback_url": "https://media.example.com/5676"
+          },
+          {
+            "video_id": "sample05677",
+            "title": "Sample text 5678",
+            "thumbnail": "https://media.example.com/5679.jpg",
+            "thumbnails": [
+              {
+                "url": "https://media.example.com/5680.jpg",
+                "width": 360,
+                "height": 202
+              },
+              {
+                "url": "https://media.example.com/5679.jpg",
+                "width": 720,
+                "height": 404
+              }
+            ],
+            "moving_thumbnail": "https://media.example.com/5681.webp",
+            "duration": "8:01",
+            "duration_accessibility": "Sample text 5682",
+            "view_count": "Sample text 5683",
+            "short_view_count": "Sample text 5683",
+            "published_time": "Sample text 5684",
+            "description": "",
+            "is_live": false,
+            "is_verified": true,
+            "url": "https://www.youtube.com/watch?v=sample05677",
+            "playback_url": "https://media.example.com/5685"
+          }
+        ],
+        "continuation_token": "Sample text 5686"
+      },
+      "message": null,
+      "recordTime": "2026-11-20T18:31:59.270273799",
+      "requestId": "sample00000000000000000000005687",
+      "requestParams": {
+        "query": {
+          "channelId": "UCsample0000000000005652"
+        },
+        "body": null
+      }
+    }
+  }
+}

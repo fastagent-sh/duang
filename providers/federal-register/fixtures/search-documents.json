@@ -1,0 +1,83 @@
+{
+  "operation": "GET www.federalregister.gov/api/v1/documents.json",
+  "recorded_at": "2026-12-07T10:47:49.794Z",
+  "cut_from": {
+    "results": 3
+  },
+  "input": {
+    "query": {
+      "conditions[term]": "sanctions",
+      "per_page": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.federalregister.gov/api/v1/documents.json?conditions%5Bterm%5D=sanctions&per_page=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "count": 10000,
+      "total_pages": 3333,
+      "results": [
+        {
+          "document_number": "Sample text 1844",
+          "title": "Sample text 1845",
+          "type": "Rule",
+          "abstract": "Sample text 1846",
+          "html_url": "https://example.com/1847",
+          "publication_date": "2026-09-25",
+          "agencies": [
+            {
+              "name": "Sample text 1848",
+              "slug": "treasury-department"
+            },
+            {
+              "name": "Sample text 1849",
+              "slug": "foreign-assets-control-office"
+            }
+          ]
+        },
+        {
+          "document_number": "Sample text 1850",
+          "title": "Sample text 1851",
+          "type": "Notice",
+          "abstract": "Sample text 1852",
+          "html_url": "https://example.com/1853",
+          "publication_date": "2026-07-22",
+          "agencies": [
+            {
+              "name": "Sample text 1848",
+              "slug": "treasury-department"
+            },
+            {
+              "name": "Sample text 1849",
+              "slug": "foreign-assets-control-office"
+            }
+          ]
+        },
+        {
+          "document_number": "Sample text 1854",
+          "title": "Sample text 1855",
+          "type": "Rule",
+          "abstract": "Sample text 1856",
+          "html_url": "https://example.com/1857",
+          "publication_date": "2026-09-11",
+          "agencies": [
+            {
+              "name": "Sample text 1848",
+              "slug": "treasury-department"
+            },
+            {
+              "name": "Sample text 1849",
+              "slug": "foreign-assets-control-office"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

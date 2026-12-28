@@ -1,0 +1,3957 @@
+{
+  "operation": "GET api.scrapecreators.com/v1/spotify/search",
+  "recorded_at": "2026-11-20",
+  "cut_from": "scrapecreators live probe (trimmed)",
+  "input": {
+    "query": {
+      "query": "lofi"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.scrapecreators.com/v1/spotify/search?query=lofi",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "credits_charged": 1,
+      "albumsV2": [
+        {
+          "id": "sample0000000000008926",
+          "__typename": "Album",
+          "artists": [
+            {
+              "profile": {
+                "name": "Sample text 8927"
+              },
+              "uri": "sample0000000000000000000000000008928"
+            },
+            {
+              "profile": {
+                "name": "Sample text 8929"
+              },
+              "uri": "sample0000000000000000000000000008930"
+            }
+          ],
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#AC6432",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 300,
+                "url": "https://media.example.com/8931",
+                "width": 300
+              },
+              {
+                "height": 64,
+                "url": "https://media.example.com/8932",
+                "width": 64
+              }
+            ]
+          },
+          "date": {
+            "year": 2025
+          },
+          "isAlbumPreRelease": false,
+          "name": "Sample text 8933",
+          "playability": {
+            "playable": true,
+            "reason": "Sample text 8934"
+          },
+          "preReleaseEndDateTime": null,
+          "type": "ALBUM",
+          "uri": "sample000000000000000000000000008935",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 98,
+                  "green": 165,
+                  "red": 255
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 55,
+                    "red": 139
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 20,
+                    "red": 94
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 148,
+                    "green": 192,
+                    "red": 255
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 21,
+                    "red": 98
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 40,
+                    "green": 61,
+                    "red": 140
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 148,
+                    "green": 192,
+                    "red": 255
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 51,
+                    "green": 125,
+                    "red": 227
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 11,
+                    "green": 100,
+                    "red": 199
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000008936",
+          "__typename": "Album",
+          "artists": [
+            {
+              "profile": {
+                "name": "Sample text 8937"
+              },
+              "uri": "sample0000000000000000000000000008938"
+            }
+          ],
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#CD4C3D",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 300,
+                "url": "https://media.example.com/8939",
+                "width": 300
+              },
+              {
+                "height": 64,
+                "url": "https://media.example.com/8940",
+                "width": 64
+              }
+            ]
+          },
+          "date": {
+            "year": 2021
+          },
+          "isAlbumPreRelease": false,
+          "name": "Sample text 8941",
+          "playability": {
+            "playable": true,
+            "reason": "Sample text 8934"
+          },
+          "preReleaseEndDateTime": null,
+          "type": "ALBUM",
+          "uri": "sample000000000000000000000000008942",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 146,
+                  "green": 162,
+                  "red": 255
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 7,
+                    "green": 16,
+                    "red": 158
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 0,
+                    "red": 97
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 177,
+                    "green": 190,
+                    "red": 255
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 0,
+                    "red": 101
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 41,
+                    "green": 52,
+                    "red": 147
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 177,
+                    "green": 190,
+                    "red": 255
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 64,
+                    "green": 80,
+                    "red": 216
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 35,
+                    "green": 48,
+                    "red": 183
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000008943",
+          "__typename": "Album",
+          "artists": [
+            {
+              "profile": {
+                "name": "Sample text 8944"
+              },
+              "uri": "sample0000000000000000000000000008945"
+            }
+          ],
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#C81848",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 300,
+                "url": "https://media.example.com/8946",
+                "width": 300
+              },
+              {
+                "height": 64,
+                "url": "https://media.example.com/8947",
+                "width": 64
+              }
+            ]
+          },
+          "date": {
+            "year": 2020
+          },
+          "isAlbumPreRelease": false,
+          "name": "Sample text 8948",
+          "playability": {
+            "playable": true,
+            "reason": "Sample text 8934"
+          },
+          "preReleaseEndDateTime": null,
+          "type": "ALBUM",
+          "uri": "sample000000000000000000000000008949",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 170,
+                  "green": 160,
+                  "red": 255
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 46,
+                    "green": 0,
+                    "red": 157
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 18,
+                    "green": 0,
+                    "red": 97
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 194,
+                    "green": 188,
+                    "red": 255
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 20,
+                    "green": 0,
+                    "red": 101
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 56,
+                    "green": 51,
+                    "red": 147
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 194,
+                    "green": 188,
+                    "red": 255
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 72,
+                    "green": 24,
+                    "red": 200
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 43,
+                    "green": 0,
+                    "red": 149
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "artists": [
+        {
+          "id": "sample0000000000008950",
+          "__typename": "Artist",
+          "onPlatformReputationTrait": {
+            "verification": {
+              "isVerified": false
+            }
+          },
+          "profile": {
+            "name": "Sample text 8951"
+          },
+          "uri": "sample0000000000000000000000000008952",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 145,
+                  "green": 162,
+                  "red": 255
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 3,
+                    "green": 14,
+                    "red": 158
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 0,
+                    "red": 97
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 176,
+                    "green": 190,
+                    "red": 255
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 0,
+                    "red": 101
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 41,
+                    "green": 52,
+                    "red": 147
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 176,
+                    "green": 190,
+                    "red": 255
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 48,
+                    "green": 64,
+                    "red": 200
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 10,
+                    "green": 23,
+                    "red": 163
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          },
+          "visuals": {
+            "avatarImage": {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#C84030",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": 640,
+                  "url": "https://media.example.com/8953",
+                  "width": 640
+                },
+                {
+                  "height": 160,
+                  "url": "https://media.example.com/8954",
+                  "width": 160
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sample0000000000008955",
+          "__typename": "Artist",
+          "onPlatformReputationTrait": {
+            "verification": {
+              "isVerified": false
+            }
+          },
+          "profile": {
+            "name": "Sample text 8929"
+          },
+          "uri": "sample0000000000000000000000000008930",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 224,
+                  "green": 208,
+                  "red": 176
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 101,
+                    "green": 87,
+                    "red": 58
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 67,
+                    "green": 54,
+                    "red": 26
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 226,
+                    "green": 210,
+                    "red": 178
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 69,
+                    "green": 56,
+                    "red": 28
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 104,
+                    "green": 90,
+                    "red": 61
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 226,
+                    "green": 210,
+                    "red": 178
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 173,
+                    "green": 157,
+                    "red": 127
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 147,
+                    "green": 133,
+                    "red": 103
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          },
+          "visuals": {
+            "avatarImage": {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#677A83",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": 640,
+                  "url": "https://media.example.com/8956",
+                  "width": 640
+                },
+                {
+                  "height": 160,
+                  "url": "https://media.example.com/8957",
+                  "width": 160
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sample0000000000008958",
+          "__typename": "Artist",
+          "onPlatformReputationTrait": {
+            "verification": {
+              "isVerified": false
+            }
+          },
+          "profile": {
+            "name": "Sample text 8937"
+          },
+          "uri": "sample0000000000000000000000000008938",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 146,
+                  "green": 162,
+                  "red": 255
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 7,
+                    "green": 16,
+                    "red": 158
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 0,
+                    "red": 97
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 177,
+                    "green": 190,
+                    "red": 255
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 0,
+                    "red": 101
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 41,
+                    "green": 52,
+                    "red": 147
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 177,
+                    "green": 190,
+                    "red": 255
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 64,
+                    "green": 80,
+                    "red": 216
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 35,
+                    "green": 48,
+                    "red": 183
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          },
+          "visuals": {
+            "avatarImage": {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#CD4C3D",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": 640,
+                  "url": "https://media.example.com/8959",
+                  "width": 640
+                },
+                {
+                  "height": 160,
+                  "url": "https://media.example.com/8960",
+                  "width": 160
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "audiobooks": [
+        {
+          "id": "sample0000000000008961",
+          "__typename": "Audiobook",
+          "accessInfo": {
+            "accessExplanation": {
+              "__typename": "EngagementAccessExplanation"
+            },
+            "isUserMemberOfAtLeastOneGroup": false,
+            "signifier": {
+              "text": ""
+            }
+          },
+          "authorsV2": [
+            {
+              "name": "Sample text 8962",
+              "uri": "sample0000000000000000000000000008963"
+            }
+          ],
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#282840",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/8964",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/8965",
+                "width": 300
+              }
+            ]
+          },
+          "description": "Sample text 8966",
+          "audiobookDuration": {
+            "totalMilliseconds": 30243316
+          },
+          "isPreRelease": false,
+          "mediaType": "AUDIO",
+          "name": "Sample text 8967",
+          "preReleaseEndDateTime": {
+            "isoString": "2026-10-19T17:04:10Z"
+          },
+          "publishDate": {
+            "isoString": "2026-05-26T00:00:00Z",
+            "precision": "Sample text 8968"
+          },
+          "topics": [],
+          "uri": "sample00000000000000000000000008969",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 215,
+                  "green": 185,
+                  "red": 183
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 64,
+                    "green": 40,
+                    "red": 40
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 104,
+                    "green": 77,
+                    "red": 76
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 235,
+                    "green": 203,
+                    "red": 202
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 64,
+                    "green": 40,
+                    "red": 40
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 104,
+                    "green": 77,
+                    "red": 76
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 235,
+                    "green": 203,
+                    "red": 202
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 64,
+                    "green": 40,
+                    "red": 40
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 104,
+                    "green": 77,
+                    "red": 76
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000008970",
+          "__typename": "Audiobook",
+          "accessInfo": {
+            "accessExplanation": {
+              "__typename": "EngagementAccessExplanation"
+            },
+            "isUserMemberOfAtLeastOneGroup": false,
+            "signifier": {
+              "text": ""
+            }
+          },
+          "authorsV2": [
+            {
+              "name": "Sample text 8971",
+              "uri": "sample0000000000000000000000000008972"
+            }
+          ],
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#077BC4",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/8973",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/8974",
+                "width": 300
+              }
+            ]
+          },
+          "description": "Sample text 8975",
+          "audiobookDuration": {
+            "totalMilliseconds": 950753
+          },
+          "isPreRelease": false,
+          "mediaType": "AUDIO",
+          "name": "Sample text 8976",
+          "preReleaseEndDateTime": {
+            "isoString": "2026-10-19T17:26:05Z"
+          },
+          "publishDate": {
+            "isoString": "2025-11-08T00:00:00Z",
+            "precision": "Sample text 8968"
+          },
+          "topics": [],
+          "uri": "sample00000000000000000000000008977",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 255,
+                  "green": 195,
+                  "red": 107
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 152,
+                    "green": 82,
+                    "red": 0
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 111,
+                    "green": 45,
+                    "red": 0
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 213,
+                    "red": 150
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 114,
+                    "green": 48,
+                    "red": 0
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 154,
+                    "green": 84,
+                    "red": 38
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 213,
+                    "red": 150
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 216,
+                    "green": 136,
+                    "red": 8
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 185,
+                    "green": 107,
+                    "red": 0
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000008978",
+          "__typename": "Audiobook",
+          "accessInfo": {
+            "accessExplanation": {
+              "__typename": "EngagementAccessExplanation"
+            },
+            "isUserMemberOfAtLeastOneGroup": false,
+            "signifier": {
+              "text": ""
+            }
+          },
+          "authorsV2": [
+            {
+              "name": "Sample text 8979",
+              "uri": "sample0000000000000000000000000008980"
+            }
+          ],
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#077FB1",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/8981",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/8982",
+                "width": 300
+              }
+            ]
+          },
+          "description": "Sample text 8983",
+          "audiobookDuration": {
+            "totalMilliseconds": 13065205
+          },
+          "isPreRelease": false,
+          "mediaType": "AUDIO",
+          "name": "Sample text 8984",
+          "preReleaseEndDateTime": {
+            "isoString": "2026-02-20T13:49:19Z"
+          },
+          "publishDate": {
+            "isoString": "2024-05-15T00:00:00Z",
+            "precision": "Sample text 8968"
+          },
+          "topics": [],
+          "uri": "sample00000000000000000000000008985",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 255,
+                  "green": 197,
+                  "red": 87
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 133,
+                    "green": 86,
+                    "red": 0
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 93,
+                    "green": 50,
+                    "red": 0
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 215,
+                    "red": 137
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 97,
+                    "green": 53,
+                    "red": 0
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 135,
+                    "green": 88,
+                    "red": 41
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 215,
+                    "red": 137
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 200,
+                    "green": 144,
+                    "red": 8
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 170,
+                    "green": 116,
+                    "red": 0
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "chipOrder": [
+        {
+          "typeName": "Sample text 8986"
+        },
+        {
+          "typeName": "Sample text 8987"
+        },
+        {
+          "typeName": "Sample text 8988"
+        }
+      ],
+      "episodes": [
+        {
+          "id": "sample0000000000008989",
+          "__typename": "Episode",
+          "contentRating": {
+            "label": "NONE"
+          },
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#181048",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/8990",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/8991",
+                "width": 300
+              }
+            ]
+          },
+          "description": "Sample text 8992",
+          "duration": {
+            "totalMilliseconds": 37003784
+          },
+          "gatedEntityRelations": [],
+          "mediaTypes": ["AUDIO"],
+          "name": "Sample text 8993",
+          "playability": {
+            "reason": "Sample text 8934"
+          },
+          "playedState": {
+            "playPositionMilliseconds": 0,
+            "state": "NOT_STARTED"
+          },
+          "podcastV2": {
+            "__typename": "PodcastResponseWrapper",
+            "data": {
+              "__typename": "Podcast",
+              "coverArt": {
+                "sources": [
+                  {
+                    "height": 64,
+                    "url": "https://media.example.com/8994",
+                    "width": 64
+                  },
+                  {
+                    "height": 300,
+                    "url": "https://media.example.com/8995",
+                    "width": 300
+                  }
+                ]
+              },
+              "mediaType": "MIXED",
+              "name": "Sample text 8996",
+              "publisher": {
+                "name": "Sample text 8996"
+              },
+              "uri": "sample00000000000000000000000008997"
+            }
+          },
+          "releaseDate": {
+            "isoString": "2022-11-07T02:00:00Z",
+            "precision": "Sample text 8968"
+          },
+          "restrictions": {
+            "paywallContent": false
+          },
+          "uri": "sample00000000000000000000000000008998",
+          "videoPreviewThumbnail": null,
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 251,
+                  "green": 181,
+                  "red": 178
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 72,
+                    "green": 16,
+                    "red": 24
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 126,
+                    "green": 66,
+                    "red": 67
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 202,
+                    "red": 198
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 72,
+                    "green": 16,
+                    "red": 24
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 126,
+                    "green": 66,
+                    "red": 67
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 202,
+                    "red": 198
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 72,
+                    "green": 16,
+                    "red": 24
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 126,
+                    "green": 66,
+                    "red": 67
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000008999",
+          "__typename": "Episode",
+          "contentRating": {
+            "label": "NONE"
+          },
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#383888",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/9000",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/9001",
+                "width": 300
+              }
+            ]
+          },
+          "description": "Sample text 9002",
+          "duration": {
+            "totalMilliseconds": 4261674
+          },
+          "gatedEntityRelations": [],
+          "mediaTypes": ["AUDIO", "VIDEO"],
+          "name": "Sample text 9003",
+          "playability": {
+            "reason": "Sample text 8934"
+          },
+          "playedState": {
+            "playPositionMilliseconds": 0,
+            "state": "NOT_STARTED"
+          },
+          "podcastV2": {
+            "__typename": "PodcastResponseWrapper",
+            "data": {
+              "__typename": "Podcast",
+              "coverArt": {
+                "sources": [
+                  {
+                    "height": 64,
+                    "url": "https://media.example.com/9004",
+                    "width": 64
+                  },
+                  {
+                    "height": 300,
+                    "url": "https://media.example.com/9005",
+                    "width": 300
+                  }
+                ]
+              },
+              "mediaType": "MIXED",
+              "name": "Sample text 9006",
+              "publisher": {
+                "name": "Sample text 9007"
+              },
+              "uri": "sample00000000000000000000000009008"
+            }
+          },
+          "releaseDate": {
+            "isoString": "2022-02-20T21:49:00Z",
+            "precision": "Sample text 8968"
+          },
+          "restrictions": {
+            "paywallContent": false
+          },
+          "uri": "sample00000000000000000000000000009009",
+          "videoPreviewThumbnail": {
+            "__typename": "VideoThumbnailImage",
+            "imagePreview": {
+              "__typename": "ImageV2",
+              "sources": [
+                {
+                  "maxHeight": 720,
+                  "maxWidth": 1280,
+                  "url": "https://example.com/9010"
+                },
+                {
+                  "maxHeight": 360,
+                  "maxWidth": 640,
+                  "url": "https://example.com/9011"
+                }
+              ]
+            }
+          },
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 255,
+                  "green": 182,
+                  "red": 172
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 136,
+                    "green": 56,
+                    "red": 56
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 57,
+                    "green": 0,
+                    "red": 10
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 203,
+                    "red": 194
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 119,
+                    "green": 40,
+                    "red": 44
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 158,
+                    "green": 76,
+                    "red": 74
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 203,
+                    "red": 194
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 136,
+                    "green": 56,
+                    "red": 56
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 57,
+                    "green": 0,
+                    "red": 10
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000009012",
+          "__typename": "Episode",
+          "contentRating": {
+            "label": "NONE"
+          },
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#647A81",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/9013",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/9014",
+                "width": 300
+              }
+            ]
+          },
+          "description": "Sample text 9015",
+          "duration": {
+            "totalMilliseconds": 3645161
+          },
+          "gatedEntityRelations": [],
+          "mediaTypes": ["AUDIO", "VIDEO"],
+          "name": "Sample text 9016",
+          "playability": {
+            "reason": "Sample text 8934"
+          },
+          "playedState": {
+            "playPositionMilliseconds": 0,
+            "state": "NOT_STARTED"
+          },
+          "podcastV2": {
+            "__typename": "PodcastResponseWrapper",
+            "data": {
+              "__typename": "Podcast",
+              "coverArt": {
+                "sources": [
+                  {
+                    "height": 64,
+                    "url": "https://media.example.com/9013",
+                    "width": 64
+                  },
+                  {
+                    "height": 300,
+                    "url": "https://media.example.com/9014",
+                    "width": 300
+                  }
+                ]
+              },
+              "mediaType": "MIXED",
+              "name": "Sample text 9017",
+              "publisher": {
+                "name": "Sample text 9018"
+              },
+              "uri": "sample00000000000000000000000009019"
+            }
+          },
+          "releaseDate": {
+            "isoString": "2025-06-05T23:31:00Z",
+            "precision": "Sample text 8968"
+          },
+          "restrictions": {
+            "paywallContent": false
+          },
+          "uri": "sample00000000000000000000000000009020",
+          "videoPreviewThumbnail": {
+            "__typename": "VideoThumbnailImage",
+            "imagePreview": {
+              "__typename": "ImageV2",
+              "sources": [
+                {
+                  "maxHeight": 720,
+                  "maxWidth": 1280,
+                  "url": "https://example.com/9021"
+                },
+                {
+                  "maxHeight": 360,
+                  "maxWidth": 640,
+                  "url": "https://example.com/9022"
+                }
+              ]
+            }
+          },
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 200,
+                  "green": 191,
+                  "red": 166
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 94,
+                    "green": 87,
+                    "red": 64
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 61,
+                    "green": 54,
+                    "red": 32
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 218,
+                    "green": 210,
+                    "red": 184
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 63,
+                    "green": 56,
+                    "red": 35
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 97,
+                    "green": 89,
+                    "red": 67
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 218,
+                    "green": 210,
+                    "red": 184
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 144,
+                    "green": 136,
+                    "red": 112
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 118,
+                    "green": 110,
+                    "red": 87
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "genres": [
+        {
+          "id": "sample0000000000009023",
+          "__typename": "Genre",
+          "image": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#104848",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 274,
+                "url": "https://media.example.com/9024.jpeg",
+                "width": 274
+              }
+            ]
+          },
+          "name": "Sample text 9025",
+          "uri": "sample000000000000000000000000009026"
+        },
+        {
+          "id": "sample0000000000009027",
+          "__typename": "Genre",
+          "image": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#104848",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 274,
+                "url": "https://media.example.com/9024.jpeg",
+                "width": 274
+              }
+            ]
+          },
+          "name": "Sample text 9028",
+          "uri": "sample000000000000000000000000009029"
+        },
+        {
+          "id": "sample0000000000009030",
+          "__typename": "Genre",
+          "image": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#104848",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 274,
+                "url": "https://media.example.com/9024.jpeg",
+                "width": 274
+              }
+            ]
+          },
+          "name": "Sample text 9031",
+          "uri": "sample000000000000000000000000009032"
+        }
+      ],
+      "playlists": [
+        {
+          "id": "sample0000000000009033",
+          "__typename": "Playlist",
+          "attributes": [],
+          "description": "Sample text 9034",
+          "format": "",
+          "images": [
+            {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#085038",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": null,
+                  "url": "https://example.com/9035",
+                  "width": null
+                }
+              ]
+            }
+          ],
+          "name": "Sample text 9036",
+          "ownerV2": {
+            "__typename": "UserResponseWrapper",
+            "data": {
+              "__typename": "User",
+              "avatar": {
+                "sources": [
+                  {
+                    "height": 64,
+                    "url": "https://media.example.com/9037",
+                    "width": 64
+                  },
+                  {
+                    "height": 300,
+                    "url": "https://media.example.com/9038",
+                    "width": 300
+                  }
+                ]
+              },
+              "name": "Sample text 8951",
+              "uri": "sample00000000000009039",
+              "username": "sample9040"
+            }
+          },
+          "uri": "sample000000000000000000000000000009041",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 171,
+                  "green": 200,
+                  "red": 136
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 56,
+                    "green": 80,
+                    "red": 8
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 16,
+                    "green": 34,
+                    "red": 0
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 189,
+                    "green": 218,
+                    "red": 157
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 38,
+                    "green": 60,
+                    "red": 0
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 71,
+                    "green": 95,
+                    "red": 43
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 189,
+                    "green": 218,
+                    "red": 157
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 56,
+                    "green": 80,
+                    "red": 8
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 16,
+                    "green": 34,
+                    "red": 0
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000009042",
+          "__typename": "Playlist",
+          "attributes": [
+            {
+              "key": "Sample text 7960",
+              "value": "Sample text 9043"
+            },
+            {
+              "key": "Sample text 9044",
+              "value": "Sample text 9045"
+            },
+            {
+              "key": "Sample text 9046",
+              "value": "false"
+            }
+          ],
+          "description": "Sample text 9047",
+          "format": "editorial",
+          "images": [
+            {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#583030",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": null,
+                  "url": "https://media.example.com/9048",
+                  "width": null
+                }
+              ]
+            }
+          ],
+          "name": "Sample text 9049",
+          "ownerV2": {
+            "__typename": "UserResponseWrapper",
+            "data": {
+              "__typename": "User",
+              "avatar": {
+                "sources": [
+                  {
+                    "height": 64,
+                    "url": "https://media.example.com/9050",
+                    "width": 64
+                  },
+                  {
+                    "height": 300,
+                    "url": "https://media.example.com/9051",
+                    "width": 300
+                  }
+                ]
+              },
+              "name": "Sample text 1625",
+              "uri": "sample00000000009052",
+              "username": "sample9053"
+            }
+          },
+          "uri": "sample000000000000000000000000000009054",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 173,
+                  "green": 175,
+                  "red": 224
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 48,
+                    "green": 48,
+                    "red": 88
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 79,
+                    "green": 79,
+                    "red": 122
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 192,
+                    "green": 193,
+                    "red": 244
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 41,
+                    "green": 41,
+                    "red": 80
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 74,
+                    "green": 74,
+                    "red": 117
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 192,
+                    "green": 193,
+                    "red": 244
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 48,
+                    "green": 48,
+                    "red": 88
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 79,
+                    "green": 79,
+                    "red": 122
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000009055",
+          "__typename": "Playlist",
+          "attributes": [],
+          "description": "Sample text 9056",
+          "format": "",
+          "images": [
+            {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#AB6167",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": null,
+                  "url": "https://example.com/9057",
+                  "width": null
+                }
+              ]
+            }
+          ],
+          "name": "Sample text 9058",
+          "ownerV2": {
+            "__typename": "UserResponseWrapper",
+            "data": {
+              "__typename": "User",
+              "avatar": {
+                "sources": [
+                  {
+                    "height": 64,
+                    "url": "https://media.example.com/9059.jpg",
+                    "width": 64
+                  },
+                  {
+                    "height": 300,
+                    "url": "https://media.example.com/9060.jpg",
+                    "width": 300
+                  }
+                ]
+              },
+              "name": "Sample text 9061",
+              "uri": "sample000000000000000009062",
+              "username": "sample00009063"
+            }
+          },
+          "uri": "sample000000000000000000000000000009064",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 168,
+                  "green": 160,
+                  "red": 255
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 61,
+                    "green": 48,
+                    "red": 142
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 25,
+                    "green": 0,
+                    "red": 96
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 192,
+                    "green": 188,
+                    "red": 255
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 29,
+                    "green": 2,
+                    "red": 101
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 64,
+                    "green": 52,
+                    "red": 146
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 192,
+                    "green": 188,
+                    "red": 255
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 130,
+                    "green": 122,
+                    "red": 224
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 106,
+                    "green": 97,
+                    "red": 196
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "podcasts": [
+        {
+          "id": "sample0000000000009065",
+          "__typename": "Podcast",
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#078858",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/9066",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/9067",
+                "width": 300
+              }
+            ]
+          },
+          "mediaType": "MIXED",
+          "name": "Sample text 9068",
+          "publisher": {
+            "name": "Sample text 9068"
+          },
+          "topics": [],
+          "uri": "sample00000000000000000000000009069",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 149,
+                  "green": 208,
+                  "red": 84
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 51,
+                    "green": 95,
+                    "red": 0
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 19,
+                    "green": 58,
+                    "red": 0
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 185,
+                    "green": 218,
+                    "red": 160
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 20,
+                    "green": 61,
+                    "red": 0
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 54,
+                    "green": 96,
+                    "red": 42
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 185,
+                    "green": 218,
+                    "red": 160
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 104,
+                    "green": 160,
+                    "red": 8
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 78,
+                    "green": 132,
+                    "red": 0
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000009070",
+          "__typename": "Podcast",
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#A8673B",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/9071",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/9072",
+                "width": 300
+              }
+            ]
+          },
+          "mediaType": "MIXED",
+          "name": "Sample text 9073",
+          "publisher": {
+            "name": "Sample text 9074"
+          },
+          "topics": [
+            {
+              "__typename": "PodcastTopic",
+              "title": "Sample text 9075",
+              "uri": "sample000000000000000000000000009076"
+            }
+          ],
+          "uri": "sample00000000000000000000000009077",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 101,
+                  "green": 165,
+                  "red": 255
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 55,
+                    "red": 139
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 20,
+                    "red": 94
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 148,
+                    "green": 192,
+                    "red": 255
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 0,
+                    "green": 21,
+                    "red": 98
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 40,
+                    "green": 61,
+                    "red": 140
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 148,
+                    "green": 192,
+                    "red": 255
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 63,
+                    "green": 128,
+                    "red": 222
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 34,
+                    "green": 103,
+                    "red": 194
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000009078",
+          "__typename": "Podcast",
+          "coverArt": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#283048",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/9079",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/9080",
+                "width": 300
+              }
+            ]
+          },
+          "mediaType": "AUDIO",
+          "name": "Sample text 9081",
+          "publisher": {
+            "name": "Sample text 9082"
+          },
+          "topics": [
+            {
+              "__typename": "PodcastTopic",
+              "title": "Sample text 3717",
+              "uri": "sample00000000000000000000000000000000009083"
+            }
+          ],
+          "uri": "sample00000000000000000000000009084",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 217,
+                  "green": 187,
+                  "red": 176
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 72,
+                    "green": 48,
+                    "red": 40
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 109,
+                    "green": 82,
+                    "red": 73
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 236,
+                    "green": 205,
+                    "red": 194
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 72,
+                    "green": 48,
+                    "red": 40
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 109,
+                    "green": 82,
+                    "red": 73
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 236,
+                    "green": 205,
+                    "red": 194
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 72,
+                    "green": 48,
+                    "red": 40
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 109,
+                    "green": 82,
+                    "red": 73
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "topResultsV2": [
+        {
+          "id": "sample0000000000009023",
+          "__typename": "Genre",
+          "image": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#104848",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 274,
+                "url": "https://media.example.com/9024.jpeg",
+                "width": 274
+              }
+            ]
+          },
+          "name": "Sample text 9025",
+          "uri": "sample000000000000000000000000009026"
+        },
+        {
+          "id": "sample0000000000009033",
+          "__typename": "Playlist",
+          "attributes": [],
+          "description": "Sample text 9034",
+          "format": "",
+          "images": [
+            {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#085038",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": null,
+                  "url": "https://example.com/9035",
+                  "width": null
+                }
+              ]
+            }
+          ],
+          "name": "Sample text 9036",
+          "ownerV2": {
+            "__typename": "UserResponseWrapper",
+            "data": {
+              "__typename": "User",
+              "avatar": {
+                "sources": [
+                  {
+                    "height": 64,
+                    "url": "https://media.example.com/9037",
+                    "width": 64
+                  },
+                  {
+                    "height": 300,
+                    "url": "https://media.example.com/9038",
+                    "width": 300
+                  }
+                ]
+              },
+              "name": "Sample text 8951",
+              "uri": "sample00000000000009039",
+              "username": "sample9040"
+            }
+          },
+          "uri": "sample000000000000000000000000000009041",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 171,
+                  "green": 200,
+                  "red": 136
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 56,
+                    "green": 80,
+                    "red": 8
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 16,
+                    "green": 34,
+                    "red": 0
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 189,
+                    "green": 218,
+                    "red": 157
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 38,
+                    "green": 60,
+                    "red": 0
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 71,
+                    "green": 95,
+                    "red": 43
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 189,
+                    "green": 218,
+                    "red": 157
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 56,
+                    "green": 80,
+                    "red": 8
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 16,
+                    "green": 34,
+                    "red": 0
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "sample0000000000009042",
+          "__typename": "Playlist",
+          "attributes": [
+            {
+              "key": "Sample text 7960",
+              "value": "Sample text 9043"
+            },
+            {
+              "key": "Sample text 9044",
+              "value": "Sample text 9045"
+            },
+            {
+              "key": "Sample text 9046",
+              "value": "false"
+            }
+          ],
+          "description": "Sample text 9047",
+          "format": "editorial",
+          "images": [
+            {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#583030",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": null,
+                  "url": "https://media.example.com/9048",
+                  "width": null
+                }
+              ]
+            }
+          ],
+          "name": "Sample text 9049",
+          "ownerV2": {
+            "__typename": "UserResponseWrapper",
+            "data": {
+              "__typename": "User",
+              "avatar": {
+                "sources": [
+                  {
+                    "height": 64,
+                    "url": "https://media.example.com/9050",
+                    "width": 64
+                  },
+                  {
+                    "height": 300,
+                    "url": "https://media.example.com/9051",
+                    "width": 300
+                  }
+                ]
+              },
+              "name": "Sample text 1625",
+              "uri": "sample00000000009052",
+              "username": "sample9053"
+            }
+          },
+          "uri": "sample000000000000000000000000000009054",
+          "visualIdentity": {
+            "squareCoverImage": {
+              "__typename": "VisualIdentityImage",
+              "extractedColorSet": {
+                "encoreBaseSetTextColor": {
+                  "alpha": 255,
+                  "blue": 173,
+                  "green": 175,
+                  "red": 224
+                },
+                "highContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 48,
+                    "green": 48,
+                    "red": 88
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 79,
+                    "green": 79,
+                    "red": 122
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 192,
+                    "green": 193,
+                    "red": 244
+                  }
+                },
+                "higherContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 41,
+                    "green": 41,
+                    "red": 80
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 74,
+                    "green": 74,
+                    "red": 117
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 96,
+                    "green": 215,
+                    "red": 30
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 192,
+                    "green": 193,
+                    "red": 244
+                  }
+                },
+                "minContrast": {
+                  "backgroundBase": {
+                    "alpha": 255,
+                    "blue": 48,
+                    "green": 48,
+                    "red": 88
+                  },
+                  "backgroundTintedBase": {
+                    "alpha": 255,
+                    "blue": 79,
+                    "green": 79,
+                    "red": 122
+                  },
+                  "textBase": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textBrightAccent": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  },
+                  "textSubdued": {
+                    "alpha": 255,
+                    "blue": 255,
+                    "green": 255,
+                    "red": 255
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "tracksV2": [
+        {
+          "__typename": "Track",
+          "albumOfTrack": {
+            "coverArt": {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#283038",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": 300,
+                  "url": "https://media.example.com/9085",
+                  "width": 300
+                },
+                {
+                  "height": 64,
+                  "url": "https://media.example.com/9086",
+                  "width": 64
+                }
+              ]
+            },
+            "id": "sample0000000000009087",
+            "name": "Sample text 9088",
+            "uri": "sample000000000000000000000000009089",
+            "visualIdentity": {
+              "squareCoverImage": {
+                "__typename": "VisualIdentityImage",
+                "extractedColorSet": {
+                  "encoreBaseSetTextColor": {
+                    "alpha": 255,
+                    "blue": 198,
+                    "green": 188,
+                    "red": 178
+                  },
+                  "highContrast": {
+                    "backgroundBase": {
+                      "alpha": 255,
+                      "blue": 56,
+                      "green": 48,
+                      "red": 40
+                    },
+                    "backgroundTintedBase": {
+                      "alpha": 255,
+                      "blue": 92,
+                      "green": 83,
+                      "red": 74
+                    },
+                    "textBase": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textBrightAccent": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textSubdued": {
+                      "alpha": 255,
+                      "blue": 217,
+                      "green": 207,
+                      "red": 196
+                    }
+                  },
+                  "higherContrast": {
+                    "backgroundBase": {
+                      "alpha": 255,
+                      "blue": 56,
+                      "green": 48,
+                      "red": 40
+                    },
+                    "backgroundTintedBase": {
+                      "alpha": 255,
+                      "blue": 92,
+                      "green": 83,
+                      "red": 74
+                    },
+                    "textBase": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textBrightAccent": {
+                      "alpha": 255,
+                      "blue": 96,
+                      "green": 215,
+                      "red": 30
+                    },
+                    "textSubdued": {
+                      "alpha": 255,
+                      "blue": 217,
+                      "green": 207,
+                      "red": 196
+                    }
+                  },
+                  "minContrast": {
+                    "backgroundBase": {
+                      "alpha": 255,
+                      "blue": 56,
+                      "green": 48,
+                      "red": 40
+                    },
+                    "backgroundTintedBase": {
+                      "alpha": 255,
+                      "blue": 92,
+                      "green": 83,
+                      "red": 74
+                    },
+                    "textBase": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textBrightAccent": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textSubdued": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "artists": [
+            {
+              "profile": {
+                "name": "Sample text 9090"
+              },
+              "uri": "sample0000000000000000000000000009091"
+            }
+          ],
+          "associationsV3": {
+            "audioAssociations": {
+              "totalCount": 0
+            },
+            "videoAssociations": {
+              "totalCount": 0
+            }
+          },
+          "contentRating": {
+            "label": "NONE"
+          },
+          "duration": {
+            "totalMilliseconds": 144803
+          },
+          "id": "sample0000000000009092",
+          "trackMediaType": "AUDIO",
+          "name": "Sample text 9088",
+          "playability": {
+            "playable": true,
+            "reason": "Sample text 8934"
+          },
+          "uri": "sample000000000000000000000000009093",
+          "visualIdentity": {
+            "sixteenByNineCoverImage": null
+          }
+        },
+        {
+          "__typename": "Track",
+          "albumOfTrack": {
+            "coverArt": {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#7A757F",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": 300,
+                  "url": "https://media.example.com/9094",
+                  "width": 300
+                },
+                {
+                  "height": 64,
+                  "url": "https://media.example.com/9095",
+                  "width": 64
+                }
+              ]
+            },
+            "id": "sample0000000000009096",
+            "name": "Sample text 9088",
+            "uri": "sample000000000000000000000000009097",
+            "visualIdentity": {
+              "squareCoverImage": {
+                "__typename": "VisualIdentityImage",
+                "extractedColorSet": {
+                  "encoreBaseSetTextColor": {
+                    "alpha": 255,
+                    "blue": 200,
+                    "green": 184,
+                    "red": 192
+                  },
+                  "highContrast": {
+                    "backgroundBase": {
+                      "alpha": 255,
+                      "blue": 94,
+                      "green": 81,
+                      "red": 88
+                    },
+                    "backgroundTintedBase": {
+                      "alpha": 255,
+                      "blue": 61,
+                      "green": 48,
+                      "red": 55
+                    },
+                    "textBase": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textBrightAccent": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textSubdued": {
+                      "alpha": 255,
+                      "blue": 219,
+                      "green": 202,
+                      "red": 210
+                    }
+                  },
+                  "higherContrast": {
+                    "backgroundBase": {
+                      "alpha": 255,
+                      "blue": 64,
+                      "green": 51,
+                      "red": 57
+                    },
+                    "backgroundTintedBase": {
+                      "alpha": 255,
+                      "blue": 97,
+                      "green": 83,
+                      "red": 90
+                    },
+                    "textBase": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textBrightAccent": {
+                      "alpha": 255,
+                      "blue": 96,
+                      "green": 215,
+                      "red": 30
+                    },
+                    "textSubdued": {
+                      "alpha": 255,
+                      "blue": 219,
+                      "green": 202,
+                      "red": 210
+                    }
+                  },
+                  "minContrast": {
+                    "backgroundBase": {
+                      "alpha": 255,
+                      "blue": 165,
+                      "green": 150,
+                      "red": 158
+                    },
+                    "backgroundTintedBase": {
+                      "alpha": 255,
+                      "blue": 141,
+                      "green": 126,
+                      "red": 133
+                    },
+                    "textBase": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textBrightAccent": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textSubdued": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "artists": [
+            {
+              "profile": {
+                "name": "Sample text 9098"
+              },
+              "uri": "sample0000000000000000000000000009099"
+            }
+          ],
+          "associationsV3": {
+            "audioAssociations": {
+              "totalCount": 0
+            },
+            "videoAssociations": {
+              "totalCount": 0
+            }
+          },
+          "contentRating": {
+            "label": "NONE"
+          },
+          "duration": {
+            "totalMilliseconds": 76303
+          },
+          "id": "sample0000000000009100",
+          "trackMediaType": "AUDIO",
+          "name": "Sample text 9088",
+          "playability": {
+            "playable": true,
+            "reason": "Sample text 8934"
+          },
+          "uri": "sample000000000000000000000000009101",
+          "visualIdentity": {
+            "sixteenByNineCoverImage": null
+          }
+        },
+        {
+          "__typename": "Track",
+          "albumOfTrack": {
+            "coverArt": {
+              "extractedColors": {
+                "colorDark": {
+                  "hex": "#485870",
+                  "isFallback": false
+                }
+              },
+              "sources": [
+                {
+                  "height": 300,
+                  "url": "https://media.example.com/9102",
+                  "width": 300
+                },
+                {
+                  "height": 64,
+                  "url": "https://media.example.com/9103",
+                  "width": 64
+                }
+              ]
+            },
+            "id": "sample0000000000009104",
+            "name": "Sample text 9105",
+            "uri": "sample000000000000000000000000009106",
+            "visualIdentity": {
+              "squareCoverImage": {
+                "__typename": "VisualIdentityImage",
+                "extractedColorSet": {
+                  "encoreBaseSetTextColor": {
+                    "alpha": 255,
+                    "blue": 216,
+                    "green": 188,
+                    "red": 170
+                  },
+                  "highContrast": {
+                    "backgroundBase": {
+                      "alpha": 255,
+                      "blue": 108,
+                      "green": 84,
+                      "red": 68
+                    },
+                    "backgroundTintedBase": {
+                      "alpha": 255,
+                      "blue": 73,
+                      "green": 51,
+                      "red": 37
+                    },
+                    "textBase": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textBrightAccent": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textSubdued": {
+                      "alpha": 255,
+                      "blue": 235,
+                      "green": 207,
+                      "red": 188
+                    }
+                  },
+                  "higherContrast": {
+                    "backgroundBase": {
+                      "alpha": 255,
+                      "blue": 76,
+                      "green": 54,
+                      "red": 39
+                    },
+                    "backgroundTintedBase": {
+                      "alpha": 255,
+                      "blue": 111,
+                      "green": 87,
+                      "red": 71
+                    },
+                    "textBase": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textBrightAccent": {
+                      "alpha": 255,
+                      "blue": 96,
+                      "green": 215,
+                      "red": 30
+                    },
+                    "textSubdued": {
+                      "alpha": 255,
+                      "blue": 235,
+                      "green": 207,
+                      "red": 188
+                    }
+                  },
+                  "minContrast": {
+                    "backgroundBase": {
+                      "alpha": 255,
+                      "blue": 112,
+                      "green": 88,
+                      "red": 72
+                    },
+                    "backgroundTintedBase": {
+                      "alpha": 255,
+                      "blue": 78,
+                      "green": 56,
+                      "red": 41
+                    },
+                    "textBase": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textBrightAccent": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    },
+                    "textSubdued": {
+                      "alpha": 255,
+                      "blue": 255,
+                      "green": 255,
+                      "red": 255
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "artists": [
+            {
+              "profile": {
+                "name": "Sample text 9107"
+              },
+              "uri": "sample0000000000000000000000000009108"
+            }
+          ],
+          "associationsV3": {
+            "audioAssociations": {
+              "totalCount": 0
+            },
+            "videoAssociations": {
+              "totalCount": 0
+            }
+          },
+          "contentRating": {
+            "label": "NONE"
+          },
+          "duration": {
+            "totalMilliseconds": 231723
+          },
+          "id": "sample0000000000009109",
+          "trackMediaType": "AUDIO",
+          "name": "Sample text 9110",
+          "playability": {
+            "playable": true,
+            "reason": "Sample text 8934"
+          },
+          "uri": "sample000000000000000000000000009111",
+          "visualIdentity": {
+            "sixteenByNineCoverImage": null
+          }
+        }
+      ],
+      "users": [
+        {
+          "__typename": "User",
+          "avatar": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#C84030",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/9037",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/9038",
+                "width": 300
+              }
+            ]
+          },
+          "id": "sample9040",
+          "displayName": "Sample text 8951",
+          "uri": "sample00000000000009039",
+          "username": "sample9040"
+        },
+        {
+          "__typename": "User",
+          "avatar": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#457D9D",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/9112.jpg",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/9113.jpg",
+                "width": 300
+              }
+            ]
+          },
+          "id": "sample0009114",
+          "displayName": "Sample text 9115",
+          "uri": "sample00000000000000009116",
+          "username": "sample0009114"
+        },
+        {
+          "__typename": "User",
+          "avatar": {
+            "extractedColors": {
+              "colorDark": {
+                "hex": "#004858",
+                "isFallback": false
+              }
+            },
+            "sources": [
+              {
+                "height": 64,
+                "url": "https://media.example.com/9117.jpg",
+                "width": 64
+              },
+              {
+                "height": 300,
+                "url": "https://media.example.com/9118.jpg",
+                "width": 300
+              }
+            ]
+          },
+          "id": "sample0009119",
+          "displayName": "Sample text 9120",
+          "uri": "sample00000000000000009121",
+          "username": "sample0009119"
+        }
+      ]
+    }
+  }
+}

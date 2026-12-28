@@ -1,0 +1,32 @@
+{
+  "operation": "GET pro-api.coingecko.com/api/v3/simple/price",
+  "recorded_at": "2026-11-16T16:32:22.130Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "vs_currencies": "usd",
+      "ids": "bitcoin,ethereum",
+      "include_24hr_change": true
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coingecko.com/api/v3/simple/price?vs_currencies=usd&ids=bitcoin%2Cethereum&include_24hr_change=true"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "bitcoin": {
+        "usd": 64716,
+        "usd_24h_change": 0.04563463646560721
+      },
+      "ethereum": {
+        "usd": 1825.67,
+        "usd_24h_change": 0.38073678997344634
+      }
+    }
+  }
+}

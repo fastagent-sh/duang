@@ -1,0 +1,94 @@
+{
+  "operation": "POST api.jina.ai/v1/chat/completions",
+  "recorded_at": "2026-12-07T06:22:45.511Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "model": "jina-ocr-v1",
+      "stream": false,
+      "max_completion_tokens": 16,
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "image_url",
+              "image_url": {
+                "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg=="
+              }
+            },
+            {
+              "type": "text",
+              "text": "Extract text."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.jina.ai/v1/chat/completions",
+    "body": {
+      "model": "jina-ocr-v1",
+      "stream": false,
+      "max_completion_tokens": 16,
+      "messages": [
+        {
+          "role": "user",
+          "content": [
+            {
+              "type": "image_url",
+              "image_url": {
+                "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg=="
+              }
+            },
+            {
+              "type": "text",
+              "text": "Extract text."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "id": "chatcmpl-bd93bc067e1b8fe9",
+      "object": "chat.completion",
+      "created": 1796624565,
+      "model": "Sample text 2264",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "refusal": null,
+            "annotations": null,
+            "audio": null,
+            "function_call": null
+          },
+          "logprobs": null,
+          "finish_reason": "Sample text 2234"
+        }
+      ],
+      "service_tier": null,
+      "system_fingerprint": null,
+      "usage": {
+        "prompt_tokens": 282,
+        "total_tokens": 283,
+        "completion_tokens": 1,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "image_tokens": 273,
+          "text_tokens": 9
+        }
+      }
+    }
+  }
+}

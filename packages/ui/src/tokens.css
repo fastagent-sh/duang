@@ -1,0 +1,91 @@
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
+  /* The brand and the tones, which the components ask for by what they mean. */
+  --color-brand: var(--brand);
+  --color-brand-subtle: var(--brand-subtle);
+  --color-brand-text: var(--brand-text);
+  --color-success: var(--success);
+  --color-success-subtle: var(--success-subtle);
+  --color-success-text: var(--success-text);
+  --color-warning: var(--warning);
+  --color-warning-subtle: var(--warning-subtle);
+  --color-warning-text: var(--warning-text);
+  --color-destructive-subtle: var(--destructive-subtle);
+  --color-destructive-text: var(--destructive-text);
+  --color-info: var(--info);
+  --color-info-subtle: var(--info-subtle);
+  --color-info-text: var(--info-text);
+}
+
+/*
+ * The ground and the letter of an entity's mark, which is an Avatar. The hue comes from the mark
+ * itself, from a few that no tone uses. It is in the layer of the utilities, which is where the
+ * Avatar's own grey ground is, and wins over it by being more specific.
+ */
+@layer utilities {
+  [data-mark] [data-slot="avatar-fallback"] {
+    background: oklch(0.95 0.035 var(--mark-hue));
+    color: oklch(0.42 0.1 var(--mark-hue));
+    box-shadow: inset 0 0 0 1px oklch(0.42 0.1 var(--mark-hue) / 12%);
+  }
+  .dark [data-mark] [data-slot="avatar-fallback"] {
+    background: oklch(0.32 0.05 var(--mark-hue));
+    color: oklch(0.86 0.09 var(--mark-hue));
+    box-shadow: inset 0 0 0 1px oklch(0.86 0.09 var(--mark-hue) / 15%);
+  }
+}
+
+/*
+ * Where the keyboard is: a line of 1px, 2px apart from the thing, and nothing for a mouse. No
+ * glow, so that a click on a field does not light it. A field shows it by its border instead.
+ */
+@utility focus-line {
+  &:focus-visible {
+    outline: 1px solid var(--ring);
+    outline-offset: 2px;
+  }
+}

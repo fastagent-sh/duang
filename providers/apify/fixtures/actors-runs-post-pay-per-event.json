@@ -1,0 +1,142 @@
+{
+  "operation": "POST api.apify.com/v2/actors/{actorId}/runs",
+  "recorded_at": "2026-11-17T04:59:17.000Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "actorId": "apify~instagram-profile-scraper"
+    },
+    "query": {
+      "waitForFinish": 60,
+      "maxTotalChargeUsd": 0.05
+    },
+    "body": {
+      "usernames": ["instagram"]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.apify.com/v2/actors/apify~instagram-profile-scraper/runs?waitForFinish=60&maxTotalChargeUsd=0.05",
+    "body": {
+      "usernames": ["instagram"]
+    }
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "id": "sample00000000050",
+        "actId": "sample00000000051",
+        "userId": "sample00000000029",
+        "startedAt": "2026-11-17T04:57:38.448Z",
+        "finishedAt": "2026-11-17T04:58:37.444Z",
+        "status": "SUCCEEDED",
+        "statusMessage": "Sample text 52",
+        "isStatusMessageTerminal": null,
+        "meta": {
+          "origin": "API",
+          "userAgent": "Sample text 42"
+        },
+        "stats": {
+          "inputBodyLen": 55,
+          "migrationCount": 0,
+          "rebootCount": 0,
+          "restartCount": 0,
+          "durationMillis": 58844,
+          "resurrectCount": 0,
+          "runTimeSecs": 58.844,
+          "metamorph": 0,
+          "computeUnits": 0.0020431944444444443,
+          "memAvgBytes": 61161146.6091046,
+          "memMaxBytes": 69345280,
+          "memCurrentBytes": 0,
+          "cpuAvgUsage": 1.933126915713429,
+          "cpuMaxUsage": 71.39055837563451,
+          "cpuCurrentUsage": 0,
+          "netRxBytes": 493106,
+          "netTxBytes": 114295
+        },
+        "options": {
+          "build": "Sample text 10",
+          "timeoutSecs": 30000,
+          "memoryMbytes": 128,
+          "maxTotalChargeUsd": 0.05,
+          "maxItems": null,
+          "isMaxTotalChargeUsdSetByUser": true,
+          "diskMbytes": 2048
+        },
+        "buildId": "sample00000000053",
+        "exitCode": 0,
+        "defaultKeyValueStoreId": "sample00000000054",
+        "defaultDatasetId": "sample00000000055",
+        "defaultRequestQueueId": "sample00000000056",
+        "storageIds": {
+          "keyValueStores": {
+            "default": "Sample text 57"
+          },
+          "datasets": {
+            "default": "Sample text 58"
+          },
+          "requestQueues": {
+            "default": "Sample text 59"
+          }
+        },
+        "pricingInfo": {
+          "minimalMaxTotalChargeUsd": 0.0026,
+          "pricingModel": "Sample text 60",
+          "isPriceChangeNotificationSuppressed": true,
+          "createdAt": "2026-02-17T17:10:00.438Z",
+          "startedAt": "2026-02-17T17:10:00.438Z",
+          "apifyMarginPercentage": 0.2,
+          "pricingPerEvent": {
+            "actorChargeEvents": {
+              "profile": {
+                "eventTitle": "Sample text 61",
+                "eventDescription": "Sample text 62",
+                "isOneTimeEvent": false,
+                "isPrimaryEvent": true,
+                "eventPriceUsd": 0.0026
+              },
+              "about-account": {
+                "eventTitle": "Sample text 63",
+                "eventDescription": "Sample text 64",
+                "isOneTimeEvent": false,
+                "eventPriceUsd": 0.007
+              }
+            }
+          }
+        },
+        "chargedEventCounts": {
+          "profile": 0,
+          "about-account": 0
+        },
+        "platformUsageBillingModel": "Sample text 65",
+        "accountedChargedEventCounts": {
+          "profile": 0,
+          "about-account": 0
+        },
+        "standby": null,
+        "generalAccess": "Sample text 37",
+        "buildNumber": "Sample text 66",
+        "containerUrl": "https://example.com/67",
+        "usageTotalUsd": 0,
+        "eventUsage": {
+          "profile": {
+            "eventTitle": "Sample text 61",
+            "eventTotalUsd": 0
+          },
+          "about-account": {
+            "eventTitle": "Sample text 63",
+            "eventTotalUsd": 0
+          }
+        },
+        "output": {
+          "dataset": "https://example.com/68"
+        }
+      }
+    }
+  }
+}

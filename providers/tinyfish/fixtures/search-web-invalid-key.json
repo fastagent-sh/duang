@@ -1,0 +1,26 @@
+{
+  "operation": "GET api.search.tinyfish.ai/",
+  "recorded_at": "2026-11-20T04:00:47.578Z",
+  "input": {
+    "query": {
+      "query": "solid state batteries 2026"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.search.tinyfish.ai/?query=solid+state+batteries+2026"
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": {
+        "code": "INVALID_API_KEY",
+        "message": "Invalid or expired API key"
+      },
+      "request_id": "9406335c-8e1a-4eb5-9179-fccd9005a020"
+    }
+  }
+}

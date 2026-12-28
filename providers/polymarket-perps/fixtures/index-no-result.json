@@ -1,0 +1,26 @@
+{
+  "operation": "GET api.perpetuals.polymarket.com/v1/info/index",
+  "recorded_at": "2026-11-12T06:18:54.286Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "asset": "NOSUCHASSET"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.perpetuals.polymarket.com/v1/info/index?asset=NOSUCHASSET"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "status": "err",
+      "error": "asset not found",
+      "arts": 1794464333921,
+      "ts": 1794464333921
+    }
+  }
+}

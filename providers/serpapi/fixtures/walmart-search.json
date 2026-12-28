@@ -1,0 +1,175 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=walmart",
+  "recorded_at": "2026-12-08T05:16:58.493Z",
+  "cut_from": {
+    "organic_results": 52
+  },
+  "input": {
+    "query": {
+      "query": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=walmart&query=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b1789d52f42f2bdca110630",
+        "status": "Success"
+      },
+      "search_parameters": {
+        "engine": "Sample text 12659",
+        "device": "Sample text 1050",
+        "walmart_domain": "Sample text 12660",
+        "query": "Sample text 1568"
+      },
+      "search_information": {
+        "location": {
+          "postal_code": "98226",
+          "province_code": "WA",
+          "city": "Sample text 12661",
+          "store_id": "2450"
+        },
+        "time_taken": 0.86,
+        "total_results": 20971,
+        "query_displayed": "Sample text 1568",
+        "organic_results_state": "Results for exact spelling"
+      },
+      "serpapi_pagination": {
+        "current": 1,
+        "next_link": "https://example.com/12662",
+        "next": "https://example.com/12662",
+        "other_pages": {
+          "2": "https://example.com/12662",
+          "3": "https://example.com/12663",
+          "4": "https://example.com/12664",
+          "5": "https://example.com/12665",
+          "6": "https://example.com/12666",
+          "7": "https://example.com/12667",
+          "8": "https://example.com/12668",
+          "9": "https://example.com/12669",
+          "10": "https://example.com/12670",
+          "11": "https://example.com/12671",
+          "12": "https://example.com/12672",
+          "13": "https://example.com/12673"
+        }
+      },
+      "pagination": {
+        "current": 1,
+        "next": "https://www.walmart.com/search",
+        "other_pages": {
+          "2": "https://www.walmart.com/search",
+          "3": "https://www.walmart.com/search",
+          "4": "https://www.walmart.com/search",
+          "5": "https://www.walmart.com/search",
+          "6": "https://www.walmart.com/search",
+          "7": "https://www.walmart.com/search",
+          "8": "https://www.walmart.com/search",
+          "9": "https://www.walmart.com/search",
+          "10": "https://www.walmart.com/search",
+          "11": "https://www.walmart.com/search",
+          "12": "https://www.walmart.com/search",
+          "13": "https://www.walmart.com/search"
+        }
+      },
+      "organic_results": [
+        {
+          "us_item_id": "2620309618",
+          "product_id": "5R90D6CHHQY8",
+          "title": "Sample text 12674",
+          "thumbnail": "https://media.example.com/12675.png",
+          "rating": 4.7,
+          "reviews": 9126,
+          "seller_id": "F55CDC31AB754BB68FE0B39041159D63",
+          "seller_name": "Sample text 12676",
+          "two_day_shipping": false,
+          "free_shipping": false,
+          "free_shipping_with_walmart_plus": false,
+          "out_of_stock": false,
+          "sponsored": true,
+          "multiple_options_available": false,
+          "muliple_options_available": false,
+          "primary_offer": {
+            "offer_id": "32BEE3606B21400CB4E298B08E4B2E80",
+            "offer_price": 12.97,
+            "currency": "USD"
+          },
+          "price_per_unit": {
+            "unit": "each",
+            "amount": "Sample text 12677",
+            "currency": "USD"
+          },
+          "product_type": "Ground Coffee",
+          "product_page_url": "https://www.walmart.com/sample12678/sample000000000000000000000000000000000000000000000000000000000000000000000000000000000012679/9000012680",
+          "serpapi_product_page_url": "https://example.com/12681"
+        },
+        {
+          "us_item_id": "17559069946",
+          "product_id": "6YUOG5BWJ67N",
+          "title": "Sample text 12682",
+          "thumbnail": "https://media.example.com/12683.jpeg",
+          "rating": 4.8,
+          "reviews": 990,
+          "seller_id": "F55CDC31AB754BB68FE0B39041159D63",
+          "seller_name": "Sample text 12676",
+          "two_day_shipping": false,
+          "free_shipping": false,
+          "free_shipping_with_walmart_plus": false,
+          "out_of_stock": false,
+          "sponsored": true,
+          "multiple_options_available": false,
+          "muliple_options_available": false,
+          "primary_offer": {
+            "offer_id": "770C08616A313B7FA12C6F7F0995B6BE",
+            "offer_price": 20.24,
+            "currency": "USD"
+          },
+          "price_per_unit": {
+            "unit": "each",
+            "amount": "Sample text 12684",
+            "currency": "USD"
+          },
+          "product_type": "Ground Coffee",
+          "product_page_url": "https://www.walmart.com/sample12678/sample0000000000000000000000000000000000000000000000012685/90000012686",
+          "serpapi_product_page_url": "https://example.com/12687"
+        },
+        {
+          "us_item_id": "18932572675",
+          "product_id": "4WBHQ94KTCBN",
+          "title": "Sample text 12688",
+          "thumbnail": "https://media.example.com/12689.png",
+          "rating": 4.7,
+          "reviews": 665,
+          "seller_id": "F55CDC31AB754BB68FE0B39041159D63",
+          "seller_name": "Sample text 12676",
+          "two_day_shipping": false,
+          "free_shipping": false,
+          "free_shipping_with_walmart_plus": false,
+          "out_of_stock": false,
+          "sponsored": true,
+          "multiple_options_available": false,
+          "muliple_options_available": false,
+          "primary_offer": {
+            "offer_id": "05E2BB54788434BE8DC7E6B46A265D8D",
+            "offer_price": 7.73,
+            "currency": "USD"
+          },
+          "price_per_unit": {
+            "unit": "each",
+            "amount": "Sample text 12690",
+            "currency": "USD"
+          },
+          "product_type": "Ground Coffee",
+          "product_page_url": "https://www.walmart.com/sample12678/sample000000000000000000000000000000000000000000000000000000000000000000000000012691/90000012692",
+          "serpapi_product_page_url": "https://example.com/12693"
+        }
+      ]
+    }
+  }
+}

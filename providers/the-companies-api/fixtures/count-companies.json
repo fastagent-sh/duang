@@ -1,0 +1,22 @@
+{
+  "operation": "GET api.thecompaniesapi.com/v2/companies/count",
+  "recorded_at": "2026-11-20T06:06:52.610Z",
+  "input": {
+    "query": {
+      "search": "stripe"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.thecompaniesapi.com/v2/companies/count?search=stripe"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "count": 436
+    }
+  }
+}

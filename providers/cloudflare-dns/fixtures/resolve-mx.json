@@ -1,0 +1,57 @@
+{
+  "operation": "GET cloudflare-dns.com/dns-query",
+  "recorded_at": "2026-11-11T10:20:33.414Z",
+  "cut_from": {
+    "Answer": 5
+  },
+  "input": {
+    "query": {
+      "name": "gmail.com",
+      "type": "MX"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://cloudflare-dns.com/dns-query?name=gmail.com&type=MX"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/dns-json"
+    },
+    "body": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": false,
+      "CD": false,
+      "Question": [
+        {
+          "name": "gmail.com",
+          "type": 15
+        }
+      ],
+      "Answer": [
+        {
+          "name": "gmail.com",
+          "type": 15,
+          "TTL": 712,
+          "data": "10 alt1.gmail-smtp-in.l.google.com."
+        },
+        {
+          "name": "gmail.com",
+          "type": 15,
+          "TTL": 712,
+          "data": "5 gmail-smtp-in.l.google.com."
+        },
+        {
+          "name": "gmail.com",
+          "type": 15,
+          "TTL": 712,
+          "data": "40 alt4.gmail-smtp-in.l.google.com."
+        }
+      ]
+    }
+  }
+}

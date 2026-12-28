@@ -1,0 +1,86 @@
+{
+  "operation": "GET api.justoneapi.com/api/imdb/title-details-query/v1",
+  "recorded_at": "2026-11-17T03:04:25.255Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "id": "sample004077"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/imdb/title-details-query/v1?id=sample004077"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "title": {
+          "__typename": "Title",
+          "id": "sample004077",
+          "titleText": null,
+          "originalTitleText": null,
+          "releaseYear": null,
+          "releaseDate": null,
+          "titleType": null,
+          "primaryImage": null,
+          "runtime": null,
+          "akas": {
+            "__typename": "AkaConnection",
+            "edges": [],
+            "pageInfo": {
+              "__typename": "PageInfo",
+              "hasNextPage": false,
+              "hasPreviousPage": false,
+              "startCursor": null,
+              "endCursor": null
+            },
+            "total": 0
+          },
+          "alternateVersions": {
+            "__typename": "AlternateVersionConnection",
+            "edges": [],
+            "total": 0,
+            "pageInfo": {
+              "__typename": "PageInfo",
+              "hasNextPage": false,
+              "hasPreviousPage": false,
+              "startCursor": null,
+              "endCursor": null
+            }
+          },
+          "countriesOfOrigin": null,
+          "filmingLocations": {
+            "__typename": "FilmingLocationConnection",
+            "pageInfo": {
+              "__typename": "PageInfo",
+              "hasNextPage": false,
+              "hasPreviousPage": false,
+              "startCursor": null,
+              "endCursor": null
+            },
+            "total": 0,
+            "edges": []
+          },
+          "officialLinks": {
+            "edges": []
+          },
+          "spokenLanguages": null
+        }
+      },
+      "message": null,
+      "recordTime": "2026-11-17T11:04:25.325053863",
+      "requestId": "sample00000000000000000000004078",
+      "requestParams": {
+        "query": {
+          "id": "sample004077"
+        },
+        "body": null
+      }
+    }
+  }
+}

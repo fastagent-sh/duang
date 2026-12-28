@@ -1,0 +1,185 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=google_maps&type=search",
+  "recorded_at": "2026-11-09T01:15:52.475Z",
+  "cut_from": {
+    "local_results": 20
+  },
+  "input": {
+    "query": {
+      "q": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=google_maps&type=search&q=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6af11e354a99b7e29d7c6050",
+        "status": "Success",
+        "json_endpoint": "https://example.com/11420",
+        "markdown_endpoint": "https://example.com/11421",
+        "created_at": "Sample text 11422",
+        "processed_at": "Sample text 11422",
+        "google_maps_url": "https://www.google.com/maps/search/sample1570//sample0000000000000011375",
+        "raw_html_file": "https://example.com/11423",
+        "prettify_html_file": "https://example.com/11424",
+        "total_time_taken": 0.79
+      },
+      "search_parameters": {
+        "engine": "Sample text 11268",
+        "type": "search",
+        "q": "Sample text 1568",
+        "google_domain": "Sample text 1430",
+        "hl": "Sample text 4177"
+      },
+      "search_information": {
+        "local_results_state": "Results for exact spelling",
+        "query_displayed": "Sample text 1568"
+      },
+      "local_results": [
+        {
+          "position": 1,
+          "title": "Sample text 10761",
+          "place_id": "ChIJbWnt7-A53YgRNj4v3rHzv80",
+          "data_id": "0x88dd39e0efed696d:0xcdbff3b1de2f3e36",
+          "data_cid": "14825836443589361206",
+          "reviews_link": "https://example.com/11269",
+          "photos_link": "https://example.com/11270",
+          "gps_coordinates": {
+            "latitude": 28.0442352,
+            "longitude": -81.9595726
+          },
+          "place_id_search": "https://example.com/11271",
+          "provider_id": "/g/11y5mt8l12",
+          "rating": 4.8,
+          "reviews": 173,
+          "type": "Coffee shop",
+          "types": ["Coffee shop", "Bubble tea store"],
+          "address": "Sample text 10762",
+          "country": "United States",
+          "open_state": "Sample text 11425",
+          "hours": "Sample text 11425",
+          "operating_hours": {
+            "sunday": "Sample text 11426",
+            "monday": "Sample text 11427",
+            "tuesday": "Sample text 11427",
+            "wednesday": "Sample text 11428",
+            "thursday": "Sample text 11427",
+            "friday": "Sample text 11427",
+            "saturday": "Sample text 11426"
+          },
+          "phone": "Sample text 11279",
+          "extensions": [
+            {
+              "accessibility": [
+                "Sample text 11276",
+                "Sample text 11277",
+                "Sample text 11278"
+              ]
+            }
+          ],
+          "order_online": "https://www.google.com/sample011274/900011275",
+          "thumbnail": "https://media.example.com/11429",
+          "serpapi_thumbnail": "https://example.com/11430"
+        },
+        {
+          "position": 2,
+          "title": "Sample text 11431",
+          "place_id": "ChIJa-ewtDg53YgRTiGXQoKMd7A",
+          "data_id": "0x88dd3938b4b0e76b:0xb0778c824297214e",
+          "data_cid": "12715786563994722638",
+          "reviews_link": "https://example.com/11432",
+          "photos_link": "https://example.com/11433",
+          "gps_coordinates": {
+            "latitude": 28.060699399999997,
+            "longitude": -81.9548751
+          },
+          "place_id_search": "https://example.com/11434",
+          "provider_id": "/g/11nb4pchrd",
+          "rating": 4.7,
+          "reviews": 43,
+          "type": "Coffee shop",
+          "types": ["Coffee shop"],
+          "address": "Sample text 11435",
+          "country": "United States",
+          "open_state": "Sample text 11395",
+          "hours": "Sample text 11395",
+          "operating_hours": {
+            "sunday": "Sample text 11436",
+            "monday": "Sample text 11436",
+            "tuesday": "Sample text 11436",
+            "wednesday": "Sample text 11437",
+            "thursday": "Sample text 11436",
+            "friday": "Sample text 11436",
+            "saturday": "Sample text 11436"
+          },
+          "phone": "Sample text 11438",
+          "website": "https://example.com/11439",
+          "extensions": [
+            {
+              "accessibility": ["Sample text 11276"]
+            }
+          ],
+          "thumbnail": "https://media.example.com/11440",
+          "serpapi_thumbnail": "https://example.com/11441"
+        },
+        {
+          "position": 3,
+          "title": "Sample text 11442",
+          "place_id": "ChIJw6-5fgA53YgRohpL7JdXqqs",
+          "data_id": "0x88dd39007eb9afc3:0xabaa5797ec4b1aa2",
+          "data_cid": "12369795636542511778",
+          "reviews_link": "https://example.com/11443",
+          "photos_link": "https://example.com/11444",
+          "gps_coordinates": {
+            "latitude": 28.0472531,
+            "longitude": -81.96338089999999
+          },
+          "place_id_search": "https://example.com/11445",
+          "provider_id": "/g/11xmdvhyq7",
+          "rating": 4.3,
+          "reviews": 152,
+          "type": "Coffee shop",
+          "types": ["Coffee shop"],
+          "address": "Sample text 11446",
+          "country": "United States",
+          "open_state": "Sample text 11447",
+          "hours": "Sample text 11447",
+          "operating_hours": {
+            "sunday": "Sample text 11448",
+            "monday": "Sample text 11448",
+            "tuesday": "Sample text 11448",
+            "wednesday": "Sample text 11449",
+            "thursday": "Sample text 11448",
+            "friday": "Sample text 11450",
+            "saturday": "Sample text 11450"
+          },
+          "phone": "Sample text 11451",
+          "website": "https://example.com/11452",
+          "extensions": [
+            {
+              "accessibility": [
+                "Sample text 11368",
+                "Sample text 11276",
+                "Sample text 11277",
+                "Sample text 11278"
+              ]
+            }
+          ],
+          "order_online": "https://www.google.com/sample011274/900011275",
+          "thumbnail": "https://media.example.com/11453",
+          "serpapi_thumbnail": "https://example.com/11454"
+        }
+      ],
+      "serpapi_pagination": {
+        "next": "https://example.com/11418"
+      }
+    }
+  }
+}

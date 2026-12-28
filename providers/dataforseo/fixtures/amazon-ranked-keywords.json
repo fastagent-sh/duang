@@ -1,0 +1,231 @@
+{
+  "operation": "POST api.dataforseo.com/v3/dataforseo_labs/amazon/ranked_keywords/live",
+  "recorded_at": "2026-12-03T11:42:30.000Z",
+  "cut_from": {},
+  "input": {
+    "body": [
+      {
+        "asin": "B073JYC4XM",
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 3
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/dataforseo_labs/amazon/ranked_keywords/live",
+    "body": [
+      {
+        "asin": "B073JYC4XM",
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 3
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1109",
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "12031142-3113-0377-0000-319c472336c8",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1110",
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1077",
+            "Sample text 1048",
+            "Sample text 1111",
+            "Sample text 1079"
+          ],
+          "data": {
+            "api": "Sample text 1077",
+            "function": "Sample text 1111",
+            "se_type": "amazon",
+            "asin": "B073JYC4XM",
+            "location_code": 2840,
+            "language_code": "en",
+            "limit": 3
+          },
+          "result": [
+            {
+              "se_type": "amazon",
+              "asin": "B073JYC4XM",
+              "location_code": 2840,
+              "language_code": "en",
+              "total_count": 62,
+              "items_count": 3,
+              "items": [
+                {
+                  "se_type": "amazon",
+                  "keyword_data": {
+                    "se_type": "amazon",
+                    "keyword": "Sample text 1112",
+                    "location_code": 2840,
+                    "language_code": "en",
+                    "keyword_info": {
+                      "se_type": "amazon",
+                      "last_updated_time": "Sample text 1113",
+                      "search_volume": 0
+                    }
+                  },
+                  "ranked_serp_element": {
+                    "se_type": "amazon",
+                    "serp_item": {
+                      "se_type": "amazon",
+                      "type": "amazon_serp",
+                      "rank_group": 3,
+                      "rank_absolute": 3,
+                      "position": "Sample text 1061",
+                      "xpath": "Sample text 1095",
+                      "domain": "www.amazon.com",
+                      "title": "Sample text 1114",
+                      "url": "https://www.amazon.com/sample00000000000000000000000000000204/dp/sample0205/sample0274",
+                      "asin": "B073JYC4XM",
+                      "image_url": "https://media.example.com/1115.jpg",
+                      "price_from": 27.99,
+                      "price_to": null,
+                      "currency": "USD",
+                      "special_offers": null,
+                      "is_best_seller": false,
+                      "is_amazon_choice": false,
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4,
+                        "votes_count": 865000,
+                        "rating_max": 5
+                      },
+                      "delivery_info": null,
+                      "bought_past_month": 200
+                    },
+                    "check_url": "https://www.amazon.com/s?k=sample0000000001116",
+                    "serp_item_types": ["amazon_serp", "amazon_paid"],
+                    "se_results_count": 91,
+                    "last_updated_time": "Sample text 1117",
+                    "previous_updated_time": "Sample text 1118"
+                  }
+                },
+                {
+                  "se_type": "amazon",
+                  "keyword_data": {
+                    "se_type": "amazon",
+                    "keyword": "Sample text 1119",
+                    "location_code": 2840,
+                    "language_code": "en",
+                    "keyword_info": {
+                      "se_type": "amazon",
+                      "last_updated_time": "Sample text 1120",
+                      "search_volume": 0
+                    }
+                  },
+                  "ranked_serp_element": {
+                    "se_type": "amazon",
+                    "serp_item": {
+                      "se_type": "amazon",
+                      "type": "amazon_serp",
+                      "rank_group": 7,
+                      "rank_absolute": 9,
+                      "position": "Sample text 1061",
+                      "xpath": "Sample text 1121",
+                      "domain": "www.amazon.com",
+                      "title": "Sample text 1114",
+                      "url": "https://www.amazon.com/sample00000000000000000000000000000204/dp/sample0205/sample1122",
+                      "asin": "B073JYC4XM",
+                      "image_url": "https://media.example.com/1115.jpg",
+                      "price_from": 27.99,
+                      "price_to": null,
+                      "currency": "USD",
+                      "special_offers": null,
+                      "is_best_seller": false,
+                      "is_amazon_choice": false,
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4,
+                        "votes_count": 865000,
+                        "rating_max": 5
+                      },
+                      "delivery_info": null,
+                      "bought_past_month": 200
+                    },
+                    "check_url": "https://www.amazon.com/s?k=sample0000000000000000000000000000001123",
+                    "serp_item_types": [
+                      "amazon_serp",
+                      "amazon_paid",
+                      "related_searches"
+                    ],
+                    "se_results_count": 725,
+                    "last_updated_time": "Sample text 1124",
+                    "previous_updated_time": "Sample text 1125"
+                  }
+                },
+                {
+                  "se_type": "amazon",
+                  "keyword_data": {
+                    "se_type": "amazon",
+                    "keyword": "Sample text 1126",
+                    "location_code": 2840,
+                    "language_code": "en",
+                    "keyword_info": {
+                      "se_type": "amazon",
+                      "last_updated_time": "Sample text 1127",
+                      "search_volume": 0
+                    }
+                  },
+                  "ranked_serp_element": {
+                    "se_type": "amazon",
+                    "serp_item": {
+                      "se_type": "amazon",
+                      "type": "amazon_serp",
+                      "rank_group": 10,
+                      "rank_absolute": 13,
+                      "position": "Sample text 1061",
+                      "xpath": "Sample text 1128",
+                      "domain": "www.amazon.com",
+                      "title": "Sample text 1114",
+                      "url": "https://www.amazon.com/sample00000000000000000000000000000204/dp/sample0205/sample01129",
+                      "asin": "B073JYC4XM",
+                      "image_url": "https://media.example.com/1115.jpg",
+                      "price_from": 27.99,
+                      "price_to": null,
+                      "currency": "USD",
+                      "special_offers": null,
+                      "is_best_seller": false,
+                      "is_amazon_choice": false,
+                      "rating": {
+                        "rating_type": "Max5",
+                        "value": 4,
+                        "votes_count": 865000,
+                        "rating_max": 5
+                      },
+                      "delivery_info": null,
+                      "bought_past_month": 200
+                    },
+                    "check_url": "https://www.amazon.com/s?k=sample0000000000000000000000000000001130",
+                    "serp_item_types": ["amazon_serp", "amazon_paid"],
+                    "se_results_count": 775,
+                    "last_updated_time": "Sample text 1131",
+                    "previous_updated_time": "Sample text 1132"
+                  }
+                }
+              ]
+            }
+          ],
+          "cost": 0.01236
+        }
+      ],
+      "cost": 0.01236
+    }
+  }
+}

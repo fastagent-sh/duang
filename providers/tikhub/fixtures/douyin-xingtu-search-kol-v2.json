@@ -1,0 +1,849 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/douyin/xingtu/search_kol_v2",
+  "recorded_at": "2026-11-21T04:52:10.129Z",
+  "cut_from": 20,
+  "input": {
+    "query": {
+      "keyword": "科技",
+      "page": "1"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/douyin/xingtu/search_kol_v2?keyword=%E7%A7%91%E6%8A%80&page=1",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000014117",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 20:49:52",
+      "time_stamp": 1795236592,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/14118",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/14119",
+      "router": "Sample text 14120",
+      "params": {
+        "keyword": "Sample text 3989",
+        "page": "1"
+      },
+      "data": {
+        "authors": [
+          {
+            "attribute_datas": {
+              "assign_task_price_list": "Sample text 3855",
+              "author_avatar_frame_icon": "20",
+              "author_ecom_level": "L1",
+              "author_level_game": "Sample text 3856",
+              "author_level_other": "Sample text 3856",
+              "author_status": "1",
+              "author_thin_mid_word_association_index": "{\"Sample text 3857\":3.3124999999999787,\"Sample text 3858\":189.2439999999981,\"Sample text 3859\":4.001999999999972,\"Sample text 3860\":1.7130000000000005,\"Sample text 3861\":0.7305000000000001,\"Sample text 3862\":7.953333333333337,\"Sample text 3863\":1.43,\"Sample text 3864\":0.6060000000000002,\"Sample text 3865\":4.671750000000001,\"Sample text 3866\":0.5700000000000001,\"Sample text 3867\":4.8063538526473835,\"Sample text 3868\":3.3480000000000008,\"Sample text 3869\":0.6030000000000001,\"Sample text 3870\":15.466000000000228,\"Sample text 3871\":2.4405}",
+              "author_type": "3",
+              "avatar_uri": "https://example.com/avatar/86.jpg",
+              "avg_search_after_view_rate_30d": "0.0007",
+              "brand_boost_vv": "0",
+              "burst_text_rate": "0.8333",
+              "city": "Sample text 3872",
+              "content_theme_labels_180d": "[\"Sample text 3873\",\"Sample text 3874\",\"Sample text 3875\",\"Sample text 3876\",\"Sample text 3877\",\"Sample text 3878\",\"Sample text 3879\",\"Sample text 3880\",\"Sample text 3881\",\"Sample text 3882\"]",
+              "core_user_id": "90000000100",
+              "e_commerce_enable": "1",
+              "ecom_avg_order_value_30d_range": "Sample text 3883",
+              "ecom_gmv_30d_range": "Sample text 3884",
+              "ecom_gpm_30d_range": "Sample text 3885",
+              "ecom_video_product_num_30d": "0",
+              "expected_cpa3_level": "4",
+              "expected_natural_play_num": "11401847",
+              "expected_play_num": "14230794",
+              "fans_increment_rate_within_15d": "-0.0009113539545351095",
+              "fans_increment_within_30d": "-63521",
+              "follower": "26136773",
+              "game_type": "",
+              "gender": "2",
+              "grade": "0",
+              "id": "9000000000000000101",
+              "interact_rate_within_30d": "0.0382",
+              "interaction_median_30d": "534270.5",
+              "is_black_horse_author": "false",
+              "is_cocreate_author": "false",
+              "is_cpm_project_author": "0",
+              "is_curated_author": "1",
+              "is_excellenct_author": "0",
+              "is_short_drama": "0",
+              "is_superstar": "False",
+              "last_10_items": "[{\"comment_cnt\":\"3511\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1794549801\",\"item_id\":\"900000000003886\",\"item_publish_time\":\"1794549801\",\"item_title\":\"Sample text 3887\",\"like_cnt\":\"386925\",\"share_cnt\":\"308405\",\"vv\":\"12873423\"},{\"comment_cnt\":\"13409\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1794373019\",\"item_id\":\"900000000003888\",\"item_publish_time\":\"1794373019\",\"item_title\":\"Sample text 3889\",\"like_cnt\":\"196248\",\"share_cnt\":\"45631\",\"vv\":\"10084208\"},{\"comment_cnt\":\"11126\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793947026\",\"item_id\":\"900000000003890\",\"item_publish_time\":\"1793947026\",\"item_title\":\"Sample text 3891\",\"like_cnt\":\"887337\",\"share_cnt\":\"168553\",\"vv\":\"16381077\"},{\"comment_cnt\":\"1804\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793701533\",\"item_id\":\"900000000003892\",\"item_publish_time\":\"1793701533\",\"item_title\":\"Sample text 3893\",\"like_cnt\":\"203580\",\"share_cnt\":\"92568\",\"vv\":\"13754557\"},{\"comment_cnt\":\"36574\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793426264\",\"item_id\":\"900000000003894\",\"item_publish_time\":\"1793426264\",\"item_title\":\"Sample text 3895\",\"like_cnt\":\"1147396\",\"share_cnt\":\"489618\",\"vv\":\"27715647\"},{\"comment_cnt\":\"3457\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793244782\",\"item_id\":\"900000000003896\",\"item_publish_time\":\"1793244782\",\"item_title\":\"Sample text 3897\",\"like_cnt\":\"607614\",\"share_cnt\":\"744130\",\"vv\":\"20479351\"},{\"comment_cnt\":\"1710\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1792914280\",\"item_id\":\"900000000003898\",\"item_publish_time\":\"1792914280\",\"item_title\":\"Sample text 3899\",\"like_cnt\":\"76535\",\"share_cnt\":\"6928\",\"vv\":\"5083135\"},{\"comment_cnt\":\"2009\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1792840775\",\"item_id\":\"900000000003900\",\"item_publish_time\":\"1792840775\",\"item_title\":\"Sample text 3901\",\"like_cnt\":\"285363\",\"share_cnt\":\"206433\",\"vv\":\"13483366\"},{\"comment_cnt\":\"1532\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1792408639\",\"item_id\":\"900000000003902\",\"item_publish_time\":\"1792408639\",\"item_title\":\"Sample text 3903\",\"like_cnt\":\"186132\",\"share_cnt\":\"36449\",\"vv\":\"12783976\"},{\"comment_cnt\":\"40677\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1792218017\",\"item_id\":\"900000000003904\",\"item_publish_time\":\"1792218017\",\"item_title\":\"Sample text 3905\",\"like_cnt\":\"938239\",\"share_cnt\":\"402698\",\"vv\":\"21727232\"}]",
+              "link_convert_index": "97.87",
+              "link_convert_index_by_industry": "97.87",
+              "link_i_cnt_by_industry": "36197003",
+              "link_k_cnt_by_industry": "19092",
+              "link_l_cnt_by_industry": "44847473",
+              "link_link_cnt_by_industry": "86783134",
+              "link_n_cnt_by_industry": "5719566",
+              "link_recommend_index_by_industry": "97.14",
+              "link_shopping_index": "97.14",
+              "link_spread_index": "97.23",
+              "link_spread_index_by_industry": "97.23",
+              "link_star_index": "88.52",
+              "link_star_index_by_industry": "88.52",
+              "link_user_type_by_industry": "1",
+              "local_lower_threshold_author": "false",
+              "nick_name": "Sample text 3906",
+              "pic_expected_play_num": "4778781",
+              "play_over_rate_within_30d": "0.1166",
+              "playlet_author_types": "Sample text 3907",
+              "price_20_60": "495000",
+              "price_60": "495000",
+              "promotion_prospective_20_60_cpm": "40.14",
+              "promotion_prospective_60_cpm": "40.14",
+              "promotion_prospective_vv": "12332690",
+              "prospective_20_60_cpm": "34.7837",
+              "prospective_60_cpm": "34.7837",
+              "province": "Sample text 3908",
+              "search_after_view_index_by_industry": "98.99",
+              "sn_expected_play_num": "14230794",
+              "sn_interact_rate_within_30d": "0.0382",
+              "sn_play_over_rate_within_30d": "0.1166",
+              "sn_prospective_20_60_cpe": "1.5934",
+              "sn_prospective_20_60_cpm": "34.7837",
+              "sn_prospective_60_cpe": "1.5934",
+              "sn_prospective_60_cpm": "34.7837",
+              "star_ecom_video_num_30d": "3",
+              "star_excellent_author": "0",
+              "star_index": "80.38388177332686",
+              "star_item_count_within_30d": "5",
+              "star_qianchuan_high_potential": "0",
+              "star_whispers_author": "0",
+              "tags_relation": "{\"Sample text 3909\":[\"Sample text 3803\"]}",
+              "vv_median_30d": "12279362.5"
+            },
+            "extra_data": {
+              "content_query_from_word": "",
+              "content_query_score": 0,
+              "debug_info": "",
+              "demander_behavior": {
+                "added_author_list": false,
+                "cooperated": false,
+                "viewd_author_page": false
+              },
+              "recall_from": ["Sample text 3910"],
+              "recall_return_infos": {},
+              "recommend_types": []
+            },
+            "items": [
+              {
+                "item_id": "900000000003911",
+                "video_tag": 3,
+                "vv": 82014235
+              },
+              {
+                "item_id": "900000000003912",
+                "video_tag": 3,
+                "vv": 76417454
+              },
+              {
+                "item_id": "900000000003913",
+                "video_tag": 4,
+                "vv": 86908874
+              },
+              {
+                "item_id": "900000000003914",
+                "video_tag": 4,
+                "vv": 68261690
+              },
+              {
+                "item_id": "900000000003915",
+                "video_tag": 5,
+                "vv": 74268555
+              },
+              {
+                "item_id": "900000000003916",
+                "video_tag": 5,
+                "vv": 61992638
+              },
+              {
+                "item_id": "900000000003917",
+                "video_tag": 6,
+                "vv": 2332418
+              },
+              {
+                "item_id": "900000000003886",
+                "video_tag": 6,
+                "vv": 12251609
+              }
+            ],
+            "star_id": "9000000000000000101",
+            "task_infos": [
+              {
+                "online_status": 1,
+                "platform_source": 1,
+                "price_infos": [
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 495000,
+                    "price_extra_info": {},
+                    "start_time": "1769875200",
+                    "task_category": 1,
+                    "video_type": 91,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 495000,
+                    "price_extra_info": {},
+                    "start_time": "1778307971",
+                    "task_category": 1,
+                    "video_type": 71,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 495000,
+                    "price_extra_info": {},
+                    "start_time": "1778307971",
+                    "task_category": 1,
+                    "video_type": 2,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 250000,
+                    "price_extra_info": {},
+                    "start_time": "1780243200",
+                    "task_category": 1,
+                    "video_type": 151,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 750000,
+                    "price_extra_info": {},
+                    "start_time": "1780243200",
+                    "task_category": 1,
+                    "video_type": 150,
+                    "video_type_status": 1
+                  }
+                ],
+                "task_category": 1,
+                "task_status": 1
+              }
+            ]
+          },
+          {
+            "attribute_datas": {
+              "author_avatar_frame_icon": "20",
+              "author_ecom_level": "L6",
+              "author_level_game": "Sample text 3856",
+              "author_level_other": "Sample text 3856",
+              "author_status": "1",
+              "author_thin_mid_word_association_index": "{\"Sample text 3918\":0.003,\"Sample text 3919\":0.40112500000000006,\"Sample text 3862\":0.6540000000000001}",
+              "author_type": "2",
+              "avatar_uri": "https://example.com/avatar/87.jpg",
+              "avg_search_after_view_rate_30d": "0.0007",
+              "brand_boost_vv": "0",
+              "burst_text_rate": "0.0109",
+              "city": "Sample text 3920",
+              "content_theme_labels_180d": "[\"Sample text 3921\",\"Sample text 3922\"]",
+              "core_user_id": "90000000102",
+              "e_commerce_enable": "1",
+              "ecom_avg_order_value_30d_range": "Sample text 3923",
+              "ecom_gmv_30d_range": "Sample text 3924",
+              "ecom_gpm_30d_range": "Sample text 3925",
+              "ecom_score": "85",
+              "ecom_video_product_num_30d": "0",
+              "ecom_watch_pv_30d": "2.9",
+              "expected_cpa3_level": "4",
+              "expected_natural_play_num": "437195",
+              "expected_play_num": "437816",
+              "fans_increment_rate_within_15d": "0.003505261794298399",
+              "fans_increment_within_30d": "146797",
+              "follower": "24176186",
+              "game_type": "",
+              "gender": "2",
+              "grade": "0",
+              "id": "9000000000000000103",
+              "interact_rate_within_30d": "0.0077",
+              "interaction_median_30d": "158",
+              "is_black_horse_author": "false",
+              "is_cocreate_author": "false",
+              "is_cpm_project_author": "0",
+              "is_excellenct_author": "0",
+              "is_short_drama": "0",
+              "is_superstar": "False",
+              "last_10_items": "[{\"comment_cnt\":\"10\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1795070325\",\"item_id\":\"900000000003926\",\"item_publish_time\":\"1795070325\",\"item_title\":\"Sample text 3927\",\"like_cnt\":\"94\",\"share_cnt\":\"5\",\"vv\":\"16309\"},{\"comment_cnt\":\"58\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1795070174\",\"item_id\":\"900000000003928\",\"item_publish_time\":\"1795070174\",\"item_title\":\"Sample text 3929\",\"like_cnt\":\"2552\",\"share_cnt\":\"33\",\"vv\":\"58228\"},{\"comment_cnt\":\"2\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1795070111\",\"item_id\":\"900000000003930\",\"item_publish_time\":\"1795070111\",\"item_title\":\"Sample text 3931\",\"like_cnt\":\"39\",\"share_cnt\":\"0\",\"vv\":\"5169\"},{\"comment_cnt\":\"3\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1795070068\",\"item_id\":\"900000000003932\",\"item_publish_time\":\"1795070068\",\"item_title\":\"Sample text 3933\",\"like_cnt\":\"43\",\"share_cnt\":\"0\",\"vv\":\"5434\"},{\"comment_cnt\":\"1\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1795069415\",\"item_id\":\"900000000003934\",\"item_publish_time\":\"1795069415\",\"item_title\":\"Sample text 3933\",\"like_cnt\":\"35\",\"share_cnt\":\"0\",\"vv\":\"5050\"},{\"comment_cnt\":\"152\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1795066513\",\"item_id\":\"900000000003935\",\"item_publish_time\":\"1795066513\",\"item_title\":\"Sample text 3936\",\"like_cnt\":\"4963\",\"share_cnt\":\"63\",\"vv\":\"146448\"},{\"comment_cnt\":\"14\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1794991479\",\"item_id\":\"900000000003937\",\"item_publish_time\":\"1794991479\",\"item_title\":\"Sample text 3938\",\"like_cnt\":\"102\",\"share_cnt\":\"3\",\"vv\":\"14584\"},{\"comment_cnt\":\"226\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793758766\",\"item_id\":\"900000000003939\",\"item_publish_time\":\"1793758766\",\"item_title\":\"Sample text 3940\",\"like_cnt\":\"4395\",\"share_cnt\":\"69\",\"vv\":\"373064\"},{\"comment_cnt\":\"412\",\"is_high_quality_item\":\"1\",\"item_create_time\":\"1793494810\",\"item_id\":\"900000000003941\",\"item_publish_time\":\"1793494810\",\"item_title\":\"Sample text 3942\",\"like_cnt\":\"15933\",\"share_cnt\":\"371\",\"vv\":\"2766799\"},{\"comment_cnt\":\"396\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793162169\",\"item_id\":\"900000000003943\",\"item_publish_time\":\"1793162169\",\"item_title\":\"Sample text 3944\",\"like_cnt\":\"6742\",\"share_cnt\":\"132\",\"vv\":\"790721\"}]",
+              "link_convert_index": "98.99",
+              "link_convert_index_by_industry": "98.99",
+              "link_i_cnt_by_industry": "12756890",
+              "link_k_cnt_by_industry": "773479",
+              "link_l_cnt_by_industry": "20381883",
+              "link_link_cnt_by_industry": "35324049",
+              "link_n_cnt_by_industry": "1411797",
+              "link_recommend_index_by_industry": "78.51",
+              "link_shopping_index": "78.51",
+              "link_spread_index": "79.34",
+              "link_spread_index_by_industry": "79.34",
+              "link_star_index": "79.62",
+              "link_star_index_by_industry": "79.62",
+              "link_user_type_by_industry": "3",
+              "local_lower_threshold_author": "false",
+              "nick_name": "Sample text 3945",
+              "pic_expected_play_num": "116939",
+              "play_over_rate_within_30d": "0.3036",
+              "price_20_60": "31000",
+              "price_60": "38100",
+              "promotion_prospective_20_60_cpm": "70.92",
+              "promotion_prospective_60_cpm": "87.17",
+              "promotion_prospective_vv": "437083",
+              "prospective_20_60_cpm": "70.806",
+              "prospective_60_cpm": "87.0229",
+              "province": "Sample text 3946",
+              "search_after_view_index_by_industry": "95.59",
+              "sn_expected_play_num": "437816",
+              "sn_interact_rate_within_30d": "0.0077",
+              "sn_play_over_rate_within_30d": "0.3036",
+              "sn_prospective_20_60_cpe": "6.5112",
+              "sn_prospective_20_60_cpm": "70.806",
+              "sn_prospective_60_cpe": "8.0025",
+              "sn_prospective_60_cpm": "87.0229",
+              "star_excellent_author": "0",
+              "star_index": "78.76545136345098",
+              "star_item_count_within_30d": "10",
+              "star_qianchuan_high_potential": "0",
+              "star_whispers_author": "0",
+              "tags_relation": "{\"Sample text 3947\":[\"Sample text 3948\"]}",
+              "vv_median_30d": "23084"
+            },
+            "extra_data": {
+              "content_query_from_word": "",
+              "content_query_score": 0,
+              "debug_info": "",
+              "demander_behavior": {
+                "added_author_list": false,
+                "cooperated": false,
+                "viewd_author_page": false
+              },
+              "recall_from": ["Sample text 3910"],
+              "recall_return_infos": {},
+              "recommend_types": []
+            },
+            "items": [
+              {
+                "item_id": "900000000003949",
+                "video_tag": 3,
+                "vv": 7694810
+              },
+              {
+                "item_id": "900000000003950",
+                "video_tag": 3,
+                "vv": 4990521
+              },
+              {
+                "item_id": "900000000003951",
+                "video_tag": 4,
+                "vv": 10842
+              },
+              {
+                "item_id": "900000000003952",
+                "video_tag": 5,
+                "vv": 3624315
+              },
+              {
+                "item_id": "900000000003953",
+                "video_tag": 5,
+                "vv": 2953335
+              },
+              {
+                "item_id": "900000000003954",
+                "video_tag": 6,
+                "vv": 157565
+              },
+              {
+                "item_id": "900000000003955",
+                "video_tag": 6,
+                "vv": 8060
+              }
+            ],
+            "star_id": "9000000000000000103",
+            "task_infos": [
+              {
+                "online_status": 1,
+                "platform_source": 1,
+                "price_infos": [
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 38100,
+                    "price_extra_info": {},
+                    "start_time": "1782884010",
+                    "task_category": 1,
+                    "video_type": 71,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 31000,
+                    "price_extra_info": {},
+                    "start_time": "1782884010",
+                    "task_category": 1,
+                    "video_type": 2,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 19840,
+                    "price_extra_info": {},
+                    "start_time": "1762850872",
+                    "task_category": 1,
+                    "video_type": 151,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 24800,
+                    "price_extra_info": {},
+                    "start_time": "1785326331",
+                    "task_category": 1,
+                    "video_type": 150,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 450000,
+                    "price_extra_info": {},
+                    "start_time": "1698768000",
+                    "task_category": 1,
+                    "video_type": 73,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 200000,
+                    "price_extra_info": {},
+                    "start_time": "1677600000",
+                    "task_category": 1,
+                    "video_type": 91,
+                    "video_type_status": 1
+                  }
+                ],
+                "task_category": 1,
+                "task_status": 1
+              }
+            ]
+          },
+          {
+            "attribute_datas": {
+              "author_avatar_frame_icon": "0",
+              "author_ecom_level": "L4",
+              "author_level_game": "Sample text 3856",
+              "author_level_other": "Sample text 3856",
+              "author_status": "1",
+              "author_thin_mid_word_association_index": "Sample text 2756",
+              "author_type": "3",
+              "avatar_uri": "https://example.com/avatar/88.jpg",
+              "brand_boost_vv": "0",
+              "city": "Sample text 3956",
+              "content_theme_labels_180d": "[\"Sample text 3957\",\"Sample text 3958\",\"Sample text 3959\",\"Sample text 3960\",\"Sample text 3961\"]",
+              "core_user_id": "90000000104",
+              "e_commerce_enable": "0",
+              "ecom_avg_order_value_30d_range": "Sample text 3923",
+              "ecom_gmv_30d_range": "Sample text 3924",
+              "ecom_gpm_30d_range": "Sample text 3962",
+              "ecom_score": "67",
+              "ecom_video_ctr_30d_range": "Sample text 3963",
+              "ecom_video_mid_click_pv_30d_range": "Sample text 3964",
+              "ecom_video_product_num_30d": "0",
+              "ecom_watch_pv_30d": "1.6",
+              "expected_cpa3_level": "2",
+              "expected_natural_play_num": "73989",
+              "expected_play_num": "62605",
+              "fans_increment_rate_within_15d": "-0.0007031469364737417",
+              "fans_increment_within_30d": "3441097.55",
+              "follower": "14821684",
+              "game_type": "{\"Sample text 3965\":1}",
+              "gender": "2",
+              "grade": "0",
+              "id": "9000000000000000105",
+              "interact_rate_within_30d": "0.0019",
+              "is_black_horse_author": "false",
+              "is_cocreate_author": "false",
+              "is_cpm_project_author": "0",
+              "is_excellenct_author": "0",
+              "is_short_drama": "0",
+              "is_superstar": "False",
+              "last_10_items": "[{\"comment_cnt\":\"4\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793364337\",\"item_id\":\"900000000003966\",\"item_publish_time\":\"1793364337\",\"item_title\":\"Sample text 3967\",\"like_cnt\":\"171\",\"share_cnt\":\"10\",\"vv\":\"77522\"},{\"comment_cnt\":\"0\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793273391\",\"item_id\":\"900000000003968\",\"item_publish_time\":\"1793273391\",\"item_title\":\"Sample text 3969\",\"like_cnt\":\"73\",\"share_cnt\":\"0\",\"vv\":\"28085\"},{\"comment_cnt\":\"9\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1792412920\",\"item_id\":\"900000000003970\",\"item_publish_time\":\"1792412920\",\"item_title\":\"Sample text 3971\",\"like_cnt\":\"212\",\"share_cnt\":\"2\",\"vv\":\"106771\"},{\"comment_cnt\":\"8\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1789813987\",\"item_id\":\"900000000003972\",\"item_publish_time\":\"1789813987\",\"item_title\":\"Sample text 3973\",\"like_cnt\":\"134\",\"share_cnt\":\"6\",\"vv\":\"35825\"},{\"comment_cnt\":\"57\",\"is_high_quality_item\":\"1\",\"item_create_time\":\"1787229532\",\"item_id\":\"900000000003974\",\"item_publish_time\":\"1787229532\",\"item_title\":\"Sample text 3975\",\"like_cnt\":\"2908\",\"share_cnt\":\"223\",\"vv\":\"699724\"},{\"comment_cnt\":\"23\",\"is_high_quality_item\":\"1\",\"item_create_time\":\"1786884886\",\"item_id\":\"900000000003976\",\"item_publish_time\":\"1786884886\",\"item_title\":\"Sample text 3977\",\"like_cnt\":\"1996\",\"share_cnt\":\"205\",\"vv\":\"609836\"},{\"comment_cnt\":\"32\",\"is_high_quality_item\":\"1\",\"item_create_time\":\"1786281075\",\"item_id\":\"900000000003978\",\"item_publish_time\":\"1786281075\",\"item_title\":\"Sample text 3979\",\"like_cnt\":\"2997\",\"share_cnt\":\"139\",\"vv\":\"954826\"},{\"comment_cnt\":\"51\",\"is_high_quality_item\":\"1\",\"item_create_time\":\"1786192825\",\"item_id\":\"900000000003980\",\"item_publish_time\":\"1786192825\",\"item_title\":\"Sample text 3981\",\"like_cnt\":\"2907\",\"share_cnt\":\"201\",\"vv\":\"1009398\"},{\"comment_cnt\":\"22\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1786107734\",\"item_id\":\"900000000003982\",\"item_publish_time\":\"1786107734\",\"item_title\":\"Sample text 3983\",\"like_cnt\":\"888\",\"share_cnt\":\"70\",\"vv\":\"295955\"},{\"comment_cnt\":\"11\",\"is_high_quality_item\":\"1\",\"item_create_time\":\"1784976948\",\"item_id\":\"900000000003984\",\"item_publish_time\":\"1784976948\",\"item_title\":\"Sample text 3985\",\"like_cnt\":\"1065\",\"share_cnt\":\"17\",\"vv\":\"418931\"}]",
+              "link_convert_index": "89.14",
+              "link_convert_index_by_industry": "89.14",
+              "link_i_cnt_by_industry": "19704",
+              "link_k_cnt_by_industry": "4359",
+              "link_l_cnt_by_industry": "139594",
+              "link_link_cnt_by_industry": "291549",
+              "link_n_cnt_by_industry": "127892",
+              "link_recommend_index_by_industry": "44.85",
+              "link_shopping_index": "44.85",
+              "link_spread_index": "56.28",
+              "link_spread_index_by_industry": "56.28",
+              "link_star_index": "66.52",
+              "link_star_index_by_industry": "66.52",
+              "link_user_type_by_industry": "4",
+              "local_lower_threshold_author": "false",
+              "nick_name": "Sample text 3986",
+              "pic_expected_play_num": "8864",
+              "play_over_rate_within_30d": "0.2207",
+              "price_20_60": "5650",
+              "price_60": "11060",
+              "promotion_prospective_20_60_cpm": "90.05",
+              "promotion_prospective_60_cpm": "176.28",
+              "promotion_prospective_vv": "62741",
+              "prospective_20_60_cpm": "90.2484",
+              "prospective_60_cpm": "176.6632",
+              "province": "Sample text 3987",
+              "search_after_view_index_by_industry": "76.17",
+              "sn_expected_play_num": "62605",
+              "sn_interact_rate_within_30d": "0.0019",
+              "sn_play_over_rate_within_30d": "0.2207",
+              "sn_prospective_20_60_cpe": "35.3125",
+              "sn_prospective_20_60_cpm": "90.2484",
+              "sn_prospective_60_cpe": "69.125",
+              "sn_prospective_60_cpm": "176.6632",
+              "star_excellent_author": "0",
+              "star_index": "81.80784805426636",
+              "star_qianchuan_high_potential": "0",
+              "star_whispers_author": "0",
+              "tags_relation": "{\"Sample text 3988\":[\"Sample text 3989\"]}"
+            },
+            "extra_data": {
+              "content_query_from_word": "",
+              "content_query_score": 0,
+              "debug_info": "",
+              "demander_behavior": {
+                "added_author_list": false,
+                "cooperated": false,
+                "viewd_author_page": false
+              },
+              "recall_from": ["Sample text 3910"],
+              "recall_return_infos": {},
+              "recommend_types": []
+            },
+            "items": [
+              {
+                "item_id": "900000000003980",
+                "video_tag": 3,
+                "vv": 843383
+              },
+              {
+                "item_id": "900000000003978",
+                "video_tag": 3,
+                "vv": 787408
+              },
+              {
+                "item_id": "900000000003974",
+                "video_tag": 5,
+                "vv": 566865
+              },
+              {
+                "item_id": "900000000003976",
+                "video_tag": 5,
+                "vv": 506630
+              },
+              {
+                "item_id": "900000000003966",
+                "video_tag": 6,
+                "vv": 65580
+              },
+              {
+                "item_id": "900000000003968",
+                "video_tag": 6,
+                "vv": 23646
+              }
+            ],
+            "star_id": "9000000000000000105",
+            "task_infos": [
+              {
+                "online_status": 2,
+                "platform_source": 1,
+                "price_infos": [
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 4600,
+                    "price_extra_info": {},
+                    "start_time": "1769875200",
+                    "task_category": 1,
+                    "video_type": 150,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 2100,
+                    "price_extra_info": {},
+                    "start_time": "1656604800",
+                    "task_category": 1,
+                    "video_type": 91,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 11060,
+                    "price_extra_info": {},
+                    "start_time": "1767709863",
+                    "task_category": 1,
+                    "video_type": 71,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 5650,
+                    "price_extra_info": {},
+                    "start_time": "1767709863",
+                    "task_category": 1,
+                    "video_type": 2,
+                    "video_type_status": 1
+                  }
+                ],
+                "task_category": 1,
+                "task_status": 1
+              }
+            ]
+          },
+          {
+            "attribute_datas": {
+              "assign_task_price_list": "Sample text 3990",
+              "author_avatar_frame_icon": "20",
+              "author_ecom_level": "L0",
+              "author_level_game": "Sample text 3856",
+              "author_level_other": "Sample text 3856",
+              "author_status": "1",
+              "author_thin_mid_word_association_index": "{\"Sample text 3858\":0,\"Sample text 3871\":0}",
+              "author_type": "2",
+              "avatar_uri": "https://example.com/avatar/89.jpg",
+              "avg_search_after_view_rate_30d": "0.0005",
+              "brand_boost_vv": "0",
+              "city": "Sample text 3991",
+              "content_theme_labels_180d": "[\"Sample text 3992\",\"Sample text 3993\",\"Sample text 3994\",\"Sample text 3995\",\"Sample text 3996\",\"Sample text 3997\",\"Sample text 3998\",\"Sample text 3999\",\"Sample text 4000\",\"Sample text 4001\"]",
+              "core_user_id": "90000000106",
+              "e_commerce_enable": "1",
+              "ecom_video_product_num_30d": "0",
+              "expected_cpa3_level": "4",
+              "expected_natural_play_num": "294314",
+              "expected_play_num": "2794162",
+              "fans_increment_rate_within_15d": "-0.0013849637940490543",
+              "fans_increment_within_30d": "-37808",
+              "follower": "12486731",
+              "game_type": "",
+              "gender": "2",
+              "grade": "0",
+              "id": "9000000000000000107",
+              "interact_rate_within_30d": "0.0066",
+              "interaction_median_30d": "19946",
+              "is_black_horse_author": "false",
+              "is_cocreate_author": "true",
+              "is_cpm_project_author": "0",
+              "is_curated_author": "1",
+              "is_excellenct_author": "1",
+              "is_short_drama": "0",
+              "is_superstar": "False",
+              "last_10_items": "[{\"comment_cnt\":\"964\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1794135889\",\"item_id\":\"900000000004002\",\"item_publish_time\":\"1794135889\",\"item_title\":\"Sample text 4003\",\"like_cnt\":\"68380\",\"share_cnt\":\"2564\",\"vv\":\"3676106\"},{\"comment_cnt\":\"7105\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793946656\",\"item_id\":\"900000000004004\",\"item_publish_time\":\"1793955600\",\"item_title\":\"Sample text 4005\",\"like_cnt\":\"41508\",\"share_cnt\":\"2407\",\"vv\":\"2970786\"},{\"comment_cnt\":\"616\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793777231\",\"item_id\":\"900000000004006\",\"item_publish_time\":\"1793777231\",\"item_title\":\"Sample text 4007\",\"like_cnt\":\"13100\",\"share_cnt\":\"514\",\"vv\":\"5563049\"},{\"comment_cnt\":\"818\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1793697262\",\"item_id\":\"900000000004008\",\"item_publish_time\":\"1793697262\",\"item_title\":\"Sample text 4009\",\"like_cnt\":\"35730\",\"share_cnt\":\"415\",\"vv\":\"4350535\"},{\"comment_cnt\":\"545\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1792820242\",\"item_id\":\"900000000004010\",\"item_publish_time\":\"1792820242\",\"item_title\":\"Sample text 4011\",\"like_cnt\":\"9285\",\"share_cnt\":\"558\",\"vv\":\"3177799\"},{\"comment_cnt\":\"805\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1792753715\",\"item_id\":\"900000000004012\",\"item_publish_time\":\"1792753715\",\"item_title\":\"Sample text 4013\",\"like_cnt\":\"27542\",\"share_cnt\":\"1493\",\"vv\":\"8198150\"},{\"comment_cnt\":\"610\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1791788651\",\"item_id\":\"900000000004014\",\"item_publish_time\":\"1791788651\",\"item_title\":\"Sample text 4015\",\"like_cnt\":\"19544\",\"share_cnt\":\"565\",\"vv\":\"363911\"},{\"comment_cnt\":\"929\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1791455512\",\"item_id\":\"900000000004016\",\"item_publish_time\":\"1791455512\",\"item_title\":\"Sample text 4017\",\"like_cnt\":\"11977\",\"share_cnt\":\"524\",\"vv\":\"3692370\"},{\"comment_cnt\":\"613\",\"is_high_quality_item\":\"0\",\"item_create_time\":\"1790414745\",\"item_id\":\"900000000004018\",\"item_publish_time\":\"1790414745\",\"item_title\":\"Sample text 4019\",\"like_cnt\":\"19726\",\"share_cnt\":\"1633\",\"vv\":\"5728843\"},{\"comment_cnt\":\"1761\",\"is_high_quality_item\":\"1\",\"item_create_time\":\"1789894874\",\"item_id\":\"900000000004020\",\"item_publish_time\":\"1789894874\",\"item_title\":\"Sample text 4021\",\"like_cnt\":\"39866\",\"share_cnt\":\"1768\",\"vv\":\"20488522\"}]",
+              "link_convert_index": "79.47",
+              "link_convert_index_by_industry": "79.47",
+              "link_i_cnt_by_industry": "5565488",
+              "link_k_cnt_by_industry": "288",
+              "link_l_cnt_by_industry": "14794716",
+              "link_link_cnt_by_industry": "20566001",
+              "link_n_cnt_by_industry": "205509",
+              "link_recommend_index_by_industry": "71.71",
+              "link_shopping_index": "71.71",
+              "link_spread_index": "72.92",
+              "link_spread_index_by_industry": "72.92",
+              "link_star_index": "74.23",
+              "link_star_index_by_industry": "74.23",
+              "link_user_type_by_industry": "1",
+              "local_lower_threshold_author": "false",
+              "nick_name": "Sample text 4022",
+              "pic_expected_play_num": "5736",
+              "play_over_rate_within_30d": "0.0086",
+              "price_20_60": "236800",
+              "price_60": "286800",
+              "promotion_prospective_20_60_cpm": "100.4",
+              "promotion_prospective_60_cpm": "121.59",
+              "promotion_prospective_vv": "2358656",
+              "prospective_20_60_cpm": "84.7481",
+              "prospective_60_cpm": "102.6426",
+              "province": "Sample text 4023",
+              "search_after_view_index_by_industry": "85.56",
+              "sn_expected_play_num": "2794162",
+              "sn_interact_rate_within_30d": "0.0066",
+              "sn_play_over_rate_within_30d": "0.0086",
+              "sn_prospective_20_60_cpe": "13.0771",
+              "sn_prospective_20_60_cpm": "84.7481",
+              "sn_prospective_60_cpe": "15.8383",
+              "sn_prospective_60_cpm": "102.6426",
+              "star_ecom_video_num_30d": "3",
+              "star_excellent_author": "0",
+              "star_index": "71.41801777061357",
+              "star_item_count_within_30d": "5",
+              "star_qianchuan_high_potential": "0",
+              "star_whispers_author": "0",
+              "tags_relation": "{\"Sample text 3988\":[\"Sample text 3989\"]}",
+              "vv_median_30d": "3943922.5"
+            },
+            "extra_data": {
+              "content_query_from_word": "",
+              "content_query_score": 0,
+              "debug_info": "",
+              "demander_behavior": {
+                "added_author_list": false,
+                "cooperated": false,
+                "viewd_author_page": false
+              },
+              "recall_from": ["Sample text 3910"],
+              "recall_return_infos": {},
+              "recommend_types": []
+            },
+            "items": [
+              {
+                "item_id": "900000000004024",
+                "video_tag": 3,
+                "vv": 7931248
+              },
+              {
+                "item_id": "900000000004025",
+                "video_tag": 3,
+                "vv": 4839675
+              },
+              {
+                "item_id": "900000000004020",
+                "video_tag": 4,
+                "vv": 18941675
+              },
+              {
+                "item_id": "900000000004026",
+                "video_tag": 4,
+                "vv": 10910619
+              },
+              {
+                "item_id": "900000000004027",
+                "video_tag": 5,
+                "vv": 10397091
+              },
+              {
+                "item_id": "900000000004028",
+                "video_tag": 5,
+                "vv": 9415641
+              },
+              {
+                "item_id": "900000000004002",
+                "video_tag": 6,
+                "vv": 3610881
+              },
+              {
+                "item_id": "900000000004004",
+                "video_tag": 6,
+                "vv": 2319490
+              }
+            ],
+            "star_id": "9000000000000000107",
+            "task_infos": [
+              {
+                "online_status": 1,
+                "platform_source": 1,
+                "price_infos": [
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 309440,
+                    "price_extra_info": {},
+                    "start_time": "1780243200",
+                    "task_category": 1,
+                    "video_type": 150,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 236800,
+                    "price_extra_info": {},
+                    "start_time": "1780243200",
+                    "task_category": 1,
+                    "video_type": 91,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 286800,
+                    "price_extra_info": {},
+                    "start_time": "1780243200",
+                    "task_category": 1,
+                    "video_type": 90,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 286800,
+                    "price_extra_info": {},
+                    "start_time": "1780243200",
+                    "task_category": 1,
+                    "video_type": 71,
+                    "video_type_status": 1
+                  },
+                  {
+                    "end_time": "2145916800",
+                    "platform_source": 1,
+                    "price": 236800,
+                    "price_extra_info": {},
+                    "start_time": "1780243200",
+                    "task_category": 1,
+                    "video_type": 2,
+                    "video_type_status": 1
+                  }
+                ],
+                "task_category": 1,
+                "task_status": 1
+              }
+            ]
+          }
+        ],
+        "base_resp": {
+          "status_code": 0,
+          "status_message": ""
+        },
+        "extra_data": {
+          "intent_score": 0.32205265760421753,
+          "is_cpm_project_search": false,
+          "is_intent_consistent": true,
+          "search_author_count": 0,
+          "search_item_count": 0,
+          "search_session_id": "900000000014121",
+          "speaker_live_base_dis": []
+        },
+        "pagination": {
+          "has_more": true,
+          "limit": 20,
+          "page": 1,
+          "total_count": 9517
+        }
+      }
+    }
+  }
+}

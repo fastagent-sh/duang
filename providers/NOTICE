@@ -1,0 +1,246 @@
+# Third-party content in `providers/`
+
+The MIT license in [LICENSE](LICENSE) covers what the duang authors wrote. It does **not** cover:
+
+1. Text taken from a vendor's API description or documentation: operation and parameter
+   summaries, descriptions, examples and schema documentation, in `*/generated/**` and wherever a
+   definition or a fixture quotes a vendor.
+2. Recorded answers of a vendor's API (`*/fixtures/**`).
+3. Logos (`*/logo.ts`), and the names of vendors and their products. They are trademarks of their
+   owners and identify the service a definition calls. No license to them is granted, and no
+   endorsement is implied.
+
+Each of these stays under the terms of its owner. A generated file is an adaptation of its source:
+operations are selected, the document is rewritten as TypeScript, and text may be shortened.
+The sources and the licenses below are as published when this file was written (December 2026).
+
+## Sources under an open license
+
+| Directory | Source | License | Stated in |
+| --- | --- | --- | --- |
+| `apify/` | https://docs.apify.com/api/openapi.json | Apache-2.0 | `info.license` of the document |
+| `asana/` | https://github.com/Asana/openapi | Apache-2.0 | `info.license` of the document |
+| `atlassian/` | https://developer.atlassian.com/cloud/jira/platform/swagger-v3.v3.json, https://dac-static.atlassian.com/cloud/confluence/openapi-v2.v3.json | Apache-2.0 | `info.license` of the document |
+| `axiom/` | https://axiom.co/docs/openapi/v2.json, https://axiom.co/docs/openapi/v1-edge-query.json | Apache-2.0 | `info.license` of the document |
+| `binance/` | https://github.com/binance/binance-connector-js | MIT | repository licence |
+| `calcom/` | https://github.com/calcom/cal.com | MIT | repository licence |
+| `circleci/` | https://circleci.com/api/v2/openapi.json | MIT | `info.license` of the document |
+| `cloro/` | https://cloro.dev/openapi.json | MIT | `info.license` of the document |
+| `cloudflare/` | https://github.com/cloudflare/api-schemas | BSD-3-Clause | repository licence |
+| `coingecko/` | https://github.com/coingecko/coingecko-api-oas | MIT | repository licence |
+| `datadog/` | https://github.com/DataDog/datadog-api-client-go | Apache-2.0 | repository licence |
+| `digitalocean/` | https://api-engineering.nyc3.cdn.digitaloceanspaces.com/spec-ci/DigitalOcean-public.v2.yaml | Apache-2.0 | `info.license` of the document |
+| `discord/` | https://github.com/discord/discord-api-spec | MIT | repository licence |
+| `docusign/` | https://github.com/docusign/OpenAPI-Specifications | MIT | repository licence |
+| `figma/` | https://github.com/figma/rest-api-spec | MIT | repository licence |
+| `github/` | https://github.com/github/rest-api-description | MIT | repository licence |
+| `gitlab/` | https://docs.gitlab.com/api/openapi/openapi_v3.yaml | CC-BY-SA-4.0 | `info.license` of the document |
+| `honeycomb/` | https://api.honeycomb.io/api.yaml | Apache-2.0 | `info.license` of the document |
+| `intercom/` | https://github.com/intercom/Intercom-OpenAPI | MIT | repository licence |
+| `launchdarkly/` | https://app.launchdarkly.com/api/v2/openapi.json | Apache-2.0 | `info.license` of the document |
+| `linear/` | https://github.com/linear/linear | MIT | repository licence |
+| `linode/` | https://github.com/linode/linode-api-docs | Apache-2.0 | repository licence |
+| `microsoft365/` | https://github.com/microsoftgraph/msgraph-metadata | MIT | repository licence |
+| `okx/` | https://github.com/okx/ai-builder-openapi-md | MIT | repository licence |
+| `openai-admin/` | https://github.com/openai/openai-openapi | MIT | repository licence |
+| `paddle/` | https://github.com/PaddleHQ/paddle-openapi | Apache-2.0 | repository licence |
+| `pandadoc/` | https://github.com/PandaDoc/pandadoc-openapi-specification | MIT | repository licence |
+| `paypal/` | https://github.com/paypal/paypal-rest-api-specifications | Apache-2.0 | repository licence |
+| `people-data-labs/` | https://github.com/peopledatalabs/openAPI-specifications | MIT | repository licence |
+| `pinterest/` | https://github.com/pinterest/api-description | MIT | repository licence |
+| `polymarket/` | https://docs.polymarket.com/api-spec/clob-openapi.yaml, https://docs.polymarket.com/api-spec/gamma-openapi.yaml | MIT | `info.license` of the document |
+| `polymarket-perps/` | https://docs.polymarket.com/api-spec/perps-openapi.json | Apache-2.0 | `info.license` of the document |
+| `resend/` | https://github.com/resend/resend-openapi | MIT | repository licence |
+| `sendgrid/` | https://github.com/twilio/sendgrid-oai | MIT | repository licence |
+| `strale/` | https://api.strale.io/openapi.json | MIT | `info.license` of the document |
+| `turso/` | https://github.com/tursodatabase/turso-docs | MIT | repository licence |
+| `upstash/` | https://upstash.com/docs/devops/developer-api/openapi.yaml | Apache-2.0 | `info.license` of the document |
+| `xero/` | https://github.com/XeroAPI/Xero-OpenAPI | MIT | repository licence |
+
+The files generated in `gitlab/generated/` are licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), as their source is.
+
+## Sources whose text is not copied
+
+The terms of these documents do not let their text be copied here. What is generated from them
+holds the facts a request needs (paths, parameter and schema names, types, allowed values and
+limits), with no summary, description or example of the vendor's. Each summary is the duang
+authors' own (`*/summaries.ts`) and is under the MIT license.
+
+| Directory | Source | Terms of the source |
+| --- | --- | --- |
+| `devto/` | https://github.com/forem/forem | AGPL-3.0 |
+| `firecrawl/` | https://github.com/firecrawl/firecrawl | AGPL-3.0 |
+| `fundable/` | https://docs.tryfundable.ai/openapi.json | Proprietary |
+| `hubspot/` | https://github.com/HubSpot/HubSpot-public-api-spec-collection | Proprietary |
+| `neon/` | https://neon.com/api_spec/release/v2.json | Proprietary |
+| `reverse-contact/` | https://docs.reversecontact.com/openapi.json | Proprietary |
+| `sentry/` | https://github.com/getsentry/sentry-api-schema | FSL-1.1-Apache-2.0 |
+| `vaquill/` | https://api.vaquill.ai/external/openapi.json | Proprietary |
+| `x/` | https://api.x.com/2/openapi.json | X Developer Agreement and Policy |
+
+## Sources that state no license
+
+The owners keep all rights in the text of these sources.
+
+| Directory | Source |
+| --- | --- |
+| `ahrefs/` | https://docs.ahrefs.com/openapi.json |
+| `alchemy/` | https://www.alchemy.com/docs/data/llms.txt |
+| `artificial-analysis/` | https://artificialanalysis.ai/api/v2/openapi |
+| `attio/` | https://api.attio.com/openapi/api |
+| `beehiiv/` | https://developers.beehiiv.com/openapi/api-reference.json |
+| `birdeye/` | https://data.birdeye.so/docs/llms.txt |
+| `braze/` | https://api.apis.guru/v2/specs/braze.com/1.0.0/openapi.json |
+| `bright-data/` | https://docs.brightdata.com/sitemap.xml |
+| `calendly/` | https://developer.calendly.com/openapi/calendly-api.yaml |
+| `canopyapi/` | https://rest.canopyapi.co/api/v1/openapi.json.
+//
+//, https://rest.canopyapi.co/api/v1/openapi.json |
+| `channel3/` | https://api.trychannel3.com/openapi.json |
+| `clickup/` | https://developer.clickup.com/openapi/clickup-api-v2-reference.json |
+| `contactout/` | https://api.contactout.com/openapi.yaml |
+| `context-dev/` | https://context.dev/openapi.json |
+| `crunchbase/` | https://data.crunchbase.com/llms.txt |
+| `customerio/` | https://docs.customer.io/openapi.json |
+| `dataforseo/` | https://github.com/dataforseo/OpenApiDocumentation |
+| `defillama/` | https://api-docs.defillama.com/llms-free.txt |
+| `doppler/` | https://docs.doppler.com/llms.txt |
+| `dune/` | https://docs.dune.com/llms.txt |
+| `exa/` | https://github.com/exa-labs/openapi-spec |
+| `front/` | https://github.com/frontapp/front-api-specs |
+| `google-analytics/` | https://analyticsdata.googleapis.com/$discovery/rest?version=v1beta, https://analyticsadmin.googleapis.com/$discovery/rest?version=v1beta |
+| `google-calendar/` | https://www.googleapis.com/discovery/v1/apis/calendar/v3/rest |
+| `google-docs/` | https://docs.googleapis.com/$discovery/rest?version=v1 |
+| `google-sheets/` | https://sheets.googleapis.com/$discovery/rest?version=v4 |
+| `google-tag-manager/` | https://tagmanager.googleapis.com/$discovery/rest?version=v2 |
+| `growthbook/` | https://api.growthbook.io/api/v1/openapi.yaml |
+| `helius/` | https://www.helius.dev/docs/sitemap.xml |
+| `hetzner/` | https://docs.hetzner.cloud/cloud.spec.json |
+| `incidentio/` | https://api.incident.io/v1/openapiV3.json |
+| `infisical/` | https://app.infisical.com/api/docs/json |
+| `instantly/` | https://api.instantly.ai/openapi/api_v2.json |
+| `justoneapi/` | https://docs.justoneapi.com/openapi.json |
+| `kit/` | https://developers.kit.com/api-reference/v4.json |
+| `langfuse/` | https://cloud.langfuse.com/generated/api/openapi.yml |
+| `lemlist/` | https://developer.lemlist.com/api-reference/openapi/v2.json |
+| `loops/` | https://app.loops.so/openapi.json |
+| `mailchimp/` | https://api.mailchimp.com/schema/3.0/Swagger.json |
+| `mercury/` | https://docs.mercury.com/llms.txt |
+| `mixpanel/` | https://docs.mixpanel.com/openapi |
+| `netlify/` | https://open-api.netlify.com/swagger.json |
+| `notion/` | https://developers.notion.com/openapi.json |
+| `octen/` | https://docs.octen.ai/api-reference/openapi.json |
+| `pagerduty/` | https://github.com/PagerDuty/api-schema |
+| `parallel/` | https://parallel.ai/openapi.json |
+| `partnerstack/` | https://docs.partnerstack.com/llms.txt |
+| `pipedrive/` | https://developers.pipedrive.com/docs/api/v1/openapi.yaml, https://developers.pipedrive.com/docs/api/v1/openapi-v2.yaml |
+| `planetscale/` | https://api.planetscale.com/v1/openapi-spec |
+| `polar/` | https://api.polar.sh/openapi.json |
+| `posthog/` | https://us.posthog.com/api/schema/?format=json |
+| `postiz/` | https://docs.postiz.com/llms.txt |
+| `postmark/` | https://api.apis.guru/v2/specs/postmarkapp.com/server/1.0.0/swagger.json |
+| `pulumi/` | https://api.pulumi.com/api/openapi/pulumi-spec.json |
+| `railway/` | https://backboard.railway.com/graphql/v2 |
+| `ramp/` | https://docs.ramp.com/openapi/developer-api.json |
+| `rdap/` | https://data.iana.org/rdap/dns.json |
+| `redditads/` | https://ads-api.reddit.com/api/v3/openapi.json |
+| `render/` | https://api-docs.render.com/openapi/render-public-api-1.json |
+| `scrapecreators/` | https://docs.scrapecreators.com/openapi.json, https://docs.scrapecreators.com/openapi.json |
+| `search1api/` | https://api.search1api.com/openapi.json |
+| `slack/` | https://api.slack.com/specs/openapi/v2/slack_web.json |
+| `statsig/` | https://statsigapi.net/openapi/20240601.json |
+| `statuspage/` | https://doers.statuspage.io/api/v1/swagger |
+| `supabase/` | https://api.supabase.com/api/v1-json |
+| `surf/` | https://agents.asksurf.ai/openapi.json |
+| `telegram/` | https://api.apis.guru/v2/specs/telegram.org/5.0.0/openapi.json |
+| `the-companies-api/` | https://api.thecompaniesapi.com/v2/openapi |
+| `theirstack/` | https://api.theirstack.com/openapi.json.
+//
+//, https://api.theirstack.com/openapi.json |
+| `tikhub/` | https://api.tikhub.io/openapi.json |
+| `tinyfish/` | https://agent.tinyfish.ai/v1/openapi |
+| `trello/` | https://developer.atlassian.com/cloud/trello/swagger.v3.json |
+| `twitterapi-io/` | https://docs.twitterapi.io/api-reference/openapi.json |
+| `vercel/` | https://openapi.vercel.sh/ |
+| `webflow/` | https://developers.webflow.com/openapi/api-reference.json |
+| `youtube/` | https://youtube.googleapis.com/$discovery/rest?version=v3, https://youtubeanalytics.googleapis.com/$discovery/rest?version=v2 |
+
+## Copyright notices
+
+- `binance/`: Copyright (c) 2025 Binance
+- `calcom/`: Copyright (c) 2020-present Cal.com, Inc.
+- `cloudflare/`: Copyright (c) 2022, Cloudflare
+- `coingecko/`: Copyright (c) 2026 Gecko Labs Pte. Ltd. and its affiliates.
+- `discord/`: Copyright 2023 Discord
+- `docusign/`: Copyright (c) 2017- DocuSign, Inc. (https://www.docusign.com)
+- `figma/`: Copyright (c) 2023 Figma
+- `github/`: Copyright (c) 2020 GitHub
+- `intercom/`: Copyright (c) 2022 Intercom, Inc.
+- `linear/`: Copyright (c) 2019 Linear
+- `microsoft365/`: Copyright (c) 2018 Microsoft Graph
+- `okx/`: Copyright (c) 2026 OKX
+- `openai-admin/`: Copyright (c) OpenAI (https://openai.com)
+- `pandadoc/`: Copyright (c) 2021 PandaDoc
+- `paypal/`: Copyright 2023 PayPal
+- `people-data-labs/`: Copyright (c) 2024 People Data Labs
+- `pinterest/`: Copyright © 2021 Pinterest, Inc.
+- `resend/`: Copyright 2026 Plus Five Five, Inc
+- `sendgrid/`: Copyright (c) 2024 Twilio
+- `turso/`: Copyright (c) 2023 ChiselStrike
+- `xero/`: Copyright (c) 2017 Xero Developer API
+
+## MIT License
+
+Applies to the sources marked MIT above, each under its own copyright notice.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## BSD 3-Clause License
+
+Applies to the sources marked BSD-3-Clause above.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+## Apache License 2.0
+
+The sources marked Apache-2.0 above are under [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0).

@@ -1,0 +1,25 @@
+{
+  "operation": "GET www.okx.com/api/v5/market/ticker",
+  "recorded_at": "2026-11-11T10:23:55.125Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "instId": "ZZZ-NOPE"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.okx.com/api/v5/market/ticker?instId=ZZZ-NOPE"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": "51001",
+      "data": [],
+      "msg": "Instrument ID, Instrument ID code, or Spread ID doesn't exist."
+    }
+  }
+}

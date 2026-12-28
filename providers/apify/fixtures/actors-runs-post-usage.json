@@ -1,0 +1,144 @@
+{
+  "operation": "POST api.apify.com/v2/actors/{actorId}/runs",
+  "recorded_at": "2026-11-17T04:59:17.000Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "actorId": "apify~website-content-crawler"
+    },
+    "query": {
+      "waitForFinish": 60,
+      "maxTotalChargeUsd": 0.05
+    },
+    "body": {
+      "startUrls": [
+        {
+          "url": "https://example.com/88"
+        }
+      ],
+      "maxCrawlPages": 1
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.apify.com/v2/actors/apify~website-content-crawler/runs?waitForFinish=60&maxTotalChargeUsd=0.05",
+    "body": {
+      "startUrls": [
+        {
+          "url": "https://example.com/88"
+        }
+      ],
+      "maxCrawlPages": 1
+    }
+  },
+  "response": {
+    "status": 201,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "id": "sample00000000069",
+        "actId": "sample00000000070",
+        "userId": "sample00000000029",
+        "startedAt": "2026-11-17T04:58:47.333Z",
+        "finishedAt": "2026-11-17T04:58:57.766Z",
+        "status": "SUCCEEDED",
+        "statusMessage": "Sample text 71",
+        "isStatusMessageTerminal": true,
+        "meta": {
+          "origin": "API",
+          "userAgent": "Sample text 42"
+        },
+        "stats": {
+          "inputBodyLen": 1468,
+          "migrationCount": 0,
+          "rebootCount": 0,
+          "restartCount": 0,
+          "durationMillis": 10272,
+          "resurrectCount": 0,
+          "runTimeSecs": 10.272,
+          "metamorph": 0,
+          "computeUnits": 0.022826666666666665,
+          "memAvgBytes": 681113413.5339843,
+          "memMaxBytes": 1022689280,
+          "memCurrentBytes": 0,
+          "cpuAvgUsage": 71.94578260583052,
+          "cpuMaxUsage": 223.37458253664755,
+          "cpuCurrentUsage": 0,
+          "netRxBytes": 68270,
+          "netTxBytes": 29773
+        },
+        "options": {
+          "build": "Sample text 72",
+          "timeoutSecs": 360000,
+          "memoryMbytes": 8192,
+          "restartOnError": true,
+          "maxTotalChargeUsd": 0.05,
+          "isMaxTotalChargeUsdSetByUser": true,
+          "diskMbytes": 16384
+        },
+        "buildId": "sample00000000073",
+        "exitCode": 0,
+        "defaultKeyValueStoreId": "sample00000000074",
+        "defaultDatasetId": "sample00000000075",
+        "defaultRequestQueueId": "sample00000000076",
+        "storageIds": {
+          "keyValueStores": {
+            "default": "Sample text 77"
+          },
+          "datasets": {
+            "default": "Sample text 78",
+            "errors": "Sample text 79"
+          },
+          "requestQueues": {
+            "default": "Sample text 80"
+          }
+        },
+        "platformUsageBillingModel": "USER",
+        "standby": null,
+        "generalAccess": "Sample text 37",
+        "buildNumber": "Sample text 81",
+        "containerUrl": "https://example.com/82",
+        "usage": {
+          "ACTOR_COMPUTE_UNITS": 0.022826666666666665,
+          "DATASET_READS": 0,
+          "DATASET_WRITES": 0,
+          "KEY_VALUE_STORE_READS": 3,
+          "KEY_VALUE_STORE_WRITES": 2,
+          "KEY_VALUE_STORE_LISTS": 0,
+          "REQUEST_QUEUE_READS": 0,
+          "REQUEST_QUEUE_WRITES": 0,
+          "DATA_TRANSFER_INTERNAL_GBYTES": 0.000019912607967853546,
+          "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000024454668164253235,
+          "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+          "PROXY_SERPS": 0,
+          "PROXY_UNBLOCKER_UNITS": 0
+        },
+        "usageTotalUsd": 0.004686219897364577,
+        "usageUsd": {
+          "ACTOR_COMPUTE_UNITS": 0.004565333333333334,
+          "DATASET_READS": 0,
+          "DATASET_WRITES": 0,
+          "KEY_VALUE_STORE_READS": 0.000015000000000000002,
+          "KEY_VALUE_STORE_WRITES": 0.0001,
+          "KEY_VALUE_STORE_LISTS": 0,
+          "REQUEST_QUEUE_READS": 0,
+          "REQUEST_QUEUE_WRITES": 0,
+          "DATA_TRANSFER_INTERNAL_GBYTES": 9.956303983926773e-7,
+          "DATA_TRANSFER_EXTERNAL_GBYTES": 0.000004890933632850647,
+          "PROXY_RESIDENTIAL_TRANSFER_GBYTES": 0,
+          "PROXY_SERPS": 0,
+          "PROXY_UNBLOCKER_UNITS": 0
+        },
+        "output": {
+          "crawlResults": "https://example.com/83",
+          "screenshots": "https://example.com/84",
+          "downloadedFiles": "https://example.com/85",
+          "htmlSnapshots": "https://example.com/86",
+          "crawlErrors": "https://example.com/87"
+        }
+      }
+    }
+  }
+}

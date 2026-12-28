@@ -1,0 +1,83 @@
+{
+  "operation": "GET public-api.birdeye.so/defi/token_trending",
+  "recorded_at": "2026-11-17T01:54:30.818Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "sort_by": "rank",
+      "sort_type": "asc",
+      "limit": 5
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://public-api.birdeye.so/defi/token_trending?sort_by=rank&sort_type=asc&limit=5"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "updateUnixTime": 1794880470,
+        "updateTime": "2026-11-17T01:54:30",
+        "tokens": [
+          {
+            "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+            "decimals": 5,
+            "fdv": 205075437.7652909,
+            "liquidity": 4455403.631206928,
+            "logoURI": "https://arweave.net/hQiPZOsRZXGXBJd_82PhVdlM_hACsT_q6wqwf5cSY7I",
+            "marketcap": 205031155.76351416,
+            "name": "Bonk",
+            "price": 0.000002330553829284815,
+            "rank": 1,
+            "symbol": "Bonk",
+            "volume24hUSD": 563377.2612405508,
+            "volume24hChangePercent": -19.850268311531874,
+            "price24hChangePercent": -0.10490318115931442,
+            "isScaledUiToken": false,
+            "multiplier": null
+          },
+          {
+            "address": "4kjruqGHDsSqkMdFfCjV7Vb62HPFhtXyWc2t6JpQzDnz",
+            "decimals": 9,
+            "fdv": 14344037.444743926,
+            "liquidity": 1469639.2114972994,
+            "logoURI": "https://gateway.irys.xyz/BrrVpKz9tVFg1sbjmV2fNgMhYKuUPBggTsmBar6T4ino",
+            "marketcap": 14344025.691026364,
+            "name": "GTA VI",
+            "price": 0.014528699089342727,
+            "rank": 2,
+            "symbol": "GTA6",
+            "volume24hUSD": 8715905.773357548,
+            "volume24hChangePercent": 315.20534763517946,
+            "price24hChangePercent": 112.4682035669115,
+            "isScaledUiToken": false,
+            "multiplier": null
+          },
+          {
+            "address": "HUMA1821qVDKta3u2ovmfDQeW2fSQouSKE8fkF44wvGw",
+            "decimals": 6,
+            "fdv": 95224204.01651725,
+            "liquidity": 636747.9261885978,
+            "logoURI": "https://meta.huma.finance/huma.svg",
+            "marketcap": 95224204.01651725,
+            "name": "Huma Finance",
+            "price": 0.009522425909568751,
+            "rank": 3,
+            "symbol": "HUMA",
+            "volume24hUSD": 281561.78809715406,
+            "volume24hChangePercent": 594.4255207269799,
+            "price24hChangePercent": 50.13026399499261,
+            "isScaledUiToken": false,
+            "multiplier": null
+          }
+        ],
+        "total": 14273
+      },
+      "success": true
+    }
+  }
+}

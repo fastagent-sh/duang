@@ -1,0 +1,145 @@
+{
+  "operation": "GET api.dataforseo.com/v3/business_data/trustpilot/search/task_get/{id}",
+  "recorded_at": "2026-12-09T06:35:50.622Z",
+  "cut_from": {
+    "tasks[0].path": 6,
+    "tasks[0].result[0].items": 10
+  },
+  "input": {
+    "path": {
+      "id": "12090000-0000-0000-0001-f5513704d9f5"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.dataforseo.com/v3/business_data/trustpilot/search/task_get/12090000-0000-0000-0001-f5513704d9f5"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1618",
+      "cost": 0,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "12090635-3113-0374-0000-f5513704d9f5",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1619",
+          "cost": 0,
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1574",
+            "Sample text 1575",
+            "Sample text 1174",
+            "Sample text 1550"
+          ],
+          "data": {
+            "se_type": "search",
+            "se": "Sample text 1575",
+            "api": "Sample text 1574",
+            "function": "Sample text 1174",
+            "keyword": "Sample text 1620",
+            "depth": 10,
+            "device": "Sample text 1050",
+            "os": "Sample text 1051"
+          },
+          "result": [
+            {
+              "keyword": "Sample text 1620",
+              "se_domain": "Sample text 1621",
+              "check_url": "https://www.trustpilot.com/search",
+              "datetime": "Sample text 1622",
+              "items_count": 10,
+              "items": [
+                {
+                  "type": "trustpilot_search_organic",
+                  "rank_group": 1,
+                  "rank_absolute": 1,
+                  "title": "Sample text 1582",
+                  "domain": "shopify.com",
+                  "url": "https://example.com/1623",
+                  "reviews_count": 5418,
+                  "rating": {
+                    "rating_type": "Max5",
+                    "value": 1,
+                    "votes_count": null,
+                    "rating_max": 5
+                  }
+                },
+                {
+                  "type": "trustpilot_search_organic",
+                  "rank_group": 2,
+                  "rank_absolute": 2,
+                  "title": "Sample text 1582",
+                  "domain": "www.shopify.com",
+                  "url": "https://example.com/1624",
+                  "reviews_count": 1755,
+                  "rating": {
+                    "rating_type": "Max5",
+                    "value": 1,
+                    "votes_count": null,
+                    "rating_max": 5
+                  }
+                },
+                {
+                  "type": "trustpilot_search_organic",
+                  "rank_group": 3,
+                  "rank_absolute": 3,
+                  "title": "Sample text 1625",
+                  "domain": "www.spotify.com",
+                  "url": "https://www.spotify.com/",
+                  "reviews_count": 5982,
+                  "rating": {
+                    "rating_type": "Max5",
+                    "value": 1.5,
+                    "votes_count": null,
+                    "rating_max": 5
+                  }
+                },
+                {
+                  "type": "trustpilot_search_organic",
+                  "rank_group": 4,
+                  "rank_absolute": 4,
+                  "title": "Sample text 1582",
+                  "domain": "shopify.nl",
+                  "url": "https://example.com/1626",
+                  "reviews_count": 4,
+                  "rating": {
+                    "rating_type": "Max5",
+                    "value": 2.5,
+                    "votes_count": null,
+                    "rating_max": 5
+                  }
+                },
+                {
+                  "type": "trustpilot_search_organic",
+                  "rank_group": 5,
+                  "rank_absolute": 5,
+                  "title": "Sample text 1582",
+                  "domain": "shopify.dk",
+                  "url": "https://example.com/1627",
+                  "reviews_count": 1,
+                  "rating": {
+                    "rating_type": "Max5",
+                    "value": 3,
+                    "votes_count": null,
+                    "rating_max": 5
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

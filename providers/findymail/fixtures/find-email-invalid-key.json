@@ -1,0 +1,27 @@
+{
+  "operation": "POST app.findymail.com/api/search/name",
+  "recorded_at": "2026-11-06T10:30:17.799Z",
+  "input": {
+    "body": {
+      "name": "Jane Doe",
+      "domain": "reddit.com"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://app.findymail.com/api/search/name",
+    "body": {
+      "name": "Jane Doe",
+      "domain": "reddit.com"
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "message": "Sample text 1858"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "operation": "POST api.cloro.dev/v1/monitor/chatgpt",
+  "recorded_at": "2026-11-19T10:52:32.011Z",
+  "input": {
+    "body": {
+      "prompt": "best CRM for startups",
+      "country": "US"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.cloro.dev/v1/monitor/chatgpt",
+    "body": {
+      "prompt": "best CRM for startups",
+      "country": "US"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-charged": "7"
+    },
+    "body": {
+      "success": true,
+      "result": {
+        "model": null,
+        "text": "Sample text 750",
+        "sources": [
+          {
+            "position": 1,
+            "label": "Sample text 751",
+            "url": "https://example.com/752",
+            "footnote": false
+          },
+          {
+            "position": 2,
+            "label": "Sample text 753",
+            "url": "https://example.com/754",
+            "footnote": false
+          },
+          {
+            "position": 3,
+            "label": "Sample text 755",
+            "url": "https://example.com/756",
+            "footnote": false
+          }
+        ],
+        "entities": [
+          {
+            "type": "software",
+            "name": "Sample text 757"
+          },
+          {
+            "type": "software",
+            "name": "Sample text 758"
+          },
+          {
+            "type": "software",
+            "name": "Sample text 759"
+          }
+        ],
+        "map": [],
+        "followUpForm": null,
+        "citationPills": [
+          {
+            "url": "https://example.com/752",
+            "label": "Sample text 751",
+            "domain": "hubspot.com",
+            "type": "groupedWebpage",
+            "citationPillId": 0,
+            "position": 1
+          },
+          {
+            "url": "https://example.com/754",
+            "label": "Sample text 753",
+            "domain": "attio.com",
+            "type": "groupedWebpage",
+            "citationPillId": 1,
+            "position": 2
+          },
+          {
+            "url": "https://example.com/756",
+            "label": "Sample text 755",
+            "domain": "pipedrive.com",
+            "type": "groupedWebpage",
+            "citationPillId": 2,
+            "position": 3
+          }
+        ]
+      }
+    }
+  }
+}

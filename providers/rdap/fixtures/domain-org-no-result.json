@@ -1,0 +1,45 @@
+{
+  "operation": "GET rdap.publicinterestregistry.org/rdap/domain/{name}",
+  "recorded_at": "2026-11-11T10:33:03.136Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "name": "zzqxjkv9nonexist123.org"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.publicinterestregistry.org/rdap/domain/zzqxjkv9nonexist123.org"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "rdapConformance": [
+        "Sample text 7839",
+        "Sample text 7898",
+        "Sample text 7899"
+      ],
+      "notices": [
+        {
+          "title": "Sample text 7831",
+          "description": ["Sample text 8050"],
+          "links": [
+            {
+              "value": "https://example.com/8051",
+              "rel": "Sample text 7829",
+              "href": "https://example.com/8052",
+              "type": "text/html"
+            }
+          ]
+        }
+      ],
+      "errorCode": 404,
+      "title": "Sample text 8053",
+      "description": ["Sample text 8053"],
+      "lang": "en"
+    }
+  }
+}

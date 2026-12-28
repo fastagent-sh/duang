@@ -1,0 +1,395 @@
+{
+  "operation": "POST api.dataforseo.com/v3/dataforseo_labs/google/ranked_keywords/live",
+  "recorded_at": "2026-11-17T03:07:14.336Z",
+  "cut_from": {
+    "tasks[0].path": 5,
+    "tasks[0].result[0].items": 3,
+    "tasks[0].result[0].items[0].keyword_data.keyword_info.categories": 4,
+    "tasks[0].result[0].items[0].keyword_data.keyword_info.monthly_searches": 12,
+    "tasks[0].result[0].items[0].keyword_data.serp_info.serp_item_types": 5,
+    "tasks[0].result[0].items[0].ranked_serp_element.serp_item_types": 5,
+    "tasks[0].result[0].items[1].keyword_data.keyword_info.monthly_searches": 12,
+    "tasks[0].result[0].items[1].keyword_data.serp_info.serp_item_types": 3,
+    "tasks[0].result[0].items[1].ranked_serp_element.serp_item_types": 3
+  },
+  "input": {
+    "body": [
+      {
+        "target": "dataforseo.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 3
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/dataforseo_labs/google/ranked_keywords/live",
+    "body": [
+      {
+        "target": "dataforseo.com",
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 3
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1387",
+      "cost": 0.01236,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11170307-3113-0381-0000-b6f6d99e41df",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1388",
+          "cost": 0.01236,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1077"],
+          "data": {
+            "api": "Sample text 1077",
+            "function": "Sample text 1111",
+            "se_type": "google",
+            "target": "Sample text 1266",
+            "location_code": 2840,
+            "language_code": "en",
+            "limit": 3
+          },
+          "result": [
+            {
+              "se_type": "google",
+              "target": "Sample text 1266",
+              "location_code": 2840,
+              "language_code": "en",
+              "total_count": 8401,
+              "items_count": 3,
+              "metrics": {
+                "organic": {
+                  "pos_1": 40,
+                  "pos_2_3": 141,
+                  "pos_4_10": 1065,
+                  "pos_11_20": 1988,
+                  "pos_21_30": 1714,
+                  "pos_31_40": 1211,
+                  "pos_41_50": 933,
+                  "pos_51_60": 654,
+                  "pos_61_70": 375,
+                  "pos_71_80": 169,
+                  "pos_81_90": 88,
+                  "pos_91_100": 23,
+                  "etv": 16789.43534091895,
+                  "count": 8401,
+                  "estimated_paid_traffic_cost": 99194.00175311415,
+                  "is_new": 6921,
+                  "is_up": 772,
+                  "is_down": 537,
+                  "is_lost": 0,
+                  "clickstream_etv": null,
+                  "clickstream_gender_distribution": null,
+                  "clickstream_age_distribution": null
+                },
+                "paid": {
+                  "pos_1": 0,
+                  "pos_2_3": 0,
+                  "pos_4_10": 0,
+                  "pos_11_20": 0,
+                  "pos_21_30": 0,
+                  "pos_31_40": 0,
+                  "pos_41_50": 0,
+                  "pos_51_60": 0,
+                  "pos_61_70": 0,
+                  "pos_71_80": 0,
+                  "pos_81_90": 0,
+                  "pos_91_100": 0,
+                  "etv": 0,
+                  "count": 0,
+                  "estimated_paid_traffic_cost": 0,
+                  "is_new": 0,
+                  "is_up": 0,
+                  "is_down": 0,
+                  "is_lost": 0,
+                  "clickstream_etv": null,
+                  "clickstream_gender_distribution": null,
+                  "clickstream_age_distribution": null
+                },
+                "featured_snippet": null,
+                "local_pack": null,
+                "ai_overview_reference": null
+              },
+              "metrics_absolute": null,
+              "items": [
+                {
+                  "se_type": "google",
+                  "keyword_data": {
+                    "se_type": "google",
+                    "keyword": "Sample text 1389",
+                    "location_code": 2840,
+                    "language_code": "en",
+                    "keyword_info": {
+                      "se_type": "google",
+                      "last_updated_time": "Sample text 1390",
+                      "competition": 0.28999999165534973,
+                      "competition_level": "LOW",
+                      "cpc": 20.049999237060547,
+                      "search_volume": 30,
+                      "low_top_of_page_bid": 4.360000133514404,
+                      "high_top_of_page_bid": 16.350000381469727,
+                      "categories": [10004, 10276],
+                      "monthly_searches": [
+                        {
+                          "year": 2026,
+                          "month": 8,
+                          "search_volume": 20
+                        },
+                        {
+                          "year": 2026,
+                          "month": 7,
+                          "search_volume": 20
+                        }
+                      ],
+                      "search_volume_trend": {
+                        "monthly": 0,
+                        "quarterly": 100,
+                        "yearly": -60
+                      }
+                    },
+                    "keyword_info_normalized_with_bing": null,
+                    "keyword_info_normalized_with_clickstream": null,
+                    "clickstream_keyword_info": null,
+                    "keyword_properties": {
+                      "se_type": "google",
+                      "core_keyword": "Sample text 1391",
+                      "synonym_clustering_algorithm": "Sample text 1357",
+                      "keyword_difficulty": 6,
+                      "detected_language": "en",
+                      "is_another_language": false
+                    },
+                    "serp_info": {
+                      "se_type": "google",
+                      "check_url": "https://www.google.com/search?q=sample00000000000000000001392",
+                      "serp_item_types": ["ai_overview", "organic"],
+                      "se_results_count": 123,
+                      "last_updated_time": "Sample text 1393",
+                      "previous_updated_time": "Sample text 1394"
+                    },
+                    "avg_backlinks_info": {
+                      "se_type": "google",
+                      "backlinks": 1918.199951171875,
+                      "dofollow": 1915.9000244140625,
+                      "referring_pages": 1917.199951171875,
+                      "referring_domains": 14.699999809265137,
+                      "referring_main_domains": 14.100000381469727,
+                      "rank": 79,
+                      "main_domain_rank": 535.0999755859375,
+                      "last_updated_time": "Sample text 1395"
+                    },
+                    "search_intent_info": {
+                      "se_type": "google",
+                      "main_intent": "Sample text 1358",
+                      "foreign_intent": ["Sample text 1396"],
+                      "last_updated_time": "Sample text 1397"
+                    }
+                  },
+                  "ranked_serp_element": {
+                    "se_type": "google",
+                    "serp_item": {
+                      "se_type": "google",
+                      "type": "organic",
+                      "rank_group": 1,
+                      "rank_absolute": 2,
+                      "position": "Sample text 1061",
+                      "xpath": "Sample text 1398",
+                      "domain": "trends.dataforseo.com",
+                      "title": "Sample text 1399",
+                      "url": "https://example.com/1400",
+                      "breadcrumb": "https://example.com/1401",
+                      "website_name": "Sample text 1399",
+                      "is_image": false,
+                      "is_video": false,
+                      "is_featured_snippet": false,
+                      "is_malicious": false,
+                      "checks": null,
+                      "description": "Sample text 1402",
+                      "pre_snippet": null,
+                      "extended_snippet": null,
+                      "amp_version": false,
+                      "rating": null,
+                      "highlighted": ["Sample text 1399"],
+                      "links": null,
+                      "about_this_result": null,
+                      "main_domain": "Sample text 1266",
+                      "relative_url": "Sample text 1403",
+                      "etv": 0.323192298412323,
+                      "estimated_paid_traffic_cost": 6.480005741119385,
+                      "clickstream_etv": null,
+                      "rank_changes": {
+                        "previous_rank_absolute": 3,
+                        "is_new": false,
+                        "is_up": true,
+                        "is_down": false
+                      },
+                      "backlinks_info": {
+                        "referring_domains": 84,
+                        "referring_main_domains": 81,
+                        "referring_pages": 202386,
+                        "dofollow": 202385,
+                        "backlinks": 202389,
+                        "time_update": "Sample text 1404"
+                      },
+                      "rank_info": {
+                        "page_rank": 431,
+                        "main_domain_rank": 340
+                      }
+                    },
+                    "check_url": "https://www.google.com/search?q=sample00000000000000000001392",
+                    "serp_item_types": ["ai_overview", "organic"],
+                    "se_results_count": 123,
+                    "keyword_difficulty": 6,
+                    "is_lost": false,
+                    "last_updated_time": "Sample text 1393",
+                    "previous_updated_time": "Sample text 1394"
+                  }
+                },
+                {
+                  "se_type": "google",
+                  "keyword_data": {
+                    "se_type": "google",
+                    "keyword": "Sample text 1405",
+                    "location_code": 2840,
+                    "language_code": "en",
+                    "keyword_info": {
+                      "se_type": "google",
+                      "last_updated_time": "Sample text 1406",
+                      "competition": 0.009999999776482582,
+                      "competition_level": "LOW",
+                      "cpc": null,
+                      "search_volume": 20,
+                      "low_top_of_page_bid": null,
+                      "high_top_of_page_bid": null,
+                      "categories": [13575, 13860],
+                      "monthly_searches": [
+                        {
+                          "year": 2026,
+                          "month": 9,
+                          "search_volume": 10
+                        },
+                        {
+                          "year": 2026,
+                          "month": 8,
+                          "search_volume": 10
+                        }
+                      ],
+                      "search_volume_trend": {
+                        "monthly": 0,
+                        "quarterly": 0,
+                        "yearly": -86
+                      }
+                    },
+                    "keyword_info_normalized_with_bing": null,
+                    "keyword_info_normalized_with_clickstream": null,
+                    "clickstream_keyword_info": null,
+                    "keyword_properties": {
+                      "se_type": "google",
+                      "core_keyword": null,
+                      "synonym_clustering_algorithm": null,
+                      "keyword_difficulty": 0,
+                      "detected_language": "en",
+                      "is_another_language": false
+                    },
+                    "serp_info": {
+                      "se_type": "google",
+                      "check_url": "https://www.google.com/search?q=sample000000000000001407",
+                      "serp_item_types": ["ai_overview", "organic"],
+                      "se_results_count": 137,
+                      "last_updated_time": "Sample text 1408",
+                      "previous_updated_time": "Sample text 1409"
+                    },
+                    "avg_backlinks_info": {
+                      "se_type": "google",
+                      "backlinks": 96.5999984741211,
+                      "dofollow": 55.099998474121094,
+                      "referring_pages": 92.69999694824219,
+                      "referring_domains": 45,
+                      "referring_main_domains": 43.900001525878906,
+                      "rank": 35.20000076293945,
+                      "main_domain_rank": 476,
+                      "last_updated_time": "Sample text 1410"
+                    },
+                    "search_intent_info": {
+                      "se_type": "google",
+                      "main_intent": "Sample text 1358",
+                      "foreign_intent": null,
+                      "last_updated_time": "Sample text 1411"
+                    }
+                  },
+                  "ranked_serp_element": {
+                    "se_type": "google",
+                    "serp_item": {
+                      "se_type": "google",
+                      "type": "organic",
+                      "rank_group": 1,
+                      "rank_absolute": 2,
+                      "position": "Sample text 1061",
+                      "xpath": "Sample text 1398",
+                      "domain": "dataforseo.com",
+                      "title": "Sample text 1412",
+                      "url": "https://example.com/1413",
+                      "breadcrumb": "Sample text 1414",
+                      "website_name": "Sample text 1325",
+                      "is_image": false,
+                      "is_video": false,
+                      "is_featured_snippet": false,
+                      "is_malicious": false,
+                      "checks": null,
+                      "description": "Sample text 1415",
+                      "pre_snippet": null,
+                      "extended_snippet": null,
+                      "amp_version": false,
+                      "rating": null,
+                      "highlighted": ["Sample text 1416"],
+                      "links": null,
+                      "about_this_result": null,
+                      "main_domain": "Sample text 1266",
+                      "relative_url": "Sample text 1417",
+                      "etv": 10.559175491333008,
+                      "estimated_paid_traffic_cost": null,
+                      "clickstream_etv": null,
+                      "rank_changes": {
+                        "previous_rank_absolute": null,
+                        "is_new": true,
+                        "is_up": false,
+                        "is_down": false
+                      },
+                      "backlinks_info": null,
+                      "rank_info": {
+                        "page_rank": 0,
+                        "main_domain_rank": 336
+                      }
+                    },
+                    "check_url": "https://www.google.com/search?q=sample000000000000001407",
+                    "serp_item_types": ["ai_overview", "organic"],
+                    "se_results_count": 137,
+                    "keyword_difficulty": 0,
+                    "is_lost": false,
+                    "last_updated_time": "Sample text 1408",
+                    "previous_updated_time": "Sample text 1409"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

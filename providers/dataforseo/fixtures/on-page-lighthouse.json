@@ -1,0 +1,126 @@
+{
+  "operation": "POST api.dataforseo.com/v3/on_page/lighthouse/live/json",
+  "recorded_at": "2026-11-20",
+  "cut_from": "dataforseo live probe (trimmed)",
+  "input": {
+    "body": [
+      {
+        "url": "https://example.com",
+        "for_mobile": false
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/on_page/lighthouse/live/json",
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": [
+      {
+        "url": "https://example.com",
+        "for_mobile": false
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1376",
+      "cost": 0.005,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11201141-3113-0324-0000-139303fed72f",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1377",
+          "cost": 0.005,
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1306",
+            "Sample text 1378",
+            "Sample text 1079",
+            "Sample text 1379"
+          ],
+          "data": {
+            "api": "Sample text 1306",
+            "function": "Sample text 1378",
+            "url": "https://example.com/88",
+            "for_mobile": false
+          },
+          "result": [
+            {
+              "requestedUrl": "https://example.com/823",
+              "finalDisplayedUrl": "https://example.com/823",
+              "fetchTime": "2026-11-20T11:41:45.813Z",
+              "categories": {
+                "performance": {
+                  "id": "performance",
+                  "score": 1
+                },
+                "accessibility": {
+                  "id": "accessibility",
+                  "score": 0.96
+                },
+                "best-practices": {
+                  "id": "best-practices",
+                  "score": 1
+                },
+                "seo": {
+                  "id": "seo",
+                  "score": 0.8
+                }
+              },
+              "audits": {
+                "first-contentful-paint": {
+                  "id": "first-contentful-paint",
+                  "title": "Sample text 1380",
+                  "score": 1,
+                  "numericValue": 237.19299999999998,
+                  "displayValue": "Sample text 1381"
+                },
+                "largest-contentful-paint": {
+                  "id": "largest-contentful-paint",
+                  "title": "Sample text 1382",
+                  "score": 1,
+                  "numericValue": 237.19299999999998,
+                  "displayValue": "Sample text 1381"
+                },
+                "total-blocking-time": {
+                  "id": "total-blocking-time",
+                  "title": "Sample text 1383",
+                  "score": 1,
+                  "numericValue": 0,
+                  "displayValue": "Sample text 1384"
+                },
+                "cumulative-layout-shift": {
+                  "id": "cumulative-layout-shift",
+                  "title": "Sample text 1385",
+                  "score": 1,
+                  "numericValue": 0,
+                  "displayValue": "0"
+                },
+                "speed-index": {
+                  "id": "speed-index",
+                  "title": "Sample text 1386",
+                  "score": 1,
+                  "numericValue": 237.19299999999998,
+                  "displayValue": "Sample text 1381"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

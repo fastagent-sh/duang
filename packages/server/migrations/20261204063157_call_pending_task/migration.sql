@@ -1,0 +1,1 @@
+ALTER TABLE "calls"."calls" ADD COLUMN "pending_task" jsonb;

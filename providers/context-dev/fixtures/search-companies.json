@@ -1,0 +1,100 @@
+{
+  "operation": "POST api.context.dev/v1/company/search",
+  "recorded_at": "2026-11-20T05:30:17.602Z",
+  "input": {
+    "body": {
+      "query": "Stripe payment infrastructure",
+      "mode": "fast"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.context.dev/v1/company/search",
+    "body": {
+      "query": "Stripe payment infrastructure",
+      "mode": "fast"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-used": "2"
+    },
+    "body": {
+      "results": [
+        {
+          "name": "Stripe",
+          "domain": "stripe.com",
+          "socials": {
+            "linkedin": "https://www.linkedin.com/company/sample811",
+            "x": "https://x.com/sample811",
+            "instagram": null,
+            "facebook": "https://www.facebook.com/sample837",
+            "youtube": null,
+            "github": "https://github.com/sample811",
+            "crunchbase": "https://example.com/838",
+            "wellfound": "https://example.com/839"
+          },
+          "description": "Sample text 791",
+          "organization_type": "privately_held",
+          "operating_status": "active",
+          "stock_symbols": [],
+          "revenue": {
+            "min_usd": 6800000000,
+            "max_usd": 6800000000
+          },
+          "industries": ["Computer Software", "Financial Services"],
+          "founded_year": 2010,
+          "headquarters": {
+            "country_code": "US",
+            "region": "Sample text 810",
+            "city": "Sample text 809",
+            "street_address": "Sample text 808",
+            "postal_code": "94080"
+          },
+          "employees": {
+            "count": null,
+            "min": 5001,
+            "max": 10000
+          },
+          "funding": {
+            "total_usd": 142581286255,
+            "round_count": 15,
+            "latest_round": {
+              "type": "secondary_market",
+              "date": "2024-02-20",
+              "amount_usd": 694159778
+            },
+            "stage": "Sample text 840",
+            "rounds": [
+              {
+                "type": "secondary_market",
+                "date": "2024-02-20",
+                "amount_usd": 694159778,
+                "phase": "Sample text 841"
+              },
+              {
+                "type": "angel",
+                "date": "2023-06-09",
+                "amount_usd": null,
+                "phase": "Sample text 841"
+              },
+              {
+                "type": "grant",
+                "date": "2023-04-25",
+                "amount_usd": null,
+                "phase": "Sample text 841"
+              }
+            ]
+          }
+        }
+      ],
+      "next_cursor": null,
+      "key_metadata": {
+        "credits_consumed": 2
+      },
+      "request_id": "sample000000000000000000000000000842"
+    }
+  }
+}

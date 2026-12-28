@@ -1,0 +1,42 @@
+{
+  "operation": "GET data.iana.org/rdap/asn.json",
+  "recorded_at": "2026-11-12T06:16:30.375Z",
+  "cut_from": {
+    "services": 5
+  },
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://data.iana.org/rdap/asn.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "description": "Sample text 7881",
+      "publication": "2026-06-01T20:00:01Z",
+      "services": [
+        [
+          [
+            "Sample text 7882",
+            "Sample text 7883",
+            "Sample text 7884",
+            "Sample text 7885"
+          ],
+          ["https://example.com/7886", "https://example.com/7887"]
+        ],
+        [
+          ["Sample text 7888", "Sample text 7889", "Sample text 7890"],
+          ["https://example.com/7891"]
+        ],
+        [
+          ["Sample text 7892", "Sample text 7893", "Sample text 7894"],
+          ["https://example.com/7895", "https://example.com/7896"]
+        ]
+      ],
+      "version": "1.0"
+    }
+  }
+}

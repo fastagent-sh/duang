@@ -1,0 +1,21 @@
+{
+  "operation": "GET api.llama.fi/summary/fees/{protocol}",
+  "recorded_at": "2026-11-12T06:01:22.584Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "protocol": "zzzznoprotocol"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.llama.fi/summary/fees/zzzznoprotocol"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8"
+    },
+    "body": "Fees for zzzznoprotocol not found, please visit /overview/fees to see available protocols"
+  }
+}

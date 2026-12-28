@@ -1,0 +1,62 @@
+{
+  "operation": "POST google.serper.dev/news",
+  "recorded_at": "2026-11-16T15:20:28.693Z",
+  "cut_from": {
+    "news": 10
+  },
+  "input": {
+    "body": {
+      "q": "federal reserve interest rates"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/news",
+    "body": {
+      "q": "federal reserve interest rates"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 12787",
+        "type": "news",
+        "num": 10,
+        "page": 1,
+        "allowSuggested": true,
+        "engine": "Sample text 1224"
+      },
+      "news": [
+        {
+          "title": "Sample text 12788",
+          "link": "https://example.com/12789",
+          "snippet": "Sample text 12790",
+          "date": "2 days ago",
+          "source": "Sample text 12791",
+          "imageUrl": "https://media.example.com/12792"
+        },
+        {
+          "title": "Sample text 12793",
+          "link": "https://example.com/12794",
+          "snippet": "Sample text 12795",
+          "date": "4 hours ago",
+          "source": "Sample text 12796",
+          "imageUrl": "https://media.example.com/12797"
+        },
+        {
+          "title": "Sample text 12798",
+          "link": "https://example.com/12799",
+          "snippet": "Sample text 12800",
+          "date": "2 days ago",
+          "source": "WSJ",
+          "imageUrl": "https://media.example.com/12801"
+        }
+      ],
+      "credits": 1
+    }
+  }
+}

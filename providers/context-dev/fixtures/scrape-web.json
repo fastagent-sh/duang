@@ -1,0 +1,96 @@
+{
+  "operation": "POST api.context.dev/v1/web/scrape",
+  "recorded_at": "2026-11-20T05:30:11.160Z",
+  "input": {
+    "body": {
+      "url": "https://example.com/88",
+      "formats": {
+        "markdown": true
+      }
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.context.dev/v1/web/scrape",
+    "body": {
+      "url": "https://example.com/88",
+      "formats": {
+        "markdown": true
+      }
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8",
+      "x-credits-used": "1"
+    },
+    "body": {
+      "url": "https://example.com/823",
+      "html": {
+        "requested": false,
+        "success": null,
+        "data": null
+      },
+      "markdown": {
+        "requested": true,
+        "success": true,
+        "data": "Sample text 824"
+      },
+      "screenshot": {
+        "requested": false,
+        "success": null,
+        "data": null
+      },
+      "images": {
+        "requested": false,
+        "success": null,
+        "data": null
+      },
+      "bytes": {
+        "requested": false,
+        "success": null,
+        "data": null
+      },
+      "parsed": {
+        "requested": false,
+        "success": null,
+        "data": null,
+        "type": "custom"
+      },
+      "highlights": {
+        "requested": false,
+        "success": null,
+        "data": null
+      },
+      "json": {
+        "requested": false,
+        "success": null,
+        "data": null
+      },
+      "product": {
+        "requested": false,
+        "success": null,
+        "data": null
+      },
+      "profile": null,
+      "metadata": {
+        "title": "Sample text 825",
+        "language": "en",
+        "favicon": "Sample text 826",
+        "additionalMeta": {
+          "charset": "Sample text 827",
+          "viewport": "Sample text 828"
+        }
+      },
+      "request_id": "sample000000000000000000000000000829",
+      "cache_metadata": {
+        "status": "hit",
+        "age_ms": 5984369
+      },
+      "key_metadata": {
+        "credits_consumed": 1
+      }
+    }
+  }
+}

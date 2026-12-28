@@ -1,0 +1,113 @@
+{
+  "operation": "POST api.octen.ai/broad-search",
+  "recorded_at": "2026-11-19T12:21:46.657Z",
+  "input": {
+    "body": {
+      "query": "major AI chip makers",
+      "max_queries": 2
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.octen.ai/broad-search",
+    "body": {
+      "query": "major AI chip makers",
+      "max_queries": 2
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": {
+        "query": "Sample text 6103",
+        "queries": ["Sample text 6103", "Sample text 6104"],
+        "search_results": [
+          {
+            "query": "Sample text 6103",
+            "results": [
+              {
+                "title": "Sample text 6105",
+                "url": "https://example.com/6106",
+                "highlight": "Sample text 6107",
+                "full_content": "",
+                "authors": "Sample text 6108",
+                "time_published": "2026-11-04T05:19:19Z",
+                "time_last_crawled": "2026-11-04T05:51:04Z",
+                "favicon": "https://media.example.com/6109.png"
+              },
+              {
+                "title": "Sample text 6110",
+                "url": "https://example.com/6111",
+                "highlight": "Sample text 6112",
+                "full_content": "",
+                "authors": "Sample text 6113",
+                "time_published": "2026-07-10T14:59:39Z",
+                "time_last_crawled": "2026-09-01T01:37:08Z",
+                "favicon": "https://media.example.com/6114.svg"
+              },
+              {
+                "title": "Sample text 6115",
+                "url": "https://example.com/6116",
+                "highlight": "Sample text 6117",
+                "full_content": "",
+                "authors": "Sample text 6113",
+                "time_published": "2025-11-19T16:17:12Z",
+                "time_last_crawled": "2026-07-25T17:39:51Z",
+                "favicon": "https://media.example.com/6118.svg"
+              }
+            ],
+            "latency": 95
+          },
+          {
+            "query": "Sample text 6104",
+            "results": [
+              {
+                "title": "Sample text 6119",
+                "url": "https://example.com/6120",
+                "highlight": "Sample text 6121",
+                "full_content": "",
+                "authors": "Sample text 6122",
+                "time_published": "2026-11-05T18:13:00Z",
+                "time_last_crawled": "2026-11-05T18:35:34Z",
+                "favicon": "https://example.com/6123"
+              },
+              {
+                "title": "Sample text 6124",
+                "url": "https://example.com/6125",
+                "highlight": "Sample text 6126",
+                "full_content": "",
+                "authors": "Sample text 6127",
+                "time_published": "2026-11-04T16:12:15Z",
+                "time_last_crawled": "2026-11-08T01:20:12Z",
+                "favicon": "https://media.example.com/6128.png"
+              },
+              {
+                "title": "Sample text 6129",
+                "url": "https://example.com/6130",
+                "highlight": "Sample text 6131",
+                "full_content": "",
+                "authors": "Sample text 6132",
+                "time_published": "2026-07-25T23:06:39Z",
+                "time_last_crawled": "2026-07-26T02:12:46Z",
+                "favicon": "https://media.example.com/6133.png"
+              }
+            ],
+            "latency": 95
+          }
+        ]
+      },
+      "request_id": "202611191221451880ANDL3ULXS",
+      "meta": {
+        "usage": {
+          "num_search_queries": 2,
+          "full_content_extra_count": 0
+        },
+        "latency": 1545
+      },
+      "code": 0
+    }
+  }
+}

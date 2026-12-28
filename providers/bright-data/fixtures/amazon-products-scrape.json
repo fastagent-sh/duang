@@ -1,0 +1,325 @@
+{
+  "operation": "POST api.brightdata.com/datasets/v3/scrape",
+  "recorded_at": "2026-12-03T08:49:39.414Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "dataset_id": "gd_l7q7dkf244hwjntr0",
+      "format": "json"
+    },
+    "body": {
+      "input": [
+        {
+          "url": "https://www.amazon.com/dp/sample0205"
+        }
+      ]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.brightdata.com/datasets/v3/scrape?dataset_id=gd_l7q7dkf244hwjntr0&format=json",
+    "body": {
+      "input": [
+        {
+          "url": "https://www.amazon.com/dp/sample0205"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "title": "Sample text 197",
+        "seller_name": "Sample text 198",
+        "brand": "SANDISK",
+        "description": "Sample text 199",
+        "initial_price": 31.5,
+        "currency": "USD",
+        "availability": "Sample text 200",
+        "reviews_count": 865048,
+        "categories": ["Sample text 201", "Sample text 202", "Sample text 203"],
+        "parent_asin": "B08CLNX58K",
+        "asin": "B073JYC4XM",
+        "buybox_seller": "Sample text 198",
+        "number_of_sellers": 1,
+        "root_bs_rank": 105,
+        "answered_questions": 0,
+        "domain": "https://www.amazon.com/",
+        "images_count": 5,
+        "url": "https://www.amazon.com/sample00000000000000000000000000000204/dp/sample0205",
+        "video_count": 1,
+        "image_url": "https://media.example.com/206.jpg",
+        "item_weight": "Sample text 207",
+        "rating": 4.7,
+        "product_dimensions": "Sample text 208",
+        "seller_id": "A35BKAA6VXTYCT",
+        "image": "https://media.example.com/206.jpg",
+        "model_number": "Sample text 209",
+        "manufacturer": "Sample text 210",
+        "department": "Sample text 201",
+        "plus_content": true,
+        "upc": "619659160395",
+        "video": true,
+        "final_price_high": null,
+        "final_price": 31.5,
+        "variations": [
+          {
+            "name": "Sample text 211",
+            "asin": "B073JWXGNT",
+            "price": 21.49,
+            "currency": "USD",
+            "unit_price": null,
+            "image": "https://media.example.com/212.jpg",
+            "color": null,
+            "size": "Sample text 211"
+          },
+          {
+            "name": "Sample text 213",
+            "asin": "B073JYC4XM",
+            "price": 31.5,
+            "currency": "USD",
+            "unit_price": null,
+            "image": "https://media.example.com/206.jpg",
+            "color": null,
+            "size": "Sample text 213"
+          },
+          {
+            "name": "Sample text 214",
+            "asin": "B073K14CVB",
+            "price": 21.99,
+            "currency": "USD",
+            "unit_price": null,
+            "image": "https://media.example.com/215.jpg",
+            "color": null,
+            "size": "Sample text 214"
+          }
+        ],
+        "delivery": ["Sample text 216", "Sample text 217"],
+        "features": ["Sample text 218", "Sample text 219", "Sample text 220"],
+        "buybox_prices": {
+          "final_price": 31.5,
+          "unit_price": null
+        },
+        "bought_past_month": 100,
+        "is_available": true,
+        "root_bs_category": "Micro SD Memory Cards",
+        "bs_category": null,
+        "bs_rank": null,
+        "badge": "Sample text 221",
+        "subcategory_rank": null,
+        "amazon_choice": true,
+        "images": [
+          "https://media.example.com/206.jpg",
+          "https://media.example.com/222.jpg",
+          "https://media.example.com/223.jpg"
+        ],
+        "product_details": [
+          {
+            "type": "Flash Memory Type",
+            "value": "Sample text 224"
+          },
+          {
+            "type": "Memory Storage Capacity",
+            "value": "Sample text 225"
+          },
+          {
+            "type": "Compatible Devices",
+            "value": "Sample text 226"
+          }
+        ],
+        "prices_breakdown": null,
+        "country_of_origin": null,
+        "from_the_brand": [
+          "https://media.example.com/227.jpg",
+          "https://media.example.com/228.jpg",
+          "https://media.example.com/229.jpg"
+        ],
+        "product_description": [
+          {
+            "url": "https://media.example.com/230.jpg",
+            "type": "image"
+          },
+          {
+            "url": "https://media.example.com/231.jpg",
+            "type": "image"
+          },
+          {
+            "url": "https://media.example.com/232.jpg",
+            "type": "image"
+          }
+        ],
+        "seller_url": "https://www.amazon.com/sp?seller=A35BKAA6VXTYCT",
+        "customer_says": null,
+        "sustainability_features": null,
+        "climate_pledge_friendly": false,
+        "videos": [
+          "https://www.amazon.com/sample233/sample00000000000000000000000234"
+        ],
+        "other_sellers_prices": [
+          {
+            "price": 31.5,
+            "price_per_unit": null,
+            "unit": null,
+            "delivery": "Sample text 235",
+            "seller_name": "Sample text 198",
+            "seller_url": "https://www.amazon.com/gp/sample236/sample237?seller=A35BKAA6VXTYCT",
+            "seller_rating": 4.5,
+            "ships_from": "Amazon.com",
+            "num_of_ratings": 865048,
+            "condition": "New"
+          },
+          {
+            "price": 34.49,
+            "price_per_unit": null,
+            "unit": null,
+            "delivery": "Sample text 238",
+            "seller_name": "Sample text 239",
+            "seller_url": "https://www.amazon.com/gp/sample236/sample237?seller=A2NDNAPHQ3UDKH",
+            "seller_rating": 4.5,
+            "ships_from": "Sample text 239",
+            "num_of_ratings": 42608,
+            "condition": "New"
+          },
+          {
+            "price": 38.99,
+            "price_per_unit": null,
+            "unit": null,
+            "delivery": "Sample text 240",
+            "seller_name": "Sample text 198",
+            "seller_url": "https://www.amazon.com/gp/sample236/sample237?seller=A35BKAA6VXTYCT",
+            "seller_rating": 5,
+            "ships_from": "Sample text 198",
+            "num_of_ratings": 68310,
+            "condition": "New"
+          }
+        ],
+        "downloadable_videos": ["https://media.example.com/241.m3u8"],
+        "editorial_reviews": null,
+        "about_the_author": null,
+        "zipcode": "11001",
+        "coupon": null,
+        "sponsered": false,
+        "store_url": null,
+        "ships_from": "Amazon",
+        "city": null,
+        "customers_say": {
+          "keywords": {
+            "positive": null,
+            "negative": null,
+            "mixed": null
+          }
+        },
+        "max_quantity_available": 30,
+        "variations_values": [
+          {
+            "variant_name": "Sample text 242",
+            "values": ["Sample text 214", "Sample text 243", "Sample text 211"]
+          }
+        ],
+        "language": null,
+        "return_policy": "Sample text 244",
+        "inactive_buy_box": {
+          "delivery": null
+        },
+        "buybox_seller_rating": null,
+        "premium_brand": false,
+        "amazon_prime": true,
+        "coupon_description": null,
+        "all_badges": ["Sample text 221"],
+        "sponsored": false,
+        "category_tree": [
+          {
+            "name": "Sample text 201",
+            "url": "https://www.amazon.com/sample00000000245/sample246/sample00247"
+          },
+          {
+            "name": "Sample text 202",
+            "url": "https://www.amazon.com/sample0000000000000000000000000000000248/sample246/sample00249"
+          },
+          {
+            "name": "Sample text 203",
+            "url": "https://www.amazon.com/sample00000000000000000000250/sample246/sample00251"
+          }
+        ],
+        "variant_attributes": [
+          {
+            "name": "Sample text 242",
+            "value": "Sample text 213"
+          }
+        ],
+        "variants": [
+          {
+            "variant_type": "Capacity",
+            "variant_options": [
+              {
+                "option_id": "sample0252",
+                "option_name": "Sample text 211",
+                "option_price": null,
+                "in_stock": null,
+                "image": null
+              },
+              {
+                "option_id": "sample0253",
+                "option_name": "Sample text 214",
+                "option_price": null,
+                "in_stock": null,
+                "image": null
+              },
+              {
+                "option_id": "sample0254",
+                "option_name": "Sample text 255",
+                "option_price": null,
+                "in_stock": null,
+                "image": null
+              }
+            ]
+          }
+        ],
+        "target_countries": ["Sample text 256"],
+        "category_urls": [
+          "https://www.amazon.com/sample00000000245/sample246/sample00247",
+          "https://www.amazon.com/sample0000000000000000000000000000000248/sample246/sample00249",
+          "https://www.amazon.com/sample00000000000000000000250/sample246/sample00251"
+        ],
+        "safety_information": null,
+        "subcategory_link": null,
+        "all_inactive_buy_box": null,
+        "is_frequently_returned_item_badge": false,
+        "frequently_returned_item_message": null,
+        "is_customers_usually_keep": false,
+        "title_badge": null,
+        "review_videos": null,
+        "bought_past_month_text": "Sample text 257",
+        "is_high_price": false,
+        "title_highlight": null,
+        "title_clean": "Sample text 197",
+        "customers_say_topics": null,
+        "brand_url": null,
+        "variant_condition": null,
+        "is_aplus_premium": true,
+        "buying_option_type": null,
+        "selected_format": null,
+        "reviews_breakdown": [
+          {
+            "1_star": 1,
+            "2_star": 1,
+            "3_star": 4,
+            "4_star": 11,
+            "5_star": 83
+          }
+        ],
+        "timestamp": "2026-12-03T08:49:46.321Z",
+        "input": {
+          "url": "https://www.amazon.com/dp/sample0205",
+          "asin": "",
+          "zipcode": "",
+          "language": ""
+        }
+      }
+    ]
+  }
+}

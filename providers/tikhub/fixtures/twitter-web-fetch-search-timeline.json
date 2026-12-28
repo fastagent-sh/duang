@@ -1,0 +1,384 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/twitter/web/fetch_search_timeline",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "keyword": "sample1570"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/twitter/web/fetch_search_timeline?keyword=sample1570",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015187",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:10",
+      "time_stamp": 1795173610,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15188",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15189",
+      "router": "Sample text 15190",
+      "params": {
+        "keyword": "Sample text 1568"
+      },
+      "data": {
+        "status": "ok",
+        "timeline": [
+          {
+            "type": "tweet",
+            "tweet_id": "900000000015191",
+            "screen_name": "sample000015192",
+            "bookmarks": 157,
+            "favorites": 669,
+            "created_at": "Tue Nov 17 00:29:11 +0000 2026",
+            "text": "Sample text 15193",
+            "lang": "en",
+            "display_text_range": [0, 276],
+            "source": null,
+            "quotes": 15,
+            "sensitive": false,
+            "replies": 30,
+            "conversation_id": "900000000015191",
+            "retweets": 90,
+            "views": "35881",
+            "entities": {
+              "hashtags": [],
+              "symbols": [],
+              "timestamps": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "user_info": {
+              "screen_name": "sample000015192",
+              "name": "Sample text 15194",
+              "created_at": "Mon Jun 12 18:14:21 +0000 2023",
+              "description": null,
+              "rest_id": "9000000000000000405",
+              "followers_count": 219884,
+              "favorites_count": 166098,
+              "avatar": "https://media.example.com/15195.jpg",
+              "url": null,
+              "cover_image": null,
+              "verified_type": null,
+              "verified": true,
+              "friends_count": null,
+              "location": ""
+            },
+            "media": {
+              "video": [
+                {
+                  "media_url_https": "https://example.com/15196",
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://example.com/15197"
+                    },
+                    {
+                      "bitrate": 632000,
+                      "content_type": "video/mp4",
+                      "url": "https://example.com/15198"
+                    }
+                  ],
+                  "aspect_ratio": [9, 16],
+                  "duration": 32624,
+                  "original_info": {
+                    "focus_rects": [],
+                    "height": 1280,
+                    "width": 720
+                  },
+                  "id": "9000000000000000406"
+                }
+              ]
+            }
+          },
+          {
+            "type": "tweet",
+            "tweet_id": "900000000015199",
+            "screen_name": "sample000015200",
+            "bookmarks": 682,
+            "favorites": 3944,
+            "created_at": "Tue Apr 28 04:41:21 +0000 2026",
+            "text": "Sample text 15201",
+            "lang": "en",
+            "display_text_range": [0, 157],
+            "source": null,
+            "quotes": 16,
+            "sensitive": false,
+            "replies": 81,
+            "conversation_id": "900000000015199",
+            "retweets": 351,
+            "views": "3492885",
+            "entities": {
+              "media": [
+                {
+                  "additional_media_info": {
+                    "monetizable": false
+                  },
+                  "allow_download_status": {
+                    "allow_download": true
+                  },
+                  "display_url": "Sample text 15202",
+                  "expanded_url": "https://example.com/15203",
+                  "ext_media_availability": {
+                    "status": "Available"
+                  },
+                  "id_str": "9000000000000000408",
+                  "indices": [158, 181],
+                  "media_key": "Sample text 15204",
+                  "media_results": {
+                    "result": {
+                      "media_key": "Sample text 15204"
+                    }
+                  },
+                  "media_url_https": "https://example.com/15205",
+                  "original_info": {
+                    "focus_rects": [],
+                    "height": 1280,
+                    "width": 720
+                  },
+                  "sizes": {
+                    "large": {
+                      "h": 1280,
+                      "resize": "Sample text 5220",
+                      "w": 720
+                    },
+                    "medium": {
+                      "h": 1200,
+                      "resize": "Sample text 5220",
+                      "w": 675
+                    },
+                    "small": {
+                      "h": 680,
+                      "resize": "Sample text 5220",
+                      "w": 383
+                    },
+                    "thumb": {
+                      "h": 150,
+                      "resize": "Sample text 5221",
+                      "w": 150
+                    }
+                  },
+                  "type": "video",
+                  "url": "https://example.com/15206",
+                  "video_info": {
+                    "aspect_ratio": [9, 16],
+                    "duration_millis": 15633,
+                    "variants": [
+                      {
+                        "content_type": "application/x-mpegURL",
+                        "url": "https://example.com/15207"
+                      },
+                      {
+                        "bitrate": 632000,
+                        "content_type": "video/mp4",
+                        "url": "https://example.com/15208"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "hashtags": [],
+              "symbols": [],
+              "timestamps": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "user_info": {
+              "screen_name": "sample000015200",
+              "name": "Sample text 15209",
+              "created_at": "Mon Dec 27 05:10:48 +0000 2021",
+              "description": null,
+              "rest_id": "9000000000000000407",
+              "followers_count": 91031,
+              "favorites_count": 274,
+              "avatar": "https://media.example.com/15210.jpg",
+              "url": null,
+              "cover_image": null,
+              "verified_type": "Business",
+              "verified": false,
+              "friends_count": null,
+              "location": ""
+            },
+            "media": {
+              "video": [
+                {
+                  "media_url_https": "https://example.com/15205",
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://example.com/15207"
+                    },
+                    {
+                      "bitrate": 632000,
+                      "content_type": "video/mp4",
+                      "url": "https://example.com/15208"
+                    }
+                  ],
+                  "aspect_ratio": [9, 16],
+                  "duration": 15633,
+                  "original_info": {
+                    "focus_rects": [],
+                    "height": 1280,
+                    "width": 720
+                  },
+                  "id": "9000000000000000408"
+                }
+              ]
+            }
+          },
+          {
+            "type": "tweet",
+            "tweet_id": "900000000015211",
+            "screen_name": "sample000015212",
+            "bookmarks": 0,
+            "favorites": 19,
+            "created_at": "Fri Nov 20 10:10:00 +0000 2026",
+            "text": "Sample text 15213",
+            "lang": "pt",
+            "display_text_range": [0, 223],
+            "source": null,
+            "quotes": 0,
+            "sensitive": false,
+            "replies": 7,
+            "conversation_id": "900000000015211",
+            "retweets": 1,
+            "views": "716",
+            "entities": {
+              "media": [
+                {
+                  "additional_media_info": {
+                    "monetizable": false
+                  },
+                  "allow_download_status": {
+                    "allow_download": true
+                  },
+                  "display_url": "Sample text 15214",
+                  "expanded_url": "https://example.com/15215",
+                  "ext_media_availability": {
+                    "status": "Available"
+                  },
+                  "grok_post_id": "sample000000000000000000000000015216",
+                  "id_str": "9000000000000000410",
+                  "indices": [224, 247],
+                  "media_key": "Sample text 15217",
+                  "media_results": {
+                    "result": {
+                      "media_key": "Sample text 15217"
+                    }
+                  },
+                  "media_url_https": "https://example.com/15218",
+                  "original_info": {
+                    "focus_rects": [],
+                    "height": 960,
+                    "width": 960
+                  },
+                  "sizes": {
+                    "large": {
+                      "h": 960,
+                      "resize": "Sample text 5220",
+                      "w": 960
+                    },
+                    "medium": {
+                      "h": 960,
+                      "resize": "Sample text 5220",
+                      "w": 960
+                    },
+                    "small": {
+                      "h": 680,
+                      "resize": "Sample text 5220",
+                      "w": 680
+                    },
+                    "thumb": {
+                      "h": 150,
+                      "resize": "Sample text 5221",
+                      "w": 150
+                    }
+                  },
+                  "type": "video",
+                  "url": "https://example.com/15219",
+                  "video_info": {
+                    "aspect_ratio": [1, 1],
+                    "duration_millis": 10041,
+                    "variants": [
+                      {
+                        "content_type": "application/x-mpegURL",
+                        "url": "https://example.com/15220"
+                      },
+                      {
+                        "bitrate": 800000,
+                        "content_type": "video/mp4",
+                        "url": "https://example.com/15221"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "hashtags": [],
+              "symbols": [],
+              "timestamps": [],
+              "urls": [],
+              "user_mentions": []
+            },
+            "user_info": {
+              "screen_name": "sample000015212",
+              "name": "Sample text 15222",
+              "created_at": "Mon Jul 04 23:01:50 +0000 2022",
+              "description": null,
+              "rest_id": "9000000000000000409",
+              "followers_count": 112024,
+              "favorites_count": 110878,
+              "avatar": "https://media.example.com/15223.jpg",
+              "url": null,
+              "cover_image": null,
+              "verified_type": null,
+              "verified": true,
+              "friends_count": null,
+              "location": "Sample text 1590"
+            },
+            "media": {
+              "video": [
+                {
+                  "media_url_https": "https://example.com/15218",
+                  "variants": [
+                    {
+                      "content_type": "application/x-mpegURL",
+                      "url": "https://example.com/15220"
+                    },
+                    {
+                      "bitrate": 800000,
+                      "content_type": "video/mp4",
+                      "url": "https://example.com/15221"
+                    }
+                  ],
+                  "aspect_ratio": [1, 1],
+                  "duration": 10041,
+                  "original_info": {
+                    "focus_rects": [],
+                    "height": 960,
+                    "width": 960
+                  },
+                  "id": "9000000000000000410"
+                }
+              ]
+            }
+          }
+        ],
+        "next_cursor": "Sample text 15224",
+        "prev_cursor": "Sample text 15225"
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "operation": "GET api.g.alchemy.com/prices/v1/tokens/by-symbol",
+  "recorded_at": "2026-11-12T11:48:25.862Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "symbols": ["ETH", "BTC"]
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.g.alchemy.com/prices/v1/tokens/by-symbol?symbols=ETH&symbols=BTC"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "data": [
+        {
+          "symbol": "ETH",
+          "prices": [
+            {
+              "currency": "usd",
+              "value": "2025.51",
+              "lastUpdatedAt": "2026-11-12T11:48:24.917Z"
+            }
+          ]
+        },
+        {
+          "symbol": "BTC",
+          "prices": [
+            {
+              "currency": "usd",
+              "value": "72820.37",
+              "lastUpdatedAt": "2026-11-12T11:48:20.919Z"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

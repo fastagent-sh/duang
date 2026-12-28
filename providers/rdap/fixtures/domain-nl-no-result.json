@@ -1,0 +1,55 @@
+{
+  "operation": "GET rdap.sidn.nl/domain/{name}",
+  "recorded_at": "2026-11-12T06:16:24.446Z",
+  "cut_from": {
+    "notices": 4
+  },
+  "input": {
+    "path": {
+      "name": "zzqxjkv9nonexist123.nl"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.sidn.nl/domain/zzqxjkv9nonexist123.nl"
+  },
+  "response": {
+    "status": 404,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "objectClassName": "Sample text 7897",
+      "rdapConformance": [
+        "Sample text 7839",
+        "Sample text 7898",
+        "Sample text 7899"
+      ],
+      "notices": [
+        {
+          "title": "Sample text 7928",
+          "description": ["Sample text 8021", "Sample text 7929"],
+          "links": [
+            {
+              "value": "https://example.com/8022",
+              "rel": "Sample text 7930",
+              "href": "https://example.com/7932",
+              "type": "text/html"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 8023",
+          "description": ["Sample text 8024", "Sample text 8025"]
+        },
+        {
+          "title": "Sample text 8026",
+          "description": ["Sample text 8027", "Sample text 8028"]
+        }
+      ],
+      "lang": "nl-NL",
+      "ldhName": "Sample text 8029",
+      "status": ["free"]
+    }
+  }
+}

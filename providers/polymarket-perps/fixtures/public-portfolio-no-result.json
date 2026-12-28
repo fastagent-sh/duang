@@ -1,0 +1,27 @@
+{
+  "operation": "GET api.perpetuals.polymarket.com/v1/info/portfolio",
+  "recorded_at": "2026-11-12T06:18:54.703Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "address": "0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.perpetuals.polymarket.com/v1/info/portfolio?address=0x958bdb8aa30b8e5bd1fe4ee071f309c84e97f826"
+  },
+  "response": {
+    "status": 400,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "status": "err",
+      "error": "account not found",
+      "arts": 1794464334337,
+      "ts": 1794464334337,
+      "ref": "Sample text 7379"
+    }
+  }
+}

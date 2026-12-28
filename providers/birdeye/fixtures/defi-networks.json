@@ -1,0 +1,22 @@
+{
+  "operation": "GET public-api.birdeye.so/defi/networks",
+  "recorded_at": "2026-11-17T01:54:35.469Z",
+  "cut_from": {
+    "data": 18
+  },
+  "input": {},
+  "request": {
+    "method": "GET",
+    "url": "https://public-api.birdeye.so/defi/networks"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "data": ["solana", "ethereum", "bsc"],
+      "success": true
+    }
+  }
+}

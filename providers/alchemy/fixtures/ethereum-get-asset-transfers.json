@@ -1,0 +1,117 @@
+{
+  "operation": "POST eth-mainnet.g.alchemy.com/v2:alchemy_getAssetTransfers",
+  "recorded_at": "2026-11-16T16:39:35.169Z",
+  "cut_from": {},
+  "input": {
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "alchemy_getAssetTransfers",
+      "params": [
+        {
+          "fromBlock": "0x0",
+          "toBlock": "latest",
+          "fromAddress": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+          "category": ["external"],
+          "maxCount": "0x3"
+        }
+      ]
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://eth-mainnet.g.alchemy.com/v2",
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "alchemy_getAssetTransfers",
+      "params": [
+        {
+          "fromBlock": "0x0",
+          "toBlock": "latest",
+          "fromAddress": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+          "category": ["external"],
+          "maxCount": "0x3"
+        }
+      ]
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "transfers": [
+          {
+            "blockNum": "0x4dc40",
+            "uniqueId": "0x6ff0860e202c61189cb2a3a38286bffd694acbc50577df6cb5a7ff40e21ea074:external",
+            "hash": "0x6ff0860e202c61189cb2a3a38286bffd694acbc50577df6cb5a7ff40e21ea074",
+            "from": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
+            "to": "0x7e2d0fe0ffdd78c264f8d40d19acb7d04390c6e8",
+            "value": 0.00012,
+            "erc721TokenId": null,
+            "erc1155Metadata": null,
+            "tokenId": null,
+            "asset": "ETH",
+            "category": "external",
+            "rawContract": {
+              "value": "0x6d23ad5f8000",
+              "address": null,
+              "decimal": "0x12"
+            },
+            "metadata": {
+              "blockTimestamp": "2015-10-01T18:08:05.000Z"
+            }
+          },
+          {
+            "blockNum": "0x4dca3",
+            "uniqueId": "0xf3c0067e8aca43cf421dc502c0976525b89727fdfaee12bf356895f3b2bd7205:external",
+            "hash": "0xf3c0067e8aca43cf421dc502c0976525b89727fdfaee12bf356895f3b2bd7205",
+            "from": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
+            "to": "0x7e2d0fe0ffdd78c264f8d40d19acb7d04390c6e8",
+            "value": 0.00009,
+            "erc721TokenId": null,
+            "erc1155Metadata": null,
+            "tokenId": null,
+            "asset": "ETH",
+            "category": "external",
+            "rawContract": {
+              "value": "0x51dac207a000",
+              "address": null,
+              "decimal": "0x12"
+            },
+            "metadata": {
+              "blockTimestamp": "2015-10-01T18:34:11.000Z"
+            }
+          },
+          {
+            "blockNum": "0x4dcaf",
+            "uniqueId": "0x3143895f399c642f861af2522feef8b61385593f390c53effa40836800af1ace:external",
+            "hash": "0x3143895f399c642f861af2522feef8b61385593f390c53effa40836800af1ace",
+            "from": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",
+            "to": "0x82afa2c4a686af9344e929f9821f3e8c6e9293ab",
+            "value": 0.001,
+            "erc721TokenId": null,
+            "erc1155Metadata": null,
+            "tokenId": null,
+            "asset": "ETH",
+            "category": "external",
+            "rawContract": {
+              "value": "0x38d7ea4c68000",
+              "address": null,
+              "decimal": "0x12"
+            },
+            "metadata": {
+              "blockTimestamp": "2015-10-01T18:37:53.000Z"
+            }
+          }
+        ],
+        "pageKey": "b9d3d2dc-1dee-4c4e-8d74-03cc0b82eb0a"
+      }
+    }
+  }
+}

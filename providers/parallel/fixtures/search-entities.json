@@ -1,0 +1,46 @@
+{
+  "operation": "POST api.parallel.ai/v1beta/findall/entity-search",
+  "recorded_at": "2026-11-20T03:18:23.902Z",
+  "input": {
+    "body": {
+      "entity_type": "companies",
+      "objective": "AI infrastructure startups in San Francisco",
+      "match_limit": 5
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.parallel.ai/v1beta/findall/entity-search",
+    "body": {
+      "entity_type": "companies",
+      "objective": "AI infrastructure startups in San Francisco",
+      "match_limit": 5
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "entity_set_id": "entity_set_9d967f1e8b6e876d7ef1dc9e2fbd5c7a",
+      "entities": [
+        {
+          "name": "Sample text 6981",
+          "url": "https://example.com/6982",
+          "description": "Sample text 6983"
+        },
+        {
+          "name": "Sample text 6984",
+          "url": "https://example.com/6985",
+          "description": "Sample text 6986"
+        },
+        {
+          "name": "Sample text 6987",
+          "url": "https://example.com/6988",
+          "description": "Sample text 6989"
+        }
+      ]
+    }
+  }
+}

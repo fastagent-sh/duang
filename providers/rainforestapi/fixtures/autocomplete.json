@@ -1,0 +1,49 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=autocomplete",
+  "recorded_at": "2026-12-03T06:14:56.298Z",
+  "cut_from": {
+    "autocomplete_results": 10
+  },
+  "input": {
+    "query": {
+      "amazon_domain": "amazon.com",
+      "search_term": "memory cards"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=autocomplete&amazon_domain=amazon.com&search_term=memory+cards"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": true,
+        "demo": true
+      },
+      "request_parameters": {
+        "type": "autocomplete",
+        "amazon_domain": "Sample text 1052",
+        "search_term": "Sample text 7581"
+      },
+      "request_metadata": {},
+      "autocomplete_results": [
+        {
+          "suggestion": "Sample text 7581",
+          "type": "KEYWORD"
+        },
+        {
+          "suggestion": "Sample text 7582",
+          "type": "KEYWORD"
+        },
+        {
+          "suggestion": "Sample text 7583",
+          "type": "KEYWORD"
+        }
+      ]
+    }
+  }
+}

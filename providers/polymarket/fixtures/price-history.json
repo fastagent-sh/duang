@@ -1,0 +1,40 @@
+{
+  "operation": "GET clob.polymarket.com/prices-history",
+  "recorded_at": "2026-11-11T10:25:08.152Z",
+  "cut_from": {
+    "history": 25
+  },
+  "input": {
+    "query": {
+      "market": "42865728742506860386768556888821101266630139112044622335353850919229585308601",
+      "interval": "1d",
+      "fidelity": 60
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://clob.polymarket.com/prices-history?market=42865728742506860386768556888821101266630139112044622335353850919229585308601&interval=1d&fidelity=60"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "history": [
+        {
+          "t": 1794308416,
+          "p": 0.085
+        },
+        {
+          "t": 1794312025,
+          "p": 0.085
+        },
+        {
+          "t": 1794315615,
+          "p": 0.075
+        }
+      ]
+    }
+  }
+}

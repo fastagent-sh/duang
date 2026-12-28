@@ -1,0 +1,52 @@
+{
+  "operation": "GET api.strale.io/v1/suggest/typeahead",
+  "recorded_at": "2026-11-20T07:14:26.935Z",
+  "input": {
+    "query": {
+      "q": "vat",
+      "limit": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.strale.io/v1/suggest/typeahead?q=vat&limit=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "results": [
+        {
+          "type": "capability",
+          "slug": "vat-validate",
+          "name": "Sample text 13032",
+          "description": "Sample text 13033",
+          "category": "validation",
+          "price_cents": null,
+          "geography": "Sample text 12985"
+        },
+        {
+          "type": "capability",
+          "slug": "vat-rate-lookup",
+          "name": "Sample text 13034",
+          "description": "Sample text 13035",
+          "category": "data-extraction",
+          "price_cents": null,
+          "geography": "Sample text 12985"
+        },
+        {
+          "type": "capability",
+          "slug": "vat-format-validate",
+          "name": "Sample text 13036",
+          "description": "Sample text 13037",
+          "category": "validation",
+          "price_cents": null,
+          "geography": "Sample text 12985"
+        }
+      ],
+      "total": 17
+    }
+  }
+}

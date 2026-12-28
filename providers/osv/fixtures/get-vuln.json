@@ -1,0 +1,285 @@
+{
+  "operation": "GET api.osv.dev/v1/vulns/{id}",
+  "recorded_at": "2026-12-07T10:40:03.532Z",
+  "input": {
+    "path": {
+      "id": "GHSA-35jh-r3h4-6jhm"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-35jh-r3h4-6jhm"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "id": "GHSA-35jh-r3h4-6jhm",
+      "summary": "Sample text 6838",
+      "details": "Sample text 6839",
+      "aliases": ["Sample text 6840"],
+      "modified": "2026-10-17T02:55:38.085813876Z",
+      "published": "2021-05-06T16:05:51Z",
+      "database_specific": {
+        "github_reviewed": true,
+        "github_reviewed_at": "2021-03-31T23:59:26Z",
+        "nvd_published_at": "2021-02-15T13:15:00Z",
+        "cwe_ids": ["CWE-77", "CWE-94"],
+        "severity": "HIGH"
+      },
+      "references": [
+        {
+          "type": "ADVISORY",
+          "url": "https://example.com/6841"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/sample6842/sample6842/sample6843/sample0000000000000000000000000000006844"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6845"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6846"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6847"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6848"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6849"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6850"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6851"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6852"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6853"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6854"
+        },
+        {
+          "type": "WEB",
+          "url": "https://example.com/6855"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/sample6856/sample0000006857/sample910/sample6858/sample6859/sample006860/sample000000006861"
+        },
+        {
+          "type": "WEB",
+          "url": "https://github.com/sample6842/sample6842/sample910/sample0000000000000000000000000000006862/sample6863"
+        },
+        {
+          "type": "PACKAGE",
+          "url": "https://github.com/sample6842/sample6842"
+        },
+        {
+          "type": "WEB",
+          "url": "https://media.example.com/6864.pdf"
+        }
+      ],
+      "affected": [
+        {
+          "package": {
+            "name": "Sample text 6865",
+            "ecosystem": "Sample text 6866",
+            "purl": "Sample text 6867"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "Sample text 6868"
+                }
+              ]
+            }
+          ],
+          "database_specific": {
+            "source": "https://github.com/sample6869/sample00000006870/sample910/sample237/sample6871/sample000006872/90006873/90006874/sample0000000006875/sample000000000000006876"
+          }
+        },
+        {
+          "package": {
+            "name": "Sample text 6877",
+            "ecosystem": "Sample text 6866",
+            "purl": "Sample text 6878"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "Sample text 6868"
+                }
+              ]
+            }
+          ],
+          "database_specific": {
+            "source": "https://github.com/sample6869/sample00000006870/sample910/sample237/sample6871/sample000006872/90006873/90006874/sample0000000006875/sample000000000000006876"
+          }
+        },
+        {
+          "package": {
+            "name": "Sample text 6879",
+            "ecosystem": "Sample text 6866",
+            "purl": "Sample text 6880"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "Sample text 6881"
+                }
+              ]
+            }
+          ],
+          "database_specific": {
+            "source": "https://github.com/sample6869/sample00000006870/sample910/sample237/sample6871/sample000006872/90006873/90006874/sample0000000006875/sample000000000000006876"
+          }
+        },
+        {
+          "package": {
+            "name": "Sample text 6882",
+            "ecosystem": "Sample text 6866",
+            "purl": "Sample text 6883"
+          },
+          "ranges": [
+            {
+              "type": "SEMVER",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "last_affected": "Sample text 987"
+                }
+              ]
+            }
+          ],
+          "database_specific": {
+            "source": "https://github.com/sample6869/sample00000006870/sample910/sample237/sample6871/sample000006872/90006873/90006874/sample0000000006875/sample000000000000006876"
+          }
+        },
+        {
+          "package": {
+            "name": "Sample text 6884",
+            "ecosystem": "Sample text 6885",
+            "purl": "Sample text 6886"
+          },
+          "ranges": [
+            {
+              "type": "ECOSYSTEM",
+              "events": [
+                {
+                  "introduced": "0"
+                },
+                {
+                  "fixed": "Sample text 6868"
+                }
+              ]
+            }
+          ],
+          "versions": [
+            "Sample text 6887",
+            "Sample text 6888",
+            "Sample text 6889",
+            "Sample text 6890",
+            "Sample text 6891",
+            "Sample text 6892",
+            "Sample text 6893",
+            "Sample text 6894",
+            "Sample text 6895",
+            "Sample text 6896",
+            "Sample text 6897",
+            "Sample text 6898",
+            "Sample text 6899",
+            "Sample text 6900",
+            "Sample text 6901",
+            "Sample text 6902",
+            "Sample text 6903",
+            "Sample text 6904",
+            "Sample text 6905",
+            "Sample text 6906",
+            "Sample text 6907",
+            "Sample text 6908",
+            "Sample text 6909",
+            "Sample text 6910",
+            "Sample text 6911",
+            "Sample text 6912",
+            "Sample text 6913",
+            "Sample text 6914",
+            "Sample text 6915",
+            "Sample text 6916",
+            "Sample text 6917",
+            "Sample text 6918",
+            "Sample text 6919",
+            "Sample text 6920",
+            "Sample text 6921",
+            "Sample text 6922",
+            "Sample text 6923",
+            "Sample text 6924",
+            "Sample text 6925",
+            "Sample text 6926",
+            "Sample text 6927",
+            "Sample text 6928",
+            "Sample text 6929",
+            "Sample text 6930",
+            "Sample text 6931",
+            "Sample text 6932",
+            "Sample text 6933",
+            "Sample text 6934",
+            "Sample text 6935",
+            "Sample text 6936",
+            "Sample text 6937",
+            "Sample text 6938",
+            "Sample text 6939",
+            "Sample text 6940",
+            "Sample text 6941"
+          ],
+          "database_specific": {
+            "source": "https://github.com/sample6869/sample00000006870/sample910/sample237/sample6871/sample000006872/90006873/90006874/sample0000000006875/sample000000000000006876"
+          }
+        }
+      ],
+      "schema_version": "Sample text 6942",
+      "severity": [
+        {
+          "type": "CVSS_V3",
+          "score": "Sample text 6943"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "operation": "GET api.strale.io/v1/capabilities",
+  "recorded_at": "2026-11-20T07:14:25.976Z",
+  "input": {
+    "query": {
+      "category": "validation"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.strale.io/v1/capabilities?category=validation"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "capabilities": [
+        {
+          "slug": "password-strength",
+          "name": "Sample text 12967",
+          "description": "Sample text 12968",
+          "category": "security",
+          "price_cents": 2,
+          "input_schema": {
+            "type": "object",
+            "required": ["Sample text 12969"],
+            "properties": {
+              "password": {
+                "type": "string"
+              }
+            }
+          },
+          "output_schema": {
+            "type": "object",
+            "example": {
+              "score": 80,
+              "issues": [],
+              "length": 10,
+              "strength": "Sample text 12970",
+              "suggestions": [
+                "Sample text 12971",
+                "Sample text 12972",
+                "Sample text 12973"
+              ],
+              "entropy_bits": 29.22,
+              "character_classes": {
+                "count": 2,
+                "digits": false,
+                "special": true,
+                "lowercase": true,
+                "uppercase": false
+              },
+              "crack_time_estimate": "Sample text 12974"
+            },
+            "properties": {
+              "score": {
+                "type": "integer"
+              },
+              "issues": {
+                "type": "array"
+              },
+              "strength": {
+                "type": "string"
+              },
+              "suggestions": {
+                "type": "array"
+              },
+              "crack_time_estimate": {
+                "type": "string"
+              }
+            }
+          },
+          "transparency_tag": "Sample text 12940",
+          "geography": "Sample text 12975",
+          "data_source": "Sample text 12976",
+          "is_free_tier": false,
+          "search_tags": [],
+          "freshness_level": "fresh",
+          "last_tested_at": "2026-11-20T07:14:24.116Z",
+          "cost_class": "Sample text 12977",
+          "last_customer_call_at": "Sample text 12978"
+        },
+        {
+          "slug": "ted-procurement",
+          "name": "Sample text 12979",
+          "description": "Sample text 12980",
+          "category": "data-extraction",
+          "price_cents": 50,
+          "input_schema": {
+            "type": "object",
+            "required": ["Sample text 12981"],
+            "properties": {
+              "country": {
+                "type": "string",
+                "description": "Sample text 12982"
+              },
+              "keyword": {
+                "type": "string",
+                "description": "Sample text 12983"
+              },
+              "cpv_code": {
+                "type": "string",
+                "description": "Sample text 12984"
+              }
+            }
+          },
+          "output_schema": {
+            "type": "object",
+            "example": {
+              "query": {
+                "country": "SE",
+                "keyword": "Sample text 7166",
+                "cpv_code": null
+              },
+              "tenders": [],
+              "result_count": 0
+            },
+            "properties": {
+              "query": {
+                "type": "object"
+              },
+              "tenders": {
+                "type": "array"
+              },
+              "result_count": {
+                "type": "integer"
+              }
+            }
+          },
+          "transparency_tag": "Sample text 12940",
+          "geography": "Sample text 12985",
+          "data_source": "Sample text 12986",
+          "is_free_tier": false,
+          "search_tags": [
+            "Sample text 12987",
+            "Sample text 12988",
+            "Sample text 12989"
+          ],
+          "freshness_level": "fresh",
+          "last_tested_at": "2026-11-20T07:01:19.746Z",
+          "cost_class": "Sample text 12977",
+          "last_customer_call_at": "Sample text 12990"
+        },
+        {
+          "slug": "tron-address-validate",
+          "name": "Sample text 12991",
+          "description": "Sample text 12992",
+          "category": "validation",
+          "price_cents": 5,
+          "input_schema": {
+            "type": "object",
+            "required": ["Sample text 12993"],
+            "properties": {
+              "address": {
+                "type": "string",
+                "description": "Sample text 12994"
+              }
+            }
+          },
+          "output_schema": {
+            "type": "object",
+            "example": {
+              "input": "Sample text 12995",
+              "valid": true,
+              "network": "Sample text 12996",
+              "normalized": "Sample text 12995",
+              "format_valid": true,
+              "prefix_valid": true,
+              "checksum_valid": true
+            },
+            "properties": {
+              "input": {
+                "type": "string"
+              },
+              "valid": {
+                "type": "boolean"
+              },
+              "network": {
+                "enum": ["Sample text 12996", null],
+                "type": ["string", "null"]
+              },
+              "normalized": {
+                "type": ["string", "null"]
+              },
+              "format_valid": {
+                "type": "boolean"
+              },
+              "prefix_valid": {
+                "type": "boolean"
+              },
+              "checksum_valid": {
+                "type": "boolean"
+              }
+            }
+          },
+          "transparency_tag": "Sample text 12940",
+          "geography": "Sample text 12975",
+          "data_source": "Sample text 12997",
+          "is_free_tier": true,
+          "search_tags": [],
+          "freshness_level": "fresh",
+          "last_tested_at": "2026-11-20T07:12:56.507Z",
+          "cost_class": "Sample text 12977",
+          "last_customer_call_at": "Sample text 12998"
+        }
+      ]
+    }
+  }
+}

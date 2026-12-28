@@ -1,0 +1,74 @@
+{
+  "operation": "POST api.dataforseo.com/v3/keywords_data/google_ads/search_volume/live",
+  "recorded_at": "2026-11-09T08:13:42.581Z",
+  "cut_from": {
+    "tasks[0].path": 5
+  },
+  "input": {
+    "body": [
+      {
+        "keywords": ["zxqvbnmkjhgfdsa qwpoeiruty"],
+        "location_code": 2840
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/keywords_data/google_ads/search_volume/live",
+    "body": [
+      {
+        "keywords": ["zxqvbnmkjhgfdsa qwpoeiruty"],
+        "location_code": 2840
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1270",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1418",
+      "cost": 0.09,
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "11090813-3087-0367-0000-55d79fba526d",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1419",
+          "cost": 0.09,
+          "result_count": 1,
+          "path": ["Sample text 1046", "Sample text 1420"],
+          "data": {
+            "api": "Sample text 1420",
+            "function": "Sample text 1421",
+            "se": "Sample text 1422",
+            "keywords": ["Sample text 1349"],
+            "location_code": 2840
+          },
+          "result": [
+            {
+              "keyword": "Sample text 1349",
+              "spell": null,
+              "location_code": 2840,
+              "language_code": null,
+              "search_partners": false,
+              "competition": null,
+              "competition_index": null,
+              "search_volume": null,
+              "low_top_of_page_bid": null,
+              "high_top_of_page_bid": null,
+              "cpc": null,
+              "monthly_searches": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

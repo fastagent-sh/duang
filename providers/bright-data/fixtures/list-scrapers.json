@@ -1,0 +1,464 @@
+{
+  "operation": "GET api.brightdata.com/datasets/v3/scrapers",
+  "recorded_at": "2026-11-17T02:58:56.752Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "domain": "instagram.com"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.brightdata.com/datasets/v3/scrapers?domain=instagram.com"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "id": "sample00000000000334",
+        "name": "Sample text 335",
+        "description": "Sample text 338",
+        "domain": "instagram.com",
+        "size": 620000000,
+        "use_cases": [
+          {
+            "name": "Sample text 339",
+            "subsets_ids": ["sample0000000000340"],
+            "description": "Sample text 341",
+            "categories": [
+              "Sample text 342",
+              "Sample text 343",
+              "Sample text 344"
+            ]
+          },
+          {
+            "name": "Sample text 345",
+            "subsets_ids": ["sample0000000346"],
+            "description": "Sample text 347",
+            "categories": [
+              "Sample text 344",
+              "Sample text 343",
+              "Sample text 348"
+            ]
+          },
+          {
+            "name": "Sample text 349",
+            "description": "Sample text 350",
+            "categories": ["Sample text 351", "Sample text 343"],
+            "subsets_ids": ["sample0000000352"]
+          }
+        ],
+        "category": "social",
+        "scraper_type": ["collect_by_url", "discover_by_user_name"],
+        "scrapers": {
+          "collect_by_url": {
+            "input_schema": [
+              {
+                "name": "Sample text 353",
+                "type": "url",
+                "required": true
+              }
+            ],
+            "output_fields": [
+              {
+                "name": "Sample text 354",
+                "type": "text",
+                "description": "Sample text 355"
+              },
+              {
+                "name": "Sample text 356",
+                "type": "text",
+                "description": "Sample text 357"
+              },
+              {
+                "name": "Sample text 358",
+                "type": "text",
+                "description": "Sample text 359"
+              }
+            ],
+            "sample_input": [
+              {
+                "url": "https://www.instagram.com/sample00000360/"
+              },
+              {
+                "url": "https://www.instagram.com/sample000000361/"
+              },
+              {
+                "url": "https://www.instagram.com/sample000362"
+              }
+            ],
+            "sample_output": {
+              "account": "Sample text 363",
+              "fbid": "17841425430379719",
+              "id": "90000000364",
+              "followers": 1620,
+              "posts_count": 183,
+              "is_verified": false,
+              "external_url": null,
+              "biography": "Sample text 365",
+              "post_hashtags": [
+                "Sample text 366",
+                "Sample text 367",
+                "Sample text 368"
+              ],
+              "following": 7751,
+              "posts": [
+                {
+                  "caption": "Sample text 369",
+                  "content_type": "Carousel",
+                  "datetime": "2026-10-01T00:00:00.000Z",
+                  "id": "900000000000370",
+                  "image_url": "https://media.example.com/371.jpg",
+                  "is_pinned": null,
+                  "post_hashtags": null,
+                  "url": "https://www.instagram.com/p/sample00372",
+                  "video_url": null
+                },
+                {
+                  "caption": "Sample text 373",
+                  "content_type": "Carousel",
+                  "datetime": "2026-09-30T00:00:00.000Z",
+                  "id": "900000000000374",
+                  "image_url": "https://media.example.com/375.jpg",
+                  "is_pinned": null,
+                  "post_hashtags": null,
+                  "url": "https://www.instagram.com/p/sample00376",
+                  "video_url": null
+                },
+                {
+                  "caption": "Sample text 377",
+                  "content_type": "Carousel",
+                  "datetime": "2026-09-16T00:00:00.000Z",
+                  "id": "900000000000378",
+                  "image_url": "https://media.example.com/379.jpg",
+                  "is_pinned": null,
+                  "post_hashtags": [
+                    "Sample text 366",
+                    "Sample text 367",
+                    "Sample text 368"
+                  ],
+                  "url": "https://www.instagram.com/p/sample00380",
+                  "video_url": null
+                }
+              ],
+              "profile_image_link": "Sample text 381",
+              "profile_url": "Sample text 382",
+              "profile_name": "Sample text 383",
+              "highlights_count": 0,
+              "highlights": [],
+              "full_name": "Sample text 383",
+              "is_private": true,
+              "bio_hashtags": null,
+              "url": "https://www.instagram.com/sample000000384",
+              "is_joined_recently": false,
+              "partner_id": "900000000000385",
+              "email_address": null,
+              "external_url_title": null,
+              "pronouns": "",
+              "external_urls": null
+            },
+            "link": "https://example.com/386"
+          },
+          "discover_by_user_name": {
+            "input_schema": [
+              {
+                "name": "Sample text 387",
+                "type": "text",
+                "required": true
+              }
+            ],
+            "output_fields": [
+              {
+                "name": "Sample text 353",
+                "type": "url"
+              }
+            ],
+            "sample_input": [
+              {
+                "user_name": "sample000362"
+              }
+            ],
+            "sample_output": {
+              "url": "https://www.instagram.com/sample000000384"
+            },
+            "link": "https://example.com/388"
+          }
+        }
+      },
+      {
+        "id": "sample000000000000389",
+        "name": "Sample text 390",
+        "domain": "instagram.com",
+        "use_cases": [
+          {
+            "name": "Sample text 391",
+            "subsets_ids": ["sample0000000392"],
+            "description": "Sample text 393",
+            "categories": ["Sample text 394"]
+          },
+          {
+            "name": "Sample text 395",
+            "description": "Sample text 396",
+            "subsets_ids": ["sample0000000397"],
+            "categories": ["Sample text 394"]
+          }
+        ],
+        "category": "social",
+        "scraper_type": ["collect_by_url", "discover_by_url"],
+        "scrapers": {
+          "collect_by_url": {
+            "input_schema": [
+              {
+                "name": "Sample text 353",
+                "type": "url",
+                "required": true
+              },
+              {
+                "name": "Sample text 398",
+                "type": "object",
+                "required": false
+              },
+              {
+                "name": "Sample text 399",
+                "type": "text",
+                "required": false
+              }
+            ],
+            "output_fields": [
+              {
+                "name": "Sample text 353",
+                "type": "url",
+                "description": "Sample text 400"
+              },
+              {
+                "name": "Sample text 401",
+                "type": "text",
+                "description": "Sample text 402"
+              },
+              {
+                "name": "Sample text 403",
+                "type": "text",
+                "description": "Sample text 404"
+              }
+            ],
+            "sample_input": [
+              {
+                "url": "https://www.instagram.com/p/sample00405",
+                "country": ""
+              },
+              {
+                "url": "https://www.instagram.com/p/sample00406",
+                "country": ""
+              }
+            ],
+            "sample_output": {
+              "url": "https://www.instagram.com/reel/sample00407",
+              "user_posted": "Sample text 408",
+              "description": "Sample text 409",
+              "hashtags": [
+                "Sample text 410",
+                "Sample text 411",
+                "Sample text 412"
+              ],
+              "num_comments": 0,
+              "date_posted": "2024-08-20T05:13:35.000Z",
+              "likes": 0,
+              "photos": null,
+              "videos": ["https://media.example.com/413.mp4"],
+              "location": null,
+              "location_details": null,
+              "latest_comments": null,
+              "post_id": "900000000000414",
+              "discovery_input": null,
+              "has_handshake": null,
+              "shortcode": "sample00407",
+              "content_type": "Reel",
+              "pk": "900000000000414",
+              "content_id": "sample00407",
+              "engagement_score_view": null,
+              "thumbnail": "https://media.example.com/415.jpg",
+              "video_view_count": null,
+              "product_type": "clips",
+              "coauthor_producers": null,
+              "tagged_users": null,
+              "video_play_count": null,
+              "followers": 4,
+              "posts_count": 26,
+              "profile_image_link": "https://media.example.com/416.jpg",
+              "is_verified": false,
+              "partnership_details": null,
+              "user_posted_id": "90000000417",
+              "post_content": [
+                {
+                  "alt_text": "Sample text 418",
+                  "id": "900000000000414",
+                  "index": 0,
+                  "thumbnail": "https://media.example.com/415.jpg",
+                  "type": "Video",
+                  "url": "https://media.example.com/413.mp4"
+                }
+              ],
+              "audio": null,
+              "profile_url": "https://www.instagram.com/sample000419",
+              "videos_duration": [
+                {
+                  "url": "https://media.example.com/413.mp4",
+                  "video_duration": 32.833015
+                }
+              ],
+              "images": [],
+              "alt_text": "Sample text 418",
+              "photos_number": 0,
+              "audio_url": null
+            },
+            "link": "https://example.com/420"
+          },
+          "discover_by_url": {
+            "input_schema": [
+              {
+                "name": "Sample text 353",
+                "type": "url",
+                "required": true
+              },
+              {
+                "name": "Sample text 421",
+                "type": "number",
+                "required": false
+              },
+              {
+                "name": "Sample text 422",
+                "type": "array",
+                "required": false
+              }
+            ],
+            "output_fields": [
+              {
+                "name": "Sample text 353",
+                "type": "url"
+              }
+            ],
+            "sample_input": [
+              {
+                "url": "https://www.instagram.com/sample00000423",
+                "num_of_posts": 10,
+                "start_date": "Sample text 424",
+                "end_date": "Sample text 425",
+                "post_type": "Post"
+              },
+              {
+                "url": "https://www.instagram.com/sample426/",
+                "num_of_posts": "",
+                "posts_to_not_include": ["3529568342229145484"],
+                "start_date": "Sample text 425",
+                "end_date": "Sample text 427",
+                "post_type": "Reel"
+              },
+              {
+                "url": "https://www.instagram.com/sample428/",
+                "start_date": "",
+                "end_date": "",
+                "post_type": ""
+              }
+            ],
+            "sample_output": {
+              "url": "https://www.instagram.com/reel/sample00407"
+            },
+            "link": "https://example.com/429"
+          }
+        }
+      },
+      {
+        "id": "sample00000000000430",
+        "name": "Sample text 431",
+        "description": "Sample text 432",
+        "domain": "instagram.com",
+        "use_cases": [
+          {
+            "name": "Sample text 433",
+            "subsets_ids": ["sample0000000434"],
+            "description": "Sample text 435",
+            "categories": ["Sample text 436"]
+          },
+          {
+            "name": "Sample text 437",
+            "description": "Sample text 438",
+            "subsets_ids": ["sample0000000439"],
+            "categories": ["Sample text 436"]
+          }
+        ],
+        "category": "social",
+        "scraper_type": ["collect_by_url"],
+        "scrapers": {
+          "collect_by_url": {
+            "input_schema": [
+              {
+                "name": "Sample text 353",
+                "type": "url",
+                "required": true
+              },
+              {
+                "name": "Sample text 440",
+                "type": "array",
+                "required": false
+              },
+              {
+                "name": "Sample text 441",
+                "type": "array",
+                "required": false
+              }
+            ],
+            "output_fields": [
+              {
+                "name": "Sample text 353",
+                "type": "url",
+                "description": "URL"
+              },
+              {
+                "name": "Sample text 442",
+                "type": "text",
+                "description": "Sample text 443"
+              },
+              {
+                "name": "Sample text 444",
+                "type": "url",
+                "description": "Sample text 445"
+              }
+            ],
+            "sample_input": [
+              {
+                "url": "https://www.instagram.com/sample00000000446/reel/sample00447/"
+              },
+              {
+                "url": "https://www.instagram.com/sample000000448/p/sample00449/"
+              },
+              {
+                "url": "https://www.instagram.com/sample00000000446/reel/sample00450/",
+                "exclude_comments": ["18334942807171235", "18077653106575592"]
+              }
+            ],
+            "sample_output": {
+              "url": "https://www.instagram.com/reel/sample00451",
+              "comment_user": "Sample text 452",
+              "comment_user_url": "https://www.instagram.com/sample000453",
+              "comment_date": "2026-10-02T20:57:31.000Z",
+              "comment": "Sample text 454",
+              "likes_number": 0,
+              "replies_number": 0,
+              "replies": null,
+              "hashtag_comment": null,
+              "tagged_users_in_comment": ["Sample text 455"],
+              "post_url": "https://www.instagram.com/reel/sample00451",
+              "post_user": null,
+              "comment_id": "900000000000456",
+              "post_id": null
+            },
+            "link": "https://example.com/457"
+          }
+        }
+      }
+    ]
+  }
+}

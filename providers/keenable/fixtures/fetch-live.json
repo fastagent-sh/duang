@@ -1,0 +1,35 @@
+{
+  "operation": "GET api.keenable.ai/v1/fetch",
+  "recorded_at": "2026-11-19T10:35:03.935Z",
+  "input": {
+    "query": {
+      "url": "https://example.com",
+      "live": true
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.keenable.ai/v1/fetch?url=https%3A%2F%2Fexample.com&live=true"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "url": "https://example.com/823",
+      "title": "Sample text 825",
+      "content": "Sample text 6015",
+      "description": "",
+      "truncated": false,
+      "total_chars": 905,
+      "usage": {
+        "sku": "fetch.live",
+        "amount": 1,
+        "credits": 1,
+        "paid": false,
+        "credits_remaining": 99989
+      }
+    }
+  }
+}

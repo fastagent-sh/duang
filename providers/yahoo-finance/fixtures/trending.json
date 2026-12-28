@@ -1,0 +1,47 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v1/finance/trending/{region}",
+  "recorded_at": "2026-11-12T06:02:59.004Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "region": "US"
+    },
+    "query": {
+      "count": 5
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v1/finance/trending/US?count=5"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "finance": {
+        "result": [
+          {
+            "count": 5,
+            "quotes": [
+              {
+                "symbol": "NVDA"
+              },
+              {
+                "symbol": "GOOGM"
+              },
+              {
+                "symbol": "CTVA"
+              }
+            ],
+            "jobTimestamp": 1794459880603,
+            "startInterval": 202611120400,
+            "keyVersion": "Sample text 1046"
+          }
+        ],
+        "error": null
+      }
+    }
+  }
+}

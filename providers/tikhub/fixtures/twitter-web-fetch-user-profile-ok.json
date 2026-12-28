@@ -1,0 +1,64 @@
+{
+  "operation": "GET api.tikhub.io/api/v1/twitter/web/fetch_user_profile",
+  "recorded_at": "2026-11-20",
+  "cut_from": "tikhub live probe (trimmed)",
+  "input": {
+    "query": {
+      "screen_name": "sample4114"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.tikhub.io/api/v1/twitter/web/fetch_user_profile?screen_name=sample4114",
+    "headers": {}
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 200,
+      "request_id": "sample000000000000000000000000015238",
+      "message": "Request successful. This request will incur a charge.",
+      "message_zh": "请求成功，本次请求将被计费。",
+      "support": "Sample text 13354",
+      "time": "2026-11-20 03:20:04",
+      "time_stamp": 1795173604,
+      "time_zone": "Sample text 13355",
+      "docs": "https://example.com/15239",
+      "cache_message": "This response is cached and accessible via the URL below for 24 hours at no extra cost. The cache is for request tracing only — it doesn't affect the API's data freshness and won't be returned through the API again.",
+      "cache_message_zh": "本次响应已缓存，可通过下方 URL 直接查看，有效期 24 小时，访问缓存链接无额外费用。缓存仅用于请求溯源，不影响接口数据的时效性，也不会再次通过接口返回。",
+      "cache_url": "https://media.example.com/15240",
+      "router": "Sample text 15241",
+      "params": {
+        "screen_name": "sample4114"
+      },
+      "data": {
+        "status": "active",
+        "profile": "NASA",
+        "rest_id": "900010104",
+        "blue_verified": true,
+        "verification_type": "Government",
+        "affiliates": [],
+        "business_account": {
+          "affiliates_count": 85
+        },
+        "avatar": "https://media.example.com/10094.jpg",
+        "header_image": "https://media.example.com/10100",
+        "desc": "Sample text 10096",
+        "name": "NASA",
+        "website": "https://example.com/10098",
+        "protected": false,
+        "location": "Sample text 10101",
+        "friends": 115,
+        "sub_count": 92207032,
+        "statuses_count": 74566,
+        "media_count": 28259,
+        "pinned_tweet_ids_str": null,
+        "created_at": "Wed Dec 19 20:20:32 +0000 2007",
+        "id": "900010104"
+      }
+    }
+  }
+}

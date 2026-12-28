@@ -1,0 +1,150 @@
+{
+  "operation": "GET hn.algolia.com/api/v1/search",
+  "recorded_at": "2026-11-09T00:09:02.240Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "query": "duckdb",
+      "tags": "story",
+      "hitsPerPage": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://hn.algolia.com/api/v1/search?query=duckdb&tags=story&hitsPerPage=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "exhaustive": {
+        "nbHits": false,
+        "typo": false
+      },
+      "exhaustiveNbHits": false,
+      "exhaustiveTypo": false,
+      "hits": [
+        {
+          "_highlightResult": {
+            "author": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "Sample text 2146"
+            },
+            "title": {
+              "fullyHighlighted": false,
+              "matchLevel": "full",
+              "matchedWords": ["Sample text 2147"],
+              "value": "Sample text 2148"
+            },
+            "url": {
+              "fullyHighlighted": false,
+              "matchLevel": "full",
+              "matchedWords": ["Sample text 2147"],
+              "value": "Sample text 2149"
+            }
+          },
+          "_tags": ["Sample text 2126", "Sample text 2150", "Sample text 2151"],
+          "author": "Sample text 2152",
+          "children": [43342911, 43343241, 43343409],
+          "created_at": "2025-03-12T12:56:01Z",
+          "created_at_i": 1741784161,
+          "num_comments": 188,
+          "objectID": "90002153",
+          "points": 926,
+          "story_id": 90002153,
+          "title": "Sample text 2154",
+          "updated_at": "2026-10-17T20:21:53Z",
+          "url": "https://example.com/2155"
+        },
+        {
+          "_highlightResult": {
+            "author": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "Sample text 2156"
+            },
+            "title": {
+              "fullyHighlighted": false,
+              "matchLevel": "full",
+              "matchedWords": ["Sample text 2147"],
+              "value": "Sample text 2157"
+            },
+            "url": {
+              "fullyHighlighted": false,
+              "matchLevel": "full",
+              "matchedWords": ["Sample text 2147"],
+              "value": "Sample text 2158"
+            }
+          },
+          "_tags": ["Sample text 2126", "Sample text 2159", "Sample text 2160"],
+          "author": "Sample text 2156",
+          "children": [24531545, 24531573, 24531604],
+          "created_at": "2020-09-20T00:02:36Z",
+          "created_at_i": 1600560156,
+          "num_comments": 160,
+          "objectID": "90002161",
+          "points": 801,
+          "story_id": 90002161,
+          "title": "Sample text 2162",
+          "updated_at": "2026-07-30T06:17:57Z",
+          "url": "https://example.com/2163"
+        },
+        {
+          "_highlightResult": {
+            "author": {
+              "matchLevel": "none",
+              "matchedWords": [],
+              "value": "Sample text 2164"
+            },
+            "title": {
+              "fullyHighlighted": false,
+              "matchLevel": "full",
+              "matchedWords": ["Sample text 2147"],
+              "value": "Sample text 2165"
+            },
+            "url": {
+              "fullyHighlighted": false,
+              "matchLevel": "full",
+              "matchedWords": ["Sample text 2147"],
+              "value": "Sample text 2166"
+            }
+          },
+          "_tags": ["Sample text 2126", "Sample text 2167", "Sample text 2168"],
+          "author": "Sample text 2169",
+          "children": [49332053, 49332188, 49332217],
+          "created_at": "2026-08-17T13:46:27Z",
+          "created_at_i": 1786974387,
+          "num_comments": 132,
+          "objectID": "90002170",
+          "points": 720,
+          "story_id": 90002170,
+          "title": "Sample text 2171",
+          "updated_at": "2026-10-24T06:58:27Z",
+          "url": "https://example.com/2172"
+        }
+      ],
+      "hitsPerPage": 3,
+      "nbHits": 2582,
+      "nbPages": 334,
+      "page": 0,
+      "params": "Sample text 2173",
+      "processingTimeMS": 5,
+      "processingTimingsMS": {
+        "_request": {
+          "roundTrip": 19
+        },
+        "fetch": {
+          "query": 2,
+          "scanning": 1,
+          "total": 4
+        },
+        "total": 5
+      },
+      "query": "Sample text 2147",
+      "serverTimeMS": 5
+    }
+  }
+}

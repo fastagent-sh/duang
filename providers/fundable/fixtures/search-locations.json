@@ -1,0 +1,47 @@
+{
+  "operation": "GET www.tryfundable.ai/api/v1/location/search",
+  "recorded_at": "2026-11-20T06:32:17.845Z",
+  "input": {
+    "query": {
+      "name": "San Francisco"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.tryfundable.ai/api/v1/location/search?name=San+Francisco"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "success": true,
+      "data": {
+        "locations": [
+          {
+            "permalink": "Sample text 2008",
+            "name": "Sample text 2007",
+            "location_type": "CITY"
+          },
+          {
+            "permalink": "Sample text 2067",
+            "name": "Sample text 2007",
+            "location_type": "CITY"
+          },
+          {
+            "permalink": "Sample text 2068",
+            "name": "Sample text 2007",
+            "location_type": "CITY"
+          }
+        ],
+        "totalCount": 5
+      },
+      "meta": {
+        "page": 0,
+        "page_size": 1,
+        "credits_used": 0
+      }
+    }
+  }
+}

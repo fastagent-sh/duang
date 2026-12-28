@@ -1,0 +1,1 @@
+ALTER TABLE "teams"."connection_sets" ALTER COLUMN "default_id" DROP NOT NULL;

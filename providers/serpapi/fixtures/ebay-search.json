@@ -1,0 +1,160 @@
+{
+  "operation": "GET serpapi.com/search.json?engine=ebay",
+  "recorded_at": "2026-12-08T05:16:58.493Z",
+  "cut_from": {
+    "organic_results": 60
+  },
+  "input": {
+    "query": {
+      "_nkw": "coffee"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://serpapi.com/search.json?engine=ebay&_nkw=coffee"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "search_metadata": {
+        "id": "6b1789d16bb535062bd20142",
+        "status": "Success"
+      },
+      "search_parameters": {
+        "engine": "Sample text 10671",
+        "_nkw": "Sample text 1568"
+      },
+      "search_information": {
+        "organic_results_state": "Results for exact spelling",
+        "total_results": 1200000,
+        "query_displayed": "Sample text 1568"
+      },
+      "serpapi_pagination": {
+        "current": 1,
+        "next_link": "https://example.com/10672",
+        "next": "https://example.com/10672",
+        "other_pages": {
+          "1": "https://example.com/10673",
+          "2": "https://example.com/10672",
+          "3": "https://example.com/10674",
+          "4": "https://example.com/10675",
+          "5": "https://example.com/10676",
+          "6": "https://example.com/10677",
+          "7": "https://example.com/10678",
+          "8": "https://example.com/10679",
+          "9": "https://example.com/10680",
+          "10": "https://example.com/10681"
+        }
+      },
+      "pagination": {
+        "current": 1,
+        "next": "https://www.ebay.com/sample10682/sample10683",
+        "other_pages": {
+          "1": "https://www.ebay.com/sample10682/sample10683",
+          "2": "https://www.ebay.com/sample10682/sample10683",
+          "3": "https://www.ebay.com/sample10682/sample10683",
+          "4": "https://www.ebay.com/sample10682/sample10683",
+          "5": "https://www.ebay.com/sample10682/sample10683",
+          "6": "https://www.ebay.com/sample10682/sample10683",
+          "7": "https://www.ebay.com/sample10682/sample10683",
+          "8": "https://www.ebay.com/sample10682/sample10683",
+          "9": "https://www.ebay.com/sample10682/sample10683",
+          "10": "https://www.ebay.com/sample10682/sample10683"
+        }
+      },
+      "organic_results": [
+        {
+          "sponsored": true,
+          "title": "Sample text 10684",
+          "subtitle": "Sample text 10685",
+          "link": "https://www.ebay.com/sample10686/900000010687",
+          "serpapi_link": "https://example.com/10688",
+          "product_id": "236477220258",
+          "condition": "Sample text 10689",
+          "price": {
+            "raw": "$599.99",
+            "extracted": 599.99
+          },
+          "old_price": {
+            "raw": "$1,199.99",
+            "extracted": 1199.99,
+            "discount": "$599.99"
+          },
+          "shipping": "Sample text 10690",
+          "location": "Sample text 10691",
+          "returns": "Sample text 10692",
+          "quantity_sold": "Sample text 10693",
+          "extracted_quantity_sold": 323,
+          "buying_format": "buy_it_now",
+          "buying_format_text": "Sample text 10694",
+          "extensions": ["Sample text 10695"],
+          "thumbnail": "https://media.example.com/10696.webp",
+          "seller": {
+            "username": "sample10697",
+            "reviews": 2300000,
+            "positive_feedback_in_percentage": 99.6
+          }
+        },
+        {
+          "sponsored": true,
+          "title": "Sample text 10698",
+          "subtitle": "Sample text 10699",
+          "link": "https://www.ebay.com/sample10686/900000010700",
+          "serpapi_link": "https://example.com/10701",
+          "product_id": "134226648997",
+          "condition": "Sample text 10702",
+          "price": {
+            "raw": "$359.95",
+            "extracted": 359.95
+          },
+          "shipping": {
+            "raw": "Sample text 10703",
+            "extracted": 3.99
+          },
+          "location": "Sample text 10691",
+          "quantity_sold": "Sample text 10704",
+          "extracted_quantity_sold": 78,
+          "promotion": "Sample text 10705",
+          "buying_format": "buy_it_now",
+          "buying_format_text": "Sample text 10694",
+          "thumbnail": "https://media.example.com/10706.webp",
+          "seller": {
+            "username": "sample00000000000010707",
+            "reviews": 82500,
+            "positive_feedback_in_percentage": 100
+          }
+        },
+        {
+          "sponsored": true,
+          "title": "Sample text 10708",
+          "subtitle": "Sample text 10709",
+          "link": "https://www.ebay.com/sample10686/900000010710",
+          "serpapi_link": "https://example.com/10711",
+          "product_id": "135195048594",
+          "condition": "Sample text 10702",
+          "price": {
+            "raw": "$234.95",
+            "extracted": 234.95
+          },
+          "shipping": {
+            "raw": "Sample text 10703",
+            "extracted": 3.99
+          },
+          "location": "Sample text 10691",
+          "promotion": "Sample text 10712",
+          "buying_format": "buy_it_now",
+          "buying_format_text": "Sample text 10694",
+          "thumbnail": "https://media.example.com/10713.webp",
+          "seller": {
+            "username": "sample00000000000010707",
+            "reviews": 82500,
+            "positive_feedback_in_percentage": 100
+          }
+        }
+      ]
+    }
+  }
+}

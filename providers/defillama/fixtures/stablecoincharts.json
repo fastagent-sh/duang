@@ -1,0 +1,60 @@
+{
+  "operation": "GET stablecoins.llama.fi/stablecoincharts/{chain}",
+  "recorded_at": "2026-11-12T06:01:21.235Z",
+  "cut_from": {
+    "(body)": 3271
+  },
+  "input": {
+    "path": {
+      "chain": "Ethereum"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://stablecoins.llama.fi/stablecoincharts/Ethereum"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": [
+      {
+        "date": "1511913600",
+        "totalCirculating": {
+          "peggedUSD": 109970
+        },
+        "totalCirculatingUSD": {
+          "peggedUSD": 110105
+        },
+        "totalMintedUSD": {
+          "peggedUSD": 110105
+        }
+      },
+      {
+        "date": "1512000000",
+        "totalCirculating": {
+          "peggedUSD": 109970
+        },
+        "totalCirculatingUSD": {
+          "peggedUSD": 110105
+        },
+        "totalMintedUSD": {
+          "peggedUSD": 110105
+        }
+      },
+      {
+        "date": "1512086400",
+        "totalCirculating": {
+          "peggedUSD": 109970
+        },
+        "totalCirculatingUSD": {
+          "peggedUSD": 110105
+        },
+        "totalMintedUSD": {
+          "peggedUSD": 110105
+        }
+      }
+    ]
+  }
+}

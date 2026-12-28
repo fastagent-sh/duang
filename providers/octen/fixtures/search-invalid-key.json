@@ -1,0 +1,29 @@
+{
+  "operation": "POST api.octen.ai/search",
+  "recorded_at": "2026-11-19T12:21:43.426Z",
+  "input": {
+    "body": {
+      "query": "solid-state batteries research 2026",
+      "count": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.octen.ai/search",
+    "body": {
+      "query": "solid-state batteries research 2026",
+      "count": 3
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "code": 401,
+      "msg": "Sample text 6205",
+      "request_id": "20261119122143369YPY5MABKAD"
+    }
+  }
+}

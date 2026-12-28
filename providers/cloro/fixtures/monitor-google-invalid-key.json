@@ -1,0 +1,32 @@
+{
+  "operation": "POST api.cloro.dev/v1/monitor/google",
+  "recorded_at": "2026-11-19T10:51:58.408Z",
+  "input": {
+    "body": {
+      "query": "cloudflare workers",
+      "country": "US"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.cloro.dev/v1/monitor/google",
+    "body": {
+      "query": "cloudflare workers",
+      "country": "US"
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "success": false,
+      "error": {
+        "code": "INVALID_API_KEY_FORMAT",
+        "message": "Invalid API key format",
+        "timestamp": "2026-11-19T10:51:58.404Z"
+      }
+    }
+  }
+}

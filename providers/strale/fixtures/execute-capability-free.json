@@ -1,0 +1,113 @@
+{
+  "operation": "POST api.strale.io/v1/do",
+  "recorded_at": "2026-11-20T07:14:24.485Z",
+  "input": {
+    "body": {
+      "capability_slug": "dns-lookup",
+      "inputs": {
+        "domain": "example.com"
+      },
+      "max_price_cents": 10
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.strale.io/v1/do",
+    "body": {
+      "capability_slug": "dns-lookup",
+      "inputs": {
+        "domain": "example.com"
+      },
+      "max_price_cents": 10
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "result": {
+        "transaction_id": "3eaa585f-8890-461d-9035-9bcccf7c9191",
+        "status": "completed",
+        "capability_used": "Sample text 12926",
+        "price_cents": 0,
+        "latency_ms": 17,
+        "output": {
+          "domain": "example.com",
+          "a_records": ["Sample text 12927", "Sample text 12928"],
+          "aaaa_records": ["Sample text 12929", "Sample text 12930"],
+          "mx_records": [
+            {
+              "priority": 0,
+              "exchange": ""
+            }
+          ],
+          "ns_records": ["Sample text 12931", "Sample text 12932"],
+          "txt_records": ["Sample text 12933", "Sample text 12934"],
+          "cname_records": [],
+          "has_spf": true,
+          "has_dmarc": true,
+          "dmarc_record": "Sample text 12935"
+        },
+        "provenance": {
+          "source": "Sample text 12936",
+          "fetched_at": "2026-11-20T07:14:24.382Z",
+          "acquisition_method": "primary_source",
+          "data_access_lane": "Sample text 12937"
+        }
+      },
+      "meta": {
+        "audit": {
+          "transaction_id": "3eaa585f-8890-461d-9035-9bcccf7c9191",
+          "timestamp": "2026-11-20T07:14:24.365Z",
+          "completed_at": "2026-11-20T07:14:24.382Z",
+          "capability": "Sample text 12926",
+          "data_source": "Sample text 12938",
+          "data_source_url": null,
+          "data_classification": "Sample text 12939",
+          "transparency_marker": "Sample text 12940",
+          "ai_description": "Sample text 12941",
+          "data_jurisdiction": "US",
+          "processing_location": "Sample text 12942",
+          "execution_mode": "sync",
+          "latency_ms": 17,
+          "input_hash": "sha256:b9e2a80fa92f8d5059ab90188e0691ad6730871a209cc337c7565593597fbd58",
+          "request_context": {
+            "referer": null,
+            "origin": null,
+            "userAgent": "Sample text 30",
+            "acceptLanguage": null,
+            "mcpClient": null
+          },
+          "schema_validated": true,
+          "provenance": {
+            "source": "Sample text 12936",
+            "fetched_at": "2026-11-20T07:14:24.382Z",
+            "acquisition_method": "primary_source",
+            "data_access_lane": "Sample text 12937"
+          },
+          "compliance": {
+            "ai_involvement": "Sample text 12941",
+            "personal_data_processed": false,
+            "personal_data_categories": [],
+            "human_oversight": "Sample text 12943",
+            "human_oversight_description": "Sample text 12944",
+            "data_retention_days": 1095,
+            "deletion_endpoint": "Sample text 12945",
+            "access_endpoint": "Sample text 12946",
+            "shareable_url_expires_at": 1802934864,
+            "regulations_addressed": {
+              "gdpr": {
+                "article_30": "Sample text 12947",
+                "article_15": "Sample text 12948",
+                "article_17": "Sample text 12949"
+              },
+              "notes": "Sample text 12950"
+            }
+          }
+        }
+      }
+    }
+  }
+}

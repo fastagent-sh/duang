@@ -1,0 +1,429 @@
+{
+  "operation": "GET api.rainforestapi.com/request?type=also_bought",
+  "recorded_at": "2026-12-03T06:14:58.048Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "amazon_domain": "amazon.com",
+      "asin": "B073JYC4XM"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.rainforestapi.com/request?type=also_bought&amazon_domain=amazon.com&asin=B073JYC4XM"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "request_info": {
+        "success": true,
+        "demo": true
+      },
+      "request_parameters": {
+        "type": "also_bought",
+        "amazon_domain": "Sample text 1052",
+        "asin": "B073JYC4XM"
+      },
+      "request_metadata": {
+        "amazon_url": "https://www.amazon.com/dp/sample0205"
+      },
+      "product": {
+        "title": "Sample text 197",
+        "search_alias": {
+          "title": "Sample text 201",
+          "value": "Sample text 7520"
+        },
+        "keywords": "Sample text 197",
+        "keywords_list": [
+          "Sample text 7521",
+          "Sample text 7522",
+          "Sample text 7523"
+        ],
+        "is_collection": false,
+        "asin": "B073JYC4XM",
+        "parent_asin": "B08CLNX58K",
+        "gtin": "619659160395",
+        "link": "https://www.amazon.com/sample00000000000000000000000000000204/dp/sample0205",
+        "brand": "SANDISK",
+        "protection_plans": [
+          {
+            "name": "Sample text 7524",
+            "duration_months": 24,
+            "price": {
+              "value": "3.99",
+              "billing_type": "one_time"
+            }
+          },
+          {
+            "name": "Sample text 7525",
+            "duration_months": 36,
+            "price": {
+              "value": "4.99",
+              "billing_type": "one_time"
+            }
+          }
+        ],
+        "sell_on_amazon": false,
+        "variants": [
+          {
+            "asin": "B073JWXGNT",
+            "title": "Sample text 211",
+            "is_current_product": false,
+            "link": "https://www.amazon.com/dp/sample0252",
+            "dimensions": [
+              {
+                "name": "Sample text 242",
+                "value": "Sample text 211"
+              }
+            ],
+            "main_image": "https://media.example.com/212.jpg",
+            "images": [
+              {
+                "variant": "MAIN",
+                "link": "https://media.example.com/212.jpg"
+              }
+            ]
+          },
+          {
+            "asin": "B073JYC4XM",
+            "title": "Sample text 213",
+            "is_current_product": true,
+            "link": "https://www.amazon.com/dp/sample0205",
+            "dimensions": [
+              {
+                "name": "Sample text 242",
+                "value": "Sample text 213"
+              }
+            ],
+            "main_image": "https://media.example.com/206.jpg",
+            "images": [
+              {
+                "variant": "MAIN",
+                "link": "https://media.example.com/206.jpg"
+              }
+            ]
+          },
+          {
+            "asin": "B073K14CVB",
+            "title": "Sample text 214",
+            "is_current_product": false,
+            "link": "https://www.amazon.com/dp/sample0253",
+            "dimensions": [
+              {
+                "name": "Sample text 242",
+                "value": "Sample text 214"
+              }
+            ],
+            "main_image": "https://media.example.com/215.jpg",
+            "images": [
+              {
+                "variant": "MAIN",
+                "link": "https://media.example.com/215.jpg"
+              }
+            ]
+          }
+        ],
+        "variant_asins_flat": "Sample text 7526",
+        "proposition_65_warning": false,
+        "has_size_guide": true,
+        "add_on_item": {
+          "is_add_on_item": true
+        },
+        "categories": [
+          {
+            "name": "Sample text 201",
+            "link": "https://www.amazon.com/sample00000000245/sample246/sample00247",
+            "category_id": "172282"
+          },
+          {
+            "name": "Sample text 202",
+            "link": "https://www.amazon.com/sample0000000000000000000000000000000248/sample246/sample00249",
+            "category_id": "541966"
+          },
+          {
+            "name": "Sample text 203",
+            "link": "https://www.amazon.com/sample00000000000000000000250/sample246/sample00251",
+            "category_id": "172456"
+          }
+        ],
+        "categories_flat": "Sample text 7527",
+        "description": "Sample text 199",
+        "sub_title": {
+          "text": "Sample text 565",
+          "link": "https://www.amazon.com/sample2317/sample7528/sample2319/sample000000000000000000000000007529"
+        },
+        "amazons_choice": {
+          "badge_text": "Sample text 221"
+        },
+        "marketplace_id": "ATVPDKIKX0DER",
+        "rating": 4.7,
+        "rating_breakdown": {
+          "five_star": {
+            "percentage": 83,
+            "count": 717984
+          },
+          "four_star": {
+            "percentage": 11,
+            "count": 95155
+          },
+          "three_star": {
+            "percentage": 4,
+            "count": 34602
+          },
+          "two_star": {
+            "percentage": 1,
+            "count": 8650
+          },
+          "one_star": {
+            "percentage": 1,
+            "count": 8650
+          }
+        },
+        "ratings_total": 865041,
+        "main_image": {
+          "link": "https://media.example.com/566.jpg"
+        },
+        "images": [
+          {
+            "link": "https://media.example.com/222.jpg",
+            "variant": "Sample text 2341"
+          },
+          {
+            "link": "https://media.example.com/223.jpg",
+            "variant": "Sample text 2342"
+          },
+          {
+            "link": "https://media.example.com/567.jpg",
+            "variant": "Sample text 7530"
+          }
+        ],
+        "images_count": 4,
+        "images_flat": "https://media.example.com/7531.jpg",
+        "videos_count": 9,
+        "videos_additional": [
+          {
+            "type": "videos_for_this_product",
+            "id": "amzn1.ive.vendor.video.2312f27daa0b46d183174de58725bb2c",
+            "product_asin": "Sample text 7532",
+            "parent_asin": "B08CLNX58K",
+            "related_products": "Sample text 7533",
+            "title": "Sample text 7534",
+            "public_name": "Sample text 7535",
+            "vendor_code": "sample_user_49",
+            "vendor_name": "Sample text 7535",
+            "video_image_url": "https://media.example.com/7536.jpg",
+            "video_image_url_unchanged": "https://media.example.com/7537.jpg",
+            "video_image_width": "640",
+            "video_image_height": "360",
+            "video_image_extension": "Sample text 3033",
+            "video_url": "https://media.example.com/241.m3u8",
+            "video_previews": "https://media.example.com/7538",
+            "video_mime_type": "application/x-mpegURL",
+            "duration": "0:34",
+            "closed_captions": "Sample text 7539"
+          },
+          {
+            "type": "videos_for_this_product",
+            "id": "amzn1.vse.video.05aea0fde35c412aafa3b6f52691d104",
+            "product_asin": "Sample text 7532",
+            "parent_asin": "B08CLNX58K",
+            "related_products": "Sample text 7540",
+            "title": "Sample text 7541",
+            "profile_image_url": "https://media.example.com/7542.jpg",
+            "profile_link": "https://example.com/7543",
+            "public_name": "Sample text 7544",
+            "vendor_code": "sample_user_50",
+            "vendor_name": "Sample text 7544",
+            "vendor_tracking_id": "sample_user_51",
+            "video_image_url": "https://media.example.com/7545.jpg",
+            "video_image_url_unchanged": "https://media.example.com/7546.jpg",
+            "video_image_width": "640",
+            "video_image_height": "1137",
+            "video_image_extension": "Sample text 3033",
+            "video_url": "https://media.example.com/7547.m3u8",
+            "video_previews": "https://media.example.com/7548",
+            "video_mime_type": "application/x-mpegURL",
+            "duration": "0:16",
+            "closed_captions": "Sample text 7549"
+          },
+          {
+            "type": "videos_for_this_product",
+            "id": "amzn1.vse.video.0213202483b04138926ee88d1588021d",
+            "product_asin": "Sample text 7532",
+            "parent_asin": "B08CLNX58K",
+            "related_products": "Sample text 7532",
+            "title": "Sample text 7550",
+            "profile_image_url": "https://media.example.com/7551.jpg",
+            "profile_link": "https://example.com/7552",
+            "public_name": "Sample text 7553",
+            "vendor_code": "sample_user_52",
+            "vendor_name": "Sample text 7553",
+            "vendor_tracking_id": "sample_user_53",
+            "video_image_url": "https://media.example.com/7554.jpg",
+            "video_image_url_unchanged": "https://media.example.com/7555.jpg",
+            "video_image_width": "640",
+            "video_image_height": "360",
+            "video_image_extension": "Sample text 3033",
+            "video_url": "https://media.example.com/7556.m3u8",
+            "video_previews": "https://media.example.com/7557",
+            "video_mime_type": "application/x-mpegURL",
+            "duration": "0:35",
+            "closed_captions": "Sample text 7558"
+          }
+        ],
+        "is_bundle": false,
+        "feature_bullets": [
+          "Sample text 218",
+          "Sample text 219",
+          "Sample text 220"
+        ],
+        "feature_bullets_count": 7,
+        "feature_bullets_flat": "Sample text 7559",
+        "bestsellers_rank": [
+          {
+            "rank": 105,
+            "category": "Micro SD Memory Cards",
+            "link": "https://www.amazon.com/gp/sample07560/sample7561/9000007562/sample00000007563"
+          }
+        ],
+        "a_plus_content": {
+          "has_a_plus_content": true,
+          "has_brand_story": true,
+          "brand_story": {
+            "hero_image": "https://media.example.com/227.jpg",
+            "brand_store": {
+              "link": "Sample text 7564",
+              "id": "6187A5D4-11BE-4006-8AFB-6EC233258034"
+            },
+            "images": [
+              "https://media.example.com/227.jpg",
+              "https://media.example.com/228.jpg",
+              "https://media.example.com/229.jpg"
+            ]
+          },
+          "all_images": [
+            {
+              "link": "https://media.example.com/230.jpg",
+              "name": "Sample text 1065"
+            },
+            {
+              "link": "https://media.example.com/231.jpg",
+              "name": "Sample text 1065"
+            },
+            {
+              "link": "https://media.example.com/232.jpg",
+              "name": "Sample text 7565"
+            }
+          ],
+          "third_party": false
+        },
+        "buybox_winner": {
+          "maximum_order_quantity": {
+            "value": 30,
+            "hard_maximum": true
+          },
+          "price_only_available_in_cart": false,
+          "new_offers_count": 3,
+          "new_offers_from": {
+            "raw": "New"
+          },
+          "trade_in_and_save": true,
+          "protection_plans": [
+            {
+              "name": "Sample text 7524",
+              "duration_months": 24,
+              "price": {
+                "value": "3.99",
+                "billing_type": "one_time",
+                "currency": "USD"
+              }
+            },
+            {
+              "name": "Sample text 7525",
+              "duration_months": 36,
+              "price": {
+                "value": "4.99",
+                "billing_type": "one_time",
+                "currency": "USD"
+              }
+            }
+          ],
+          "is_prime": true,
+          "is_prime_exclusive_deal": false,
+          "is_amazon_fresh": false,
+          "condition": {
+            "is_new": true
+          },
+          "availability": {
+            "type": "in_stock",
+            "raw": "Sample text 200",
+            "dispatch_days": 1
+          },
+          "fulfillment": {
+            "type": "p2",
+            "standard_delivery": {
+              "date": "Sample text 7566",
+              "name": "FREE"
+            },
+            "is_sold_by_amazon": false,
+            "is_fulfilled_by_amazon": true,
+            "is_fulfilled_by_third_party": false,
+            "is_sold_by_third_party": true,
+            "third_party_seller": {
+              "name": "Sample text 198",
+              "link": "https://www.amazon.com/gp/sample7567/sample7568/sample0000007569/sample00000000007570?seller=A35BKAA6VXTYCT",
+              "id": "A35BKAA6VXTYCT"
+            }
+          },
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 31.5,
+            "currency": "USD",
+            "raw": "$31.50"
+          },
+          "shipping": {
+            "raw": "FREE"
+          }
+        },
+        "specifications": [
+          {
+            "name": "Sample text 568",
+            "value": "Sample text 569"
+          },
+          {
+            "name": "Sample text 570",
+            "value": "Sample text 571"
+          },
+          {
+            "name": "Sample text 572",
+            "value": "Sample text 224"
+          }
+        ],
+        "specifications_flat": "Sample text 7571",
+        "recent_sales": "Sample text 257",
+        "gift_guide_badge": {
+          "badge_text": "Sample text 257"
+        },
+        "color": "Sample text 7572",
+        "manufacturer": "Sample text 210",
+        "weight": "Sample text 207",
+        "model_number": "Sample text 209",
+        "bestsellers_rank_flat": "Sample text 7573",
+        "whats_in_the_box": ["Sample text 7574", "Sample text 7575"]
+      },
+      "brand_store": {
+        "id": "CD971F4B-EE23-4EA1-96E3-567678AC9C0A",
+        "link": "https://www.amazon.com/sample2317/sample7528/sample2319/sample000000000000000000000000007529"
+      },
+      "newer_model": {
+        "title": "Sample text 7576",
+        "asin": "B0G8L1RNPF",
+        "link": "https://www.amazon.com/sample00000000000000000000000000000000000007577/dp/sample7578/sample0000000007579",
+        "image": "https://media.example.com/7580.jpg"
+      }
+    }
+  }
+}

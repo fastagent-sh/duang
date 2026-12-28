@@ -1,0 +1,165 @@
+{
+  "operation": "POST google.serper.dev/patents",
+  "recorded_at": "2026-11-16T15:20:38.074Z",
+  "cut_from": {
+    "organic": 10
+  },
+  "input": {
+    "body": {
+      "q": "solid state battery electrolyte"
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://google.serper.dev/patents",
+    "body": {
+      "q": "solid state battery electrolyte"
+    }
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "searchParameters": {
+        "q": "Sample text 12802",
+        "type": "patents",
+        "num": 10,
+        "page": 1,
+        "engine": "Sample text 1224"
+      },
+      "organic": [
+        {
+          "title": "Sample text 12803",
+          "snippet": "Sample text 12804",
+          "link": "https://patents.google.com/sample10847/sample12805/en",
+          "priorityDate": "2009-09-25",
+          "filingDate": "2016-11-22",
+          "grantDate": "2017-06-27",
+          "publicationDate": "2017-06-27",
+          "inventor": "Sample text 12806",
+          "assignee": "Sample text 12807",
+          "publicationNumber": "Sample text 12808",
+          "language": "en",
+          "thumbnailUrl": "https://media.example.com/12809.png",
+          "pdfUrl": "https://media.example.com/12810.pdf",
+          "figures": [
+            {
+              "imageUrl": "https://media.example.com/12811.png",
+              "thumbnailUrl": "https://media.example.com/12812.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12813.png",
+              "thumbnailUrl": "https://media.example.com/12814.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12815.png",
+              "thumbnailUrl": "https://media.example.com/12816.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12817.png",
+              "thumbnailUrl": "https://media.example.com/12818.png"
+            }
+          ],
+          "position": 1
+        },
+        {
+          "title": "Sample text 12819",
+          "snippet": "Sample text 12820",
+          "link": "https://patents.google.com/sample10847/sample012821/en",
+          "priorityDate": "2018-07-13",
+          "filingDate": "2018-07-13",
+          "grantDate": "2020-06-23",
+          "publicationDate": "2020-06-23",
+          "inventor": "Sample text 12822",
+          "assignee": "Sample text 12822",
+          "publicationNumber": "Sample text 12823",
+          "language": "en",
+          "thumbnailUrl": "https://media.example.com/12824.png",
+          "pdfUrl": "https://media.example.com/12825.pdf",
+          "figures": [
+            {
+              "imageUrl": "https://media.example.com/12826.png",
+              "thumbnailUrl": "https://media.example.com/12827.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12828.png",
+              "thumbnailUrl": "https://media.example.com/12829.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12830.png",
+              "thumbnailUrl": "https://media.example.com/12831.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12832.png",
+              "thumbnailUrl": "https://media.example.com/12833.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12834.png",
+              "thumbnailUrl": "https://media.example.com/12835.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12836.png",
+              "thumbnailUrl": "https://media.example.com/12837.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12838.png",
+              "thumbnailUrl": "https://media.example.com/12839.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12840.png",
+              "thumbnailUrl": "https://media.example.com/12841.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12842.png",
+              "thumbnailUrl": "https://media.example.com/12843.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12844.png",
+              "thumbnailUrl": "https://media.example.com/12845.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12846.png",
+              "thumbnailUrl": "https://media.example.com/12847.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12848.png",
+              "thumbnailUrl": "https://media.example.com/12849.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12850.png",
+              "thumbnailUrl": "https://media.example.com/12851.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12852.png",
+              "thumbnailUrl": "https://media.example.com/12853.png"
+            },
+            {
+              "imageUrl": "https://media.example.com/12854.png",
+              "thumbnailUrl": "https://media.example.com/12855.png"
+            }
+          ],
+          "position": 2
+        },
+        {
+          "title": "Sample text 12856",
+          "snippet": "Sample text 12857",
+          "link": "https://patents.google.com/sample10847/sample012858/en",
+          "priorityDate": "2020-11-24",
+          "filingDate": "2020-11-24",
+          "grantDate": "2024-09-24",
+          "publicationDate": "2024-09-24",
+          "inventor": "Sample text 12859",
+          "assignee": "Sample text 12860",
+          "publicationNumber": "Sample text 12861",
+          "language": "en",
+          "thumbnailUrl": "https://example.com/12862",
+          "pdfUrl": "https://media.example.com/12863.pdf",
+          "position": 3
+        }
+      ],
+      "credits": 1
+    }
+  }
+}

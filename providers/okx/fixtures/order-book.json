@@ -1,0 +1,41 @@
+{
+  "operation": "GET www.okx.com/api/v5/market/books",
+  "recorded_at": "2026-11-11T10:23:55.463Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "instId": "BTC-USDT",
+      "sz": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://www.okx.com/api/v5/market/books?instId=BTC-USDT&sz=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "code": "0",
+      "msg": "",
+      "data": [
+        {
+          "asks": [
+            ["73887.5", "0.66253591", "0", "9"],
+            ["73887.6", "0.29353798", "0", "2"],
+            ["73888", "0.00094801", "0", "1"]
+          ],
+          "bids": [
+            ["73887.4", "0.30122612", "0", "6"],
+            ["73883.3", "0.00033972", "0", "1"],
+            ["73882.5", "0.00001359", "0", "1"]
+          ],
+          "ts": "1794392637753",
+          "seqId": 83677554137
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "operation": "GET geocoding-api.open-meteo.com/v1/search",
+  "recorded_at": "2026-11-11T10:16:08.082Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "name": "zzqxjkvnoplace"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://geocoding-api.open-meteo.com/v1/search?name=zzqxjkvnoplace"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "body": {
+      "generationtime_ms": 0.15711784
+    }
+  }
+}

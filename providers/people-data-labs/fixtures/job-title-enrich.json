@@ -1,0 +1,39 @@
+{
+  "operation": "GET api.peopledatalabs.com/v5/job_title/enrich",
+  "recorded_at": "2026-11-17T02:50:16.253Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "job_title": "sample00000007127"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.peopledatalabs.com/v5/job_title/enrich?job_title=sample00000007127"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json",
+      "x-call-credits-spent": "1",
+      "x-call-credits-type": "enrich_job_title"
+    },
+    "body": {
+      "status": 200,
+      "data": {
+        "id": "sample00000007127",
+        "relevant_skills": [
+          "Sample text 7128",
+          "Sample text 7129",
+          "Sample text 7130"
+        ],
+        "similar_job_titles": [
+          "Sample text 7131",
+          "Sample text 7132",
+          "Sample text 7133"
+        ],
+        "cleaned_job_title": "Sample text 7040"
+      }
+    }
+  }
+}

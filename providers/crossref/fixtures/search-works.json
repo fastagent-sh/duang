@@ -1,0 +1,236 @@
+{
+  "operation": "GET api.crossref.org/works",
+  "recorded_at": "2026-12-08T05:10:00.902Z",
+  "input": {
+    "query": {
+      "query": "transformer",
+      "rows": 3
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.crossref.org/works?query=transformer&rows=3"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "status": "ok",
+      "message-type": "Sample text 986",
+      "message-version": "Sample text 987",
+      "message": {
+        "facets": {},
+        "total-results": 111466,
+        "items": [
+          {
+            "indexed": {
+              "date-parts": [[2026, 9, 26]],
+              "date-time": "2026-09-26T05:29:34Z",
+              "timestamp": 1790400574696,
+              "version": "Sample text 988"
+            },
+            "reference-count": 0,
+            "publisher": "IEE",
+            "content-domain": {
+              "domain": [],
+              "crossmark-restriction": false
+            },
+            "published-print": {
+              "date-parts": [[1998]]
+            },
+            "DOI": "Sample text 989",
+            "type": "proceedings-article",
+            "created": {
+              "date-parts": [[2007, 1, 4]],
+              "date-time": "2007-01-04T23:39:01Z",
+              "timestamp": 1167953941000
+            },
+            "page": "Sample text 990",
+            "source": "Sample text 991",
+            "is-referenced-by-count": 2,
+            "title": ["Sample text 992"],
+            "prefix": "10.1049",
+            "volume": "1998",
+            "author": [
+              {
+                "given": "Sample text 993",
+                "family": "Sample text 994",
+                "sequence": "Sample text 995",
+                "affiliation": [],
+                "role": [
+                  {
+                    "vocabulary": "Sample text 996",
+                    "role": "author"
+                  }
+                ]
+              }
+            ],
+            "member": "265",
+            "event": {
+              "name": "Sample text 997",
+              "location": "Sample text 998"
+            },
+            "container-title": ["Sample text 997"],
+            "deposited": {
+              "date-parts": [[2018, 12, 6]],
+              "date-time": "2018-12-06T20:05:43Z",
+              "timestamp": 1544126743000
+            },
+            "score": 13.175319,
+            "resource": {
+              "primary": {
+                "URL": "https://example.com/999"
+              },
+              "secondary": [
+                {
+                  "URL": "https://example.com/1000",
+                  "label": "Sample text 1001"
+                }
+              ]
+            },
+            "issued": {
+              "date-parts": [[1998]]
+            },
+            "references-count": 0,
+            "URL": "https://doi.org/sample1002/sample01003",
+            "published": {
+              "date-parts": [[1998]]
+            }
+          },
+          {
+            "indexed": {
+              "date-parts": [[2026, 2, 28]],
+              "date-time": "2026-02-28T09:31:54Z",
+              "timestamp": 1772271114038,
+              "version": "Sample text 1004"
+            },
+            "reference-count": 0,
+            "publisher": "Sample text 1005",
+            "content-domain": {
+              "domain": [],
+              "crossmark-restriction": false
+            },
+            "DOI": "Sample text 1006",
+            "type": "component",
+            "created": {
+              "date-parts": [[2024, 11, 13]],
+              "date-time": "2024-11-13T05:46:02Z",
+              "timestamp": 1731476762000
+            },
+            "source": "Sample text 991",
+            "is-referenced-by-count": 0,
+            "title": ["Sample text 1007"],
+            "prefix": "10.7717",
+            "member": "4443",
+            "deposited": {
+              "date-parts": [[2024, 11, 13]],
+              "date-time": "2024-11-13T05:46:06Z",
+              "timestamp": 1731476766000
+            },
+            "score": 13.063089,
+            "resource": {
+              "primary": {
+                "URL": "https://example.com/1008"
+              }
+            },
+            "issued": {
+              "date-parts": [[null]]
+            },
+            "references-count": 0,
+            "URL": "https://doi.org/sample1009/sample001010/sample1011",
+            "relation": {
+              "is-component-of": [
+                {
+                  "id-type": "Sample text 1012",
+                  "id": "10.7717/peerj-cs.2417",
+                  "asserted-by": "Sample text 1013"
+                }
+              ]
+            }
+          },
+          {
+            "indexed": {
+              "date-parts": [[2026, 11, 14]],
+              "date-time": "2026-11-14T12:17:14Z",
+              "timestamp": 1794658634579,
+              "version": "Sample text 1014"
+            },
+            "edition-number": "0",
+            "reference-count": 1,
+            "publisher": "Sample text 1015",
+            "isbn-type": [
+              {
+                "value": "9780429121708",
+                "type": "electronic"
+              }
+            ],
+            "content-domain": {
+              "domain": [],
+              "crossmark-restriction": false
+            },
+            "published-print": {
+              "date-parts": [[2007, 5, 30]]
+            },
+            "DOI": "Sample text 1016",
+            "type": "book-chapter",
+            "created": {
+              "date-parts": [[2020, 12, 22]],
+              "date-time": "2020-12-22T14:52:05Z",
+              "timestamp": 1608648725000
+            },
+            "page": "Sample text 1017",
+            "source": "Sample text 991",
+            "is-referenced-by-count": 0,
+            "title": ["Sample text 1018"],
+            "prefix": "10.1201",
+            "member": "301",
+            "reference": [
+              {
+                "key": "Sample text 1019",
+                "unstructured": "Sample text 1020"
+              }
+            ],
+            "container-title": ["Sample text 1021"],
+            "language": "en",
+            "deposited": {
+              "date-parts": [[2021, 4, 10]],
+              "date-time": "2021-04-10T10:30:20Z",
+              "timestamp": 1618050620000
+            },
+            "score": 12.657734,
+            "resource": {
+              "primary": {
+                "URL": "https://example.com/1022"
+              }
+            },
+            "issued": {
+              "date-parts": [[2007, 5, 30]]
+            },
+            "ISBN": ["9780429121708"],
+            "references-count": 1,
+            "URL": "https://doi.org/sample1023/sample0000001024",
+            "relation": {
+              "is-part-of": [
+                {
+                  "id-type": "Sample text 1012",
+                  "id": "https://doi.org/10.1201/9781420008715",
+                  "asserted-by": "Sample text 1013"
+                }
+              ]
+            },
+            "published": {
+              "date-parts": [[2007, 5, 30]]
+            }
+          }
+        ],
+        "items-per-page": 3,
+        "query": {
+          "start-index": 0,
+          "search-terms": "Sample text 1025"
+        }
+      }
+    }
+  }
+}

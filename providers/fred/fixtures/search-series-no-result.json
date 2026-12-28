@@ -1,0 +1,32 @@
+{
+  "operation": "GET api.stlouisfed.org/fred/series/search",
+  "recorded_at": "2026-11-19T10:24:53.665Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "file_type": "json",
+      "search_text": "zzqxjkvnoplace12345",
+      "limit": 20
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/search?file_type=json&search_text=zzqxjkvnoplace12345&limit=20"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "realtime_start": "2026-11-19",
+      "realtime_end": "2026-11-19",
+      "order_by": "search_rank",
+      "sort_order": "desc",
+      "count": 0,
+      "offset": 0,
+      "limit": 20,
+      "seriess": []
+    }
+  }
+}

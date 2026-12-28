@@ -1,0 +1,61 @@
+{
+  "operation": "GET data.sec.gov/api/xbrl/companyconcept/{company}/{taxonomy}/{tag}.json",
+  "recorded_at": "2026-11-12T04:24:06.943Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "company": "CIK0000320193",
+      "taxonomy": "us-gaap",
+      "tag": "Assets"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/Assets.json"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "cik": 320193,
+      "taxonomy": "Sample text 10398",
+      "tag": "Sample text 10399",
+      "label": "Sample text 10399",
+      "description": "Sample text 10400",
+      "entityName": "Sample text 10401",
+      "units": {
+        "USD": [
+          {
+            "end": "2008-09-27",
+            "val": 39572000000,
+            "accn": "Sample text 10402",
+            "fy": 2009,
+            "fp": "Sample text 10403",
+            "form": "Sample text 10404",
+            "filed": "2009-07-22"
+          },
+          {
+            "end": "2008-09-27",
+            "val": 39572000000,
+            "accn": "Sample text 10405",
+            "fy": 2009,
+            "fp": "FY",
+            "form": "Sample text 10406",
+            "filed": "2009-10-27"
+          },
+          {
+            "end": "2008-09-27",
+            "val": 36171000000,
+            "accn": "Sample text 10407",
+            "fy": 2009,
+            "fp": "FY",
+            "form": "Sample text 10408",
+            "filed": "2010-01-25"
+          }
+        ]
+      }
+    }
+  }
+}

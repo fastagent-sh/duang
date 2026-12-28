@@ -1,0 +1,81 @@
+{
+  "operation": "GET query1.finance.yahoo.com/v8/finance/chart/{symbol}",
+  "recorded_at": "2026-11-11T10:34:13.187Z",
+  "cut_from": {},
+  "input": {
+    "path": {
+      "symbol": "AAPL"
+    },
+    "query": {
+      "range": "5d",
+      "interval": "1d"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=5d&interval=1d"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=utf-8"
+    },
+    "body": {
+      "chart": {
+        "result": [
+          {
+            "meta": {
+              "currency": "USD",
+              "symbol": "AAPL",
+              "exchangeName": "NMS",
+              "fullExchangeName": "Sample text 16269",
+              "instrumentType": "EQUITY",
+              "firstTradeDate": 345479400,
+              "regularMarketTime": 1794344400,
+              "hasPrePostMarketData": true,
+              "gmtoffset": -18000,
+              "timezone": "EST",
+              "exchangeTimezoneName": "Sample text 7399",
+              "regularMarketPrice": 348.51
+            },
+            "timestamp": [
+              1793802600, 1793889000, 1793975400, 1794234600, 1794321000
+            ],
+            "indicators": {
+              "quote": [
+                {
+                  "open": [
+                    341.57000732421875, 353.8900146484375, 338.7300109863281,
+                    345, 351.3500061035156
+                  ],
+                  "volume": [89637700, 75678900, 44703800, 48753100, 29718200],
+                  "low": [
+                    340.989990234375, 342.05999755859375, 338.29998779296875,
+                    344.7799987792969, 346.4599914550781
+                  ],
+                  "close": [
+                    349.510009765625, 344.1700134277344, 342.3699951171875,
+                    350.69000244140625, 348.510009765625
+                  ],
+                  "high": [
+                    354.5, 355.3800048828125, 345.7900085449219,
+                    352.3299865722656, 353.8699951171875
+                  ]
+                }
+              ],
+              "adjclose": [
+                {
+                  "adjclose": [
+                    349.510009765625, 344.1700134277344, 342.3699951171875,
+                    350.69000244140625, 348.510009765625
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    }
+  }
+}

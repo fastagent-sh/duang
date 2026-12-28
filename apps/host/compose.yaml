@@ -1,0 +1,50 @@
+# From apps/host: copy .env.example to .env, fill it in, then `docker compose up -d`.
+services:
+  postgres:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: duang
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: duang
+    volumes:
+      - database:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U duang -d duang"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  web:
+    build:
+      context: ../..
+      dockerfile: apps/web/Dockerfile
+    restart: unless-stopped
+    environment:
+      PORT: "3001"
+
+  duang:
+    build:
+      context: ../..
+      dockerfile: apps/host/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      web:
+        condition: service_healthy
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://duang:${POSTGRES_PASSWORD}@postgres:5432/duang
+      # Inside the container; PORT in .env is the port it is reached at on this machine.
+      PORT: "3000"
+      DATA_DIR: /data
+      WEB_ORIGIN: http://web:3001
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes:
+      - results:/data
+
+volumes:
+  database:
+  results:

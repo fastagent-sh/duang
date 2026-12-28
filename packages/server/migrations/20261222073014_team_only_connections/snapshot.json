@@ -1,0 +1,58 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "5664e013-ba74-4379-9500-1341bde5603e",
+  "prevIds": ["acff6337-bf11-4f11-88d8-38419f10b15c"],
+  "footprints": [
+    {
+      "statementType": "drop_column",
+      "statementTarget": ["column", "calls", "calls", "owner_id"],
+      "writes": [
+        "s|col|calls.calls.owner_id",
+        "n|col|calls.calls.owner_id",
+        "e|col|calls.calls.owner_id"
+      ],
+      "reads": ["n|tbl|calls.calls", "n|sch|calls"]
+    },
+    {
+      "statementType": "drop_column",
+      "statementTarget": [
+        "column",
+        "teams",
+        "connection_approvals",
+        "personal_client_id"
+      ],
+      "writes": [
+        "s|col|teams.connection_approvals.personal_client_id",
+        "n|col|teams.connection_approvals.personal_client_id",
+        "e|col|teams.connection_approvals.personal_client_id"
+      ],
+      "reads": ["n|tbl|teams.connection_approvals", "n|sch|teams"]
+    },
+    {
+      "statementType": "drop_column",
+      "statementTarget": ["column", "teams", "connections", "owner_id"],
+      "writes": [
+        "s|col|teams.connections.owner_id",
+        "n|col|teams.connections.owner_id",
+        "e|col|teams.connections.owner_id"
+      ],
+      "reads": ["n|tbl|teams.connections", "n|sch|teams"]
+    }
+  ],
+  "deltas": [
+    {
+      "op": "drop",
+      "key": "columns\u0000[\"calls\",\"calls\",\"owner_id\"]"
+    },
+    {
+      "op": "drop",
+      "key": "columns\u0000[\"teams\",\"connection_approvals\",\"personal_client_id\"]"
+    },
+    {
+      "op": "drop",
+      "key": "columns\u0000[\"teams\",\"connections\",\"owner_id\"]"
+    }
+  ]
+}

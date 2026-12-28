@@ -1,0 +1,29 @@
+{
+  "operation": "POST api.search1api.com/search",
+  "recorded_at": "2026-11-19T12:32:10.524Z",
+  "input": {
+    "body": {
+      "query": "EU AI Act 2026",
+      "max_results": 3
+    }
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.search1api.com/search",
+    "body": {
+      "query": "EU AI Act 2026",
+      "max_results": 3
+    }
+  },
+  "response": {
+    "status": 401,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "error": "Unauthorized: Invalid bearer credential",
+      "message": "Unauthorized: Invalid bearer credential",
+      "ok": false
+    }
+  }
+}

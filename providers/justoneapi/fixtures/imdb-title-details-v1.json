@@ -1,0 +1,238 @@
+{
+  "operation": "GET api.justoneapi.com/api/imdb/title-details-query/v1",
+  "recorded_at": "2026-11-17T03:04:22.616Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "id": "sample4079"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/imdb/title-details-query/v1?id=sample4079"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "title": {
+          "__typename": "Title",
+          "id": "sample4079",
+          "titleText": {
+            "text": "Sample text 4080",
+            "isOriginalTitle": true
+          },
+          "originalTitleText": {
+            "text": "Sample text 4080",
+            "isOriginalTitle": true
+          },
+          "releaseYear": {
+            "__typename": "YearRange",
+            "year": 1994,
+            "endYear": null
+          },
+          "releaseDate": {
+            "__typename": "ReleaseDate",
+            "month": 10,
+            "day": 14,
+            "year": 1994,
+            "country": {
+              "id": "sample4081"
+            },
+            "restriction": null,
+            "attributes": [],
+            "displayableProperty": {
+              "qualifiersInMarkdownList": null
+            }
+          },
+          "titleType": {
+            "__typename": "TitleType",
+            "id": "sample4082",
+            "text": "Sample text 4083",
+            "categories": [
+              {
+                "id": "sample4082",
+                "text": "Sample text 4083",
+                "value": "Sample text 4084"
+              }
+            ],
+            "canHaveEpisodes": false,
+            "isEpisode": false,
+            "isSeries": false,
+            "displayableProperty": {
+              "value": {
+                "plainText": ""
+              }
+            }
+          },
+          "primaryImage": {
+            "__typename": "Image",
+            "id": "sample004085",
+            "url": "https://media.example.com/4086.jpg",
+            "height": 1800,
+            "width": 1200
+          },
+          "runtime": {
+            "seconds": 8520
+          },
+          "akas": {
+            "__typename": "AkaConnection",
+            "edges": [
+              {
+                "node": {
+                  "attributes": [
+                    {
+                      "id": "sample0000004087",
+                      "text": "Sample text 4088"
+                    }
+                  ],
+                  "country": {
+                    "__typename": "DisplayableCountry",
+                    "id": "sample4089",
+                    "text": "Sample text 4090"
+                  },
+                  "language": null,
+                  "displayableProperty": {
+                    "__typename": "DisplayableTitleAkaProperty",
+                    "value": {
+                      "id": "sample0004091",
+                      "plainText": "Sample text 4092"
+                    }
+                  }
+                }
+              }
+            ],
+            "pageInfo": {
+              "__typename": "PageInfo",
+              "hasNextPage": true,
+              "hasPreviousPage": false,
+              "startCursor": "Sample text 4093",
+              "endCursor": "Sample text 4093"
+            },
+            "total": 64
+          },
+          "alternateVersions": {
+            "__typename": "AlternateVersionConnection",
+            "edges": [
+              {
+                "node": {
+                  "text": {
+                    "plainText": "Sample text 4094"
+                  }
+                }
+              }
+            ],
+            "total": 5,
+            "pageInfo": {
+              "__typename": "PageInfo",
+              "hasNextPage": true,
+              "hasPreviousPage": false,
+              "startCursor": "Sample text 4095",
+              "endCursor": "Sample text 4095"
+            }
+          },
+          "countriesOfOrigin": {
+            "countries": [
+              {
+                "__typename": "CountryOfOrigin",
+                "id": "sample4081",
+                "text": "Sample text 180"
+              }
+            ]
+          },
+          "filmingLocations": {
+            "__typename": "FilmingLocationConnection",
+            "pageInfo": {
+              "__typename": "PageInfo",
+              "hasNextPage": true,
+              "hasPreviousPage": false,
+              "startCursor": "Sample text 4096",
+              "endCursor": "Sample text 4096"
+            },
+            "total": 21,
+            "edges": [
+              {
+                "node": {
+                  "id": "sample4097",
+                  "displayableProperty": {
+                    "__typename": "DisplayableTitleFilmingLocationProperty",
+                    "value": {
+                      "id": "sample00000004098",
+                      "plainText": "Sample text 4099"
+                    }
+                  },
+                  "attributes": [
+                    {
+                      "text": "Sample text 4100"
+                    },
+                    {
+                      "text": "Sample text 4101"
+                    }
+                  ],
+                  "interestScore": {
+                    "__typename": "InterestScore",
+                    "usersInterested": 57,
+                    "usersVoted": 57
+                  }
+                }
+              }
+            ]
+          },
+          "officialLinks": {
+            "edges": [
+              {
+                "node": {
+                  "__typename": "ExternalLink",
+                  "url": "https://www.facebook.com/sample00000000000004102/",
+                  "label": "Sample text 4103",
+                  "externalLinkRegion": null
+                }
+              },
+              {
+                "node": {
+                  "__typename": "ExternalLink",
+                  "url": "https://example.com/4104",
+                  "label": "Sample text 4105",
+                  "externalLinkRegion": {
+                    "__typename": "DisplayableCountry",
+                    "id": "sample4081",
+                    "text": "Sample text 180"
+                  }
+                }
+              }
+            ]
+          },
+          "spokenLanguages": {
+            "spokenLanguages": [
+              {
+                "__typename": "SpokenLanguage",
+                "id": "sample4106",
+                "text": "Sample text 1577",
+                "displayableProperty": {
+                  "__typename": "DisplayableTitleSpokenLanguageProperty",
+                  "value": {
+                    "id": "sample4107",
+                    "plainText": "Sample text 1577"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "message": null,
+      "recordTime": "2026-11-17T11:04:22.688619823",
+      "requestId": "sample00000000000000000000004108",
+      "requestParams": {
+        "query": {
+          "id": "sample4079"
+        },
+        "body": null
+      }
+    }
+  }
+}

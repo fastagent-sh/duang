@@ -1,0 +1,59 @@
+{
+  "operation": "GET api.stlouisfed.org/fred/series/observations",
+  "recorded_at": "2026-11-19T10:24:55.525Z",
+  "cut_from": {
+    "observations": 82
+  },
+  "input": {
+    "query": {
+      "file_type": "json",
+      "series_id": "CPIAUCSL",
+      "observation_start": "2020-01-01",
+      "units": "pc1"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.stlouisfed.org/fred/series/observations?file_type=json&series_id=CPIAUCSL&observation_start=2020-01-01&units=pc1"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json; charset=UTF-8"
+    },
+    "body": {
+      "realtime_start": "2026-11-10",
+      "realtime_end": "2026-11-10",
+      "observation_start": "2020-01-01",
+      "observation_end": "9999-12-31",
+      "units": "pc1",
+      "output_type": 1,
+      "file_type": "json",
+      "order_by": "observation_date",
+      "sort_order": "asc",
+      "count": 82,
+      "offset": 0,
+      "limit": 100000,
+      "observations": [
+        {
+          "realtime_start": "2026-11-10",
+          "realtime_end": "2026-11-10",
+          "date": "2020-01-01",
+          "value": "2.59977"
+        },
+        {
+          "realtime_start": "2026-11-10",
+          "realtime_end": "2026-11-10",
+          "date": "2020-02-01",
+          "value": "2.34132"
+        },
+        {
+          "realtime_start": "2026-11-10",
+          "realtime_end": "2026-11-10",
+          "date": "2020-03-01",
+          "value": "1.49404"
+        }
+      ]
+    }
+  }
+}

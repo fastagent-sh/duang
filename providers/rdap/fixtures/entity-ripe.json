@@ -1,0 +1,191 @@
+{
+  "operation": "GET rdap.db.ripe.net/entity/{handle}",
+  "recorded_at": "2026-11-12T06:16:29.969Z",
+  "cut_from": {
+    "rdapConformance": 4,
+    "notices": 4
+  },
+  "input": {
+    "path": {
+      "handle": "sample000008091"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.db.ripe.net/entity/sample000008091"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "objectClassName": "Sample text 7844",
+      "handle": "sample000008091",
+      "vcardArray": [
+        "Sample text 7846",
+        [
+          ["Sample text 7847", {}, "Sample text 2225"],
+          ["Sample text 7848", {}, "Sample text 2225"],
+          ["Sample text 7849", {}, "Sample text 2225"]
+        ]
+      ],
+      "entities": [
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "sample8092",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              ["Sample text 7849", {}, "Sample text 2225"]
+            ]
+          ],
+          "roles": ["Sample text 7850", "Sample text 7857"],
+          "links": [
+            {
+              "value": "https://example.com/8093",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/8094"
+            },
+            {
+              "value": "https://example.com/7854",
+              "rel": "Sample text 7855",
+              "href": "https://example.com/7854"
+            }
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "sample0008095",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              ["Sample text 7849", {}, "Sample text 2225"]
+            ]
+          ],
+          "roles": ["Sample text 7860"],
+          "links": [
+            {
+              "value": "https://example.com/8093",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/8096"
+            },
+            {
+              "value": "https://example.com/7854",
+              "rel": "Sample text 7855",
+              "href": "https://example.com/7854"
+            }
+          ]
+        },
+        {
+          "objectClassName": "Sample text 7844",
+          "handle": "sample000008091",
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"],
+              ["Sample text 7849", {}, "Sample text 2225"]
+            ]
+          ],
+          "roles": ["Sample text 7860"],
+          "links": [
+            {
+              "value": "https://example.com/8093",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/8093"
+            },
+            {
+              "value": "https://example.com/7854",
+              "rel": "Sample text 7855",
+              "href": "https://example.com/7854"
+            }
+          ]
+        }
+      ],
+      "remarks": [
+        {
+          "description": ["Sample text 8097", "Sample text 8098"]
+        }
+      ],
+      "links": [
+        {
+          "value": "https://example.com/8093",
+          "rel": "Sample text 7852",
+          "href": "https://example.com/8093",
+          "type": "application/rdap+json"
+        },
+        {
+          "value": "https://example.com/7854",
+          "rel": "Sample text 7855",
+          "href": "https://example.com/7854"
+        }
+      ],
+      "events": [
+        {
+          "eventAction": "registration",
+          "eventDate": "2002-09-23T09:42:31Z"
+        },
+        {
+          "eventAction": "last changed",
+          "eventDate": "2026-01-14T08:51:32Z"
+        }
+      ],
+      "rdapConformance": [
+        "Sample text 7873",
+        "Sample text 7839",
+        "Sample text 7838",
+        "Sample text 7874"
+      ],
+      "notices": [
+        {
+          "title": "Sample text 7875",
+          "description": ["Sample text 7876"]
+        },
+        {
+          "title": "Sample text 7835",
+          "description": ["Sample text 7877"],
+          "links": [
+            {
+              "value": "https://example.com/8093",
+              "rel": "Sample text 7834",
+              "href": "https://example.com/7878",
+              "type": "text/html"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7879",
+          "description": ["Sample text 7880", "RIPE"]
+        }
+      ],
+      "port43": "Sample text 8099",
+      "redacted": [
+        {
+          "name": {
+            "description": "Sample text 8100"
+          },
+          "reason": {
+            "description": "Sample text 8101"
+          },
+          "prePath": "Sample text 8102",
+          "method": "removal"
+        },
+        {
+          "name": {
+            "description": "Sample text 8100"
+          },
+          "reason": {
+            "description": "Sample text 8101"
+          },
+          "prePath": "Sample text 8103",
+          "method": "removal"
+        }
+      ]
+    }
+  }
+}

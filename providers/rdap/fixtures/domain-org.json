@@ -1,0 +1,208 @@
+{
+  "operation": "GET rdap.publicinterestregistry.org/rdap/domain/{name}",
+  "recorded_at": "2026-11-11T10:33:02.885Z",
+  "cut_from": {
+    "rdapConformance": 4,
+    "events": 5
+  },
+  "input": {
+    "path": {
+      "name": "wikipedia.org"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rdap.publicinterestregistry.org/rdap/domain/wikipedia.org"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/rdap+json"
+    },
+    "body": {
+      "rdapConformance": [
+        "Sample text 7839",
+        "Sample text 7898",
+        "Sample text 7899",
+        "Sample text 7874"
+      ],
+      "notices": [
+        {
+          "title": "Sample text 7831",
+          "description": ["Sample text 8050"],
+          "links": [
+            {
+              "value": "https://example.com/8054",
+              "rel": "Sample text 7829",
+              "href": "https://example.com/8052",
+              "type": "text/html"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7928",
+          "description": ["Sample text 7929"],
+          "links": [
+            {
+              "value": "https://example.com/8054",
+              "rel": "Sample text 7930",
+              "href": "https://example.com/7932",
+              "type": "application/rdap+json"
+            }
+          ]
+        },
+        {
+          "title": "Sample text 7933",
+          "description": ["Sample text 7934"],
+          "links": [
+            {
+              "value": "https://example.com/8054",
+              "rel": "Sample text 7935",
+              "href": "https://example.com/7936",
+              "type": "application/rdap+json"
+            }
+          ]
+        }
+      ],
+      "ldhName": "Sample text 8055",
+      "unicodeName": "Sample text 8055",
+      "nameservers": [
+        {
+          "ldhName": "Sample text 8056",
+          "unicodeName": "Sample text 8056",
+          "ipAddresses": {
+            "v4": ["Sample text 8057"],
+            "v6": ["Sample text 8058"]
+          },
+          "objectClassName": "Sample text 7911",
+          "handle": "sample0000000000000000000000000008059",
+          "status": ["associated"]
+        },
+        {
+          "ldhName": "Sample text 8060",
+          "unicodeName": "Sample text 8060",
+          "ipAddresses": {
+            "v4": ["Sample text 8061"],
+            "v6": ["Sample text 8062"]
+          },
+          "objectClassName": "Sample text 7911",
+          "handle": "sample0000000000000000000000000008063",
+          "status": ["associated"]
+        },
+        {
+          "ldhName": "Sample text 8064",
+          "unicodeName": "Sample text 8064",
+          "ipAddresses": {
+            "v4": ["Sample text 8065"],
+            "v6": ["Sample text 8066"]
+          },
+          "objectClassName": "Sample text 7911",
+          "handle": "sample0000000000000000000000000008067",
+          "status": ["associated"]
+        }
+      ],
+      "secureDNS": {
+        "delegationSigned": false,
+        "maxSigLife": 1
+      },
+      "redacted": [
+        {
+          "name": {
+            "type": "Registry Domain ID"
+          },
+          "prePath": "Sample text 7951",
+          "pathLang": "Sample text 7952",
+          "method": "removal"
+        }
+      ],
+      "objectClassName": "Sample text 7897",
+      "status": [
+        "client delete prohibited",
+        "client transfer prohibited",
+        "client update prohibited"
+      ],
+      "events": [
+        {
+          "eventAction": "transfer",
+          "eventDate": "2012-03-09T16:33:50.754Z"
+        },
+        {
+          "eventAction": "expiration",
+          "eventDate": "2027-01-13T00:12:14Z"
+        },
+        {
+          "eventAction": "registration",
+          "eventDate": "2001-01-13T00:12:14.754Z"
+        }
+      ],
+      "entities": [
+        {
+          "vcardArray": [
+            "Sample text 7846",
+            [
+              ["Sample text 7847", {}, "Sample text 2225"],
+              ["Sample text 7848", {}, "Sample text 2225"]
+            ]
+          ],
+          "roles": ["Sample text 7907"],
+          "publicIds": [
+            {
+              "type": "IANA Registrar ID",
+              "identifier": "292"
+            }
+          ],
+          "objectClassName": "Sample text 7844",
+          "handle": "90007966",
+          "entities": [
+            {
+              "vcardArray": [
+                "Sample text 7846",
+                [
+                  ["Sample text 7847", {}, "Sample text 2225"],
+                  ["Sample text 7848", {}, "Sample text 2225"],
+                  [
+                    "Sample text 7905",
+                    {
+                      "type": "voice"
+                    },
+                    "Sample text 7960"
+                  ]
+                ]
+              ],
+              "roles": ["Sample text 7906"],
+              "objectClassName": "Sample text 7844"
+            }
+          ],
+          "links": [
+            {
+              "value": "https://example.com/8068",
+              "rel": "Sample text 7852",
+              "href": "https://example.com/8068",
+              "type": "application/rdap+json"
+            },
+            {
+              "value": "https://example.com/7971",
+              "rel": "Sample text 7970",
+              "href": "https://example.com/7971",
+              "type": "application/rdap+json"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "value": "https://example.com/8054",
+          "rel": "Sample text 7979",
+          "href": "https://example.com/8069",
+          "type": "application/rdap+json"
+        },
+        {
+          "value": "https://example.com/8054",
+          "rel": "Sample text 7852",
+          "href": "https://example.com/8054",
+          "type": "application/rdap+json"
+        }
+      ]
+    }
+  }
+}

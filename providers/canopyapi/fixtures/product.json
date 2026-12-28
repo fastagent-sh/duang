@@ -1,0 +1,103 @@
+{
+  "operation": "GET rest.canopyapi.co/api/amazon/product",
+  "recorded_at": "2026-12-03T07:18:29.151Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "asin": "B073JYC4XM",
+      "domain": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://rest.canopyapi.co/api/amazon/product?asin=B073JYC4XM&domain=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json;charset=UTF-8"
+    },
+    "body": {
+      "data": {
+        "amazonProduct": {
+          "title": "Sample text 197",
+          "itemHighlights": null,
+          "subtitle": "Sample text 565",
+          "brand": "SANDISK",
+          "url": "https://www.amazon.com/sample00000000000000000000000000000204/dp/sample0205",
+          "asin": "B073JYC4XM",
+          "isPrime": true,
+          "isNew": true,
+          "isInStock": true,
+          "price": {
+            "symbol": "Sample text 469",
+            "value": 31.5,
+            "currency": "USD",
+            "display": "$31.50"
+          },
+          "recommendedRetailPrice": null,
+          "mainImageUrl": "https://media.example.com/566.jpg",
+          "imageUrls": [
+            "https://media.example.com/222.jpg",
+            "https://media.example.com/223.jpg",
+            "https://media.example.com/567.jpg"
+          ],
+          "rating": 4.7,
+          "ratingsTotal": 865048,
+          "ratingsBreakdown": {
+            "oneStarRatingsCount": 8650,
+            "twoStarRatingsCount": 8650,
+            "threeStarRatingsCount": 34602,
+            "fourStarRatingsCount": 95155,
+            "fiveStarRatingsCount": 717990
+          },
+          "featureBullets": [
+            "Sample text 218",
+            "Sample text 219",
+            "Sample text 220"
+          ],
+          "technicalSpecifications": [
+            {
+              "name": "Sample text 568",
+              "value": "Sample text 569"
+            },
+            {
+              "name": "Sample text 570",
+              "value": "Sample text 571"
+            },
+            {
+              "name": "Sample text 572",
+              "value": "Sample text 224"
+            }
+          ],
+          "categories": [
+            {
+              "id": "172282",
+              "name": "Sample text 201",
+              "url": "https://www.amazon.com/sample00000000245/sample246/sample00247"
+            },
+            {
+              "id": "541966",
+              "name": "Sample text 202",
+              "url": "https://www.amazon.com/sample0000000000000000000000000000000248/sample246/sample00249"
+            },
+            {
+              "id": "172456",
+              "name": "Sample text 203",
+              "url": "https://www.amazon.com/sample00000000000000000000250/sample246/sample00251"
+            }
+          ],
+          "coupon": null,
+          "subscribeAndSaveDiscountPercentage": null,
+          "subscribeAndSaveDiscountPrice": null,
+          "subscribeAndSaveMaximumDiscountPercentage": null,
+          "subscribeAndSaveMaximumDiscountPrice": null,
+          "seller": {
+            "sellerId": "A35BKAA6VXTYCT",
+            "name": "Sample text 198"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "operation": "POST api.dataforseo.com/v3/dataforseo_labs/amazon/related_keywords/live",
+  "recorded_at": "2026-12-03T11:42:30.000Z",
+  "cut_from": {},
+  "input": {
+    "body": [
+      {
+        "keyword": "wireless earbuds",
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 3
+      }
+    ]
+  },
+  "request": {
+    "method": "POST",
+    "url": "https://api.dataforseo.com/v3/dataforseo_labs/amazon/related_keywords/live",
+    "body": [
+      {
+        "keyword": "wireless earbuds",
+        "location_code": 2840,
+        "language_code": "en",
+        "limit": 3
+      }
+    ]
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "version": "Sample text 1042",
+      "status_code": 20000,
+      "status_message": "Sample text 1043",
+      "time": "Sample text 1133",
+      "tasks_count": 1,
+      "tasks_error": 0,
+      "tasks": [
+        {
+          "id": "12031142-3113-0387-0000-d76faaf91eea",
+          "status_code": 20000,
+          "status_message": "Sample text 1043",
+          "time": "Sample text 1134",
+          "result_count": 1,
+          "path": [
+            "Sample text 1046",
+            "Sample text 1077",
+            "Sample text 1048",
+            "Sample text 1135",
+            "Sample text 1079"
+          ],
+          "data": {
+            "api": "Sample text 1077",
+            "function": "Sample text 1135",
+            "se_type": "amazon",
+            "keyword": "Sample text 265",
+            "location_code": 2840,
+            "language_code": "en",
+            "limit": 3
+          },
+          "result": [
+            {
+              "se_type": "amazon",
+              "seed_keyword": "Sample text 265",
+              "seed_keyword_data": null,
+              "location_code": 2840,
+              "language_code": "en",
+              "total_count": 7,
+              "items_count": 3,
+              "items": [
+                {
+                  "se_type": "amazon",
+                  "keyword_data": {
+                    "se_type": "amazon",
+                    "keyword": "Sample text 1136",
+                    "location_code": 2840,
+                    "language_code": "en",
+                    "keyword_info": {
+                      "se_type": "amazon",
+                      "last_updated_time": "Sample text 1137",
+                      "search_volume": 179819
+                    }
+                  },
+                  "depth": 1,
+                  "related_keywords": [
+                    "Sample text 1138",
+                    "Sample text 1139",
+                    "Sample text 1140",
+                    "Sample text 1141",
+                    "Sample text 1142",
+                    "Sample text 265"
+                  ]
+                },
+                {
+                  "se_type": "amazon",
+                  "keyword_data": {
+                    "se_type": "amazon",
+                    "keyword": "Sample text 1143",
+                    "location_code": 2840,
+                    "language_code": "en",
+                    "keyword_info": {
+                      "se_type": "amazon",
+                      "last_updated_time": "Sample text 1144",
+                      "search_volume": 57670
+                    }
+                  },
+                  "depth": 1,
+                  "related_keywords": [
+                    "Sample text 265",
+                    "Sample text 1145",
+                    "Sample text 1141",
+                    "Sample text 1146",
+                    "Sample text 1147",
+                    "Sample text 1148"
+                  ]
+                },
+                {
+                  "se_type": "amazon",
+                  "keyword_data": {
+                    "se_type": "amazon",
+                    "keyword": "Sample text 265",
+                    "location_code": 2840,
+                    "language_code": "en",
+                    "keyword_info": {
+                      "se_type": "amazon",
+                      "last_updated_time": "Sample text 1149",
+                      "search_volume": 43309
+                    }
+                  },
+                  "depth": 0,
+                  "related_keywords": [
+                    "Sample text 1143",
+                    "Sample text 1150",
+                    "Sample text 1136",
+                    "Sample text 1151",
+                    "Sample text 1152",
+                    "Sample text 1153"
+                  ]
+                }
+              ]
+            }
+          ],
+          "cost": 0.01236
+        }
+      ],
+      "cost": 0.01236
+    }
+  }
+}

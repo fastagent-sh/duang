@@ -1,0 +1,76 @@
+{
+  "operation": "GET api.justoneapi.com/api/amazon/get-best-sellers/v1",
+  "recorded_at": "2026-12-03T11:42:30.000Z",
+  "cut_from": {
+    "data.best_sellers": 50
+  },
+  "input": {
+    "query": {
+      "category": "sample00483",
+      "country": "US"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://api.justoneapi.com/api/amazon/get-best-sellers/v1?category=sample00483&country=US"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "code": 0,
+      "data": {
+        "best_sellers": [
+          {
+            "rank": 1,
+            "asin": "B08JHCVHTY",
+            "product_title": "Sample text 464",
+            "product_price": "$11.99",
+            "product_star_rating": "4.4",
+            "product_num_ratings": 282379,
+            "product_url": "https://www.amazon.com/dp/sample0466",
+            "product_photo": "https://media.example.com/2297.png",
+            "rank_change_label": null
+          },
+          {
+            "rank": 2,
+            "asin": "B0GJTFXNRX",
+            "product_title": "Sample text 471",
+            "product_price": "$24.99",
+            "product_star_rating": "4.6",
+            "product_num_ratings": 13795,
+            "product_url": "https://www.amazon.com/dp/sample0473",
+            "product_photo": "https://media.example.com/2298.jpg",
+            "rank_change_label": null
+          },
+          {
+            "rank": 3,
+            "asin": "B0DCH8VDXF",
+            "product_title": "Sample text 476",
+            "product_price": "$19.00",
+            "product_star_rating": "4.5",
+            "product_num_ratings": 20826,
+            "product_url": "https://www.amazon.com/dp/sample0478",
+            "product_photo": "https://media.example.com/2299.jpg",
+            "rank_change_label": null
+          }
+        ],
+        "category_name": "Sample text 201",
+        "country": "US",
+        "domain": "www.amazon.com"
+      },
+      "message": null,
+      "recordTime": "2026-12-03T19:41:51.475221955",
+      "requestId": "sample00000000000000000000002300",
+      "requestParams": {
+        "query": {
+          "category": "electronics",
+          "country": "US"
+        },
+        "body": null
+      }
+    }
+  }
+}

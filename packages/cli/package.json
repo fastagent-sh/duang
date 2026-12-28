@@ -1,0 +1,52 @@
+{
+  "name": "@duang-ai/cli",
+  "version": "0.1.8",
+  "description": "The duang command line: find, inspect and call outside data services for your team, from a terminal or an agent.",
+  "homepage": "https://duang.ai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fastagent-sh/duang.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/fastagent-sh/duang/issues"
+  },
+  "keywords": [
+    "duang",
+    "mcp",
+    "ai-agents",
+    "data-api",
+    "cli",
+    "claude-code",
+    "cursor"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "duang": "dist/duang.mjs"
+  },
+  "files": [
+    "dist/duang.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.ts",
+    "prepack": "node scripts/build.ts",
+    "test": "vitest run",
+    "typecheck": "effect-tsgo tsc --noEmit -p tsconfig.json && effect-tsgo tsc --noEmit -p tsconfig.test.json"
+  },
+  "devDependencies": {
+    "@duang-ai/api": "workspace:*",
+    "@types/node": "^26.6.6",
+    "commander": "^15.1.0",
+    "esbuild": "0.28.2",
+    "vitest": "^5.1.0"
+  }
+}
