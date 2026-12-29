@@ -385,7 +385,7 @@ const managementSummaries = makeCallSummarySchemas({
 });
 export const ManagementCallSummarySchema = managementSummaries.CallSummary;
 export type ManagementCallSummary = typeof ManagementCallSummarySchema.Type;
-/** Six most recently used operations; totals include every call in the rolling day. */
+/** Six most recently used operations; totals include every call in the last seven days. */
 export const TeamActivitySchema = Schema.Struct({
   total: Schema.Int,
   succeeded: Schema.Int,

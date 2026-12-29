@@ -48,7 +48,7 @@ export function ActivitySummary({
     <section className="grid gap-2.5">
       <div className="flex items-baseline justify-between gap-4">
         <h2 className="text-base font-semibold tracking-tight">
-          {t.overview_activity_day()}
+          {t.overview_activity_week()}
         </h2>
         <Link
           className="inline-flex items-center gap-1 text-xs font-medium text-brand-text hover:underline"
@@ -130,7 +130,9 @@ export function ActivitySummary({
                   >
                     {minutes < 60
                       ? relative.format(-minutes, "minute")
-                      : relative.format(-Math.floor(minutes / 60), "hour")}
+                      : minutes < 1440
+                        ? relative.format(-Math.floor(minutes / 60), "hour")
+                        : relative.format(-Math.floor(minutes / 1440), "day")}
                   </time>
                 </li>
               );

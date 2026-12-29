@@ -1314,14 +1314,15 @@ test("GET /v1/calls filters by state, capability, and provider and binds cursors
   expect(byProvider.calls).toHaveLength(3);
 });
 
-test("team activity groups successes and failures in the last day without another team's calls", async () => {
+test("team activity groups successes and failures in the last seven days without another team's calls", async () => {
   let now = Date.now();
   const { h, owner, teamId, call, given } = await setup({
     server: { now: () => now },
   });
   await call(search());
-  now += 86_400_000;
+  now += 1;
   await call(search());
+  now += 7 * 86_400_000 - 1;
   given.answer = () => new Response(null, { status: 500 });
   await call(search());
   const other = await setup({ server: { now: () => now } });

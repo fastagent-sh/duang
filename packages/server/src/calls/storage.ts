@@ -752,7 +752,7 @@ export async function teamActivity(
     .where(
       and(
         eq(calls.teamId, teamId),
-        gt(calls.receivedAt, new Date(at - 86_400_000)),
+        gt(calls.receivedAt, new Date(at - 7 * 86_400_000)),
         lte(calls.receivedAt, new Date(at)),
       ),
     )
