@@ -11,7 +11,7 @@ import {
   CollapsibleTrigger,
 } from "@duang-ai/ui/components/collapsible";
 import { ChevronDown } from "lucide-react";
-import { useState } from "react";
+import { type ReactNode, useState } from "react";
 import { ConnectDialog } from "../connections/connect-dialog";
 import {
   connectionProblemMessage,
@@ -41,7 +41,13 @@ import { SourcePicker } from "./source-picker";
 import { type Source, useSources } from "./sources-queries";
 
 /** Both directories start with the team's accounts, followed by sources it can connect. */
-export function SourcesPanel({ kind }: { kind: Source["kind"] }) {
+export function SourcesPanel({
+  kind,
+  header,
+}: {
+  kind: Source["kind"];
+  header?: (actions?: ReactNode) => ReactNode;
+}) {
   const team = useTeam();
   const t = useM();
   const sourcesQuery = useSources(team.id);
@@ -83,26 +89,66 @@ export function SourcesPanel({ kind }: { kind: Source["kind"] }) {
     providersQuery.problem !== null
   )
     return (
-      <LoadFailure
-        onRetry={() => {
-          sourcesQuery.retry();
-          connectionsQuery.retry();
-          providersQuery.retry();
-        }}
-      >
-        {app ? t.sources_apps_load_failed() : t.sources_data_load_failed()}
-      </LoadFailure>
+      <>
+        {header?.()}
+        <LoadFailure
+          onRetry={() => {
+            sourcesQuery.retry();
+            connectionsQuery.retry();
+            providersQuery.retry();
+          }}
+        >
+          {app ? t.sources_apps_load_failed() : t.sources_data_load_failed()}
+        </LoadFailure>
+      </>
     );
   if (
     sourcesQuery.sources === undefined ||
     connectionsQuery.connections === undefined ||
     providersQuery.providers === undefined
   )
-    return <Loading />;
+    return (
+      <>
+        {header?.()}
+        <Loading />
+      </>
+    );
 
   const providers = providersQuery.providers;
+  const trigger = (
+    <CollapsibleTrigger
+      render={<Button variant="outline" className="group justify-self-start" />}
+    >
+      {t.sources_connected_heading()} ({accounts.length})
+      <ChevronDown className="transition-transform group-aria-expanded:rotate-180" />
+    </CollapsibleTrigger>
+  );
   return (
     <>
+      {accounts.length > 0 ? (
+        <Collapsible className="grid gap-3">
+          {header ? header(trigger) : trigger}
+          <CollapsibleContent className="min-w-0">
+            <ConnectionsTable
+              connections={accounts}
+              titleOf={(provider) => sourceOf(provider)?.title ?? provider}
+              logoOf={(provider) => sourceOf(provider)?.logo}
+              onRename={setRenaming}
+              onMakeDefault={(connection) =>
+                makeDefault.makeDefault(connection.id)
+              }
+              onReconnect={reconnectTo}
+              onDelete={setDeleting}
+              addedBy={(connection) =>
+                members?.find((one) => one.user.id === connection.created_by)
+                  ?.user.name
+              }
+            />
+          </CollapsibleContent>
+        </Collapsible>
+      ) : (
+        header?.()
+      )}
       {makeDefault.problem !== null && (
         <Alert variant="destructive">
           <AlertDescription>
@@ -138,35 +184,6 @@ export function SourcesPanel({ kind }: { kind: Source["kind"] }) {
           </Alert>
         );
       })}
-      {accounts.length > 0 && (
-        <Collapsible className="grid gap-3">
-          <CollapsibleTrigger
-            render={
-              <Button variant="outline" className="group justify-self-start" />
-            }
-          >
-            {t.sources_connected_heading()} ({accounts.length})
-            <ChevronDown className="transition-transform group-aria-expanded:rotate-180" />
-          </CollapsibleTrigger>
-          <CollapsibleContent className="min-w-0">
-            <ConnectionsTable
-              connections={accounts}
-              titleOf={(provider) => sourceOf(provider)?.title ?? provider}
-              logoOf={(provider) => sourceOf(provider)?.logo}
-              onRename={setRenaming}
-              onMakeDefault={(connection) =>
-                makeDefault.makeDefault(connection.id)
-              }
-              onReconnect={reconnectTo}
-              onDelete={setDeleting}
-              addedBy={(connection) =>
-                members?.find((one) => one.user.id === connection.created_by)
-                  ?.user.name
-              }
-            />
-          </CollapsibleContent>
-        </Collapsible>
-      )}
       <SourcePicker
         teamId={team.id}
         kind={kind}

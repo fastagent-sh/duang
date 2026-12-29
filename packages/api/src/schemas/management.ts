@@ -385,6 +385,25 @@ const managementSummaries = makeCallSummarySchemas({
 });
 export const ManagementCallSummarySchema = managementSummaries.CallSummary;
 export type ManagementCallSummary = typeof ManagementCallSummarySchema.Type;
+/** Six most recently used operations; totals include every call in the last seven days. */
+export const TeamActivitySchema = Schema.Struct({
+  total: Schema.Int,
+  succeeded: Schema.Int,
+  operations: Schema.Array(
+    Schema.Struct({
+      provider: Schema.NullOr(Schema.String),
+      capability: Schema.NullOr(Schema.String),
+      operation: Schema.String,
+      name: Schema.NullOr(Schema.String),
+      count: Schema.Int,
+      failed: Schema.Int,
+      charged_usd: Schema.String,
+      last_at: Schema.String,
+    }),
+  ),
+}).annotate({ identifier: "TeamActivity" });
+export type TeamActivity = typeof TeamActivitySchema.Type;
+
 export const ManagementCallListSchema = managementSummaries.CallList;
 export type ManagementCallList = typeof ManagementCallListSchema.Type;
 

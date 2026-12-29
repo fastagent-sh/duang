@@ -119,6 +119,8 @@ export {
   RoleBodySchema,
   RoleSchema,
   type Team,
+  type TeamActivity,
+  TeamActivitySchema,
   type TeamGrant,
   type TeamKey,
   type TeamList,

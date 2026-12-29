@@ -9,11 +9,16 @@ export function AppsPage() {
   const t = useM();
   return (
     <Page>
-      <PageHeader
-        title={t.shell_nav_apps()}
-        description={t.sources_apps_desc({ teamName: team.name })}
+      <SourcesPanel
+        kind="app"
+        header={(actions) => (
+          <PageHeader
+            actions={actions}
+            title={t.shell_nav_apps()}
+            description={t.sources_apps_desc({ teamName: team.name })}
+          />
+        )}
       />
-      <SourcesPanel kind="app" />
       <p className="text-sm text-muted-foreground">
         {t.sources_apps_custom_prefix()}
         <Link

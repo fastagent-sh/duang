@@ -1,4 +1,5 @@
 import { AccountConnectRequestSchema } from "@duang-ai/api";
+import type { TeamActivity } from "@duang-ai/api/management";
 import { decodeCallId } from "@duang-ai/engine/ids";
 import { parseUsd } from "@duang-ai/engine/money";
 import { Result } from "effect";
@@ -52,6 +53,7 @@ export interface CallRouteServices<Tx = unknown> {
   readonly links: ConnectionLinkServices;
   /** Who made calls, for the team's people to be told. */
   readonly callers: Callers;
+  readonly activity: (teamId: string, at: number) => Promise<TeamActivity>;
 }
 
 export function callRoutes<Tx = unknown>(

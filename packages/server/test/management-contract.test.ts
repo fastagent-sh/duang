@@ -46,6 +46,7 @@ const KEYS = "/v1/teams/{team_id}/keys";
 const KEY = "/v1/teams/{team_id}/keys/{key_id}";
 const GRANTS = "/v1/teams/{team_id}/grants";
 const GRANT = "/v1/teams/{team_id}/grants/{grant_id}";
+const ACTIVITY = "/v1/teams/{team_id}/activity";
 const CALLS = "/v1/teams/{team_id}/calls";
 const CALL = "/v1/teams/{team_id}/calls/{call_id}";
 const PROVIDERS = "/v1/teams/{team_id}/connectable-providers";
@@ -247,6 +248,12 @@ const asks: Record<string, Ask> = {
   [`DELETE ${GRANT} 404`]: ({ h, cookie, teamId, keyId }) =>
     h.delete(at(GRANT, teamId, keyId), { cookie }),
 
+  [`GET ${ACTIVITY} 200`]: ({ h, cookie, teamId, keyId }) =>
+    h.get(at(ACTIVITY, teamId, keyId), { cookie }),
+  [`GET ${ACTIVITY} 401`]: ({ h, teamId, keyId }) =>
+    h.get(at(ACTIVITY, teamId, keyId)),
+  [`GET ${ACTIVITY} 404`]: async ({ h, teamId, keyId }) =>
+    h.get(at(ACTIVITY, teamId, keyId), { cookie: (await h.person()).cookie }),
   [`GET ${CALLS} 200`]: ({ h, cookie, teamId, keyId }) =>
     h.get(at(CALLS, teamId, keyId), { cookie }),
   [`GET ${CALLS} 400`]: ({ h, cookie, teamId, keyId }) =>

@@ -15,12 +15,12 @@ import { Link } from "../shell/routing";
 import { useCapabilities, useSources } from "../sources/sources-queries";
 import { groupSubjects } from "../sources/subjects";
 import { useTeam } from "../teams/team-layout";
+import { ActivitySummary, useTeamActivity } from "./activity-summary";
 import { NeedsAttention } from "./attention";
 import { ConnectAgent } from "./connect-agent";
 import { examplesFor } from "./examples";
 import { attentionOf, featuredSubjectsOf, previewOf, stageOf } from "./home";
 import { AgentRows, Block, SourceRows, SubjectRows } from "./home-sections";
-import { RecentCalls } from "./recent-calls";
 import { TryAsking } from "./try-asking";
 
 /**
@@ -80,25 +80,19 @@ export function OverviewPage() {
   const allSubjects = groupSubjects(capabilities.capabilities ?? []);
   const featuredSubjects = featuredSubjectsOf(allSubjects);
 
-  const recentCalls = calls.calls ?? [];
-  const callCount = recentCalls.length;
-  const succeededCallCount = recentCalls.filter(
-    (one) => one.state === "succeeded",
-  ).length;
+  const activity = useTeamActivity(
+    team.id,
+    calls.calls?.[0]?.call_id,
+    !callsLoading,
+  );
+  const callCount = activity.data?.total ?? 0;
+  const succeededCallCount = activity.data?.succeeded ?? 0;
   const successRate =
     callCount > 0
       ? ((succeededCallCount / callCount) * 100).toFixed(
           succeededCallCount === callCount ? 0 : 1,
         )
       : null;
-
-  const agentSummary =
-    agents.length === 0
-      ? t.overview_kpi_agents_none()
-      : agents
-          .slice(0, 2)
-          .map((one) => nameOf(one))
-          .join(", ") + (agents.length > 2 ? ` +${agents.length - 2}` : "");
 
   const balanceCell = renderOverviewBalanceStat?.({ team });
 
@@ -165,13 +159,6 @@ export function OverviewPage() {
             <span className="text-xl font-semibold tracking-tight tabular-nums">
               {sourcesLoading ? "…" : appsPreview.usable}
             </span>
-            <span className="truncate text-xs text-muted-foreground">
-              {sourcesLoading
-                ? ""
-                : t.overview_kpi_apps_of({
-                    total: String(appsPreview.total),
-                  })}
-            </span>
           </div>
         </Link>
 
@@ -187,9 +174,6 @@ export function OverviewPage() {
             <span className="text-xl font-semibold tracking-tight tabular-nums">
               {agentsLoading ? "…" : agents.length}
             </span>
-            <span className="truncate text-xs text-muted-foreground">
-              {agentsLoading ? "" : agentSummary}
-            </span>
           </div>
         </Link>
 
@@ -203,21 +187,13 @@ export function OverviewPage() {
           </div>
           <div className="flex items-baseline gap-2">
             <span className="text-xl font-semibold tracking-tight tabular-nums">
-              {callsLoading ? "…" : callCount}
+              {activity.data === undefined ? "…" : callCount}
             </span>
-            <span
-              className={
-                successRate !== null
-                  ? "truncate text-xs font-medium text-success-text"
-                  : "truncate text-xs text-muted-foreground"
-              }
-            >
-              {callsLoading
-                ? ""
-                : successRate !== null
-                  ? t.overview_kpi_calls_succeeded({ rate: successRate })
-                  : t.overview_kpi_calls_none()}
-            </span>
+            {successRate !== null && (
+              <span className="truncate text-xs font-medium text-success-text">
+                {t.overview_kpi_calls_succeeded({ rate: successRate })}
+              </span>
+            )}
           </div>
         </Link>
       </Card>
@@ -350,14 +326,22 @@ export function OverviewPage() {
         )
       )}
 
-      {callsLoading ? (
-        <Loading />
-      ) : (
-        stage === "use" &&
-        calls.calls !== undefined && (
-          <RecentCalls teamId={team.id} calls={calls.calls} />
-        )
+      {activity.isError && (
+        <LoadFailure onRetry={() => void activity.refetch()}>
+          {t.calls_load_failed()}
+        </LoadFailure>
       )}
+      {stage === "use" &&
+        (activity.data ? (
+          <ActivitySummary
+            teamId={team.id}
+            activity={activity.data}
+            sources={allSources}
+            capabilities={capabilities.capabilities ?? []}
+          />
+        ) : (
+          activity.isPending && <Loading />
+        ))}
     </Page>
   );
 }

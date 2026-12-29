@@ -2,10 +2,12 @@ import { EntityMark } from "@duang-ai/ui/blocks/entity-mark";
 import { StatusBadge } from "@duang-ai/ui/blocks/status-badge";
 import { Badge } from "@duang-ai/ui/components/badge";
 import { Button } from "@duang-ai/ui/components/button";
+import { Plus } from "lucide-react";
 import { providerCopy } from "../catalog-zh";
 import { useConsoleOptions } from "../console-options";
 import { useLocale, useM } from "../i18n";
 import { CatalogCard } from "./catalog-card";
+import { appLabel } from "./catalog-labels";
 import { searchSources } from "./catalog-search";
 import { Catalog } from "./section-list";
 import type { SourceConnectionAction } from "./source-connection";
@@ -62,36 +64,29 @@ export function SourcePicker({
           locale,
         );
         const price = !app ? (formatSourcePrice?.(source.name) ?? null) : null;
+        const status =
+          accounts > 0 && source.state === "connected" ? (
+            <StatusBadge tone="success">
+              {t.sources_picker_connected_count({
+                count: String(accounts),
+              })}
+            </StatusBadge>
+          ) : source.state !== "not_connected" || !action ? (
+            <SourceState source={source} />
+          ) : null;
         return (
           <CatalogCard
             to={sourcePath(teamId, source.name)}
             title={localized.title}
-            mark={
-              <span
-                aria-hidden
-                className="flex size-10 shrink-0 items-center justify-center rounded-xl border bg-card"
-              >
-                <EntityMark
-                  name={localized.title}
-                  image={source.logo}
-                  size="sm"
-                />
-              </span>
+            mark={<EntityMark name={localized.title} image={source.logo} />}
+            summary={
+              app
+                ? appLabel(source.name, locale, localized.summary)
+                : localized.summary
             }
-            subtitle={
-              accounts > 0 && source.state === "connected" ? (
-                <StatusBadge tone="success">
-                  {t.sources_picker_connected_count({
-                    count: String(accounts),
-                  })}
-                </StatusBadge>
-              ) : source.state !== "not_connected" || !action ? (
-                <SourceState source={source} />
-              ) : null
-            }
-            summary={localized.summary}
             actions={
-              <>
+              <div className="flex flex-wrap items-center gap-1.5">
+                {status}
                 {price !== null && (
                   <Badge
                     variant="secondary"
@@ -102,7 +97,7 @@ export function SourcePicker({
                 )}
                 {action && (
                   <Button
-                    className="relative z-10"
+                    className="relative z-10 h-7 rounded-full text-xs"
                     size="sm"
                     variant="outline"
                     aria-label={t.sources_action_for({
@@ -111,10 +106,10 @@ export function SourcePicker({
                     })}
                     onClick={() => onConnect(action)}
                   >
-                    {action.label}
+                    {app && status ? <Plus aria-hidden="true" /> : action.label}
                   </Button>
                 )}
-              </>
+              </div>
             }
           />
         );

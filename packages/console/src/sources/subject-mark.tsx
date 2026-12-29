@@ -2,9 +2,14 @@ import { useId } from "react";
 import { MARKS, type MarkSpec, SUBJECT_MARKS } from "./subject-marks";
 import type { Subject } from "./subjects";
 
-const BOX = { md: "size-10 rounded-xl", lg: "size-14 rounded-2xl" } as const;
-const BADGE_ICON = { md: "size-6", lg: "size-8" } as const;
+const BOX = {
+  compact: "size-8 rounded-lg border-0",
+  md: "size-10 rounded-xl border",
+  lg: "size-14 rounded-2xl border",
+} as const;
+const BADGE_ICON = { compact: "size-7", md: "size-6", lg: "size-8" } as const;
 const TILE_ICON = {
+  compact: "size-7 rounded-md",
   md: "size-6 rounded-md",
   lg: "size-8 rounded-lg",
 } as const;
@@ -26,7 +31,7 @@ export function SubjectMark({
   return (
     <span
       aria-hidden
-      className={`flex shrink-0 items-center justify-center border bg-card text-foreground ${BOX[size]}`}
+      className={`flex shrink-0 items-center justify-center bg-card text-foreground ${BOX[size]}`}
     >
       {spec.kind === "tile" ? (
         <span className={`flex overflow-hidden ${TILE_ICON[size]}`}>

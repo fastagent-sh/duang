@@ -24,7 +24,7 @@ export function DataPage() {
     <Page>
       <PageHeader
         title={t.shell_nav_data()}
-        description={dataSubtitle ?? t.sources_data_desc()}
+        description={dataSubtitle}
         actions={
           <Tabs
             value={byProviders ? "providers" : "catalog"}

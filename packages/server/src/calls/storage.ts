@@ -1,3 +1,4 @@
+import type { TeamActivity } from "@duang-ai/api/management";
 import { CallIdSchema } from "@duang-ai/engine/ids";
 import { type MicroUsd, MicroUsdSchema } from "@duang-ai/engine/money";
 import {
@@ -5,6 +6,7 @@ import {
   asc,
   desc,
   eq,
+  gt,
   gte,
   inArray,
   isNotNull,
@@ -709,5 +711,65 @@ export function callersOf(db: Database): Callers {
       }
       return found;
     },
+  };
+}
+
+export async function teamActivity(
+  db: Database,
+  teamId: string,
+  at: number,
+  nameOf: (provider: string, operation: string) => string | undefined,
+): Promise<TeamActivity> {
+  // Requests matching the same operation may have different resource IDs in their URLs.
+  const provider = sql<string | null>`${calls.target}->>'provider'`;
+  const capability = sql<string | null>`${calls.target}->>'capability'`;
+  const operation = sql<string>`coalesce(${capability}, ${calls.target}->>'operation', concat_ws(' ', ${calls.target}->>'method', ${calls.target}->>'url'))`;
+  // Mirror Call.charged: sum settled team charges, never holds or supplier costs.
+  // Reduce attempts per call before counting so retries cannot inflate call counts.
+  const charge = sql`(select sum((${callAttempts.settlement}->>'teamCharge')::numeric)
+    from ${callAttempts} where ${callAttempts.callId} = ${calls.id}
+    and ${callAttempts.settlement}->>'kind' = 'settled')`;
+  const last = sql`max(${calls.receivedAt})`;
+  const rows = await db
+    .select({
+      provider,
+      capability,
+      operation,
+      count: sql<number>`count(*)`.mapWith(Number),
+      failed:
+        sql<number>`count(*) filter (where ${calls.statusKind} = 'failed')`.mapWith(
+          Number,
+        ),
+      total: sql<number>`sum(count(*)) over ()`.mapWith(Number),
+      succeeded:
+        sql<number>`sum(count(*) filter (where ${calls.statusKind} = 'succeeded')) over ()`.mapWith(
+          Number,
+        ),
+      charged_usd: sql<string>`trim_scale(coalesce(sum(${charge}), 0) * 0.000001)::text`,
+      last_at: sql<string>`max(${calls.receivedAt})`.mapWith(calls.receivedAt),
+    })
+    .from(calls)
+    .where(
+      and(
+        eq(calls.teamId, teamId),
+        gt(calls.receivedAt, new Date(at - 7 * 86_400_000)),
+        lte(calls.receivedAt, new Date(at)),
+      ),
+    )
+    .groupBy(provider, capability, operation)
+    .orderBy(desc(last), desc(sql`max(${calls.id})`))
+    .limit(6);
+  return {
+    total: rows[0]?.total ?? 0,
+    succeeded: rows[0]?.succeeded ?? 0,
+    operations: rows.map(
+      ({ total: _total, succeeded: _succeeded, last_at, ...item }) => ({
+        ...item,
+        name: item.provider
+          ? (nameOf(item.provider, item.operation) ?? null)
+          : null,
+        last_at: last_at.toISOString(),
+      }),
+    ),
   };
 }
