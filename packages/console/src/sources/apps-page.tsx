@@ -8,7 +8,7 @@ export function AppsPage() {
   const team = useTeam();
   const t = useM();
   return (
-    <Page>
+    <Page width="wide">
       <SourcesPanel
         kind="app"
         header={(actions) => (

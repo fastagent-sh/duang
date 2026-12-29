@@ -1,18 +1,21 @@
 import { cn } from "cn";
 import type { ReactNode } from "react";
 
-/** What every page of the console is held in, so that they start at the same place and width. */
+/** Wide directories reserve extra room for category navigation beside the cards. */
 export function Page({
   children,
   className,
+  width = "default",
 }: {
   children: ReactNode;
   className?: string;
+  width?: "default" | "wide";
 }) {
   return (
     <div
       className={cn(
-        "mx-auto grid w-full max-w-6xl gap-6 motion-safe:animate-in motion-safe:fade-in-0 motion-safe:slide-in-from-bottom-1 motion-safe:duration-300",
+        "mx-auto grid w-full gap-6 motion-safe:animate-in motion-safe:fade-in-0 motion-safe:slide-in-from-bottom-1 motion-safe:duration-300",
+        width === "wide" ? "max-w-[86rem] grid-cols-1" : "max-w-6xl",
         className,
       )}
     >
