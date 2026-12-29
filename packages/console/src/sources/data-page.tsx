@@ -21,7 +21,7 @@ export function DataPage() {
   const byProviders = params.get("view") === "providers";
 
   return (
-    <Page>
+    <Page width="wide">
       <PageHeader
         title={t.shell_nav_data()}
         description={dataSubtitle}

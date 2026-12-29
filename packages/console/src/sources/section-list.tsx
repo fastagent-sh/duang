@@ -8,7 +8,33 @@ import {
   EmptyTitle,
 } from "@duang-ai/ui/components/empty";
 import { ItemGroup } from "@duang-ai/ui/components/item";
-import { Search } from "lucide-react";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@duang-ai/ui/components/select";
+import {
+  Banknote,
+  BriefcaseBusiness,
+  ChartNoAxesCombined,
+  CodeXml,
+  CreditCard,
+  FolderKanban,
+  Globe,
+  LayoutGrid,
+  Library,
+  type LucideIcon,
+  Megaphone,
+  MessagesSquare,
+  Scale,
+  Search,
+  ShoppingBag,
+  Star,
+  TrendingUp,
+  Users,
+} from "lucide-react";
 import { type ReactNode, useState } from "react";
 import { useLocale, useM } from "../i18n";
 import { useSearchParams } from "../shell/routing";
@@ -16,7 +42,28 @@ import { SearchField } from "../shell/search-field";
 import { categoryLabel } from "./catalog-labels";
 import type { AppSectionId, DataSectionId } from "./sections";
 
-export function Catalog<Id extends AppSectionId | DataSectionId, Item>({
+type Category = AppSectionId | DataSectionId;
+const icons: Record<Category, LucideIcon> = {
+  "web-search": Globe,
+  "seo-ads": TrendingUp,
+  "people-companies-jobs": Users,
+  social: MessagesSquare,
+  ecommerce: ShoppingBag,
+  "apps-reviews": Star,
+  "public-records": Scale,
+  "finance-crypto": Banknote,
+  "research-media": Library,
+  workspace: BriefcaseBusiness,
+  projects: FolderKanban,
+  engineering: CodeXml,
+  "crm-support": Users,
+  "analytics-seo": ChartNoAxesCombined,
+  "marketing-cms": Megaphone,
+  "commerce-billing": CreditCard,
+  "social-ads": MessagesSquare,
+};
+
+export function Catalog<Item>({
   label,
   search,
   keyOf,
@@ -27,7 +74,7 @@ export function Catalog<Id extends AppSectionId | DataSectionId, Item>({
 }: {
   label: string;
   search(query: string): readonly {
-    id: Id;
+    id: Category;
     title: string;
     titleZh: string;
     items: readonly Item[];
@@ -47,11 +94,30 @@ export function Catalog<Id extends AppSectionId | DataSectionId, Item>({
   const query = typed.trim();
   const sections = search(query);
   const selected = sections.find(({ id }) => id === params.get("category"));
-  function selectCategory(category: Id | null) {
+  const all = sections.flatMap((section) => section.items);
+  const items = selected?.items ?? all;
+  const categories = [
+    {
+      value: "all" as const,
+      label: t.sources_filter_all(),
+      title: t.sources_filter_all(),
+      count: all.length,
+      Icon: LayoutGrid,
+    },
+    ...sections.map((section) => ({
+      value: section.id,
+      label: categoryLabel(section.id, locale),
+      title: titleOf(section),
+      count: section.items.length,
+      Icon: icons[section.id],
+    })),
+  ];
+  const active = selected?.id ?? "all";
+  function selectCategory(category: Category | "all") {
     setParams((previous) => {
       previous.delete("role");
       previous.delete("region");
-      if (category === null) previous.delete("category");
+      if (category === "all") previous.delete("category");
       else previous.set("category", category);
       return previous;
     });
@@ -59,44 +125,15 @@ export function Catalog<Id extends AppSectionId | DataSectionId, Item>({
 
   return (
     <>
-      <div className="grid gap-3">
-        <SearchField
-          label={label}
-          value={typed}
-          onChange={(value) => {
-            setTyped(value);
-            if (params.has("category")) selectCategory(null);
-          }}
-          className="h-12 w-full rounded-xl bg-card px-1"
-        />
-        {sections.length > 1 && (
-          <fieldset
-            aria-label={t.sources_filter_category_label()}
-            className="flex min-w-0 flex-wrap gap-1.5"
-          >
-            {[
-              { id: null, title: t.sources_filter_all() },
-              ...sections.map((section) => ({
-                id: section.id,
-                title: titleOf(section),
-              })),
-            ].map(({ id, title }) => (
-              <Button
-                title={title}
-                key={id ?? "all"}
-                type="button"
-                size="sm"
-                variant="ghost"
-                aria-pressed={(selected?.id ?? null) === id}
-                className="h-auto min-h-8 rounded-full px-3 text-[13px] text-muted-foreground aria-pressed:bg-foreground aria-pressed:text-background aria-pressed:hover:bg-foreground aria-pressed:hover:text-background"
-                onClick={() => selectCategory(id)}
-              >
-                {id === null ? title : categoryLabel(id, locale)}
-              </Button>
-            ))}
-          </fieldset>
-        )}
-      </div>
+      <SearchField
+        label={label}
+        value={typed}
+        onChange={(value) => {
+          setTyped(value);
+          if (params.has("category")) selectCategory("all");
+        }}
+        className="h-12 w-full rounded-xl bg-card px-1"
+      />
       {sections.length === 0 ? (
         <Empty className="border bg-card">
           <EmptyHeader>
@@ -119,22 +156,66 @@ export function Catalog<Id extends AppSectionId | DataSectionId, Item>({
           )}
         </Empty>
       ) : (
-        <div className="grid gap-8">
-          {(selected ? [selected] : sections).map((section) => (
-            <section key={section.id} className="grid gap-4">
-              <h2 className="flex items-baseline gap-2 text-base font-semibold">
-                {titleOf(section)}
-              </h2>
-              <ItemGroup className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,280px),1fr))] gap-3.5">
-                {section.items.map((item) => (
-                  // biome-ignore lint/a11y/useSemanticElements: the list is an ItemGroup
-                  <div key={keyOf(item)} role="listitem" className="min-w-0">
-                    {children(item)}
-                  </div>
-                ))}
-              </ItemGroup>
-            </section>
-          ))}
+        <div className="@container">
+          <div className="grid grid-cols-1 items-start gap-4 @min-[52rem]:grid-cols-[12.5rem_minmax(0,1fr)] @min-[52rem]:gap-8">
+            <fieldset
+              aria-label={t.sources_filter_category_label()}
+              className="sticky top-5 hidden max-h-[calc(100dvh-2.5rem)] min-w-0 gap-1 overflow-y-auto @min-[52rem]:grid"
+            >
+              {categories.map(({ value, label, title, count, Icon }) => (
+                <Button
+                  key={value}
+                  type="button"
+                  variant="ghost"
+                  title={title}
+                  aria-pressed={active === value}
+                  onClick={() => selectCategory(value)}
+                  className="w-full justify-start gap-2.5 rounded-lg px-3 font-normal text-muted-foreground aria-pressed:bg-muted aria-pressed:font-semibold aria-pressed:text-foreground"
+                >
+                  <Icon aria-hidden="true" className="size-4" />
+                  {label}
+                  <span className="ml-auto text-xs font-normal text-muted-foreground tabular-nums">
+                    {count}
+                  </span>
+                </Button>
+              ))}
+            </fieldset>
+            <div className="@min-[52rem]:hidden">
+              <Select<Category | "all">
+                items={categories}
+                value={active}
+                onValueChange={(value) => {
+                  if (value !== null) selectCategory(value);
+                }}
+              >
+                <SelectTrigger
+                  aria-label={t.sources_filter_category_label()}
+                  className="w-full bg-card"
+                >
+                  <SelectValue />
+                </SelectTrigger>
+                <SelectContent>
+                  {categories.map(({ value, label, count, Icon }) => (
+                    <SelectItem key={value} value={value}>
+                      <Icon aria-hidden="true" />
+                      {label}
+                      <span className="ml-auto text-xs text-muted-foreground tabular-nums">
+                        {count}
+                      </span>
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
+            </div>
+            <ItemGroup className="grid min-w-0 grid-cols-[repeat(auto-fill,minmax(min(100%,280px),1fr))] gap-3.5">
+              {items.map((item) => (
+                // biome-ignore lint/a11y/useSemanticElements: the list is an ItemGroup
+                <div key={keyOf(item)} role="listitem" className="min-w-0">
+                  {children(item)}
+                </div>
+              ))}
+            </ItemGroup>
+          </div>
         </div>
       )}
     </>
