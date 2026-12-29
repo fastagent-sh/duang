@@ -33,7 +33,7 @@ export function CopyLinkButton({
 
   return (
     <Button
-      variant="ghost"
+      variant="outline"
       size="sm"
       className={className ? `justify-start ${className}` : "justify-start"}
       aria-label={label}

@@ -221,7 +221,7 @@ export function ProvidersPage() {
                           <DropdownMenuTrigger
                             render={
                               <Button
-                                variant="ghost"
+                                variant="outline"
                                 size="icon-sm"
                                 aria-label={t.common_actions_for({
                                   name: provider.name,

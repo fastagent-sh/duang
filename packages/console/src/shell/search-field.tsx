@@ -19,7 +19,7 @@ export function SearchField({
   className?: string;
 }) {
   return (
-    <InputGroup className={className ?? "max-w-md bg-card"}>
+    <InputGroup className={className ?? "max-w-md"}>
       <InputGroupAddon>
         <Search />
       </InputGroupAddon>
