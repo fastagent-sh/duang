@@ -4,10 +4,11 @@ import { capabilityCopy } from "../catalog-zh";
 import { useConsoleOptions } from "../console-options";
 import { useLocale, useM } from "../i18n";
 import { CatalogCard } from "./catalog-card";
+import { subjectLabel } from "./catalog-labels";
 import { SubjectMark } from "./subject-mark";
 import { type SubjectGroup, subjectPath, subjectTitle } from "./subjects";
 
-/** A subject card: icon, title, capability count, price/status badge, and 2-line capability preview. */
+/** A subject card: icon, title, price/status badge and a one-line preview. */
 export function SubjectCard({
   teamId,
   group,
@@ -18,7 +19,6 @@ export function SubjectCard({
   const t = useM();
   const locale = useLocale((state) => state.locale);
   const { formatSubjectPrice } = useConsoleOptions();
-  const count = group.capabilities.length;
   const rawPrice = formatSubjectPrice?.(group.subject) ?? null;
   const price =
     rawPrice === null
@@ -26,28 +26,15 @@ export function SubjectCard({
       : typeof rawPrice === "string"
         ? { label: rawPrice, tone: "paid" as const }
         : rawPrice;
-  const preview = group.capabilities
-    .slice(0, 3)
-    .map(
-      (one) =>
-        capabilityCopy(
-          one.name,
-          { title: one.title, summary: one.summary },
-          locale,
-        ).title,
-    )
-    .join(" · ");
-
+  const first = group.capabilities[0];
+  const preview =
+    subjectLabel(group.subject, locale) ??
+    (first ? capabilityCopy(first.name, first, locale).title : "");
   return (
     <CatalogCard
       to={subjectPath(teamId, group.subject)}
-      mark={<SubjectMark subject={group.subject} />}
+      mark={<SubjectMark subject={group.subject} size="compact" />}
       title={subjectTitle(group.subject, locale)}
-      subtitle={
-        count === 1
-          ? t.sources_subject_cap_one()
-          : t.sources_subject_cap_many({ count: String(count) })
-      }
       summary={preview}
       actions={
         (group.paused || price !== null) && (

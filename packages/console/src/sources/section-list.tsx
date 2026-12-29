@@ -13,8 +13,10 @@ import { type ReactNode, useState } from "react";
 import { useLocale, useM } from "../i18n";
 import { useSearchParams } from "../shell/routing";
 import { SearchField } from "../shell/search-field";
+import { categoryLabel } from "./catalog-labels";
+import type { AppSectionId, DataSectionId } from "./sections";
 
-export function Catalog<Id extends string, Item>({
+export function Catalog<Id extends AppSectionId | DataSectionId, Item>({
   label,
   search,
   keyOf,
@@ -65,7 +67,7 @@ export function Catalog<Id extends string, Item>({
             setTyped(value);
             if (params.has("category")) selectCategory(null);
           }}
-          className="w-full bg-card"
+          className="h-12 w-full rounded-xl bg-card px-1"
         />
         {sections.length > 1 && (
           <fieldset
@@ -80,15 +82,16 @@ export function Catalog<Id extends string, Item>({
               })),
             ].map(({ id, title }) => (
               <Button
+                title={title}
                 key={id ?? "all"}
                 type="button"
                 size="sm"
                 variant="ghost"
                 aria-pressed={(selected?.id ?? null) === id}
-                className="h-auto min-h-8 max-w-full rounded-full border-border/60 bg-card whitespace-normal aria-pressed:border-transparent aria-pressed:bg-brand-subtle aria-pressed:text-brand-text aria-pressed:hover:bg-brand-subtle aria-pressed:hover:text-brand-text"
+                className="h-auto min-h-8 rounded-full px-3 text-[13px] text-muted-foreground aria-pressed:bg-foreground aria-pressed:text-background aria-pressed:hover:bg-foreground aria-pressed:hover:text-background"
                 onClick={() => selectCategory(id)}
               >
-                {title}
+                {id === null ? title : categoryLabel(id, locale)}
               </Button>
             ))}
           </fieldset>
@@ -119,16 +122,13 @@ export function Catalog<Id extends string, Item>({
         <div className="grid gap-8">
           {(selected ? [selected] : sections).map((section) => (
             <section key={section.id} className="grid gap-4">
-              <h2 className="flex items-baseline gap-2 text-base font-medium">
+              <h2 className="flex items-baseline gap-2 text-base font-semibold">
                 {titleOf(section)}
-                <span className="text-sm font-normal text-muted-foreground">
-                  {section.items.length}
-                </span>
               </h2>
-              <ItemGroup className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+              <ItemGroup className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,280px),1fr))] gap-3.5">
                 {section.items.map((item) => (
                   // biome-ignore lint/a11y/useSemanticElements: the list is an ItemGroup
-                  <div key={keyOf(item)} role="listitem">
+                  <div key={keyOf(item)} role="listitem" className="min-w-0">
                     {children(item)}
                   </div>
                 ))}

@@ -512,6 +512,56 @@
         }
       }
     },
+    "/v1/teams/{team_id}/activity": {
+      "get": {
+        "tags": ["calls"],
+        "operationId": "calls.activity",
+        "parameters": [
+          {
+            "name": "team_id",
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            },
+            "required": true
+          }
+        ],
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "TeamActivity",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TeamActivity"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Refusal",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Refusal"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/v1/teams/{team_id}/calls": {
       "get": {
         "tags": ["calls"],
@@ -6880,6 +6930,91 @@
             "additionalProperties": false
           }
         ]
+      },
+      "TeamActivity": {
+        "type": "object",
+        "properties": {
+          "total": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "succeeded": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "operations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "provider": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "capability": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "operation": {
+                  "type": "string"
+                },
+                "name": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "count": {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                "failed": {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                "charged_usd": {
+                  "type": "string"
+                },
+                "last_at": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "provider",
+                "capability",
+                "operation",
+                "name",
+                "count",
+                "failed",
+                "charged_usd",
+                "last_at"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["total", "succeeded", "operations"],
+        "additionalProperties": false
       },
       "GrantList": {
         "type": "object",

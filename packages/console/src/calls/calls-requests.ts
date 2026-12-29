@@ -3,6 +3,7 @@ import type {
   CallList,
   CallResult as CallResultAnswer,
   CallSummary as CallSummaryAnswer,
+  TeamActivity,
 } from "@duang-ai/api/management";
 import {
   assertLength,
@@ -54,4 +55,11 @@ export async function getCall(
     assertSafeActionUrl(detail.result.user_action.url, 200);
   }
   return detail;
+}
+
+export function getTeamActivity(teamId: string) {
+  return request<TeamActivity>({
+    method: "GET",
+    path: `/v1/teams/${encodeSegment(teamId, "team_id")}/activity`,
+  });
 }

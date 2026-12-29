@@ -43,6 +43,7 @@ import {
   OpenedLinkSchema,
   ProviderListSchema,
   RoleBodySchema,
+  TeamActivitySchema,
   TeamListSchema,
   TeamOAuthAppBodySchema,
   TeamOAuthAppSchema,
@@ -114,6 +115,11 @@ const teamsGroup = HttpApiGroup.make("teams").add(
 );
 
 const teamCallsGroup = HttpApiGroup.make("calls").add(
+  HttpApiEndpoint.get("activity", "/v1/teams/:team_id/activity", {
+    params: { team_id: Schema.NonEmptyString },
+    success: TeamActivitySchema,
+    error: [refusal(401), refusal(404)],
+  }),
   HttpApiEndpoint.get("list", "/v1/teams/:team_id/calls", {
     params: { team_id: Schema.NonEmptyString },
     query: {

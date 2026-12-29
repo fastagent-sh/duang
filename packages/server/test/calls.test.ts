@@ -761,7 +761,7 @@ test("procurement settlement shares the call-persistence Postgres transaction an
     balance: async () => 10_000 as MicroUsd,
   } as unknown as NonNullable<HarnessOptions["procurement"]>;
 
-  const { h, key, call } = await setup({
+  const { h, key, call, teamId, owner } = await setup({
     shipped: true,
     connect: false,
     server: { procurement },
@@ -789,6 +789,13 @@ test("procurement settlement shares the call-persistence Postgres transaction an
   expect(failedRes.status).toBe(500);
   expect(seenTx).toEqual([true, true]);
   expect(committedCalls).toHaveLength(1);
+  expect(
+    await json(
+      await h.get(`/v1/teams/${teamId}/activity`, { cookie: owner.cookie }),
+    ),
+  ).toMatchObject({
+    operations: [{ count: 2, failed: 1, charged_usd: "0.0015" }],
+  });
 
   const listed = await json<{ calls: { state: string }[] }>(
     await h.get("/v1/calls", { authorization: `Bearer ${key}` }),
@@ -1305,4 +1312,54 @@ test("GET /v1/calls filters by state, capability, and provider and binds cursors
     calls: readonly unknown[];
   };
   expect(byProvider.calls).toHaveLength(3);
+});
+
+test("team activity groups successes and failures in the last day without another team's calls", async () => {
+  let now = Date.now();
+  const { h, owner, teamId, call, given } = await setup({
+    server: { now: () => now },
+  });
+  await call(search());
+  now += 86_400_000;
+  await call(search());
+  given.answer = () => new Response(null, { status: 500 });
+  await call(search());
+  const other = await setup({ server: { now: () => now } });
+  await other.call(search());
+  const path = `/v1/teams/${teamId}/activity`;
+  expect((await h.get(path, { cookie: other.owner.cookie })).status).toBe(404);
+  expect(await json(await h.get(path, { cookie: owner.cookie }))).toMatchObject(
+    {
+      total: 2,
+      succeeded: 1,
+      operations: [
+        { provider: "serper", count: 2, failed: 1, charged_usd: "0" },
+      ],
+    },
+  );
+});
+
+test("Postgres limits activity after grouping and counts even the operations outside the six most recent", async () => {
+  let now = Date.now();
+  const { h, owner, teamId, call } = await setup({
+    server: { now: () => now },
+  });
+  await call(search());
+  const names = Array.from({ length: 6 }, (_, i) => `unknown.item${i}`);
+  for (const capability of names) {
+    now += 1000;
+    await call({ capability, input: {} });
+  }
+  now += 1000;
+  await call(search());
+  const result = await json<{
+    total: number;
+    succeeded: number;
+    operations: { operation: string; count: number }[];
+  }>(await h.get(`/v1/teams/${teamId}/activity`, { cookie: owner.cookie }));
+  expect(result).toMatchObject({ total: 8, succeeded: 2 });
+  expect(result.operations[0]).toMatchObject({ name: "search", count: 2 });
+  expect(result.operations.slice(1).map((one) => one.operation)).toEqual(
+    names.slice(1).reverse(),
+  );
 });

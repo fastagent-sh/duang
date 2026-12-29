@@ -28,6 +28,21 @@ export function teamCallRoutes(
   app.onError(answerErrors(teamErrors));
 
   app.get(
+    "/v1/teams/:teamId{[A-Za-z0-9_-]{1,64}}/activity",
+    requireUser,
+    requireMember,
+    async (context) => {
+      const { activity, execution } = await services(context);
+      return context.json(
+        await activity(
+          context.req.param("teamId"),
+          (execution.now ?? Date.now)(),
+        ),
+      );
+    },
+  );
+
+  app.get(
     "/v1/teams/:teamId{[A-Za-z0-9_-]{1,64}}/calls",
     requireUser,
     requireMember,

@@ -111,7 +111,7 @@ export function AgentRows({
   );
 }
 
-/** Featured data subjects, one to a line, with capability count and optional starting price. */
+/** Featured data subjects, one to a line, with optional starting price. */
 export function SubjectRows({
   subjects,
   teamId,
@@ -119,14 +119,12 @@ export function SubjectRows({
   subjects: readonly SubjectGroup[];
   teamId: string;
 }) {
-  const t = useM();
   const locale = useLocale((state) => state.locale);
   const { formatSubjectPrice } = useConsoleOptions();
 
   return (
     <ul className="divide-y text-sm">
       {subjects.map((group) => {
-        const count = group.capabilities.length;
         const rawPrice = formatSubjectPrice?.(group.subject) ?? null;
         const price =
           rawPrice === null
@@ -145,11 +143,6 @@ export function SubjectRows({
                 <div className="min-w-0">
                   <div className="truncate font-medium text-foreground group-hover:text-brand-text">
                     {subjectTitle(group.subject, locale)}
-                  </div>
-                  <div className="text-xs text-muted-foreground">
-                    {count === 1
-                      ? t.sources_subject_cap_one()
-                      : t.sources_subject_cap_many({ count: String(count) })}
                   </div>
                 </div>
               </div>
@@ -173,7 +166,7 @@ export function SubjectRows({
   );
 }
 
-/** Sources, one to a line: matched icon frame, title, localized summary, and status badge. */
+/** Sources, one to a line: matched icon frame, title and status badge. */
 export function SourceRows({
   sources,
   teamId,
@@ -210,9 +203,6 @@ export function SourceRows({
                 <div className="min-w-0">
                   <div className="truncate font-medium text-foreground group-hover:text-brand-text">
                     {localized.title}
-                  </div>
-                  <div className="truncate text-xs text-muted-foreground">
-                    {localized.summary !== "" ? localized.summary : source.name}
                   </div>
                 </div>
               </div>

@@ -8,7 +8,12 @@ import { type CallRouteServices, callRoutes } from "./calls/api";
 import type { Procurement } from "./calls/procurement";
 import { reportedKeeping } from "./calls/reported-results";
 import type { ResultStore } from "./calls/result-store";
-import { callersOf, callStorage, providerObservations } from "./calls/storage";
+import {
+  callersOf,
+  callStorage,
+  providerObservations,
+  teamActivity,
+} from "./calls/storage";
 import { teamCallRoutes } from "./calls/team-api";
 import {
   type ConnectionRouteServices,
@@ -372,6 +377,16 @@ export function createServer(options: ServerOptions): Server {
         },
         links,
         callers: callersOf(db),
+        activity: (teamId, at) =>
+          teamActivity(
+            db,
+            teamId,
+            at,
+            (provider, key) =>
+              catalog
+                .provider(provider)
+                ?.operations.find((op) => op.key === key)?.name,
+          ),
       },
       discovery: {
         providers: directory,
