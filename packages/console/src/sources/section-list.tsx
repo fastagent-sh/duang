@@ -132,7 +132,7 @@ export function Catalog<Item>({
           setTyped(value);
           if (params.has("category")) selectCategory("all");
         }}
-        className="h-12 w-full rounded-xl bg-card px-1"
+        className="h-12 w-full rounded-xl px-1"
       />
       {sections.length === 0 ? (
         <Empty className="border bg-card">
@@ -190,7 +190,7 @@ export function Catalog<Item>({
               >
                 <SelectTrigger
                   aria-label={t.sources_filter_category_label()}
-                  className="w-full bg-card"
+                  className="w-full"
                 >
                   <SelectValue />
                 </SelectTrigger>

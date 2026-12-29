@@ -19,6 +19,10 @@
   --color-chart-2: var(--chart-2);
   --color-chart-1: var(--chart-1);
   --color-ring: var(--ring);
+  --color-control-border: var(--control-border);
+  --color-control-border-active: var(--control-border-active);
+  --color-action: var(--action);
+  --color-action-hover: var(--action-hover);
   --color-input: var(--input);
   --color-border: var(--border);
   --color-destructive: var(--destructive);
@@ -88,4 +92,61 @@
     outline: 1px solid var(--ring);
     outline-offset: 2px;
   }
+}
+
+/* A group owns the surface and focus outline, never the input inside it. */
+@utility field-control {
+  &:where(:not([data-slot="input-group-control"])) {
+    background-color: var(--field);
+    border-color: var(--control-border);
+
+    &:where([readonly], :has(> [readonly])) {
+      background-color: var(--field-readonly);
+    }
+    &:where(:hover, [aria-expanded="true"]) {
+      border-color: var(--control-border-active);
+    }
+    &:focus-visible,
+    &:has(> [data-slot="input-group-control"]:focus-visible) {
+      @apply control-focus;
+      outline-offset: -1px;
+    }
+    &:disabled,
+    &:has(> :disabled) {
+      @apply control-disabled;
+    }
+  }
+}
+
+@utility control-disabled {
+  background-color: var(--control-disabled);
+  border-color: var(--control-disabled-border);
+  color: var(--muted-foreground);
+  box-shadow: none;
+}
+
+@utility controls-light {
+  --field: var(--neutral-0);
+  --field-readonly: #f3ede3;
+  --control-border: #8d877e;
+  --control-border-active: #80796f;
+  --action: #fcfbf8;
+  --action-hover: #e9e5de;
+  --control-disabled: #eae7e0;
+  --control-disabled-border: #c4bfb6;
+}
+
+@utility controls-dark {
+  --field: #332e29;
+  --field-readonly: #292521;
+  --control-border: #847e76;
+  --control-border-active: #a19a90;
+  --action: #38312c;
+  --action-hover: #47413a;
+  --control-disabled: #302c29;
+  --control-disabled-border: #514c46;
+}
+
+@utility control-focus {
+  outline: 2px solid var(--ring);
 }

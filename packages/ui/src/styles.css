@@ -99,6 +99,7 @@
   --destructive: var(--red-600);
   --border: color-mix(in srgb, var(--neutral-800) 9%, transparent);
   --input: color-mix(in srgb, var(--neutral-800) 14%, transparent);
+  @apply controls-light;
   --ring: var(--brand-600);
   --chart-1: var(--brand-300);
   --chart-2: var(--brand-400);
@@ -156,6 +157,7 @@
   --destructive: var(--red-400);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
+  @apply controls-dark;
   --ring: var(--brand-400);
   --sidebar: var(--warm-950);
   --sidebar-foreground: var(--warm-50);
