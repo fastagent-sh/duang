@@ -60,7 +60,21 @@ const dataSlice: JsonSchema = {
 const filters: JsonSchema = {
   type: "array",
   maxItems: 4,
-  items: { type: "object", additionalProperties: true },
+  items: {
+    type: "object",
+    properties: {
+      dataSize: { type: "integer", minimum: 0 },
+      memcmp: {
+        type: "object",
+        properties: {
+          offset: { type: "integer", minimum: 0 },
+          bytes: { type: "string" },
+          encoding: { type: "string" },
+        },
+      },
+    },
+    additionalProperties: true,
+  },
   description:
     "Solana filters: `{ dataSize: n }` or `{ memcmp: { offset, bytes } }`; an account must meet all.",
 };

@@ -70,7 +70,13 @@ const SCRAPER_INPUT = {
   input: {
     type: "array",
     minItems: 1,
-    items: { type: "object", additionalProperties: true },
+    items: {
+      type: "object",
+      // Name the documented selectors for paid runs; arbitrary scraper-specific
+      // settings are only safe to forward on the caller's own account.
+      properties: { url: { type: "string" }, keyword: { type: "string" } },
+      additionalProperties: true,
+    },
     description:
       'What the scraper takes, one object for each thing to collect: `{ "url": "..." }` for a scraper that collects by URL, or the fields that discovery needs (such as `{ "keyword": "..." }`). Its input schema is in `list-scrapers`.',
   },

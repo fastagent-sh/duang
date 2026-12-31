@@ -2146,7 +2146,7 @@ test("call accepts operation ids with -f/-F fields, resolves path/query/body/con
               type: "object",
               properties: {
                 state: { type: "string" },
-                per_page: { type: "integer" },
+                per_page: { type: "integer", maximum: 9 },
               },
             },
           },
@@ -2337,6 +2337,55 @@ test("call prints inspect guidance for unknown_operation did_you_mean suggestion
   expect(ran.stderr).toContain(
     "Run `duang inspect data-api.binance.vision/api/v3/klines` to see its path and method.",
   );
+});
+
+test("native warnings survive dry-run and live calls without changing raw payloads", async () => {
+  const machine = signedIn();
+  machine.asJson = false;
+  const url = "https://api.example.com/items";
+  const warnings = [
+    {
+      code: "out_of_range",
+      at: "/request/query/limit",
+      message: "Outside the declared range.",
+    },
+  ];
+  const dry = {
+    ok: true,
+    kind: "request",
+    provider: "example",
+    effect: "read",
+    access: "team_account",
+    estimated_max_cost_usd: "0",
+    warnings,
+  };
+  const envelope = {
+    state: "succeeded",
+    call_id: "call_1",
+    request: { method: "GET", url },
+    served_by: { provider: "example", credential: "team" },
+    cost: { charged_usd: "0" },
+    http: { status: 200 },
+  };
+  const live = { ...envelope, data: { items: [] }, warnings };
+  for (const body of [dry, live, dry, live, live, { ...envelope, warnings }])
+    machine.answers.push({ status: 200, body });
+  const args = ["call", `${url}?limit=999`];
+  for (const flags of [["--dry-run"], []]) {
+    const result = await machine.command(...args, ...flags);
+    expect(result.exit).toBe(0);
+    expect(result.stdout).toContain("out_of_range");
+    expect(result.stdout).toContain("/request/query/limit");
+    expect(result.stdout).toContain("Outside the declared range.");
+  }
+  for (const flags of [["--dry-run"], []]) {
+    const result = await machine.command(...args, ...flags, "--json");
+    expect(JSON.parse(result.stdout).warnings).toEqual(warnings);
+  }
+  const raw = await machine.command(...args, "--raw");
+  expect(JSON.parse(raw.stdout)).toEqual(live.data);
+  const empty = await machine.command(...args, "--raw");
+  expect(JSON.parse(empty.stdout)).toEqual(envelope);
 });
 
 test("call --dry-run sends to /v1/calls/dry-run and formats cost, fallbacks, missing accounts, and 422 errors", async () => {

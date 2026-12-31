@@ -141,6 +141,8 @@ test("a request given whole, such as a next page from standard input, is sent as
   });
   const conflict = await machine.command("call", "--request", "-");
   expect(conflict.exit).toBe(2);
+  machine.stdin = JSON.stringify({ url: page.url, typo: true });
+  expect((await machine.command("call", "--request", "-")).exit).toBe(2);
   expect(conflict.stderr).toContain("both `body` and `body_base64`");
   expect(machine.seen).toHaveLength(2);
 });

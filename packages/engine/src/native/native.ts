@@ -39,6 +39,10 @@ export type NativeAssembly =
  * goes, who it claims to come from, or how it is framed, which only the HTTP client may say.
  */
 const FORBIDDEN_HEADERS = new Set([
+  // The matched method determines read/write access and idempotency.
+  "x-http-method-override",
+  "x-http-method",
+  "x-method-override",
   "authorization",
   "cookie",
   "host",

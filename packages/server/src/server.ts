@@ -166,6 +166,10 @@ export interface ServerOptions {
   /** The clock calls are timed by, in milliseconds; the system clock by default. */
   readonly now?: () => number;
   readonly report: ReportFailure;
+  /** Low-cardinality transport and schema classifications for native team-paid calls. */
+  readonly observeNativeSchema?: NonNullable<
+    CallRouteServices<Database>["execution"]["observeNativeSchema"]
+  >;
 }
 
 /**
@@ -324,6 +328,9 @@ export function createServer(options: ServerOptions): Server {
       calls: {
         execution: {
           calls: callStorage(db),
+          ...(options.observeNativeSchema === undefined
+            ? {}
+            : { observeNativeSchema: options.observeNativeSchema }),
           results: reportedKeeping(results, report),
           connections,
           catalog,

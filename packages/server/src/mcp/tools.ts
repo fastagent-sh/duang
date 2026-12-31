@@ -114,6 +114,7 @@ const CALL_RESULT_OUTPUT_SCHEMA: JsonSchemaType = {
     output: {},
     data: {},
     http: { type: "object" },
+    warnings: { type: "array", items: { type: "object" } },
     next_page: { type: ["object", "null"] },
     next_cursor: { type: ["string", "null"] },
     cost: {

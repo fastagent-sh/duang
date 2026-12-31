@@ -5,6 +5,7 @@ import type { ConnectionStore } from "../../connections/store";
 import type { CredentialService } from "../../credentials/service";
 import type { CapabilityOrder } from "../../lib/capability-order";
 import type { CallStore } from "../call-store";
+import type { nativeObservation } from "../native-warnings";
 import type { Procurement } from "../procurement";
 import type { ResultStore } from "../result-store";
 
@@ -41,6 +42,9 @@ export interface NativeCallRequest extends CallRequest {
 
 export interface ExecutionServices<Tx = unknown> {
   readonly calls: CallStore<Tx>;
+  readonly observeNativeSchema?: (
+    event: ReturnType<typeof nativeObservation>,
+  ) => void;
   /** Where what the provider returned is kept for the caller to read again. */
   readonly results: ResultStore;
   readonly connections: ConnectionStore;

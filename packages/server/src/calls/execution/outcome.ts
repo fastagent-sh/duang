@@ -270,7 +270,7 @@ async function judgeResponse<Tx>(
       let nextPage: ReturnType<typeof nextRequest> | undefined;
       try {
         nextPage =
-          operation.pagination === undefined
+          operation.pagination === undefined || attempt.paginationUnavailable
             ? undefined
             : nextRequest(asked.providers, operation, asked.input, response);
       } catch (error) {

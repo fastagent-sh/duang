@@ -312,6 +312,10 @@ export const peopleDataLabs: ProviderDefinition = {
   operations: serving(operationsOf(generated), SERVES).map((operation) =>
     paged(PAGING)({
       ...operation,
+      // Search is bounded by size, not by the names in its query DSL.
+      ...(["person-search-post", "company-search-post"].includes(operation.name)
+        ? { costIndependentBodyFields: ["query"] }
+        : {}),
       // No record is a 404 with an explanation; it is an answer.
       noResult: { when: ({ response }) => response.status === 404 },
       usage: FREE_OPERATIONS.test(operation.name) ? FREE : metered,

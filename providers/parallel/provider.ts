@@ -199,7 +199,11 @@ const USAGE: Readonly<Record<string, UsageDefinition>> = {
 
 function metered(operation: OperationDefinition): OperationDefinition {
   const usage = USAGE[operation.name];
-  return usage === undefined ? operation : { ...operation, usage };
+  if (usage === undefined) return operation;
+  // A decision is billed once per request, regardless of the context or question keys.
+  return operation.name === "make-grounded-decision"
+    ? { ...operation, usage, costIndependentBodyFields: ["state", "questions"] }
+    : { ...operation, usage };
 }
 
 // What a search and a page read are to a capability. Parallel puts the question in `objective` and

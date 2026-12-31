@@ -61,6 +61,9 @@ export function scraperOperation(scraper: Scraper): OperationDefinition {
       ...(one.type === undefined ? {} : (TYPES[one.type] ?? {})),
       description: one.description,
     };
+  // The documented example includes this switch; the run is priced by records.
+  if (scraper.name === "chatgpt-search-by-prompt")
+    properties.web_search = { type: "boolean" };
   const discover = scraper.type === "discover_new";
   return {
     name: scraper.name,

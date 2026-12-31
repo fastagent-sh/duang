@@ -2,7 +2,10 @@ import { isAnonymous } from "@duang-ai/engine/credential-need";
 import type { Input, Operation } from "@duang-ai/engine/definition";
 import { boundsOf } from "@duang-ai/engine/metering";
 import { formatUsd, isMicroUsd, type MicroUsd } from "@duang-ai/engine/money";
-import { chooseCredential } from "../../connections/credential-choice";
+import {
+  type CredentialChoice,
+  chooseCredential,
+} from "../../connections/credential-choice";
 import { selectConnection } from "../../connections/selection";
 import type { Final } from "../call-snapshot";
 import { callError } from "../error";
@@ -95,28 +98,16 @@ export function isAnonymousOperation(
  * credential goes without only when the team has none, and never in place of a connection that
  * cannot be used.
  */
-export async function credentialFor<Tx>(
-  services: ExecutionServices<Tx>,
+export async function nativeAccess<Tx>(
+  services: Pick<ExecutionServices<Tx>, "connections" | "now" | "procurement">,
   given: {
     readonly teamId: string;
     readonly provider: string;
-    /** The operation, or the provider's own address, needs no credential. */
     readonly anonymous: boolean;
-    /** The account the caller named. */
     readonly account?: string;
-    /**
-     * The operation, when the deployment could serve it with its own account: a request that
-     * matches none acts in an account the deployment owns as the caller wrote it, which the
-     * deployment's account does not serve.
-     */
     readonly sold?: Operation;
   },
-): Promise<
-  | { readonly kind: "sending"; readonly sending: Sending }
-  /** The deployment serves it with its own account, once the team's funds are held for it. */
-  | { readonly kind: "procured" }
-  | { readonly kind: "concluded"; readonly final: Final }
-> {
+) {
   const now = services.now ?? Date.now;
   const { teamId, provider } = given;
   const connections = await services.connections.load(teamId, provider);
@@ -150,6 +141,25 @@ export async function credentialFor<Tx>(
     priced: metered,
     duang: offered,
   });
+  const policy =
+    choice.kind === "duang" ||
+    (choice.kind === "connection" && billedConnection)
+      ? "billed"
+      : choice.kind === "connection"
+        ? "byok"
+        : "strict";
+  return { choice, policy, selected } as const;
+}
+
+export async function credentialFor<Tx>(
+  services: ExecutionServices<Tx>,
+  provider: string,
+  choice: CredentialChoice,
+): Promise<
+  | { readonly kind: "sending"; readonly sending: Sending }
+  | { readonly kind: "procured" }
+  | { readonly kind: "concluded"; readonly final: Final }
+> {
   switch (choice.kind) {
     case "invalid_input":
       return failed(

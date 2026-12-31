@@ -1,5 +1,16 @@
+import {
+  deepCompareStrict,
+  type OutputUnit,
+  type Schema,
+  validate,
+} from "@cfworker/json-schema";
 import type { Fields, Input, Json, Operation } from "../definition/definition";
-import { schemaProblems, schemaValidator } from "./schema";
+import {
+  type SchemaValidator,
+  schemaProblems,
+  schemaValidator,
+  warningCode,
+} from "./schema";
 
 export interface InputFieldError {
   readonly at: string;
@@ -10,9 +21,25 @@ export interface InvalidInput {
   readonly kind: "invalid_input";
   readonly fields: readonly InputFieldError[];
 }
+export interface InputWarning {
+  readonly code:
+    | "unknown_parameter"
+    | "invalid_enum"
+    | "out_of_range"
+    | "invalid_type"
+    | "invalid_format"
+    | "missing_required"
+    | "schema_mismatch";
+  readonly at: string;
+}
 export type InputValidation =
   | InvalidInput
-  | { readonly kind: "valid"; readonly input: Input };
+  | {
+      readonly kind: "valid";
+      readonly input: Input;
+      readonly schemaMismatch?: true;
+      readonly warnings?: readonly InputWarning[];
+    };
 
 /**
  * Checks an operation's input against its schema, and gives it as rules read it: with every part,
@@ -22,6 +49,7 @@ export type InputValidation =
 export function validateInput(
   operation: Operation,
   value: unknown,
+  schema: "strict" | "advisory" = "strict",
 ): InputValidation {
   const invalidJson = jsonProblem(value);
   if (invalidJson) return { kind: "invalid_input", fields: [invalidJson] };
@@ -32,7 +60,7 @@ export function validateInput(
     };
   const given = cloneJson(value) as Record<string, Json>;
   if (isObject(given.headers)) {
-    const headers: Record<string, Json> = {};
+    const headers: Record<string, Json> = Object.create(null);
     for (const [name, header] of Object.entries(given.headers)) {
       const lower = name.toLowerCase();
       if (Object.hasOwn(headers, lower))
@@ -58,8 +86,23 @@ export function validateInput(
       undescribed[part] = given[part] as Json;
       delete given[part];
     }
-  const fields = schemaProblems(schemaValidator(operation.input), given);
-  if (fields.length > 0) return { kind: "invalid_input", fields };
+  // Only a provider's business schema is advisory. Never retain its errors (which may
+  // contain caller data) or let it waive JSON, framing or fixed-parameter checks.
+  const fields: InputFieldError[] = [];
+  let schemaMismatch = false;
+  let errors: readonly OutputUnit[] = [];
+  if (schema === "strict") {
+    const problems = schemaProblems(schemaValidator(operation.input), given);
+    if (problems.length > 0) return { kind: "invalid_input", fields: problems };
+  } else {
+    try {
+      const result = schemaValidator(operation.input).validator.validate(given);
+      schemaMismatch = !result.valid;
+      if (schemaMismatch) errors = result.errors;
+    } catch {
+      schemaMismatch = true;
+    }
+  }
   Object.assign(given, undescribed);
   for (const part of ["query", "headers"])
     if (
@@ -86,63 +129,277 @@ export function validateInput(
         problem: `must be ${JSON.stringify(set)}, or left out`,
       });
   if (fields.length > 0) return { kind: "invalid_input", fields };
-  return {
-    kind: "valid",
-    input: {
-      path: (given.path ?? {}) as Fields,
-      query: { ...fixed, ...query },
-      headers: (given.headers ?? {}) as Fields,
-      ...(given.body === undefined ? {} : { body: given.body }),
-    },
+  const input: Input = {
+    path: (given.path ?? {}) as Fields,
+    query: { ...fixed, ...query },
+    headers: sent,
+    ...(given.body === undefined ? {} : { body: given.body }),
   };
+  if (schemaMismatch) {
+    const fixedProblems = parameterProblems(operation, input, "byok");
+    if (fixedProblems.length > 0)
+      return { kind: "invalid_input", fields: fixedProblems };
+  }
+  if (schema === "advisory") {
+    const warnings = inputWarnings(operation, given, errors);
+    if (schemaMismatch && !warnings.length)
+      warnings.push({ code: "schema_mismatch", at: "" });
+    return {
+      kind: "valid",
+      input,
+      ...(schemaMismatch ? { schemaMismatch: true as const } : {}),
+      ...(warnings.length ? { warnings } : {}),
+    };
+  }
+  return { kind: "valid", input };
 }
 
 /** Headers that say how a body is written or read, which a call may give without the operation naming them. */
 const FRAMING_HEADERS = new Set(["accept", "content-type"]);
 
-/**
- * The query and header parameters, and the top-level body fields, of an input that the operation's
- * schema does not name. They are sent as written, which suits a caller's own account; a call paid
- * from the deployment's account is priced from what the schema names, so one that the provider may
- * read as asking for more is refused there. A body whose schema names no fields, such as a `$ref`,
- * is taken as it is.
- */
+/** Paid requests must name only known parameters, including inside arrays and local refs.
+ * Open maps and unresolved schema alternatives do not prove a cost bound. */
 export function undescribedParameters(
   operation: Operation,
   input: Input,
 ): InputFieldError[] {
+  return parameterProblems(operation, input, "billed");
+}
+
+// The root already passed strict validation for a paid call. An alternative
+// that didn't match must not authorize extra fields in the one that did.
+function applicable(
+  { lookup }: SchemaValidator,
+  alternatives: boolean,
+  value: Json,
+  schemas: readonly (Schema | boolean)[],
+): Schema[] {
+  const active = new Set<Schema>();
+  const add = (one: Schema | boolean | undefined) => {
+    if (typeof one !== "object" || active.has(one)) return;
+    active.add(one);
+    if (one.__absolute_ref__) add(lookup[one.__absolute_ref__]);
+    for (const part of one.allOf ?? []) add(part);
+    if (alternatives)
+      for (const group of [one.oneOf, one.anyOf])
+        for (const branch of group ?? [])
+          if (validate(value, branch, "2020-12", lookup).valid) add(branch);
+  };
+  for (const one of schemas) add(one);
+  return [...active];
+}
+
+const WARNING_LIMIT = 16;
+
+// Only use validator locations to look up failures. Build every public pointer from
+// declared properties and actual array positions, never from diagnostic text or map keys.
+function inputWarnings(
+  operation: Operation,
+  given: Record<string, Json>,
+  errors: readonly OutputUnit[],
+): InputWarning[] {
+  const compiled = schemaValidator(operation.input);
+  const failures = new Map<string, Set<string>>();
+  for (const { keyword, instanceLocation } of errors) {
+    const keys = failures.get(instanceLocation);
+    if (keys) keys.add(keyword);
+    else failures.set(instanceLocation, new Set([keyword]));
+  }
+  function implicit(at: string, name: string): boolean {
+    return (
+      (at === "/headers" && FRAMING_HEADERS.has(name)) ||
+      (at === "/query" && Object.hasOwn(operation.request.query ?? {}, name))
+    );
+  }
+  const warnings: InputWarning[] = [];
+  function warn(code: InputWarning["code"], at: string) {
+    if (
+      warnings.length < WARNING_LIMIT &&
+      !warnings.some((w) => w.code === code && w.at === at)
+    )
+      warnings.push({ code, at });
+  }
+  function visit(
+    value: Json,
+    schemas: readonly (Schema | boolean)[],
+    at: string,
+  ): void {
+    const keys = failures.get(`#${at}`);
+    if (keys?.has("oneOf") || keys?.has("anyOf")) {
+      warn("schema_mismatch", at);
+      return;
+    }
+    const specs = applicable(compiled, true, value, schemas);
+    function properties(name: string) {
+      return specs.flatMap((spec) =>
+        spec.properties && Object.hasOwn(spec.properties, name)
+          ? [spec.properties[name] as Schema | boolean]
+          : [],
+      );
+    }
+    for (const key of keys ?? []) {
+      const code = warningCode(key);
+      if (!code) continue;
+      if (code !== "missing_required" || !isObject(value)) {
+        warn(code, at);
+        continue;
+      }
+      for (const spec of specs) {
+        const required =
+          key === "required"
+            ? (spec.required ?? [])
+            : Object.entries(spec.dependentRequired ?? {}).flatMap(
+                ([name, names]) => (Object.hasOwn(value, name) ? names : []),
+              );
+        for (const name of required)
+          if (!Object.hasOwn(value, name))
+            warn(code, properties(name).length ? at + pointer(name) : at);
+      }
+    }
+    if (Array.isArray(value)) {
+      for (const [index, item] of value.entries()) {
+        if (warnings.length >= WARNING_LIMIT) return;
+        const items = specs.flatMap(
+          (spec) => spec.prefixItems?.[index] ?? spec.items ?? [],
+        );
+        if (items.length) visit(item, items, `${at}/${index}`);
+      }
+    } else if (isObject(value)) {
+      for (const [name, child] of Object.entries(value)) {
+        if (warnings.length >= WARNING_LIMIT) return;
+        const children = properties(name);
+        if (children.length) visit(child, children, at + pointer(name));
+        else if (
+          specs.some(
+            (spec) =>
+              typeof spec.additionalProperties === "object" ||
+              Object.keys(spec.patternProperties ?? {}).some((pattern) =>
+                new RegExp(pattern, "u").test(name),
+              ),
+          )
+        ) {
+          // Map keys are data. Report value failures only at the declared parent.
+          for (const key of failures.get(`#${at}${pointer(name)}`) ?? []) {
+            const code = warningCode(key);
+            if (code) warn(code, at);
+          }
+        } else if (
+          at === "" &&
+          (name === "headers" || name === "query") &&
+          isObject(child)
+        ) {
+          if (Object.keys(child).some((key) => !implicit(`/${name}`, key)))
+            warn("unknown_parameter", `/${name}`);
+        } else if (!implicit(at, name))
+          warn(
+            "unknown_parameter",
+            at === "" && name === "body" ? "/body" : at,
+          );
+      }
+    }
+  }
+  // Matching an alternative may itself fail. Diagnostics must not block dispatch.
+  try {
+    visit(given, [compiled.schema], "");
+  } catch {
+    warn("schema_mismatch", "");
+  }
+  return warnings;
+}
+
+// Direct constants can distinguish operations or switch on side effects (e.g. a webhook).
+// They remain fixed even when a caller pays. Alternatives inside enums/unions are business data.
+function parameterProblems(
+  operation: Operation,
+  input: Input,
+  policy: "billed" | "byok",
+): InputFieldError[] {
+  const found: InputFieldError[] = [];
   const problem =
     "is not a parameter of the operation, which a call paid from the deployment's account takes only as described";
-  const propertiesOf = (part: string): Record<string, unknown> | undefined => {
-    const described = operation.input.properties[part];
-    return described !== null &&
-      typeof described === "object" &&
-      typeof described.properties === "object" &&
-      described.properties !== null
-      ? (described.properties as Record<string, unknown>)
-      : undefined;
-  };
-  const found = (["query", "headers"] as const).flatMap((part) =>
-    Object.keys(input[part])
-      .filter(
-        (name) =>
-          !Object.hasOwn(propertiesOf(part) ?? {}, name) &&
-          !Object.hasOwn(operation.request.query ?? {}, name) &&
-          !(part === "headers" && FRAMING_HEADERS.has(name)),
+  const compiled = schemaValidator(operation.input);
+  const { schema } = compiled;
+  const visit = (
+    value: Json,
+    schemas: readonly (Schema | boolean)[],
+    path: string,
+  ): void => {
+    const specs = applicable(compiled, policy === "billed", value, schemas);
+    if (policy === "byok")
+      for (const spec of specs) {
+        if (spec.const !== undefined && !deepCompareStrict(value, spec.const))
+          found.push({
+            at: path,
+            problem: "must match the operation's fixed parameter",
+          });
+        for (const key of spec.required ?? []) {
+          const child = spec.properties?.[key];
+          if (
+            typeof child === "object" &&
+            child.const !== undefined &&
+            (!isObject(value) || !Object.hasOwn(value, key))
+          )
+            found.push({
+              at: path + pointer(key),
+              problem: "is a required fixed parameter",
+            });
+        }
+      }
+    if (Array.isArray(value)) {
+      for (const [index, item] of value.entries()) {
+        const items = specs.flatMap(
+          (spec) => spec.prefixItems?.[index] ?? spec.items ?? [],
+        );
+        visit(item, items, `${path}/${index}`);
+      }
+      return;
+    }
+    if (!isObject(value)) return;
+    for (const [name, child] of Object.entries(value)) {
+      if (
+        policy === "billed" &&
+        path === "/headers" &&
+        FRAMING_HEADERS.has(name)
       )
-      .map((name) => ({ at: `/${part}${pointer(name)}`, problem })),
-  );
-  const { body } = input;
-  if (body === undefined) return found;
-  if (!Object.hasOwn(operation.input.properties, "body"))
-    return [...found, { at: "/body", problem }];
-  const fields = propertiesOf("body");
-  if (fields !== undefined && isObject(body))
-    found.push(
-      ...Object.keys(body)
-        .filter((name) => !Object.hasOwn(fields, name))
-        .map((name) => ({ at: `/body${pointer(name)}`, problem })),
-    );
+        continue;
+      if (
+        path === "/query" &&
+        Object.hasOwn(operation.request.query ?? {}, name)
+      )
+        continue;
+      const properties = specs.flatMap((spec) =>
+        spec.properties && Object.hasOwn(spec.properties, name)
+          ? [spec.properties[name] as Schema | boolean]
+          : [],
+      );
+      const location = path + pointer(name);
+      if (properties.length > 0) {
+        if (
+          policy === "billed" &&
+          path === "/body" &&
+          operation.costIndependentBodyFields?.includes(name)
+        )
+          continue;
+        visit(child, properties, location);
+      } else if (policy === "billed") found.push({ at: location, problem });
+    }
+  };
+  for (const part of ["path", "query", "headers", "body"] as const) {
+    const value = input[part];
+    const spec = schema.properties?.[part];
+    if (value === undefined) {
+      if (
+        policy === "byok" &&
+        schema.required?.includes(part) &&
+        spec !== undefined
+      )
+        visit(null, [spec], `/${part}`);
+      continue;
+    }
+    if (part === "body" && spec === undefined && policy === "billed")
+      found.push({ at: "/body", problem });
+    else visit(value, [spec ?? true], `/${part}`);
+  }
   return found;
 }
 

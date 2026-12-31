@@ -1234,6 +1234,13 @@ export function inspectText(
   return lines.join("\n").trimEnd();
 }
 
+function warningLines(warnings: unknown, style: Style): string[] {
+  return listOf(warnings).map(
+    ({ code, at, message }) =>
+      `${style.yellow("Warning:")} ${code} ${at}: ${message}`,
+  );
+}
+
 function dryRunText(result: DryRunResult, style: Style = PLAIN_STYLE): string {
   const cost =
     result.estimated_max_cost_usd === "0"
@@ -1281,6 +1288,11 @@ function dryRunText(result: DryRunResult, style: Style = PLAIN_STYLE): string {
   ) {
     lines.push(`Ignored:   ${result.ignored_filters.join(", ")}`);
   }
+  if (result.warnings?.length)
+    lines.push(
+      "Not sent. Provider acceptance is unknown.",
+      ...warningLines(result.warnings, style),
+    );
   if (result.needs_user_action !== undefined) {
     const repairFlag =
       result.needs_user_action.connection === undefined
@@ -1501,6 +1513,7 @@ function callText(
   // What the provider answered a request with is its status.
   if (typeof http?.status === "number")
     lines.push(style.dim(`HTTP ${http.status}`));
+  lines.push(...warningLines(body.warnings, style));
   const error = object(body.error);
   const guidance = object(body.next_step);
   if (error !== undefined) {
@@ -1683,11 +1696,10 @@ function callOutcome(
 }
 
 function rawPayloadOf(raw: Json): unknown {
-  return raw.output !== undefined
-    ? raw.output
-    : raw.data !== undefined
-      ? raw.data
-      : raw;
+  if (raw.output !== undefined) return raw.output;
+  if (raw.data !== undefined) return raw.data;
+  const { warnings: _warnings, ...envelope } = raw;
+  return envelope;
 }
 
 /**
@@ -1755,6 +1767,7 @@ async function finalizeCallOutcome(
       ...(raw.served_by !== undefined ? { served_by: raw.served_by } : {}),
       ...(typeof raw.provider === "string" ? { provider: raw.provider } : {}),
       ...(raw.cost !== undefined ? { cost: raw.cost } : {}),
+      ...(raw.warnings !== undefined ? { warnings: raw.warnings } : {}),
       ...(raw.next_cursor !== undefined
         ? { next_cursor: raw.next_cursor }
         : {}),
@@ -1955,6 +1968,19 @@ async function wholeRequest(context: Context, said: string): Promise<Json> {
     throw new UsageError(
       "--request is a JSON object with an https `url`, and `method`, `headers` and `body` when it has them",
     );
+  if (
+    Object.keys(request).some(
+      (key) =>
+        !["method", "url", "query", "headers", "body", "body_base64"].includes(
+          key,
+        ),
+    )
+  )
+    throw new UsageError(
+      "--request accepts only method, url, query, headers, body and body_base64",
+    );
+  if (request.method !== undefined && typeof request.method !== "string")
+    throw new UsageError("--request method must be a string");
   const method =
     typeof request.method === "string"
       ? request.method.toUpperCase()

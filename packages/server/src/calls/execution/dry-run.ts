@@ -10,10 +10,7 @@ import {
   type InputData,
   type Operation,
 } from "@duang-ai/engine/definition";
-import {
-  type InputFieldError,
-  undescribedParameters,
-} from "@duang-ai/engine/input";
+import type { InputFieldError } from "@duang-ai/engine/input";
 import { boundsOf, type Quantities } from "@duang-ai/engine/metering";
 import { formatUsd, isMicroUsd, type MicroUsd } from "@duang-ai/engine/money";
 import { assembleNative } from "@duang-ai/engine/native";
@@ -25,6 +22,11 @@ import { inCapabilityOrder } from "../../lib/capability-order";
 import { closestIds } from "../../lib/closest";
 import { readCursor } from "../cursor";
 import { type CallError, type ConnectReason, callError } from "../error";
+import {
+  nativeWarnings,
+  type WarningRef,
+  warningFields,
+} from "../native-warnings";
 import type { ExecutionServices, NativeCallRequest } from "./contract";
 import {
   engineForm,
@@ -35,7 +37,7 @@ import {
 import {
   costLimitExceeded,
   isAnonymousOperation,
-  isBilledConnection,
+  nativeAccess,
   WRITE_NEEDS_KEY,
 } from "./prepare";
 
@@ -513,27 +515,24 @@ export async function dryRunNativeCall<Tx>(
     assembled.operation !== undefined
       ? providers.operation(assembled.operation)
       : undefined;
-  let input: Input | undefined;
-  if (operation !== undefined) {
-    const read = readRequest(operation, assembled.request);
-    if (read.kind === "invalid_input") return refused(read.fields);
-    input = read.input;
-  }
-
   const owner = providers.providers.find(
     (one) => one.name === assembled.provider,
   );
-  const connections = await services.connections.load(
-    request.teamId,
-    assembled.provider,
-  );
-  const now = services.now ?? Date.now;
-  const selected = selectConnection(connections, {
+  const { choice, policy, selected } = await nativeAccess(services, {
     teamId: request.teamId,
     provider: assembled.provider,
-    ...(request.account === undefined ? {} : { connectionId: request.account }),
-    now: now(),
+    anonymous: owner !== undefined && isAnonymous(owner, operation),
+    ...(request.account === undefined ? {} : { account: request.account }),
+    ...(operation === undefined ? {} : { sold: operation }),
   });
+  let input: Input | undefined;
+  let warnings: readonly WarningRef[] = [];
+  if (operation !== undefined) {
+    const read = readRequest(operation, assembled.request, policy);
+    if (read.kind === "invalid_input") return refused(read.fields);
+    input = read.input;
+    warnings = nativeWarnings(operation, read);
+  }
 
   if (
     operation === undefined &&
@@ -564,32 +563,6 @@ export async function dryRunNativeCall<Tx>(
       error: callError("invalid_input", { fields: [WRITE_NEEDS_KEY] }),
     };
   }
-
-  const anonymous = owner !== undefined && isAnonymous(owner, operation);
-  const metered = operation?.usage !== undefined;
-  const billedConnection = await isBilledConnection(
-    services,
-    request.teamId,
-    assembled.provider,
-  );
-  const offered =
-    operation !== undefined &&
-    metered &&
-    !billedConnection &&
-    selected.kind === "none" &&
-    !anonymous &&
-    services.procurement !== undefined &&
-    (await services.procurement.offers({
-      teamId: request.teamId,
-      provider: assembled.provider,
-      operation: operation.key,
-    }));
-  const choice = chooseCredential(selected, {
-    provider: assembled.provider,
-    anonymous,
-    priced: metered,
-    duang: offered,
-  });
 
   switch (choice.kind) {
     case "invalid_input":
@@ -669,7 +642,7 @@ export async function dryRunNativeCall<Tx>(
         },
       };
     case "connection": {
-      if (!billedConnection) {
+      if (policy !== "billed") {
         return {
           kind: "ok",
           result: {
@@ -681,6 +654,7 @@ export async function dryRunNativeCall<Tx>(
             effect: assembled.effect,
             access: "team_account",
             account: choice.connection.id,
+            ...warningFields(warnings),
             estimated_max_cost_usd: "0",
           },
         };
@@ -698,8 +672,6 @@ export async function dryRunNativeCall<Tx>(
       ) {
         return { kind: "failed", error: callError("not_priced") };
       }
-      const undescribed = undescribedParameters(operation, input);
-      if (undescribed.length > 0) return refused(undescribed);
       const bounds = boundsOf(operation, input);
       if (bounds.kind !== "bounded") {
         return {
@@ -758,8 +730,6 @@ export async function dryRunNativeCall<Tx>(
       ) {
         return { kind: "failed", error: callError("not_priced") };
       }
-      const undescribed = undescribedParameters(operation, input);
-      if (undescribed.length > 0) return refused(undescribed);
       const bounds = boundsOf(operation, input);
       if (bounds.kind !== "bounded") {
         return {

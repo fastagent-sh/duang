@@ -152,7 +152,12 @@ const CLASSIFY_USAGE: UsageDefinition = {
 const TRANSCRIBE_USAGE: UsageDefinition = {
   meters: {
     prompt_tokens: {
-      estimate: (input) => ocrPromptTokens(at(input.body, "messages")),
+      // A caller-supplied output schema can also consume prompt tokens. Reserve the
+      // full prompt allowance instead of guessing its tokenized size.
+      estimate: (input) =>
+        at(input.body, "response_format", "json_schema") === undefined
+          ? ocrPromptTokens(at(input.body, "messages"))
+          : OCR_MAX_PROMPT_TOKENS,
       count: ({ response }) => {
         const tokens = at(response.body, "usage", "prompt_tokens");
         return typeof tokens === "number" ? tokens : null;
@@ -479,16 +484,67 @@ const transcribe: OperationDefinition = {
   ],
   effect: "read",
   usage: TRANSCRIBE_USAGE,
+  costIndependentBodyFields: ["response_format"],
   input: parameters({
     body: {
       type: "object",
       properties: {
         model: modelName,
-        messages: { type: "array", minItems: 1, maxItems: 20 },
+        messages: {
+          type: "array",
+          minItems: 1,
+          maxItems: 20,
+          items: {
+            type: "object",
+            properties: {
+              role: { type: "string" },
+              content: {
+                oneOf: [
+                  { type: "string" },
+                  {
+                    type: "array",
+                    items: {
+                      oneOf: [
+                        {
+                          type: "object",
+                          properties: {
+                            type: { const: "text" },
+                            text: { type: "string" },
+                          },
+                          required: ["type", "text"],
+                        },
+                        {
+                          type: "object",
+                          properties: {
+                            type: { const: "image_url" },
+                            image_url: {
+                              type: "object",
+                              properties: { url: { type: "string" } },
+                              required: ["url"],
+                            },
+                          },
+                          required: ["type", "image_url"],
+                        },
+                      ],
+                    },
+                  },
+                ],
+              },
+            },
+            required: ["role", "content"],
+          },
+        },
         max_completion_tokens: { type: "integer", minimum: 1 },
         temperature: { type: "number", minimum: 0, maximum: 2 },
         seed: { type: "integer" },
-        response_format: { type: "object" },
+        response_format: {
+          type: "object",
+          properties: {
+            type: { enum: ["text", "json_object", "json_schema"] },
+            json_schema: { type: "object" },
+          },
+          additionalProperties: false,
+        },
         // The answer is read as one JSON, so it is never a stream.
         stream: { const: false },
       },
