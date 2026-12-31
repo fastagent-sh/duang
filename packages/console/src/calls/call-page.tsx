@@ -195,7 +195,7 @@ export function CallPage() {
     <Page>
       <PageHeader
         title={
-          <span className="inline-flex items-center gap-3">
+          <span className="inline-flex items-center gap-3 wrap-anywhere">
             {display.providerTitle !== "" && (
               <EntityMark
                 name={display.providerTitle}
@@ -207,7 +207,7 @@ export function CallPage() {
           </span>
         }
         description={
-          <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs">
+          <span className="inline-flex flex-wrap items-center gap-x-2 gap-y-1 wrap-anywhere font-mono text-xs">
             {display.subtitle !== "" && <span>{display.subtitle}</span>}
             {display.subtitle !== "" && <span aria-hidden="true">·</span>}
             <span className="inline-flex items-center gap-1">
