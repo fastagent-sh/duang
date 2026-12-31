@@ -103,6 +103,7 @@ describe("a native request", () => {
 
   test("cannot set a header that says who it is from, where it goes or how it is framed", () => {
     for (const name of [
+      "X-HTTP-Method-Override",
       "Authorization",
       "Cookie",
       "Host",

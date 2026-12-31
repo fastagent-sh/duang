@@ -1955,6 +1955,19 @@ async function wholeRequest(context: Context, said: string): Promise<Json> {
     throw new UsageError(
       "--request is a JSON object with an https `url`, and `method`, `headers` and `body` when it has them",
     );
+  if (
+    Object.keys(request).some(
+      (key) =>
+        !["method", "url", "query", "headers", "body", "body_base64"].includes(
+          key,
+        ),
+    )
+  )
+    throw new UsageError(
+      "--request accepts only method, url, query, headers, body and body_base64",
+    );
+  if (request.method !== undefined && typeof request.method !== "string")
+    throw new UsageError("--request method must be a string");
   const method =
     typeof request.method === "string"
       ? request.method.toUpperCase()

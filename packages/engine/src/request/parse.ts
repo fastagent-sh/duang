@@ -16,7 +16,12 @@ import {
   object,
   pairs,
 } from "../native/fields";
-import { type InputValidation, MAX_JSON_DEPTH, validateInput } from "./input";
+import {
+  type InputValidation,
+  MAX_JSON_DEPTH,
+  undescribedParameters,
+  validateInput,
+} from "./input";
 import {
   type PreparedBody,
   type PreparedRequest,
@@ -33,6 +38,7 @@ import { parseStrictJson, StrictJsonError } from "./strict-json";
 export function readRequest(
   operation: Operation,
   request: Pick<PreparedRequest, "url" | "headers" | "body">,
+  policy: "strict" | "byok" | "billed" = "strict",
 ): InputValidation & {
   readonly form?: Extract<PreparedBody, { kind: "form" }>;
 } {
@@ -46,15 +52,26 @@ export function readRequest(
       ? (given.properties as Readonly<Record<string, JsonSchema>>)
       : {};
   };
-  const typed = (value: string, described: JsonSchema | undefined) =>
-    typedValue(value, described, schema);
+  let lossyNumber = false;
+  const typed = (value: string, described: JsonSchema | undefined) => {
+    const result = typedValue(value, described, schema);
+    if (typeof result !== "number") return result;
+    // The original text goes on the wire. Never compute a hold from a rounded value.
+    try {
+      return parseStrictJson(value);
+    } catch (error) {
+      if (!(error instanceof StrictJsonError)) throw error;
+      lossyNumber = true;
+      return value;
+    }
+  };
 
   const url = new URL(request.url);
   const base = new URL(operation.request.baseUrl);
   const prefix = base.pathname.replace(/\/$/, "");
   const rest = url.pathname.slice(prefix.length);
   const actual = pathParts(rest === "" ? "/" : rest);
-  const path: Record<string, Json> = {};
+  const path: Record<string, Json> = Object.create(null);
   pathParts(operation.request.path).forEach((template, at) => {
     const placeholder = placeholderOf(template);
     if (placeholder === undefined) return;
@@ -64,7 +81,7 @@ export function readRequest(
     );
   });
 
-  const query: Record<string, Json> = {};
+  const query: Record<string, Json> = Object.create(null);
   for (const name of new Set(url.searchParams.keys())) {
     const values = url.searchParams.getAll(name);
     const described = part("query")[name];
@@ -77,12 +94,23 @@ export function readRequest(
 
   // The headers an operation is always sent with are its own, and no input of a caller's; another
   // value of one is the caller's, and is left in for the input to be refused for it.
-  const headers: Record<string, Json> = {};
+  const headers: Record<string, Json> = Object.create(null);
   for (const [name, value] of Object.entries(request.headers))
     if (operation.request.headers[name] === value) continue;
     else if (Object.hasOwn(part("headers"), name))
       headers[name] = typed(value, part("headers")[name]);
     else headers[name] = value;
+
+  if (lossyNumber && policy !== "byok")
+    return {
+      kind: "invalid_input",
+      fields: [
+        {
+          at: "",
+          problem: "numeric parameters must preserve decimal precision",
+        },
+      ],
+    };
 
   let body: Json | undefined;
   const formOperation = operation.request.bodyEncoding === "form";
@@ -156,7 +184,21 @@ export function readRequest(
     ...(Object.keys(headers).length === 0 ? {} : { headers }),
     ...(body === undefined ? {} : { body }),
   };
-  const checked = validateInput(operation, given);
+  const checked = validateInput(
+    operation,
+    given,
+    policy === "byok" ? "advisory" : "strict",
+  );
+  if (checked.kind === "valid" && policy === "billed") {
+    // Opaque bytes cannot disappear from the input used to bound a paid call.
+    if (request.body !== undefined && body === undefined)
+      return {
+        kind: "invalid_input",
+        fields: [{ at: "/bodyBase64", problem: "cannot price an opaque body" }],
+      };
+    const fields = undescribedParameters(operation, checked.input);
+    if (fields.length > 0) return { kind: "invalid_input", fields };
+  }
   // Validate the nested input before flattening it for the wire, including on dry runs.
   if (
     checked.kind === "invalid_input" ||

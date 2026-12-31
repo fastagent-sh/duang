@@ -52,6 +52,145 @@ describe("a request read as an operation's input", () => {
       ],
     });
   });
+  test("an advisory schema cannot change a fixed action, version header or a disabled callback", () => {
+    const op = operation({
+      ...search,
+      request: { ...search.request, query: { action: "read" } },
+      input: {
+        type: "object",
+        properties: {
+          ...search.input?.properties,
+          query: {
+            type: "object",
+            properties: {
+              callback: { const: false },
+              limit: { type: "integer", maximum: 10 },
+            },
+          },
+        },
+        required: ["path"],
+        additionalProperties: false,
+      },
+    });
+    const url =
+      "https://api.example.test/v1/customers/7/search?limit=11&action=";
+    const request = { url: `${url}read`, headers: {} };
+    expect(readRequest(op, request, "byok")).toMatchObject({
+      kind: "valid",
+      schemaMismatch: true,
+      input: { query: { limit: 11 } },
+    });
+    const rounded = {
+      ...request,
+      url: request.url.replace("limit=11", "limit=10.0000000000000001"),
+    };
+    expect(readRequest(op, rounded, "billed").kind).toBe("invalid_input");
+    expect(readRequest(op, rounded, "byok").kind).toBe("valid");
+    for (const bad of [
+      { ...request, url: `${url}write` },
+      { ...request, headers: { "x-version": "other" } },
+      { ...request, url: `${url}read&callback=true` },
+    ])
+      expect(readRequest(op, bad, "byok").kind).toBe("invalid_input");
+  });
+  test("a paid call only accepts known fields inside arrays behind a local reference", () => {
+    const op = operation({
+      ...search,
+      input: {
+        type: "object",
+        properties: {
+          ...search.input?.properties,
+          body: {
+            type: "array",
+            prefixItems: [{ $ref: "#/$defs/item" }],
+            items: {
+              oneOf: [
+                { $ref: "#/$defs/item" },
+                {
+                  type: "object",
+                  properties: { expand: { type: "boolean" } },
+                  required: ["other"],
+                },
+              ],
+            },
+          },
+        },
+        $defs: {
+          item: {
+            type: "object",
+            properties: { url: { type: "string" } },
+            additionalProperties: true,
+          },
+        },
+        required: ["path"],
+        additionalProperties: false,
+      },
+    });
+    const request = {
+      url: "https://api.example.test/v1/customers/7/search",
+      headers: {},
+    };
+    const item = { url: "https://example.org" };
+    const changed = {
+      ...request,
+      body: { kind: "json", value: [item, { ...item, expand: true }] },
+    } as const;
+    expect(readRequest(op, changed, "byok").kind).toBe("valid");
+    expect(readRequest(op, changed, "billed")).toMatchObject({
+      kind: "invalid_input",
+      fields: [{ at: "/body/1/expand" }],
+    });
+    expect(
+      readRequest(
+        op,
+        { ...request, body: { kind: "json", value: [item] } },
+        "billed",
+      ).kind,
+    ).toBe("valid");
+    expect(
+      readRequest(
+        operation(typed),
+        { ...request, body: { kind: "bytes", value: new Uint8Array([1]) } },
+        "billed",
+      ).kind,
+    ).toBe("invalid_input");
+  });
+  test("a fixed-price data map does not authorize new options or waive its schema", () => {
+    const op = operation({
+      ...search,
+      costIndependentBodyFields: ["data"],
+      input: {
+        type: "object",
+        properties: {
+          ...search.input?.properties,
+          body: {
+            type: "object",
+            properties: {
+              data: { type: "object" },
+              limit: { type: "integer", maximum: 10 },
+            },
+          },
+        },
+        required: ["path"],
+        additionalProperties: false,
+      },
+    });
+    const paid = (value: Record<string, number | Record<string, string>>) =>
+      readRequest(
+        op,
+        {
+          url: "https://api.example.test/v1/customers/7/search",
+          headers: {},
+          body: { kind: "json", value },
+        },
+        "billed",
+      ).kind;
+    const data = { domain: "example.org" };
+    expect(paid({ data })).toBe("valid");
+    expect(paid({ data: 1 })).toBe("invalid_input");
+    expect(paid({ data, limit: 11 })).toBe("invalid_input");
+    expect(paid({ data, extra: 1 })).toBe("invalid_input");
+  });
   test("reads byte bodies as JSON only with a JSON content-type, and refuses invalid bytes on body operations", () => {
     const op = operation(search);
     const optionalBodyOp = operation({

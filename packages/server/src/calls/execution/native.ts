@@ -1,11 +1,9 @@
 import { isAnonymous } from "@duang-ai/engine/credential-need";
 import type { HttpMethod, Input, Provider } from "@duang-ai/engine/definition";
-import { undescribedParameters } from "@duang-ai/engine/input";
 import { parseAddress, pathParts, segmentFits } from "@duang-ai/engine/match";
 import { assembleNative } from "@duang-ai/engine/native";
 import { readRequest } from "@duang-ai/engine/parse";
 import { Effect } from "effect";
-import { selectConnection } from "../../connections/selection";
 import type { SendResult } from "../../credentials/service";
 import { closestIds } from "../../lib/closest";
 import { callError } from "../error";
@@ -20,7 +18,7 @@ import { type Concluded, concludeAttempt } from "./outcome";
 import {
   credentialFor,
   holdFor,
-  isBilledConnection,
+  nativeAccess,
   WRITE_NEEDS_KEY,
 } from "./prepare";
 import { concludeCall, receiveCall } from "./receive";
@@ -72,65 +70,54 @@ export async function executeNativeCall<Tx>(
   if (assembled.kind === "invalid_input") return refused(assembled.fields);
   if (assembled.kind === "unknown_provider")
     return fail(callError("unknown_provider"));
-  let outbound = assembled.request;
-  let input: Input | undefined;
-  if (operation !== undefined) {
-    const read = readRequest(operation, assembled.request);
-    if (read.kind === "invalid_input") return refused(read.fields);
-    input = read.input;
-    if (read.form !== undefined) outbound = { ...outbound, body: read.form };
-  }
   // The operation the address matched says whether it needs a credential; an address that matched
   // none is the provider's own, whose default decides.
   const owner = providers.providers.find(
     (one) => one.name === assembled.provider,
   );
-  if (
-    operation === undefined &&
-    owner !== undefined &&
-    assembled.effect === "write" &&
-    request.idempotencyKey === undefined
-  ) {
-    const allowed = methodsAtAddress(owner, assembled.request.url);
-    if (allowed.length > 0 && !allowed.includes(assembled.request.method)) {
-      const existing = await services.connections.load(
-        request.teamId,
-        assembled.provider,
-      );
-      const now = services.now ?? Date.now;
-      const selected = selectConnection(existing, {
-        teamId: request.teamId,
-        provider: assembled.provider,
-        ...(request.account === undefined
-          ? {}
-          : { connectionId: request.account }),
-        now: now(),
-      });
-      if (selected.kind === "none") {
-        return fail(
-          callError("invalid_input", {
-            fields: [
-              {
-                at: "/request/method",
-                problem: `method ${assembled.request.method} is not defined for this path`,
-                allowedValues: allowed,
-              },
-            ],
-          }),
-        );
-      }
-    }
-  }
-  if (assembled.effect === "write" && request.idempotencyKey === undefined)
-    return fail(callError("invalid_input", { fields: [WRITE_NEEDS_KEY] }));
-
-  const chosen = await credentialFor(services, {
+  const { choice, policy, selected } = await nativeAccess(services, {
     teamId: request.teamId,
     provider: assembled.provider,
     anonymous: owner !== undefined && isAnonymous(owner, operation),
     ...(request.account === undefined ? {} : { account: request.account }),
     ...(operation === undefined ? {} : { sold: operation }),
   });
+  let schemaMismatch = false;
+  let outbound = assembled.request;
+  let input: Input | undefined;
+  if (operation !== undefined) {
+    const read = readRequest(operation, assembled.request, policy);
+    if (read.kind === "invalid_input") return refused(read.fields);
+    input = read.input;
+    schemaMismatch = read.schemaMismatch === true;
+    if (read.form !== undefined) outbound = { ...outbound, body: read.form };
+  }
+  if (
+    operation === undefined &&
+    owner !== undefined &&
+    assembled.effect === "write" &&
+    request.idempotencyKey === undefined &&
+    selected.kind === "none"
+  ) {
+    const allowed = methodsAtAddress(owner, assembled.request.url);
+    if (allowed.length > 0 && !allowed.includes(assembled.request.method)) {
+      return fail(
+        callError("invalid_input", {
+          fields: [
+            {
+              at: "/request/method",
+              problem: `method ${assembled.request.method} is not defined for this path`,
+              allowedValues: allowed,
+            },
+          ],
+        }),
+      );
+    }
+  }
+  if (assembled.effect === "write" && request.idempotencyKey === undefined)
+    return fail(callError("invalid_input", { fields: [WRITE_NEEDS_KEY] }));
+
+  const chosen = await credentialFor(services, assembled.provider, choice);
   if (chosen.kind === "concluded") {
     if (
       operation === undefined &&
@@ -154,16 +141,11 @@ export async function executeNativeCall<Tx>(
       throw new Error(
         "Only an operation is served with the deployment's account",
       );
-    const undescribed = undescribedParameters(operation, input);
-    if (undescribed.length > 0) return refused(undescribed);
     const held = await holdFor(services, request, operation, input);
     if (held.kind === "concluded")
       return concludeCall(services, call, held.final);
     sending = { kind: "duang", hold: held.amount };
-  } else if (
-    chosen.sending.kind === "connection" &&
-    (await isBilledConnection(services, request.teamId, assembled.provider))
-  ) {
+  } else if (chosen.sending.kind === "connection" && policy === "billed") {
     // A provider whose team OAuth connections bill the deployment's own OAuth app may only run
     // metered operations offered by procurement, never unlisted paths or unpriced operations.
     if (
@@ -179,8 +161,6 @@ export async function executeNativeCall<Tx>(
     ) {
       return fail(callError("not_priced"));
     }
-    const undescribed = undescribedParameters(operation, input);
-    if (undescribed.length > 0) return refused(undescribed);
     const held = await holdFor(services, request, operation, input);
     if (held.kind === "concluded")
       return concludeCall(services, call, held.final);
@@ -241,7 +221,11 @@ export async function executeNativeCall<Tx>(
         sent = undefined;
       }
       if (operation !== undefined && input !== undefined)
-        return concludeAttempt(attempt, operation, sent, { input, providers });
+        return concludeAttempt(attempt, operation, sent, {
+          input,
+          providers,
+          schemaMismatch,
+        });
       const judged = judgeNative(attempt, sent);
       return judged.kind === "repair"
         ? attempt.repair(judged.ended, judged.reason)

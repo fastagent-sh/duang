@@ -28,7 +28,8 @@ export type HttpMethod =
 export type Fields = Readonly<Record<string, Json>>;
 /**
  * An operation's input: the parameters of its request, where the provider puts them and under the
- * provider's names, as its schema accepted them. A header is under its lower-case name, and the
+ * provider's names. Native calls on a team-paid connection may exceed the documented schema.
+ * A header is under its lower-case name, and the
  * query has the operation's fixed parameters in it.
  */
 export interface Input {
@@ -659,6 +660,9 @@ export interface CapabilityMapping {
 export interface OperationDefinition {
   readonly name: string;
   readonly meta: OperationMeta;
+  /** Named body fields whose contents are user data and cannot change the upper bound.
+   * The full schema still applies. Never include options, selectors or sibling fields. */
+  readonly costIndependentBodyFields?: readonly string[];
   /** The capability this operation serves, if any. Only an operation with a `noResult` rule can. */
   readonly capability?: CapabilityMapping;
   /** One to three inputs the operation accepts. */

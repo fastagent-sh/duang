@@ -3,6 +3,8 @@ import { compileCapability, compileProvider } from "@duang-ai/engine/compile";
 import type { MicroUsd } from "@duang-ai/engine/money";
 import { brightData } from "@duang-ai/providers/bright-data";
 import { canopyapi } from "@duang-ai/providers/canopyapi";
+import { hunter } from "@duang-ai/providers/hunter";
+import { openMeteo } from "@duang-ai/providers/open-meteo";
 import { stripe } from "@duang-ai/providers/stripe";
 import { tavily } from "@duang-ai/providers/tavily";
 import { expect, test } from "vitest";
@@ -25,7 +27,7 @@ const harness = useHarness();
 const setup = (options: Parameters<typeof setupTeam>[1] = {}) =>
   setupTeam(harness, options);
 
-test("a native Stripe write validates nested line items before sending a single form to the selected account", async () => {
+test("a native Stripe write preserves new nested line item fields before sending a single form to the selected account", async () => {
   const h0 = harness();
   const owner = await h0.person();
   const teamId = await startTeam(h0, owner);
@@ -55,9 +57,9 @@ test("a native Stripe write validates nested line items before sending a single 
     method: "POST",
     url: "https://api.stripe.com/v1/checkout/sessions",
     body: {
-      mode: "payment",
+      mode: "new_mode",
       success_url: "https://shop.example.test/ok?session={CHECKOUT_SESSION_ID}",
-      line_items: [{ price: "price_Example", quantity: 2 }],
+      line_items: [{ price: "price_Example", quantity: 2, new_option: "yes" }],
       metadata: { order: "sample & test" },
     },
   };
@@ -72,6 +74,20 @@ test("a native Stripe write validates nested line items before sending a single 
     idempotency_key: "invalid-form",
   };
   for (const path of ["/v1/calls/dry-run", "/v1/calls"]) {
+    for (const bad of [
+      { request, account },
+      {
+        ...call,
+        idempotency_key: "ambiguous",
+        request: {
+          ...request,
+          body: { ...request.body, "line_items[0][quantity]": 3 },
+        },
+      },
+    ])
+      expect(await json(await h.post(path, bad, headers))).toMatchObject({
+        error: { code: "invalid_input" },
+      });
     expect(await json(await h.post(path, invalid, headers))).toMatchObject({
       error: {
         code: "invalid_input",
@@ -85,10 +101,11 @@ test("a native Stripe write validates nested line items before sending a single 
   expect(seen).toHaveLength(1);
   expect(seen[0]?.type).toBe("application/x-www-form-urlencoded");
   expect(Object.fromEntries(new URLSearchParams(seen[0]?.body))).toEqual({
-    mode: "payment",
+    mode: "new_mode",
     success_url: request.body.success_url,
     "line_items[0][price]": "price_Example",
     "line_items[0][quantity]": "2",
+    "line_items[0][new_option]": "yes",
     "metadata[order]": "sample & test",
   });
 
@@ -114,8 +131,6 @@ test("a native Stripe write validates nested line items before sending a single 
     await h.post("/v1/calls", good, headers);
     for (const bad of [
       `${form}&line_items[0][quantity]=1`,
-      `${form}&line_items[0][price_data][unit_amount]=1`,
-      form.replace("quantity]=2", "quantity]=0"),
       form.replace("quantity]=2", "quantity]=0.999999999999999999"),
       form.replaceAll("[0]", "[999999999]"),
       `${form}&metadata=conflict`,
@@ -131,6 +146,145 @@ test("a native Stripe write validates nested line items before sending a single 
   }
   expect(seen.slice(1).map((entry) => entry.body)).toEqual([form, form]);
 });
+
+test("a sole team connection sends extended native input unchanged but cannot loosen a capability or supply credentials", async () => {
+  const { h, key, given } = await setup({ shipped: true });
+  const headers = { authorization: `Bearer ${key}` };
+  const request = {
+    method: "POST",
+    url: SEARCH_URL,
+    query: { new_flag: true },
+    body: { num: 0, autocorrect: "auto", new_option: { enabled: true } },
+  };
+  for (const path of ["/v1/calls/dry-run", "/v1/calls"]) {
+    for (const body of [
+      {
+        capability: "google.serp.organic",
+        input: { query: "duang", extra: true },
+      },
+      { request: { ...request, headers: { "X-API-Key": "forbidden" } } },
+    ])
+      expect(await json(await h.post(path, body, headers))).toMatchObject({
+        error: { code: "invalid_input" },
+      });
+    expect(given.seen).toHaveLength(0);
+    expect((await h.post(path, { request }, headers)).status).toBe(200);
+  }
+  expect(given.seen).toHaveLength(1);
+  expect(given.seen[0]?.url).toBe(`${SEARCH_URL}?new_flag=true`);
+  expect(JSON.parse(given.seen[0]?.body ?? "")).toEqual(request.body);
+});
+
+test("only the selected team's request can exceed a published range; anonymous calls remain strict", async () => {
+  const { h0, teamId, owner, key } = await setup({ connect: false });
+  const urls: string[] = [];
+  const h = new Harness(h0.databaseURL, {
+    catalog: {
+      providers: [hunter, openMeteo].map((one) =>
+        compileProvider(one, { trusted: true }),
+      ),
+      capabilities: capabilityDefinitions.map(compileCapability),
+    },
+    fetch: async (request) => {
+      urls.push(request.url);
+      throw new Error("Stop at the outbound boundary");
+    },
+  });
+  const account = await connectKey(
+    h,
+    teamId,
+    owner.cookie,
+    "hunter",
+    crypto.randomUUID(),
+  );
+  const headers = { authorization: `Bearer ${key}` };
+  const url =
+    "https://api.hunter.io/v2/email-finder?domain=example.org&full_name=Jane%20Doe&max_duration=21";
+  const call = { account, request: { method: "GET", url } };
+  for (const path of ["/v1/calls/dry-run", "/v1/calls"]) {
+    for (const bad of [
+      {
+        ...call,
+        request: { ...call.request, headers: { Accept: "text/plain" } },
+      },
+      {
+        request: {
+          method: "GET",
+          url: "https://api.open-meteo.com/v1/forecast?latitude=999&longitude=0",
+        },
+      },
+    ])
+      expect(await json(await h.post(path, bad, headers))).toMatchObject({
+        error: { code: "invalid_input" },
+      });
+  }
+  expect(
+    await json(await h.post("/v1/calls/dry-run", call, headers)),
+  ).toMatchObject({ ok: true, access: "team_account", account });
+  expect(urls).toEqual([]);
+  await h.post("/v1/calls", call, headers);
+  expect(urls).toEqual([url]);
+});
+
+test.each([false, true])(
+  "deployment payment (billed connection: %s) refuses stale or unknown input before pricing and enforces the cost cap",
+  async (billed) => {
+    let prices = 0;
+    const { h, key, given, teamId, owner } = await setup({
+      connect: false,
+      server: {
+        procurement: {
+          billsConnection: async () => billed,
+          offers: async () => true,
+          price: async () => {
+            prices++;
+            return 1500 as MicroUsd;
+          },
+          async reserve() {
+            throw new Error("must not reserve");
+          },
+          async charge() {
+            throw new Error("must not charge");
+          },
+          async settle() {},
+          async balance() {
+            return 0 as MicroUsd;
+          },
+          async secret() {
+            return undefined;
+          },
+        },
+      },
+    });
+    const account = billed
+      ? await connectKey(h, teamId, owner.cookie, "serper", crypto.randomUUID())
+      : undefined;
+    for (const path of ["/v1/calls/dry-run", "/v1/calls"]) {
+      const post = (body: unknown) =>
+        h.post(
+          path,
+          {
+            account,
+            max_cost_usd: "0",
+            request: { method: "POST", url: SEARCH_URL, body },
+          },
+          { authorization: `Bearer ${key}` },
+        );
+      for (const body of [
+        { q: "duang", num: 0 },
+        { q: "duang", extra: true },
+      ])
+        expect(await json(await post(body))).toMatchObject({
+          error: { code: "invalid_input" },
+        });
+      expect(await json(await post({ q: "duang" }))).toMatchObject({
+        error: { code: "cost_limit_exceeded" },
+      });
+    }
+    expect(prices).toBe(2);
+    expect(given.seen).toHaveLength(0);
+  },
+);
 
 test("two requests with one key at once run once", async () => {
   const { call, given } = await setup();
@@ -1169,7 +1323,11 @@ test("POST /v1/calls/dry-run validates, resolves access and cost, and never writ
 
   // 2. Invalid input returns 422 CallProblem with field errors
   const bad = await dryRun(key, {
-    request: { method: "POST", url: SEARCH_URL, body: {} },
+    request: {
+      method: "POST",
+      url: SEARCH_URL,
+      headers: { Authorization: "forbidden" },
+    },
   });
   expect(bad.status).toBe(422);
   expect(await json(bad)).toMatchObject({

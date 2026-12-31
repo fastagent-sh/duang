@@ -77,6 +77,8 @@ function metered(operation: OperationDefinition): OperationDefinition {
   if (operation.name === "execute-capability") {
     return {
       ...operation,
+      // The price cap is a sibling; capability-specific data cannot raise it.
+      costIndependentBodyFields: ["inputs"],
       usage: {
         meters: {
           eur_cents: {

@@ -2146,7 +2146,7 @@ test("call accepts operation ids with -f/-F fields, resolves path/query/body/con
               type: "object",
               properties: {
                 state: { type: "string" },
-                per_page: { type: "integer" },
+                per_page: { type: "integer", maximum: 9 },
               },
             },
           },

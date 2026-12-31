@@ -10,7 +10,7 @@ import {
   type Json,
   type Operation,
 } from "@duang-ai/engine/definition";
-import { validateInput } from "@duang-ai/engine/input";
+import { undescribedParameters, validateInput } from "@duang-ai/engine/input";
 import { boundsOf, usageOf } from "@duang-ai/engine/metering";
 import { nextPage, nextRequest } from "@duang-ai/engine/paging";
 import { prepareRequest } from "@duang-ai/engine/request";
@@ -2066,6 +2066,25 @@ describe("recorded provider responses", () => {
       if (held.kind !== "bounded") throw new Error("Not bounded");
       expect(held.meters.prompt_tokens).toBeGreaterThanOrEqual(282);
       expect(held.meters.completion_tokens).toBe(16);
+      const structured = read("jina-reader/transcribe", {
+        response_format: {
+          type: "json_schema",
+          json_schema: {
+            name: "page",
+            schema: {
+              type: "object",
+              properties: { title: { type: "string" } },
+            },
+          },
+        },
+      });
+      expect(
+        undescribedParameters(structured.operation, structured.input),
+      ).toEqual([]);
+      expect(boundsOf(structured.operation, structured.input)).toMatchObject({
+        kind: "bounded",
+        meters: { prompt_tokens: 32768, completion_tokens: 16 },
+      });
     });
   });
 

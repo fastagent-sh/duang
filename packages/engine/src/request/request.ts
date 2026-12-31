@@ -231,6 +231,21 @@ export function prepareFormBody(
         },
       ],
     };
+  // A literal bracket in a key could overwrite another field after flattening.
+  const ambiguous = (value: Json): boolean =>
+    Array.isArray(value)
+      ? value.some(ambiguous)
+      : object(value) &&
+        Object.entries(value).some(
+          ([key, child]) => !key || /[[\]]/.test(key) || ambiguous(child),
+        );
+  if (ambiguous(body))
+    return {
+      kind: "invalid_input",
+      fields: [
+        { at: "/body", problem: "use nonempty form keys without brackets" },
+      ],
+    };
   return { kind: "form", fields: encodeFormObject(body) };
 }
 
