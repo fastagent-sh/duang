@@ -15,7 +15,6 @@ const KEPT_FIELDS = 12;
 
 interface Recording {
   readonly name: string;
-  readonly operation: string;
   readonly input: Record<string, unknown>;
   readonly url: string;
   readonly method?: "POST";
@@ -27,37 +26,36 @@ interface Recording {
 const RECORDINGS: readonly Recording[] = [
   {
     name: "resolve",
-    operation: "resolve",
     input: { name: "example.com", type: "A" },
     url: `${DOH}/dns-query?name=example.com&type=A`,
   },
   {
+    name: "resolve-tlsa",
+    input: { name: "_25._tcp.mail.sys4.de", type: "TLSA" },
+    url: `${DOH}/dns-query?name=_25._tcp.mail.sys4.de&type=TLSA`,
+  },
+  {
     name: "resolve-mx",
-    operation: "resolve",
     input: { name: "gmail.com", type: "MX" },
     url: `${DOH}/dns-query?name=gmail.com&type=MX`,
   },
   {
     name: "resolve-txt",
-    operation: "resolve",
     input: { name: "example.com", type: "TXT" },
     url: `${DOH}/dns-query?name=example.com&type=TXT`,
   },
   {
     name: "resolve-nxdomain",
-    operation: "resolve",
     input: { name: "zzqxjkv9nonexist.example.com", type: "A" },
     url: `${DOH}/dns-query?name=zzqxjkv9nonexist.example.com&type=A`,
   },
   {
     name: "resolve-no-records",
-    operation: "resolve",
     input: { name: "example.com", type: "SRV" },
     url: `${DOH}/dns-query?name=example.com&type=SRV`,
   },
   {
     name: "resolve-dnssec-failed",
-    operation: "resolve",
     input: { name: "bad.dnssec-failed.org", type: "A" },
     url: `${DOH}/dns-query?name=bad.dnssec-failed.org&type=A`,
   },
@@ -111,11 +109,12 @@ async function record(recording: Recording) {
         : [],
     ),
   ]);
+  const url = new URL(recording.url);
   return {
-    operation: `cloudflare-dns/${recording.operation}`,
+    operation: `${recording.method ?? "GET"} ${url.host}${url.pathname}`,
     recorded_at: new Date().toISOString(),
     cut_from: lengths,
-    input: recording.input,
+    input: { query: recording.input },
     request: {
       method: recording.method ?? "GET",
       url: recording.url,

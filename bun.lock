@@ -197,6 +197,7 @@
       "name": "@duang-ai/providers",
       "version": "0.1.0",
       "dependencies": {
+        "@duang-ai/capabilities": "workspace:*",
         "@duang-ai/engine": "workspace:*",
       },
       "devDependencies": {

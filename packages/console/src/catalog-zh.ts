@@ -225,7 +225,8 @@ export const CAPABILITIES_ZH: Readonly<Record<string, LocalizedCatalogEntry>> =
     },
     "domain.dns.lookup": {
       title: "查询域名 DNS 记录",
-      summary: "实时解析域名的 A、AAAA、CNAME、MX、TXT、NS、SOA、CAA 记录。",
+      summary:
+        "实时查询 A、AAAA、MX、TXT、PTR、HTTPS、TLSA、DNSKEY 等 DNS 记录。",
     },
     "domain.whois.lookup": {
       title: "查询域名注册信息（RDAP / WHOIS）",
