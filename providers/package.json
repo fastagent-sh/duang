@@ -15,6 +15,7 @@
     "typecheck": "effect-tsgo tsc --noEmit -p tsconfig.json && effect-tsgo tsc --noEmit -p tsconfig.scripts.json"
   },
   "dependencies": {
+    "@duang-ai/capabilities": "workspace:*",
     "@duang-ai/engine": "workspace:*"
   },
   "devDependencies": {

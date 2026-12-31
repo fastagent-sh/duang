@@ -43,6 +43,8 @@ import { worldBank } from "@duang-ai/providers/world-bank";
 import { yahooFinance } from "@duang-ai/providers/yahoo-finance";
 import { expect, test } from "vitest";
 import {
+  asked,
+  capabilityProblemsOf,
   given,
   providerProblemsOf,
   recorded,
@@ -211,10 +213,14 @@ test("stocks.quote, stocks.filings.search, economy.series.*, domain.*, and hacke
       .filings[0],
   ).toMatchObject({ form: "Sample text 10406", cik: "0000320193" });
 
+  const defaultDns = { domain: "example.com" };
+  expect(
+    asked("domain.dns.lookup", "cloudflare-dns", defaultDns).query,
+  ).toEqual({ name: defaultDns.domain });
   const dns = given(
     "domain.dns.lookup",
     "cloudflare-dns",
-    { domain: "example.com", type: "A" },
+    defaultDns,
     recorded("cloudflare-dns", "resolve").answer,
   );
   expect(dns.kind).toBe("succeeded");
@@ -1023,4 +1029,37 @@ test("economy.exchange.rates, economy.country.indicators, and wikipedia capabili
     title: "Sample text 16229",
     wikibase_item: "Sample text 16231",
   });
+});
+
+test("DNS lookup returns TLSA by name with the resolver's TTL and text", () => {
+  const input = { domain: "_25._tcp.mail.sys4.de", type: "TLSA" };
+  expect(asked("domain.dns.lookup", "cloudflare-dns", input).query).toEqual({
+    name: input.domain,
+    type: "TLSA",
+  });
+  const dns = given(
+    "domain.dns.lookup",
+    "cloudflare-dns",
+    input,
+    recorded("cloudflare-dns", "resolve-tlsa").answer,
+  );
+  expect(dns.output).toEqual({
+    records: [
+      {
+        name: "_25._tcp.mail.sys4.de",
+        type: "TLSA",
+        ttl: 3600,
+        data: "3 1 1 ( 236831AEEAB41E7BD10DC14320600B245C791B338121383D5A2916F7EF97B49B )",
+      },
+    ],
+  });
+});
+
+test("DNS lookup rejects unknown record types", () => {
+  expect(
+    capabilityProblemsOf("domain.dns.lookup", {
+      domain: "example.com",
+      type: "UNKNOWN",
+    }),
+  ).toEqual([expect.stringContaining("type")]);
 });

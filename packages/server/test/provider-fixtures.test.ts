@@ -209,6 +209,7 @@ const EXPECTED: Record<string, string> = {
   "binance/options-index-price": "succeeded",
   "cloudflare-dns/resolve": "succeeded",
   "cloudflare-dns/resolve-mx": "succeeded",
+  "cloudflare-dns/resolve-tlsa": "succeeded",
   "cloudflare-dns/resolve-txt": "succeeded",
   "cloudflare-dns/resolve-nxdomain": "no_result",
   "cloudflare-dns/resolve-no-records": "no_result",

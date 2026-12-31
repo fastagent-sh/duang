@@ -1,3 +1,4 @@
+import { dnsRecordNames, dnsRecordTypes } from "@duang-ai/capabilities/dns";
 import {
   at,
   type Json,
@@ -25,31 +26,13 @@ const DOH = "https://cloudflare-dns.com";
 
 // The resolver gives a record's type as its number; the capability gives it by the name it is
 // asked with. A type without a name here is written as RFC 3597 writes an unknown one, `TYPE<n>`.
-const TYPE_NAMES: Readonly<Record<number, string>> = {
-  1: "A",
-  2: "NS",
-  5: "CNAME",
-  6: "SOA",
-  12: "PTR",
-  15: "MX",
-  16: "TXT",
-  28: "AAAA",
-  33: "SRV",
-  43: "DS",
-  46: "RRSIG",
-  47: "NSEC",
-  48: "DNSKEY",
-  50: "NSEC3",
-  64: "SVCB",
-  65: "HTTPS",
-  257: "CAA",
-};
-
 const typeName = (value: Json | undefined): string | undefined => {
   const number = wholeOf(value);
   return number === undefined
     ? undefined
-    : (TYPE_NAMES[number] ?? `TYPE${number}`);
+    : number === 46
+      ? "RRSIG"
+      : (dnsRecordNames[number] ?? `TYPE${number}`);
 };
 
 const resolve: OperationDefinition = {
@@ -95,35 +78,7 @@ const resolve: OperationDefinition = {
     query: {
       name: { type: "string", minLength: 1, maxLength: 253 },
       type: {
-        enum: [
-          "A",
-          "AAAA",
-          "CNAME",
-          "MX",
-          "NS",
-          "TXT",
-          "SOA",
-          "CAA",
-          "SRV",
-          "PTR",
-          "DS",
-          "DNSKEY",
-          "HTTPS",
-          "SVCB",
-          "NAPTR",
-          "TLSA",
-          "URI",
-          "DNAME",
-          "SSHFP",
-          "NSEC",
-          "NSEC3",
-          "CDS",
-          "CDNSKEY",
-          "LOC",
-          "SMIMEA",
-          "OPENPGPKEY",
-          "HINFO",
-        ],
+        enum: dnsRecordTypes,
       },
       do: { type: "boolean" },
       cd: { type: "boolean" },

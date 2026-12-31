@@ -1,4 +1,5 @@
 import type { CapabilityDefinition } from "@duang-ai/engine/definition";
+import { dnsRecordTypes } from "./dns";
 
 // What every DNS resolver has in common: a domain name and record type in, and the resolved DNS
 // records (name, type, ttl, data) out.
@@ -9,11 +10,12 @@ export const domainDnsLookup: CapabilityDefinition = {
     topics: ["web"],
     subject: "domains",
     summary:
-      "Resolve live DNS records (A, AAAA, CNAME, MX, TXT, NS, SOA, CAA) for a domain.",
+      "Resolve live DNS records including A, AAAA, MX, TXT, PTR, HTTPS, TLSA and DNSKEY.",
     description:
       "Asks the providers that serve it, one after another, to resolve DNS records of `type` (`A` unless another is given) for `domain`. Returns `records`, each with `name`, `type` (by name, such as `MX`), `ttl` and `data`. A domain with no records of that type ends with no result.",
     notes: [
-      "Resolves live DNS over HTTPS; results reflect current authoritative TTLs.",
+      `Supported record types: ${dnsRecordTypes.join(", ")}.`,
+      "For PTR, supply a reverse DNS name such as `1.1.1.1.in-addr.arpa`. TTLs reflect the resolver cache.",
     ],
   },
   input: {
@@ -21,7 +23,7 @@ export const domainDnsLookup: CapabilityDefinition = {
     properties: {
       domain: { type: "string", minLength: 1, maxLength: 253 },
       type: {
-        enum: ["A", "AAAA", "CNAME", "MX", "TXT", "NS", "SOA", "CAA", "SRV"],
+        enum: dnsRecordTypes,
       },
     },
     required: ["domain"],

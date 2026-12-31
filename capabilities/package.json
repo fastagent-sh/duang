@@ -5,7 +5,8 @@
   "type": "module",
   "license": "MIT",
   "exports": {
-    ".": "./index.ts"
+    ".": "./index.ts",
+    "./dns": "./dns.ts"
   },
   "scripts": {
     "typecheck": "effect-tsgo tsc --noEmit -p tsconfig.json"

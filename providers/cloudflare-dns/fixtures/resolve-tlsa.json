@@ -1,0 +1,43 @@
+{
+  "operation": "GET cloudflare-dns.com/dns-query",
+  "recorded_at": "2026-12-31T11:09:09.845Z",
+  "cut_from": {},
+  "input": {
+    "query": {
+      "name": "_25._tcp.mail.sys4.de",
+      "type": "TLSA"
+    }
+  },
+  "request": {
+    "method": "GET",
+    "url": "https://cloudflare-dns.com/dns-query?name=_25._tcp.mail.sys4.de&type=TLSA"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/dns-json"
+    },
+    "body": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": true,
+      "CD": false,
+      "Question": [
+        {
+          "name": "_25._tcp.mail.sys4.de",
+          "type": 52
+        }
+      ],
+      "Answer": [
+        {
+          "name": "_25._tcp.mail.sys4.de",
+          "type": 52,
+          "TTL": 3600,
+          "data": "3 1 1 ( 236831AEEAB41E7BD10DC14320600B245C791B338121383D5A2916F7EF97B49B )"
+        }
+      ]
+    }
+  }
+}
