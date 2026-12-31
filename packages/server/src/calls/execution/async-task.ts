@@ -700,12 +700,9 @@ function pollPendingOnceEffect<Tx>(
         ...(nextCursor === undefined ? {} : { nextCursor }),
       };
     } else {
-      const nextPage = nextRequest(
-        providers,
-        operation,
-        input,
-        terminalResponse,
-      );
+      const nextPage = attempt.paginationUnavailable
+        ? undefined
+        : nextRequest(providers, operation, input, terminalResponse);
       content = {
         http: {
           status: terminalResponse.status,
@@ -759,6 +756,7 @@ export function runAsyncAttemptEffect<Tx>(
       timeoutMs: context.submitTimeoutMs,
     });
 
+    attempt.observeNativeSubmit(submitSent);
     if (submitSent === undefined || submitSent.kind !== "response") {
       return yield* finishImmediate(attempt, operation, submitSent, context);
     }

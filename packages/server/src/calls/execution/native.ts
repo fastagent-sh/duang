@@ -7,6 +7,7 @@ import { Effect } from "effect";
 import type { SendResult } from "../../credentials/service";
 import { closestIds } from "../../lib/closest";
 import { callError } from "../error";
+import { nativeWarnings, type WarningRef } from "../native-warnings";
 import type { CallResult } from "../result";
 import { echoUrl } from "../target";
 import { runAsyncAttemptEffect } from "./async-task";
@@ -82,14 +83,14 @@ export async function executeNativeCall<Tx>(
     ...(request.account === undefined ? {} : { account: request.account }),
     ...(operation === undefined ? {} : { sold: operation }),
   });
-  let schemaMismatch = false;
+  let warnings: readonly WarningRef[] = [];
   let outbound = assembled.request;
   let input: Input | undefined;
   if (operation !== undefined) {
     const read = readRequest(operation, assembled.request, policy);
     if (read.kind === "invalid_input") return refused(read.fields);
     input = read.input;
-    schemaMismatch = read.schemaMismatch === true;
+    warnings = nativeWarnings(operation, read);
     if (read.form !== undefined) outbound = { ...outbound, body: read.form };
   }
   if (
@@ -179,6 +180,7 @@ export async function executeNativeCall<Tx>(
       provider: assembled.provider,
       ...(operation === undefined ? {} : { operation: operation.key }),
       sending,
+      warnings,
     },
     async (attempt) => {
       if (billedHoldOf(sending) !== undefined) {
@@ -220,11 +222,11 @@ export async function executeNativeCall<Tx>(
         // The credential service did not answer, so whether a request left is not known.
         sent = undefined;
       }
+      attempt.observeNativeSubmit(sent);
       if (operation !== undefined && input !== undefined)
         return concludeAttempt(attempt, operation, sent, {
           input,
           providers,
-          schemaMismatch,
         });
       const judged = judgeNative(attempt, sent);
       return judged.kind === "repair"

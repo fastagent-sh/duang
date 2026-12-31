@@ -359,9 +359,41 @@ export const CapabilityDownloadSucceededSchema = Schema.Struct({
   truncated: Schema.optionalKey(TruncatedSchema),
 }).annotate({ identifier: "CapabilityDownloadSucceeded" });
 
+export const NativeWarningSchema = Schema.Struct({
+  code: Schema.Literals([
+    "unknown_parameter",
+    "invalid_enum",
+    "out_of_range",
+    "invalid_type",
+    "invalid_format",
+    "missing_required",
+    "schema_mismatch",
+    "automatic_pagination_unavailable",
+  ]),
+  at: Schema.String.check(
+    pattern(/^\/request(?:\/(?:[^~/]|~[01])*)*$/),
+  ).annotate({
+    description:
+      "JSON Pointer to a safe declared request path, never an undeclared key or parameter value.",
+  }),
+  message: Schema.NonEmptyString,
+}).annotate({ identifier: "NativeWarning" });
+export type NativeWarning = typeof NativeWarningSchema.Type;
+
+const NativeWarnings = Schema.optionalKey(
+  Schema.Array(NativeWarningSchema),
+).annotate({
+  description: "Non-blocking hints for native requests using your own account.",
+});
+
+const NativeResultFields = {
+  ...NativeTargetFields,
+  warnings: NativeWarnings,
+};
+
 export const NativeSucceededSchema = Schema.Struct({
   ...BaseResultFields,
-  ...NativeTargetFields,
+  ...NativeResultFields,
   state: Schema.Literal("succeeded"),
   served_by: ServedBySchema,
   http: ProviderHttpSchema,
@@ -381,7 +413,7 @@ export const ExpiredSucceededSchema = Schema.Union([
   }),
   Schema.Struct({
     ...BaseResultFields,
-    ...NativeTargetFields,
+    ...NativeResultFields,
     state: Schema.Literal("succeeded"),
     served_by: ServedBySchema,
     result_expired: Schema.Literal(true),
@@ -404,7 +436,7 @@ export const NoResultSchema = Schema.Union([
   }),
   Schema.Struct({
     ...BaseResultFields,
-    ...NativeTargetFields,
+    ...NativeResultFields,
     state: Schema.Literal("no_result"),
     served_by: ServedBySchema,
   }),
@@ -429,7 +461,7 @@ export const PendingSchema = Schema.Union([
     cost: PendingCostSchema,
     attempts: Schema.optionalKey(Schema.Array(AttemptSchema)),
     next_step: Schema.optionalKey(JsonObjectSchema),
-    ...NativeTargetFields,
+    ...NativeResultFields,
     state: Schema.Literal("pending"),
     poll_after_s: Schema.Int.check(Schema.isGreaterThanOrEqualTo(0)),
     expires_at: Schema.NonEmptyString,
@@ -448,7 +480,7 @@ export const NeedsUserActionSchema = Schema.Union([
   }),
   Schema.Struct({
     ...BaseResultFields,
-    ...NativeTargetFields,
+    ...NativeResultFields,
     state: Schema.Literal("needs_user_action"),
     user_action: UserActionSchema,
   }),
@@ -463,7 +495,7 @@ export const FailedSchema = Schema.Union([
   }),
   Schema.Struct({
     ...BaseResultFields,
-    ...NativeTargetFields,
+    ...NativeResultFields,
     state: Schema.Literal("failed"),
     error: CallErrorSchema,
   }),
@@ -479,6 +511,7 @@ export const CallResultSchema = Schema.Union([
 export type CallResult = typeof CallResultSchema.Type;
 
 const OptionalTargetFields = {
+  warnings: NativeWarnings,
   capability: Schema.optionalKey(CapabilityNameWireSchema),
   request: Schema.optionalKey(RequestEchoSchema),
   provider: Schema.optionalKey(Schema.NonEmptyString),
@@ -677,6 +710,7 @@ export const DryRunResultSchema = Schema.Struct({
   fallback_providers: Schema.optionalKey(Schema.Array(Schema.NonEmptyString)),
   ignored_filters: Schema.optionalKey(Schema.Array(Schema.NonEmptyString)),
   needs_user_action: Schema.optionalKey(DryRunUserActionSchema),
+  warnings: NativeWarnings,
 }).annotate({
   identifier: "DryRunResult",
   description:

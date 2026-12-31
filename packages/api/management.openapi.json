@@ -5194,6 +5194,13 @@
                 "type": "string",
                 "pattern": "^[^\\s/]+\\/\\S*$"
               },
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/NativeWarning"
+                },
+                "description": "Non-blocking hints for native requests using your own account."
+              },
               "state": {
                 "type": "string",
                 "enum": ["failed"]
@@ -5298,6 +5305,35 @@
           }
         },
         "required": ["at", "problem"],
+        "additionalProperties": false
+      },
+      "NativeWarning": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "unknown_parameter",
+              "invalid_enum",
+              "out_of_range",
+              "invalid_type",
+              "invalid_format",
+              "missing_required",
+              "schema_mismatch",
+              "automatic_pagination_unavailable"
+            ]
+          },
+          "at": {
+            "type": "string",
+            "pattern": "^\\/request(?:\\/(?:[^~/]|~[01])*)*$",
+            "description": "JSON Pointer to a safe declared request path, never an undeclared key or parameter value."
+          },
+          "message": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["code", "at", "message"],
         "additionalProperties": false
       },
       "RequestEcho": {
@@ -5520,6 +5556,13 @@
                 "type": "string",
                 "pattern": "^[^\\s/]+\\/\\S*$"
               },
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/NativeWarning"
+                },
+                "description": "Non-blocking hints for native requests using your own account."
+              },
               "state": {
                 "type": "string",
                 "enum": ["needs_user_action"]
@@ -5681,6 +5724,13 @@
                 "type": "string",
                 "pattern": "^[^\\s/]+\\/\\S*$"
               },
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/NativeWarning"
+                },
+                "description": "Non-blocking hints for native requests using your own account."
+              },
               "state": {
                 "type": "string",
                 "enum": ["pending"]
@@ -5822,6 +5872,13 @@
               "operation": {
                 "type": "string",
                 "pattern": "^[^\\s/]+\\/\\S*$"
+              },
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/NativeWarning"
+                },
+                "description": "Non-blocking hints for native requests using your own account."
               },
               "state": {
                 "type": "string",
@@ -6000,6 +6057,13 @@
                 "type": "string",
                 "pattern": "^[^\\s/]+\\/\\S*$"
               },
+              "warnings": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/NativeWarning"
+                },
+                "description": "Non-blocking hints for native requests using your own account."
+              },
               "state": {
                 "type": "string",
                 "enum": ["succeeded"]
@@ -6056,6 +6120,13 @@
           "operation": {
             "type": "string",
             "pattern": "^[^\\s/]+\\/\\S*$"
+          },
+          "warnings": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/NativeWarning"
+            },
+            "description": "Non-blocking hints for native requests using your own account."
           },
           "state": {
             "type": "string",

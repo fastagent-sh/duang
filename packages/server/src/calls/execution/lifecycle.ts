@@ -2,7 +2,6 @@ import { Effect, Exit } from "effect";
 import type { Call } from "../call";
 import { InFlightAttempt } from "./attempt";
 import type { ExecutionServices } from "./contract";
-import type { Sending } from "./sending";
 
 /**
  * Runs one attempt inside `Effect.acquireUseRelease` so an unexpected failure or fiber
@@ -13,12 +12,7 @@ import type { Sending } from "./sending";
 export function runAttemptEffect<A, Tx>(
   services: ExecutionServices<Tx>,
   started: Call,
-  given: {
-    readonly teamId: string;
-    readonly provider: string;
-    readonly operation?: string;
-    readonly sending: Sending;
-  },
+  given: Parameters<typeof InFlightAttempt.begin>[2],
   use: (attempt: InFlightAttempt<Tx>) => Effect.Effect<A, unknown>,
 ): Effect.Effect<A, unknown> {
   return Effect.acquireUseRelease(
@@ -37,12 +31,7 @@ export function runAttemptEffect<A, Tx>(
 export function runAttemptScoped<A, Tx>(
   services: ExecutionServices<Tx>,
   started: Call,
-  given: {
-    readonly teamId: string;
-    readonly provider: string;
-    readonly operation?: string;
-    readonly sending: Sending;
-  },
+  given: Parameters<typeof InFlightAttempt.begin>[2],
   use: (attempt: InFlightAttempt<Tx>) => Promise<A>,
 ): Promise<A> {
   return Effect.runPromise(

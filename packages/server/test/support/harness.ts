@@ -78,6 +78,7 @@ interface Options {
 
 /** Drives the server as an app that hosts it does, against a real database, mail excepted. */
 export interface HarnessOptions {
+  readonly observeNativeSchema?: ServerOptions["observeNativeSchema"];
   readonly mail?: MailSender;
   /** Whether an address answers; every address does, unless a test says otherwise. */
   readonly probe?: AddressProbe;
@@ -392,6 +393,9 @@ export class Harness {
       ...(this.#options.procurement === undefined
         ? {}
         : { procurement: this.#options.procurement }),
+      ...(this.#options.observeNativeSchema === undefined
+        ? {}
+        : { observeNativeSchema: this.#options.observeNativeSchema }),
       report,
     });
   }

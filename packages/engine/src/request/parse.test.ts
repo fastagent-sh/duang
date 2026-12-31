@@ -1,6 +1,6 @@
 import { describe, expect, test } from "vitest";
 import { operation, search } from "../../test/fixtures";
-import type { OperationDefinition } from "../definition/definition";
+import type { Json, OperationDefinition } from "../definition/definition";
 import { readRequest } from "./parse";
 
 const typed: OperationDefinition = {
@@ -79,6 +79,7 @@ describe("a request read as an operation's input", () => {
       kind: "valid",
       schemaMismatch: true,
       input: { query: { limit: 11 } },
+      warnings: [{ code: "out_of_range", at: "/query/limit" }],
     });
     const rounded = {
       ...request,
@@ -92,6 +93,126 @@ describe("a request read as an operation's input", () => {
       { ...request, url: `${url}read&callback=true` },
     ])
       expect(readRequest(op, bad, "byok").kind).toBe("invalid_input");
+  });
+  test("open parameters warn once at their parent without disabling pagination", () => {
+    const op = operation(typed);
+    const url = "https://api.example.test/v1/customers/7/search";
+    const headers = { "content-type": "application/json" };
+    const clean = readRequest(op, { url, headers }, "byok");
+    expect(clean).not.toHaveProperty("warnings");
+    expect(
+      readRequest(
+        op,
+        { url: `${url}?private=value&constructor=other`, headers },
+        "byok",
+      ),
+    ).toEqual({
+      kind: "valid",
+      input: {
+        path: { customerId: 7 },
+        query: { private: "value", constructor: "other" },
+        headers,
+      },
+      warnings: [{ code: "unknown_parameter", at: "/query" }],
+    });
+  });
+  test("dynamic map values warn only on violations, without their keys", () => {
+    const op = operation({
+      ...search,
+      input: {
+        type: "object",
+        required: ["path"],
+        additionalProperties: false,
+        properties: {
+          ...search.input?.properties,
+          body: { type: "object", additionalProperties: { type: "string" } },
+        },
+      },
+    });
+    const read = (value: Json) =>
+      readRequest(
+        op,
+        {
+          url: "https://api.example.test/v1/customers/7/search",
+          headers: {},
+          body: { kind: "json", value: { "private/~": value } },
+        },
+        "byok",
+      );
+    expect(read("ok")).not.toHaveProperty("warnings");
+    expect(read(42)).toMatchObject({
+      schemaMismatch: true,
+      warnings: [{ code: "invalid_type", at: "/body" }],
+    });
+  });
+  test("closed objects disable pagination; only declared names and real array indices enter warnings", () => {
+    const op = operation({
+      ...search,
+      input: {
+        type: "object",
+        properties: {
+          ...search.input?.properties,
+          body: { type: "array", items: { $ref: "#/$defs/item" } },
+        },
+        required: ["path"],
+        additionalProperties: false,
+        $defs: {
+          item: {
+            type: "object",
+            properties: {
+              "kind/~": { enum: ["a", "b"] },
+              count: { type: "integer", maximum: 4 },
+              email: { type: "string", format: "email" },
+              active: { type: "boolean" },
+              name: { type: "string" },
+            },
+            required: ["name"],
+            additionalProperties: false,
+          },
+        },
+      },
+    });
+    const body = [
+      { name: "ok" },
+      {
+        "kind/~": "private",
+        count: 10,
+        email: "private",
+        active: "private",
+        "private/0": { hidden: true },
+      },
+    ];
+    const readBody = (value: Json) =>
+      readRequest(
+        op,
+        {
+          url: "https://api.example.test/v1/customers/7/search",
+          headers: {},
+          body: { kind: "json", value },
+        },
+        "byok",
+      );
+    const result = readBody(body);
+    expect(result).toMatchObject({
+      kind: "valid",
+      schemaMismatch: true,
+      input: { body },
+    });
+    if (result.kind !== "valid") throw new Error("expected valid");
+    expect(result.warnings).toEqual([
+      { code: "missing_required", at: "/body/1/name" },
+      { code: "invalid_enum", at: "/body/1/kind~1~0" },
+      { code: "out_of_range", at: "/body/1/count" },
+      { code: "invalid_format", at: "/body/1/email" },
+      { code: "invalid_type", at: "/body/1/active" },
+      { code: "unknown_parameter", at: "/body/1" },
+    ]);
+    expect(readBody([{ name: "ok", "0": 1 }])).toMatchObject({
+      schemaMismatch: true,
+      warnings: [{ code: "unknown_parameter", at: "/body/0" }],
+    });
+    const many = readBody(Array(100).fill(body[1]));
+    expect(many.kind === "valid" && many.warnings?.length).toBe(16);
   });
   test("a paid call only accepts known fields inside arrays behind a local reference", () => {
     const op = operation({

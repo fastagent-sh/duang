@@ -24,6 +24,7 @@ import {
   TASK_DEADLINE_MS,
 } from "./call-snapshot";
 import { callError } from "./error";
+import type { WarningRef } from "./native-warnings";
 import {
   assertResultContent,
   type CallId,
@@ -157,7 +158,11 @@ export class Call {
     };
   }
 
-  beginAttempt(given: NewAttempt, at: number): Call {
+  beginAttempt(
+    given: NewAttempt,
+    at: number,
+    warnings?: readonly WarningRef[],
+  ): Call {
     this.#expect("running", "begin an attempt");
     const last = this.attempts.at(-1);
     if (last !== undefined) {
@@ -182,7 +187,14 @@ export class Call {
         : { ignoredFilters: given.ignoredFilters }),
       startedAt: at,
     };
-    return this.#next({ attempts: [...this.attempts, attempt] });
+    // The payer is known only after receipt. Save advisory codes with the first
+    // attempt so idempotent replays and pending calls see the same warnings.
+    return this.#next({
+      attempts: [...this.attempts, attempt],
+      ...(this.target.kind === "request" && warnings?.length
+        ? { target: { ...this.target, warnings } }
+        : {}),
+    });
   }
 
   /** Records how the attempt in flight ended. An accepted task makes the call pending. */

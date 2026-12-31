@@ -6,7 +6,7 @@ import {
   Validator,
 } from "@cfworker/json-schema";
 import type { Json, JsonSchema } from "../definition/definition";
-import { cloneJson, type InputFieldError } from "./input";
+import { cloneJson, type InputFieldError, type InputWarning } from "./input";
 
 // The built-in "url" format rejects loopback hosts; "uri" rejects URL templates.
 format["duang-http-url"] = (value) =>
@@ -53,6 +53,35 @@ const summaries = new Set([
   "prefixItems",
 ]);
 const alternatives = new Set(["anyOf", "oneOf"]);
+
+export function warningCode(keyword: string): InputWarning["code"] | undefined {
+  if (summaries.has(keyword) || keyword === "allOf") return undefined;
+  switch (keyword) {
+    case "required":
+    case "dependentRequired":
+      return "missing_required";
+    case "type":
+      return "invalid_type";
+    case "enum":
+      return "invalid_enum";
+    case "pattern":
+    case "format":
+      return "invalid_format";
+    case "minimum":
+    case "maximum":
+    case "exclusiveMinimum":
+    case "exclusiveMaximum":
+    case "minLength":
+    case "maxLength":
+    case "minItems":
+    case "maxItems":
+    case "minProperties":
+    case "maxProperties":
+      return "out_of_range";
+    default:
+      return "schema_mismatch";
+  }
+}
 
 function under(parent: OutputUnit, child: OutputUnit): boolean {
   return (

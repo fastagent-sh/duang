@@ -1,8 +1,11 @@
+import type { WarningRef } from "./native-warnings";
+
 /** What a call is about. A request is echoed without its query string, which can hold keys. */
 export type Target =
   | { readonly kind: "capability"; readonly capability: string }
   | {
       readonly kind: "request";
+      readonly warnings?: readonly WarningRef[];
       readonly method: string;
       readonly url: string;
       /** The provider the request matched, when known before any attempt. */

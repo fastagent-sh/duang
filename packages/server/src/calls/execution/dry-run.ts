@@ -22,6 +22,11 @@ import { inCapabilityOrder } from "../../lib/capability-order";
 import { closestIds } from "../../lib/closest";
 import { readCursor } from "../cursor";
 import { type CallError, type ConnectReason, callError } from "../error";
+import {
+  nativeWarnings,
+  type WarningRef,
+  warningFields,
+} from "../native-warnings";
 import type { ExecutionServices, NativeCallRequest } from "./contract";
 import {
   engineForm,
@@ -521,10 +526,12 @@ export async function dryRunNativeCall<Tx>(
     ...(operation === undefined ? {} : { sold: operation }),
   });
   let input: Input | undefined;
+  let warnings: readonly WarningRef[] = [];
   if (operation !== undefined) {
     const read = readRequest(operation, assembled.request, policy);
     if (read.kind === "invalid_input") return refused(read.fields);
     input = read.input;
+    warnings = nativeWarnings(operation, read);
   }
 
   if (
@@ -647,6 +654,7 @@ export async function dryRunNativeCall<Tx>(
             effect: assembled.effect,
             access: "team_account",
             account: choice.connection.id,
+            ...warningFields(warnings),
             estimated_max_cost_usd: "0",
           },
         };

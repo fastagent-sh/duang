@@ -9,6 +9,7 @@ import type { CallCaller } from "@duang-ai/api/management";
 import { formatUsd } from "@duang-ai/engine/money";
 import type { Caller } from "./caller";
 import type { CallError, UserAction } from "./error";
+import { warningFields } from "./native-warnings";
 import {
   assertResultContent,
   type CallResult,
@@ -19,7 +20,12 @@ import { idOf, type ServedBy, type Target } from "./target";
 
 /** Whitelist the envelope: supplier payloads must keep their own keys and are already sanitized. */
 export function serializeCall(result: CallResult): ApiCallResult {
-  const common = commonFields(result);
+  const common = {
+    ...commonFields(result),
+    ...(result.target.kind === "request"
+      ? warningFields(result.target.warnings)
+      : {}),
+  };
   const target = targetFields(result.target);
   switch (result.state) {
     case "succeeded": {

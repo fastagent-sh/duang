@@ -14,10 +14,12 @@ import {
 } from "@duang-ai/engine/money";
 import type { AuthorizationFailure } from "../../connections/connection";
 import { invalidateConnection } from "../../connections/invalidation";
+import type { SendResult } from "../../credentials/service";
 import type { AttemptOutcome } from "../attempt";
 import type { Call } from "../call";
 import type { Final, PendingTask } from "../call-snapshot";
 import { callError } from "../error";
+import { nativeObservation, type WarningRef } from "../native-warnings";
 import type { CallResult, ResultContent } from "../result";
 import type { ExecutionServices } from "./contract";
 import { billedHoldOf, type Sending } from "./sending";
@@ -109,6 +111,7 @@ export class InFlightAttempt<Tx = unknown> {
     given: {
       readonly teamId: string;
       readonly provider: string;
+      readonly warnings?: readonly WarningRef[];
       /** The operation's id; absent for a native request that matched none. */
       readonly operation?: string;
       readonly sending: Sending;
@@ -138,6 +141,7 @@ export class InFlightAttempt<Tx = unknown> {
         hold: hold ?? ZERO_MICRO_USD,
       },
       now(),
+      given.warnings,
     );
     await services.calls.save(inFlight, started);
     return new InFlightAttempt(
@@ -269,6 +273,36 @@ export class InFlightAttempt<Tx = unknown> {
       }
     } catch (error) {
       this.#services.failed("procurement_observer_failed", error);
+    }
+  }
+
+  get paginationUnavailable(): boolean {
+    const target = this.#inFlight.target;
+    return (
+      target.kind === "request" &&
+      target.warnings?.some(
+        (w) => w.code === "automatic_pagination_unavailable",
+      ) === true
+    );
+  }
+
+  /** Only the original matched BYOK submission, never polls, retries or dry runs. */
+  observeNativeSubmit(sent: SendResult | undefined): void {
+    const target = this.#inFlight.target;
+    if (
+      target.kind !== "request" ||
+      target.operation === undefined ||
+      this.sending.kind !== "connection" ||
+      this.sending.hold !== undefined
+    )
+      return;
+    try {
+      this.#services.observeNativeSchema?.(
+        nativeObservation(target.warnings, sent),
+      );
+    } catch {
+      // Telemetry must never turn a completed write into a retry.
+      return;
     }
   }
 

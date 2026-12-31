@@ -65,9 +65,26 @@ test("a native Stripe write preserves new nested line item fields before sending
   };
   const headers = { authorization: `Bearer ${key}` };
   const call = { request, account, idempotency_key: "checkout-form" };
-  expect(
-    await json(await h.post("/v1/calls/dry-run", call, headers)),
-  ).toMatchObject({ ok: true, effect: "write", access: "team_account" });
+  const preview = await json<{ warnings: unknown[] }>(
+    await h.post("/v1/calls/dry-run", call, headers),
+  );
+  expect(preview).toMatchObject({
+    ok: true,
+    effect: "write",
+    access: "team_account",
+  });
+  expect(preview.warnings).toContainEqual(
+    expect.objectContaining({ code: "invalid_enum", at: "/request/body/mode" }),
+  );
+  expect(preview.warnings).toContainEqual(
+    expect.objectContaining({
+      code: "unknown_parameter",
+      at: "/request/body/line_items/0",
+    }),
+  );
+  expect(JSON.stringify(preview.warnings)).not.toMatch(
+    /new_mode|new_option|sample|order/,
+  );
   const invalid = {
     request: { ...request, headers: { "content-type": "application/json" } },
     account,
@@ -96,8 +113,10 @@ test("a native Stripe write preserves new nested line item fields before sending
     });
   }
   expect(seen).toHaveLength(0);
-  await h.post("/v1/calls", call, headers);
-  await h.post("/v1/calls", call, headers);
+  for (let i = 0; i < 2; i++)
+    expect(await json(await h.post("/v1/calls", call, headers))).toMatchObject({
+      warnings: preview.warnings,
+    });
   expect(seen).toHaveLength(1);
   expect(seen[0]?.type).toBe("application/x-www-form-urlencoded");
   expect(Object.fromEntries(new URLSearchParams(seen[0]?.body))).toEqual({
@@ -148,7 +167,16 @@ test("a native Stripe write preserves new nested line item fields before sending
 });
 
 test("a sole team connection sends extended native input unchanged but cannot loosen a capability or supply credentials", async () => {
-  const { h, key, given } = await setup({ shipped: true });
+  const observations: unknown[] = [];
+  const { h, key, given } = await setup({
+    shipped: true,
+    server: {
+      observeNativeSchema: (event) => {
+        observations.push(event);
+        throw new Error("observer unavailable");
+      },
+    },
+  });
   const headers = { authorization: `Bearer ${key}` };
   const request = {
     method: "POST",
@@ -168,11 +196,63 @@ test("a sole team connection sends extended native input unchanged but cannot lo
         error: { code: "invalid_input" },
       });
     expect(given.seen).toHaveLength(0);
-    expect((await h.post(path, { request }, headers)).status).toBe(200);
+    const response = await h.post(path, { request }, headers);
+    expect(response.status).toBe(200);
+    const result = await json<{ warnings: unknown[] }>(response);
+    expect(result.warnings).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          code: "out_of_range",
+          at: "/request/body/num",
+        }),
+        expect.objectContaining({
+          code: "invalid_type",
+          at: "/request/body/autocorrect",
+        }),
+        expect.objectContaining({
+          code: "missing_required",
+          at: "/request/body/q",
+        }),
+        expect.objectContaining({
+          code: "unknown_parameter",
+          at: "/request/query",
+        }),
+        expect.objectContaining({
+          code: "automatic_pagination_unavailable",
+          at: "/request",
+        }),
+      ]),
+    );
+    expect(result).not.toHaveProperty("next_page");
   }
   expect(given.seen).toHaveLength(1);
   expect(given.seen[0]?.url).toBe(`${SEARCH_URL}?new_flag=true`);
   expect(JSON.parse(given.seen[0]?.body ?? "")).toEqual(request.body);
+  expect(observations).toEqual([{ schema: "mismatch", upstream: "http_2xx" }]);
+  const post = (body: unknown) =>
+    h.post(
+      "/v1/calls",
+      { request: { method: "POST", url: SEARCH_URL, body } },
+      headers,
+    );
+  const extended = { q: "books", private_typo: "private_value" };
+  const open = await json(await post(extended));
+  expect(open).toMatchObject({
+    state: "succeeded",
+    warnings: [{ code: "unknown_parameter", at: "/request/body" }],
+    next_page: { body: { ...extended, page: 2 } },
+  });
+  expect(await json(await post({ q: "books" }))).not.toHaveProperty("warnings");
+  given.answer = () => Response.json({}, { status: 400 });
+  expect(await json(await post(extended))).toMatchObject({
+    state: "failed",
+    warnings: [{ code: "unknown_parameter", at: "/request/body" }],
+  });
+  expect(observations.slice(1)).toEqual([
+    { schema: "unknown_parameter", upstream: "http_2xx" },
+    { schema: "matched", upstream: "http_2xx" },
+    { schema: "unknown_parameter", upstream: "http_4xx" },
+  ]);
 });
 
 test("only the selected team's request can exceed a published range; anonymous calls remain strict", async () => {

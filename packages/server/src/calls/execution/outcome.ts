@@ -42,8 +42,6 @@ export type Concluded =
 
 /** What an attempt asked the operation: its input, and the providers its address is among. */
 export interface Asked {
-  /** Don't synthesize a next request from input outside the paging rule's contract. */
-  readonly schemaMismatch?: boolean;
   readonly input: Input;
   readonly providers: Pick<Catalog, "providers">;
 }
@@ -272,7 +270,7 @@ async function judgeResponse<Tx>(
       let nextPage: ReturnType<typeof nextRequest> | undefined;
       try {
         nextPage =
-          operation.pagination === undefined || asked.schemaMismatch
+          operation.pagination === undefined || attempt.paginationUnavailable
             ? undefined
             : nextRequest(asked.providers, operation, asked.input, response);
       } catch (error) {

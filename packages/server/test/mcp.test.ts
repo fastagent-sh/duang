@@ -227,6 +227,18 @@ test("MCP parity: inspect filters by method, discover/routing normalize provider
   expect(inspectedCapMethod.isError).toBe(true);
   expect(inspectedCapMethod.content[0]?.text).toContain("not a capability");
 
+  const nativePreview = (await client.callTool({
+    name: "call",
+    arguments: { ...search({ q: 42 }), dry_run: true },
+  })) as Result;
+  expect(nativePreview.structuredContent).toMatchObject({
+    ok: true,
+    warnings: [
+      { code: "invalid_type", at: "/request/body/q" },
+      { code: "automatic_pagination_unavailable" },
+    ],
+  });
+
   // call with dry_run=true and mixed-case routing.providers makes zero upstream requests and records zero calls
   const dryRun = (await client.callTool({
     name: "call",
