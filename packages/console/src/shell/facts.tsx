@@ -12,7 +12,7 @@ export function Facts({
         // The names can repeat, so the order is the identity.
         // biome-ignore lint/suspicious/noArrayIndexKey: facts are never reordered
         <div key={position} className="contents">
-          <dt className="text-muted-foreground">{name}</dt>
+          <dt className="wrap-anywhere text-muted-foreground">{name}</dt>
           <dd className="min-w-0 break-words">{value}</dd>
         </div>
       ))}

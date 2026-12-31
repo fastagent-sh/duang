@@ -27,7 +27,7 @@ export function CodeBlock({
   const cut = text.length > SHOWN_CHARACTERS;
   return (
     <div className="grid gap-1.5">
-      <div className="relative">
+      <div className="relative min-w-0">
         <section
           // A region that scrolls must be reachable by keyboard.
           // biome-ignore lint/a11y/noNoninteractiveTabindex: it scrolls
